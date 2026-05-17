@@ -1,0 +1,105 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+enum Language {
+  EN
+  PT
+}
+
+enum PartOfSpeech {
+  NOUN
+  VERB
+  ADJECTIVE
+  ADVERB
+  CONJUNCTION
+  PREPOSITION
+  PRONOUN
+  INTERJECTION
+  PHRASE
+}
+
+model Lemma {
+  id             String            @id @default(cuid())
+  text           String
+  language       Language
+  partOfSpeech   PartOfSpeech
+  notes          String?
+  createdAt      DateTime          @default(now())
+  updatedAt      DateTime          @updatedAt
+  definitions    Definition[]
+  aliases        SearchAlias[]
+  translations   Translation[]     @relation("SourceTranslations")
+  translatedBy   Translation[]     @relation("TargetTranslations")
+  conjugations   ConjugationForm[]
+
+  @@unique([text, language, partOfSpeech])
+  @@index([text])
+}
+
+model SearchAlias {
+  id          String   @id @default(cuid())
+  term        String
+  language    Language
+  description String?
+  lemmaId     String
+  lemma       Lemma    @relation(fields: [lemmaId], references: [id], onDelete: Cascade)
+  createdAt   DateTime @default(now())
+
+  @@index([term, language])
+}
+
+model Definition {
+  id        String   @id @default(cuid())
+  lemmaId   String
+  lemma     Lemma    @relation(fields: [lemmaId], references: [id], onDelete: Cascade)
+  text      String
+  order     Int      @default(0)
+  examples  ExampleSentence[]
+  createdAt DateTime @default(now())
+}
+
+model Translation {
+  id             String            @id @default(cuid())
+  sourceLemmaId  String
+  targetLemmaId  String
+  sourceLemma    Lemma             @relation("SourceTranslations", fields: [sourceLemmaId], references: [id], onDelete: Cascade)
+  targetLemma    Lemma             @relation("TargetTranslations", fields: [targetLemmaId], references: [id], onDelete: Cascade)
+  context        String?
+  examples       ExampleSentence[]
+  createdAt      DateTime          @default(now())
+
+  @@index([sourceLemmaId])
+  @@index([targetLemmaId])
+}
+
+model ExampleSentence {
+  id             String       @id @default(cuid())
+  portuguese     String
+  english        String
+  definitionId   String?
+  definition     Definition?  @relation(fields: [definitionId], references: [id], onDelete: Cascade)
+  translationId  String?
+  translation    Translation? @relation(fields: [translationId], references: [id], onDelete: Cascade)
+  createdAt      DateTime     @default(now())
+}
+
+model ConjugationForm {
+  id          String   @id @default(cuid())
+  lemmaId     String
+  lemma       Lemma    @relation(fields: [lemmaId], references: [id], onDelete: Cascade)
+  form        String
+  tense       String
+  mood        String
+  person      String?
+  number      String?
+  description String?
+  createdAt   DateTime @default(now())
+
+  @@index([form])
+  @@index([lemmaId])
+}
