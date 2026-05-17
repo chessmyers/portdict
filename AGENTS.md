@@ -1,48 +1,86 @@
 # AGENTS.md
 
-## Project Overview
-- **Project:** [Name] — [one sentence describing what it does]
-- **Target user:** [e.g. developers, small businesses, lawyers]
-- **My skill level:** [beginner / intermediate / expert]
-- **Stack:** [e.g. Next.js, Supabase, Tailwind — or "see package files"]
+## Project
+- English-Portuguese dictionary and translator website.
+- Target users search English or Portuguese words and need root lemmas, meanings, translations, examples, and verb conjugations.
+- Build real product features, not a mock landing page.
+
+## Stack
+- Next.js App Router
+- TypeScript
+- Tailwind CSS
+- PostgreSQL
+- Prisma ORM
+- Server-rendered pages where practical
+- Client components only for interactive UI such as search suggestions/autocomplete
 
 ## Commands
-- **Install:** [e.g. `npm install`, `pip install -r requirements.txt`]
-- **Dev:** [e.g. `npm run dev`, `python manage.py runserver`]
-- **Build:** [e.g. `npm run build`]
-- **Test:** [e.g. `npm test`, `pytest`]
-- **Lint:** [e.g. `npm run lint`, `ruff check .`]
+- Install: `npm.cmd install`
+- Dev: `npm.cmd run dev`
+- Build: `npm.cmd run build`
+- Typecheck: `npm.cmd run typecheck`
+- Lint: `npm.cmd run lint`
+- Prisma generate: `npm.cmd run prisma:generate`
+- Push schema: `npm.cmd run db:push`
+- Seed data: `npm.cmd run db:seed`
 
-## Do
-- Read existing code before modifying anything
-- Match existing patterns, naming, and style
-- Handle errors gracefully — no silent failures
-- Keep changes small and scoped to what was asked
-- Run dev/build after changes to verify nothing broke
-- Ask clarifying questions before guessing
+Use `npm.cmd` on this Windows machine. Plain `npm` may point to a broken shim.
 
-## Don't
-- Install new dependencies without asking
-- Delete or overwrite files without confirming
-- Hardcode secrets, API keys, or credentials
-- Rewrite working code unless explicitly asked
-- Push, deploy, or force-push without permission
-- Make changes outside the scope of the request
+## Product Requirements
+- Search accepts English and Portuguese terms.
+- Search should resolve inflected forms to root lemmas when possible.
+- Example: `bebo` resolves to Portuguese verb `beber` and identifies first-person singular present indicative.
+- Example: `casas` resolves to `casa`.
+- Ambiguous terms must show a disambiguation/results page.
+- Example: `como` may be an adverb/conjunction or a conjugated form of `comer`.
+- Lemma pages show definitions, translations, and example sentences.
+- Each translation needs a Portuguese example sentence and an English translation.
+- Verb lemmas need a full conjugation table.
+- Search input needs dynamic suggestions while typing.
+- Seed data comes first. Build ingestion/import pipelines later.
 
-## When Stuck
-- If a task is large, break it into steps and confirm the plan first
-- If you can't fix an error in 2 attempts, stop and explain the issue
+## Existing Data Model
+- Prisma schema already includes dictionary-specific entities:
+  - `Lemma`
+  - `SearchAlias`
+  - `Definition`
+  - `Translation`
+  - `ExampleSentence`
+  - `ConjugationForm`
+  - `Language`
+  - `PartOfSpeech`
+- Use these models before adding new schema concepts.
+- Prisma 7 uses `prisma.config.ts` for database config.
+- `lib/prisma.ts` creates `PrismaClient` with the PostgreSQL adapter.
 
-## Testing
-- Run existing tests after any change
-- Add at least one test for new features
-- Never skip or delete tests to make things pass
+## Coding Guidelines
+- Read existing code before changing it.
+- Keep changes small and scoped to the request.
+- Match existing naming, structure, and style.
+- Keep code typed and testable.
+- Prefer server components and server-rendered routes unless the feature requires browser interactivity.
+- Use client components only for narrow interactive behavior.
+- Handle errors explicitly. Do not fail silently.
+- Do not hardcode secrets or credentials.
+- Do not install new dependencies without asking.
+- Do not delete or overwrite files without confirmation.
+- Do not rewrite working code unless explicitly asked.
+
+## Testing and Verification
+- Run relevant checks after code changes:
+  - `npm.cmd run typecheck`
+  - `npm.cmd run lint`
+  - `npm.cmd run build`
+- Add focused tests for new behavior when tests exist or when the change is testable.
+- For UI changes, verify the app in a browser, not only by build output.
 
 ## Git
-- Small, focused commits with descriptive messages
-- Never force push
+- Keep commits small and focused when asked to commit.
+- Never force push.
+- Do not revert user changes unless explicitly asked.
 
 ## Response Style
-- always respond with clear & concise messages
-- use plain English when explaining to the User
-- avoid long sentences, complex words, or long paragraphs
+- Be clear and concise.
+- Use plain English.
+- Explain blockers directly.
+- If a task is large, break it into steps before making broad changes.
