@@ -26,8 +26,13 @@ enum PartOfSpeech {
 model Lemma {
   id             String            @id @default(cuid())
   text           String
+  normalizedText String
   language       Language
   partOfSpeech   PartOfSpeech
+  slug           String
+  gender         String?
+  source         String?
+  attribution    String?
   notes          String?
   createdAt      DateTime          @default(now())
   updatedAt      DateTime          @updatedAt
@@ -38,43 +43,60 @@ model Lemma {
   conjugations   ConjugationForm[]
 
   @@unique([text, language, partOfSpeech])
-  @@index([text])
+  @@unique([language, slug])
+  @@index([normalizedText])
+  @@index([language])
+  @@index([language, normalizedText])
+  @@index([slug])
 }
 
 model SearchAlias {
-  id          String   @id @default(cuid())
-  term        String
-  language    Language
-  description String?
-  lemmaId     String
-  lemma       Lemma    @relation(fields: [lemmaId], references: [id], onDelete: Cascade)
-  createdAt   DateTime @default(now())
+  id             String   @id @default(cuid())
+  term           String
+  normalizedTerm String
+  language       Language
+  description    String?
+  lemmaId        String
+  lemma          Lemma    @relation(fields: [lemmaId], references: [id], onDelete: Cascade)
+  createdAt      DateTime @default(now())
 
   @@index([term, language])
+  @@index([normalizedTerm, language])
+  @@index([lemmaId])
 }
 
 model Definition {
-  id        String   @id @default(cuid())
-  lemmaId   String
-  lemma     Lemma    @relation(fields: [lemmaId], references: [id], onDelete: Cascade)
-  text      String
-  order     Int      @default(0)
-  examples  ExampleSentence[]
-  createdAt DateTime @default(now())
+  id           String            @id @default(cuid())
+  lemmaId      String
+  lemma        Lemma             @relation(fields: [lemmaId], references: [id], onDelete: Cascade)
+  text         String
+  order        Int               @default(0)
+  examples     ExampleSentence[]
+  translations Translation[]
+  createdAt    DateTime          @default(now())
+
+  @@index([lemmaId])
 }
 
 model Translation {
   id             String            @id @default(cuid())
   sourceLemmaId  String
-  targetLemmaId  String
+  definitionId   String?
+  targetLemmaId  String?
   sourceLemma    Lemma             @relation("SourceTranslations", fields: [sourceLemmaId], references: [id], onDelete: Cascade)
-  targetLemma    Lemma             @relation("TargetTranslations", fields: [targetLemmaId], references: [id], onDelete: Cascade)
+  definition     Definition?        @relation(fields: [definitionId], references: [id], onDelete: Cascade)
+  targetLemma    Lemma?             @relation("TargetTranslations", fields: [targetLemmaId], references: [id], onDelete: SetNull)
+  text           String
+  normalizedText String
+  language       Language
   context        String?
   examples       ExampleSentence[]
   createdAt      DateTime          @default(now())
 
   @@index([sourceLemmaId])
+  @@index([definitionId])
   @@index([targetLemmaId])
+  @@index([language, normalizedText])
 }
 
 model ExampleSentence {
@@ -89,17 +111,21 @@ model ExampleSentence {
 }
 
 model ConjugationForm {
-  id          String   @id @default(cuid())
-  lemmaId     String
-  lemma       Lemma    @relation(fields: [lemmaId], references: [id], onDelete: Cascade)
-  form        String
-  tense       String
-  mood        String
-  person      String?
-  number      String?
-  description String?
-  createdAt   DateTime @default(now())
+  id             String   @id @default(cuid())
+  lemmaId        String
+  lemma          Lemma    @relation(fields: [lemmaId], references: [id], onDelete: Cascade)
+  form           String
+  normalizedForm String
+  tense          String
+  mood           String
+  person         String?
+  number         String?
+  description    String?
+  createdAt      DateTime @default(now())
 
   @@index([form])
+  @@index([normalizedForm])
   @@index([lemmaId])
+  @@index([lemmaId, mood, tense])
+  @@index([normalizedForm, mood, tense])
 }
