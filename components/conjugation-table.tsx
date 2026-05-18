@@ -12,45 +12,262 @@ type ConjugationTableProps = {
   conjugations: Conjugation[];
 };
 
+type Label = {
+  portuguese: string;
+  english: string;
+};
+
+type PersonRow = {
+  person: string;
+  number: string;
+  portuguese: string;
+  english: string;
+};
+
+type ConjugationSection = {
+  mood: string;
+  tense: string;
+  label: {
+    mood: Label;
+    tense: Label;
+  };
+  formsBySlot: Map<string, Conjugation>;
+};
+
+const PERSON_ROWS: PersonRow[] = [
+  {
+    person: "first",
+    number: "singular",
+    portuguese: "eu",
+    english: "1st singular",
+  },
+  {
+    person: "second",
+    number: "singular",
+    portuguese: "tu",
+    english: "2nd singular",
+  },
+  {
+    person: "third",
+    number: "singular",
+    portuguese: "ele/ela/você",
+    english: "3rd singular",
+  },
+  {
+    person: "first",
+    number: "plural",
+    portuguese: "nós",
+    english: "1st plural",
+  },
+  {
+    person: "second",
+    number: "plural",
+    portuguese: "vós",
+    english: "2nd plural",
+  },
+  {
+    person: "third",
+    number: "plural",
+    portuguese: "eles/elas/vocês",
+    english: "3rd plural",
+  },
+];
+
+const MOOD_LABELS: Record<string, Label> = {
+  imperative: {
+    portuguese: "Imperativo",
+    english: "Imperative",
+  },
+  indicative: {
+    portuguese: "Indicativo",
+    english: "Indicative",
+  },
+  subjunctive: {
+    portuguese: "Subjuntivo",
+    english: "Subjunctive",
+  },
+};
+
+const TENSE_LABELS: Record<string, Label> = {
+  affirmative: {
+    portuguese: "Afirmativo",
+    english: "Affirmative",
+  },
+  future: {
+    portuguese: "Futuro",
+    english: "Future",
+  },
+  imperfect: {
+    portuguese: "Imperfeito",
+    english: "Imperfect",
+  },
+  present: {
+    portuguese: "Presente",
+    english: "Present",
+  },
+  preterite: {
+    portuguese: "Pretérito perfeito",
+    english: "Preterite",
+  },
+};
+
+const SECTION_ORDER = [
+  "indicative:present",
+  "indicative:preterite",
+  "indicative:imperfect",
+  "indicative:future",
+  "subjunctive:present",
+  "imperative:affirmative",
+];
+
 export function ConjugationTable({ conjugations }: ConjugationTableProps) {
+  const sections = groupConjugations(conjugations);
+
   return (
-    <div className="overflow-x-auto">
-      <table className="w-full min-w-[720px] border-collapse text-left text-sm">
-        <thead>
-          <tr className="border-b border-stone-200 text-stone-600">
-            <th className="py-2 pr-4 font-semibold">Form</th>
-            <th className="py-2 pr-4 font-semibold">Mood</th>
-            <th className="py-2 pr-4 font-semibold">Tense</th>
-            <th className="py-2 pr-4 font-semibold">Person</th>
-            <th className="py-2 pr-4 font-semibold">Number</th>
-            <th className="py-2 pr-4 font-semibold">Pattern</th>
-          </tr>
-        </thead>
-        <tbody>
-          {conjugations.map((conjugation) => (
-            <tr key={conjugation.id} className="border-b border-stone-100">
-              <td className="py-2 pr-4 font-medium text-stone-950">
-                {conjugation.form}
-              </td>
-              <td className="py-2 pr-4 text-stone-700">
-                {conjugation.mood}
-              </td>
-              <td className="py-2 pr-4 text-stone-700">
-                {conjugation.tense}
-              </td>
-              <td className="py-2 pr-4 text-stone-700">
-                {conjugation.person ?? "-"}
-              </td>
-              <td className="py-2 pr-4 text-stone-700">
-                {conjugation.number ?? "-"}
-              </td>
-              <td className="py-2 pr-4 text-stone-700">
-                {conjugation.description ?? "-"}
-              </td>
-            </tr>
-          ))}
-        </tbody>
-      </table>
+    <div className="grid gap-5">
+      {sections.map((section) => (
+        <section
+          key={`${section.mood}:${section.tense}`}
+          className="overflow-hidden rounded-md border border-stone-200"
+        >
+          <div className="border-b border-stone-200 bg-stone-50 px-4 py-3">
+            <h3 className="text-base font-semibold text-stone-950">
+              {section.label.tense.portuguese}
+            </h3>
+            <p className="mt-0.5 text-xs font-medium uppercase tracking-[0.12em] text-stone-500">
+              {section.label.mood.portuguese} ·{" "}
+              {section.label.tense.english} {section.label.mood.english}
+            </p>
+          </div>
+
+          <div className="text-sm">
+            <div className="hidden border-b border-stone-200 px-4 py-2 text-xs font-semibold uppercase tracking-[0.08em] text-stone-500 sm:grid sm:grid-cols-[minmax(10rem,1.4fr)_minmax(7rem,0.8fr)_minmax(10rem,1fr)]">
+              <span>Pessoa</span>
+              <span>Forma</span>
+              <span>Uso</span>
+            </div>
+
+            <div className="divide-y divide-stone-100">
+              {PERSON_ROWS.map((row) => {
+                const conjugation = section.formsBySlot.get(
+                  getSlotKey(row.person, row.number),
+                );
+
+                return (
+                  <div
+                    key={`${section.mood}:${section.tense}:${row.person}:${row.number}`}
+                    className="grid grid-cols-[minmax(0,1fr)_auto] gap-x-3 gap-y-1 px-4 py-2.5 sm:grid-cols-[minmax(10rem,1.4fr)_minmax(7rem,0.8fr)_minmax(10rem,1fr)] sm:items-center"
+                  >
+                    <div className="min-w-0 font-medium text-stone-800">
+                      <span>{row.portuguese}</span>
+                      <span className="ml-2 text-xs font-normal text-stone-500">
+                        {row.english}
+                      </span>
+                    </div>
+                    <div className="font-semibold text-stone-950 sm:text-left">
+                      {conjugation?.form ?? (
+                        <span className="font-normal text-stone-400">
+                          Sem forma
+                        </span>
+                      )}
+                    </div>
+                    <div className="col-span-2 text-xs text-stone-600 sm:col-span-1 sm:text-sm">
+                      {conjugation?.description ?? (
+                        <span className="text-stone-400">
+                          Não usado nesta pessoa.
+                        </span>
+                      )}
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+        </section>
+      ))}
     </div>
   );
+}
+
+function groupConjugations(conjugations: Conjugation[]) {
+  const sectionsByKey = new Map<string, ConjugationSection>();
+
+  for (const conjugation of conjugations) {
+    const sectionKey = getSectionKey(conjugation.mood, conjugation.tense);
+    const existingSection = sectionsByKey.get(sectionKey);
+    const section =
+      existingSection ??
+      createSection(conjugation.mood, conjugation.tense);
+
+    if (conjugation.person && conjugation.number) {
+      section.formsBySlot.set(
+        getSlotKey(conjugation.person, conjugation.number),
+        conjugation,
+      );
+    }
+
+    if (!existingSection) {
+      sectionsByKey.set(sectionKey, section);
+    }
+  }
+
+  return [...sectionsByKey.values()].sort(compareSections);
+}
+
+function createSection(mood: string, tense: string): ConjugationSection {
+  return {
+    mood,
+    tense,
+    label: {
+      mood: MOOD_LABELS[mood] ?? formatFallbackLabel(mood),
+      tense: TENSE_LABELS[tense] ?? formatFallbackLabel(tense),
+    },
+    formsBySlot: new Map(),
+  };
+}
+
+function compareSections(left: ConjugationSection, right: ConjugationSection) {
+  const leftRank = getSectionRank(left);
+  const rightRank = getSectionRank(right);
+
+  if (leftRank !== rightRank) {
+    return leftRank - rightRank;
+  }
+
+  const moodOrder = left.label.mood.english.localeCompare(
+    right.label.mood.english,
+  );
+
+  if (moodOrder !== 0) {
+    return moodOrder;
+  }
+
+  return left.label.tense.english.localeCompare(right.label.tense.english);
+}
+
+function getSectionRank(section: ConjugationSection) {
+  const index = SECTION_ORDER.indexOf(getSectionKey(section.mood, section.tense));
+
+  return index === -1 ? SECTION_ORDER.length : index;
+}
+
+function getSectionKey(mood: string, tense: string) {
+  return `${mood}:${tense}`;
+}
+
+function getSlotKey(person: string, number: string) {
+  return `${person}:${number}`;
+}
+
+function formatFallbackLabel(value: string): Label {
+  const label = value
+    .split(/[\s_-]+/)
+    .filter(Boolean)
+    .map((word) => word.charAt(0).toLocaleUpperCase() + word.slice(1))
+    .join(" ");
+
+  return {
+    portuguese: label || "Outro",
+    english: label || "Other",
+  };
 }
