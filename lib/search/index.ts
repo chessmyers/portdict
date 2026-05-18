@@ -3,6 +3,12 @@ import { resolveSearchQuery } from "./resolver";
 
 export { normalizeSearchTerm } from "./normalize";
 export { resolveSearchQuery } from "./resolver";
+export {
+  rankSuggestions,
+  suggestSearch,
+  toSuggestionResponseItem,
+} from "./suggestions";
+export type { SuggestionResponseItem } from "./suggestions";
 export type {
   SearchAliasMatch,
   SearchConjugationMatch,

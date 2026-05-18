@@ -1,0 +1,208 @@
+import { buildLemmaHref } from "@/lib/routes";
+import { normalizeSearchTerm } from "./normalize";
+import type {
+  SearchDataSource,
+  SearchSuggestion,
+  SearchSuggestionCandidate,
+} from "./types";
+
+const DEFAULT_SUGGESTION_LIMIT = 10;
+
+export type SuggestionResponseItem = {
+  displayText: string;
+  normalizedText: string;
+  language: SearchSuggestion["lemma"]["language"];
+  partOfSpeech: SearchSuggestion["lemma"]["partOfSpeech"];
+  kind: SearchSuggestion["source"];
+  formSource: SearchSuggestion["formSource"];
+  description: string | null;
+  href: string;
+  rootLemma: {
+    text: string;
+    normalizedText: string;
+    language: SearchSuggestion["lemma"]["language"];
+    partOfSpeech: SearchSuggestion["lemma"]["partOfSpeech"];
+    href: string;
+  } | null;
+};
+
+export async function suggestSearch(
+  query: string,
+  options: {
+    limit?: number;
+    source?: SearchDataSource;
+  } = {},
+) {
+  const normalizedQuery = normalizeSearchTerm(query);
+  const limit = clampSuggestionLimit(
+    options.limit ?? DEFAULT_SUGGESTION_LIMIT,
+  );
+
+  if (!normalizedQuery) {
+    return [];
+  }
+
+  const source = options.source ?? (await getDefaultSearchDataSource());
+  const candidates = await source.findSuggestionCandidates(
+    normalizedQuery,
+    limit * 8,
+  );
+
+  return rankSuggestions(normalizedQuery, candidates, limit);
+}
+
+async function getDefaultSearchDataSource() {
+  const { prismaSearchDataSource } = await import("./prisma-source");
+
+  return prismaSearchDataSource;
+}
+
+export function toSuggestionResponseItem(
+  suggestion: SearchSuggestion,
+): SuggestionResponseItem {
+  const href = buildLemmaHref(suggestion.lemma, {
+    form: suggestion.source === "form" ? suggestion.text : undefined,
+  });
+
+  return {
+    displayText: suggestion.text,
+    normalizedText: suggestion.normalizedText,
+    language: suggestion.lemma.language,
+    partOfSpeech: suggestion.lemma.partOfSpeech,
+    kind: suggestion.source,
+    formSource: suggestion.formSource,
+    description: suggestion.description,
+    href,
+    rootLemma:
+      suggestion.source === "form"
+        ? {
+            text: suggestion.lemma.text,
+            normalizedText: suggestion.lemma.normalizedText,
+            language: suggestion.lemma.language,
+            partOfSpeech: suggestion.lemma.partOfSpeech,
+            href: buildLemmaHref(suggestion.lemma),
+          }
+        : null,
+  };
+}
+
+export function rankSuggestions(
+  normalizedQuery: string,
+  candidates: SearchSuggestionCandidate[],
+  limit: number,
+) {
+  const suggestionsByKey = new Map<string, SearchSuggestion>();
+
+  for (const candidate of candidates) {
+    const score = scoreSuggestion(normalizedQuery, candidate);
+
+    if (score === null) {
+      continue;
+    }
+
+    const key = `${candidate.lemma.id}:${candidate.normalizedText}`;
+    const suggestion: SearchSuggestion = {
+      ...candidate,
+      score,
+    };
+    const existing = suggestionsByKey.get(key);
+
+    if (!existing || suggestion.score < existing.score) {
+      suggestionsByKey.set(key, suggestion);
+    }
+  }
+
+  return Array.from(suggestionsByKey.values())
+    .sort(compareSuggestions)
+    .slice(0, limit);
+}
+
+function scoreSuggestion(
+  normalizedQuery: string,
+  candidate: SearchSuggestionCandidate,
+) {
+  const { normalizedText } = candidate;
+
+  if (normalizedText.startsWith(normalizedQuery)) {
+    const category = candidate.source === "lemma" ? 0 : 1;
+
+    return (
+      category * 1000 +
+      normalizedText.length -
+      normalizedQuery.length
+    );
+  }
+
+  const containsIndex = normalizedText.indexOf(normalizedQuery);
+
+  if (containsIndex >= 0) {
+    return (
+      2000 +
+      containsIndex * 10 +
+      normalizedText.length -
+      normalizedQuery.length
+    );
+  }
+
+  const distance = levenshteinDistance(normalizedQuery, normalizedText);
+  const threshold = Math.max(2, Math.floor(normalizedQuery.length / 3));
+
+  if (distance <= threshold) {
+    return 3000 + distance * 10 + normalizedText.length;
+  }
+
+  return null;
+}
+
+function compareSuggestions(a: SearchSuggestion, b: SearchSuggestion) {
+  const scoreDifference = a.score - b.score;
+
+  if (scoreDifference !== 0) {
+    return scoreDifference;
+  }
+
+  const languageDifference = a.lemma.language.localeCompare(b.lemma.language);
+
+  if (languageDifference !== 0) {
+    return languageDifference;
+  }
+
+  const textDifference = a.text.localeCompare(b.text);
+
+  if (textDifference !== 0) {
+    return textDifference;
+  }
+
+  return a.lemma.partOfSpeech.localeCompare(b.lemma.partOfSpeech);
+}
+
+function levenshteinDistance(a: string, b: string) {
+  const previous = Array.from({ length: b.length + 1 }, (_, index) => index);
+  const current = Array.from({ length: b.length + 1 }, () => 0);
+
+  for (let aIndex = 1; aIndex <= a.length; aIndex += 1) {
+    current[0] = aIndex;
+
+    for (let bIndex = 1; bIndex <= b.length; bIndex += 1) {
+      const cost = a[aIndex - 1] === b[bIndex - 1] ? 0 : 1;
+
+      current[bIndex] = Math.min(
+        current[bIndex - 1] + 1,
+        previous[bIndex] + 1,
+        previous[bIndex - 1] + cost,
+      );
+    }
+
+    previous.splice(0, previous.length, ...current);
+  }
+
+  return previous[b.length];
+}
+
+function clampSuggestionLimit(limit: number) {
+  if (!Number.isFinite(limit)) {
+    return DEFAULT_SUGGESTION_LIMIT;
+  }
+
+  return Math.min(Math.max(Math.trunc(limit), 1), DEFAULT_SUGGESTION_LIMIT);
+}

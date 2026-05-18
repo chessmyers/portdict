@@ -37,7 +37,8 @@ export type SearchAliasMatch = {
 export type SearchSuggestionCandidate = {
   text: string;
   normalizedText: string;
-  source: "lemma" | "alias";
+  source: "lemma" | "form";
+  formSource: "alias" | "conjugation" | null;
   description: string | null;
   lemma: SearchLemma;
 };
@@ -70,7 +71,8 @@ export type SearchMatch = {
 export type SearchSuggestion = {
   text: string;
   normalizedText: string;
-  source: "lemma" | "alias";
+  source: "lemma" | "form";
+  formSource: "alias" | "conjugation" | null;
   description: string | null;
   lemma: SearchLemma;
   score: number;

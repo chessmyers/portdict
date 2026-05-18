@@ -1,5 +1,5 @@
 import { prisma } from "@/lib/prisma";
-import type { SearchDataSource } from "./types";
+import type { SearchDataSource, SearchLemma } from "./types";
 
 const lemmaSelect = {
   id: true,
@@ -58,83 +58,186 @@ export const prismaSearchDataSource: SearchDataSource = {
   },
 
   async findSuggestionCandidates(normalizedTerm, limit) {
-    const [prefixLemmas, prefixAliases, fallbackLemmas, fallbackAliases] =
-      await Promise.all([
-        prisma.lemma.findMany({
-          where: {
-            normalizedText: {
-              startsWith: normalizedTerm,
-            },
+    const candidateLimit = Math.max(limit, 20);
+    const fallbackLimit = Math.max(limit * 2, 100);
+
+    const [
+      prefixLemmas,
+      prefixAliases,
+      prefixConjugations,
+      containsLemmas,
+      containsAliases,
+      containsConjugations,
+      fallbackLemmas,
+      fallbackAliases,
+      fallbackConjugations,
+    ] = await Promise.all([
+      prisma.lemma.findMany({
+        where: {
+          normalizedText: {
+            startsWith: normalizedTerm,
           },
-          select: lemmaSelect,
-          take: limit,
-          orderBy: [{ normalizedText: "asc" }, { text: "asc" }],
-        }),
-        prisma.searchAlias.findMany({
-          where: {
-            normalizedTerm: {
-              startsWith: normalizedTerm,
-            },
+        },
+        select: lemmaSelect,
+        take: candidateLimit,
+        orderBy: [{ normalizedText: "asc" }, { text: "asc" }],
+      }),
+      prisma.searchAlias.findMany({
+        where: {
+          normalizedTerm: {
+            startsWith: normalizedTerm,
           },
-          select: {
-            term: true,
-            normalizedTerm: true,
-            description: true,
-            lemma: {
-              select: lemmaSelect,
-            },
+        },
+        select: suggestionAliasSelect,
+        take: candidateLimit,
+        orderBy: [{ normalizedTerm: "asc" }, { term: "asc" }],
+      }),
+      prisma.conjugationForm.findMany({
+        where: {
+          normalizedForm: {
+            startsWith: normalizedTerm,
           },
-          take: limit,
-          orderBy: [{ normalizedTerm: "asc" }, { term: "asc" }],
-        }),
-        prisma.lemma.findMany({
-          select: lemmaSelect,
-          take: 100,
-          orderBy: [{ normalizedText: "asc" }, { text: "asc" }],
-        }),
-        prisma.searchAlias.findMany({
-          select: {
-            term: true,
-            normalizedTerm: true,
-            description: true,
-            lemma: {
-              select: lemmaSelect,
-            },
+        },
+        select: suggestionConjugationSelect,
+        take: candidateLimit,
+        orderBy: [{ normalizedForm: "asc" }, { form: "asc" }],
+      }),
+      prisma.lemma.findMany({
+        where: {
+          normalizedText: {
+            contains: normalizedTerm,
           },
-          take: 100,
-          orderBy: [{ normalizedTerm: "asc" }, { term: "asc" }],
-        }),
-      ]);
+        },
+        select: lemmaSelect,
+        take: candidateLimit,
+        orderBy: [{ normalizedText: "asc" }, { text: "asc" }],
+      }),
+      prisma.searchAlias.findMany({
+        where: {
+          normalizedTerm: {
+            contains: normalizedTerm,
+          },
+        },
+        select: suggestionAliasSelect,
+        take: candidateLimit,
+        orderBy: [{ normalizedTerm: "asc" }, { term: "asc" }],
+      }),
+      prisma.conjugationForm.findMany({
+        where: {
+          normalizedForm: {
+            contains: normalizedTerm,
+          },
+        },
+        select: suggestionConjugationSelect,
+        take: candidateLimit,
+        orderBy: [{ normalizedForm: "asc" }, { form: "asc" }],
+      }),
+      prisma.lemma.findMany({
+        select: lemmaSelect,
+        take: fallbackLimit,
+        orderBy: [{ normalizedText: "asc" }, { text: "asc" }],
+      }),
+      prisma.searchAlias.findMany({
+        select: suggestionAliasSelect,
+        take: fallbackLimit,
+        orderBy: [{ normalizedTerm: "asc" }, { term: "asc" }],
+      }),
+      prisma.conjugationForm.findMany({
+        select: suggestionConjugationSelect,
+        take: fallbackLimit,
+        orderBy: [{ normalizedForm: "asc" }, { form: "asc" }],
+      }),
+    ]);
 
     return [
       ...prefixLemmas.map((lemma) => ({
         text: lemma.text,
         normalizedText: lemma.normalizedText,
         source: "lemma" as const,
+        formSource: null,
         description: null,
         lemma,
       })),
-      ...prefixAliases.map((alias) => ({
-        text: alias.term,
-        normalizedText: alias.normalizedTerm,
-        source: "alias" as const,
-        description: alias.description,
-        lemma: alias.lemma,
+      ...[
+        ...prefixAliases,
+        ...containsAliases,
+        ...fallbackAliases,
+      ].map(aliasToSuggestionCandidate),
+      ...[
+        ...prefixConjugations,
+        ...containsConjugations,
+        ...fallbackConjugations,
+      ].map(conjugationToSuggestionCandidate),
+      ...containsLemmas.map((lemma) => ({
+        text: lemma.text,
+        normalizedText: lemma.normalizedText,
+        source: "lemma" as const,
+        formSource: null,
+        description: null,
+        lemma,
       })),
       ...fallbackLemmas.map((lemma) => ({
         text: lemma.text,
         normalizedText: lemma.normalizedText,
         source: "lemma" as const,
+        formSource: null,
         description: null,
         lemma,
-      })),
-      ...fallbackAliases.map((alias) => ({
-        text: alias.term,
-        normalizedText: alias.normalizedTerm,
-        source: "alias" as const,
-        description: alias.description,
-        lemma: alias.lemma,
       })),
     ];
   },
 };
+
+const suggestionAliasSelect = {
+  term: true,
+  normalizedTerm: true,
+  description: true,
+  lemma: {
+    select: lemmaSelect,
+  },
+} as const;
+
+const suggestionConjugationSelect = {
+  form: true,
+  normalizedForm: true,
+  description: true,
+  lemma: {
+    select: lemmaSelect,
+  },
+} as const;
+
+function aliasToSuggestionCandidate(
+  alias: {
+    term: string;
+    normalizedTerm: string;
+    description: string | null;
+    lemma: SearchLemma;
+  },
+) {
+  return {
+    text: alias.term,
+    normalizedText: alias.normalizedTerm,
+    source: "form" as const,
+    formSource: "alias" as const,
+    description: alias.description,
+    lemma: alias.lemma,
+  };
+}
+
+function conjugationToSuggestionCandidate(
+  conjugation: {
+    form: string;
+    normalizedForm: string;
+    description: string | null;
+    lemma: SearchLemma;
+  },
+) {
+  return {
+    text: conjugation.form,
+    normalizedText: conjugation.normalizedForm,
+    source: "form" as const,
+    formSource: "conjugation" as const,
+    description: conjugation.description,
+    lemma: conjugation.lemma,
+  };
+}

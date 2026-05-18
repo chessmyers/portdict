@@ -4,6 +4,10 @@ import { Language, PartOfSpeech } from "@prisma/client";
 import { buildLemmaHref } from "@/lib/routes";
 import { normalizeSearchTerm } from "@/lib/search/normalize";
 import { resolveSearchQuery } from "@/lib/search/resolver";
+import {
+  rankSuggestions,
+  toSuggestionResponseItem,
+} from "@/lib/search/suggestions";
 import type {
   SearchAliasMatch,
   SearchConjugationMatch,
@@ -109,6 +113,102 @@ describe("resolveSearchQuery", () => {
   });
 });
 
+describe("rankSuggestions", () => {
+  it("ranks prefix lemmas before forms and includes display metadata", () => {
+    const suggestions = rankSuggestions(
+      "com",
+      [
+        suggestion(comer),
+        suggestion(comoAdverb),
+        suggestion(comoConjunction),
+        formSuggestion("como", comer, "eu como", "conjugation"),
+      ],
+      10,
+    );
+
+    assert.deepEqual(
+      suggestions.map((candidate) => ({
+        text: candidate.text,
+        source: candidate.source,
+        root: candidate.lemma.text,
+        partOfSpeech: candidate.lemma.partOfSpeech,
+      })),
+      [
+        {
+          text: "como",
+          source: "lemma",
+          root: "como",
+          partOfSpeech: PartOfSpeech.ADVERB,
+        },
+        {
+          text: "como",
+          source: "lemma",
+          root: "como",
+          partOfSpeech: PartOfSpeech.CONJUNCTION,
+        },
+        {
+          text: "comer",
+          source: "lemma",
+          root: "comer",
+          partOfSpeech: PartOfSpeech.VERB,
+        },
+        {
+          text: "como",
+          source: "form",
+          root: "comer",
+          partOfSpeech: PartOfSpeech.VERB,
+        },
+      ],
+    );
+
+    const form = suggestions.find(
+      (candidate) =>
+        candidate.source === "form" && candidate.lemma.text === "comer",
+    );
+
+    assert.ok(form);
+    assert.deepEqual(toSuggestionResponseItem(form), {
+      displayText: "como",
+      normalizedText: "como",
+      language: Language.PT,
+      partOfSpeech: PartOfSpeech.VERB,
+      kind: "form",
+      formSource: "conjugation",
+      description: "eu como",
+      href: "/pt/comer?form=como",
+      rootLemma: {
+        text: "comer",
+        normalizedText: "comer",
+        language: Language.PT,
+        partOfSpeech: PartOfSpeech.VERB,
+        href: "/pt/comer",
+      },
+    });
+  });
+
+  it("returns related beber forms for a beb prefix", () => {
+    const suggestions = rankSuggestions(
+      "beb",
+      [
+        suggestion(beber),
+        formSuggestion(
+          "bebo",
+          beber,
+          "First-person singular present indicative of beber.",
+          "alias",
+        ),
+        formSuggestion("bebemos", beber, "nós bebemos", "conjugation"),
+      ],
+      10,
+    );
+
+    assert.deepEqual(
+      suggestions.map((candidate) => candidate.text),
+      ["beber", "bebo", "bebemos"],
+    );
+  });
+});
+
 describe("buildLemmaHref", () => {
   it("uses clean lemma URLs and preserves searched forms", () => {
     assert.equal(buildLemmaHref(beber), "/pt/beber");
@@ -203,7 +303,8 @@ const suggestionCandidates: SearchSuggestionCandidate[] = [
   {
     text: "bebo",
     normalizedText: "bebo",
-    source: "alias",
+    source: "form",
+    formSource: "alias",
     description: "First-person singular present indicative of beber.",
     lemma: beber,
   },
@@ -249,7 +350,24 @@ function suggestion(lemmaValue: SearchLemma): SearchSuggestionCandidate {
     text: lemmaValue.text,
     normalizedText: lemmaValue.normalizedText,
     source: "lemma",
+    formSource: null,
     description: null,
+    lemma: lemmaValue,
+  };
+}
+
+function formSuggestion(
+  form: string,
+  lemmaValue: SearchLemma,
+  description: string,
+  formSource: "alias" | "conjugation",
+): SearchSuggestionCandidate {
+  return {
+    text: form,
+    normalizedText: normalizeSearchTerm(form),
+    source: "form",
+    formSource,
+    description,
     lemma: lemmaValue,
   };
 }

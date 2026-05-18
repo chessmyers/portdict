@@ -167,7 +167,7 @@ function SuggestionCard({
   suggestion: SearchSuggestion;
 }>) {
   const href = buildLemmaHref(suggestion.lemma, {
-    form: suggestion.source === "alias" ? suggestion.text : undefined,
+    form: suggestion.source === "form" ? suggestion.text : undefined,
   });
 
   return (

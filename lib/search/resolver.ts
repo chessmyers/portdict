@@ -1,4 +1,5 @@
 import { normalizeSearchTerm } from "./normalize";
+import { rankSuggestions } from "./suggestions";
 import type {
   SearchAliasMatch,
   SearchConjugationMatch,
@@ -7,8 +8,6 @@ import type {
   SearchMatch,
   SearchMorphology,
   SearchResolutionResult,
-  SearchSuggestion,
-  SearchSuggestionCandidate,
 } from "./types";
 
 type ResolveSearchOptions = {
@@ -192,87 +191,4 @@ function compareMatches(a: SearchMatch, b: SearchMatch) {
   }
 
   return a.lemma.partOfSpeech.localeCompare(b.lemma.partOfSpeech);
-}
-
-function rankSuggestions(
-  normalizedQuery: string,
-  candidates: SearchSuggestionCandidate[],
-  limit: number,
-) {
-  const suggestionsByKey = new Map<string, SearchSuggestion>();
-
-  for (const candidate of candidates) {
-    const score = scoreSuggestion(normalizedQuery, candidate.normalizedText);
-
-    if (score === null) {
-      continue;
-    }
-
-    const key = `${candidate.lemma.id}:${candidate.normalizedText}`;
-    const suggestion: SearchSuggestion = {
-      ...candidate,
-      score,
-    };
-    const existing = suggestionsByKey.get(key);
-
-    if (!existing || suggestion.score < existing.score) {
-      suggestionsByKey.set(key, suggestion);
-    }
-  }
-
-  return Array.from(suggestionsByKey.values())
-    .sort((a, b) => {
-      const scoreDifference = a.score - b.score;
-
-      if (scoreDifference !== 0) {
-        return scoreDifference;
-      }
-
-      return a.text.localeCompare(b.text);
-    })
-    .slice(0, limit);
-}
-
-function scoreSuggestion(normalizedQuery: string, candidate: string) {
-  if (candidate.startsWith(normalizedQuery)) {
-    return candidate.length - normalizedQuery.length;
-  }
-
-  const containsIndex = candidate.indexOf(normalizedQuery);
-
-  if (containsIndex >= 0) {
-    return 20 + containsIndex + candidate.length - normalizedQuery.length;
-  }
-
-  const distance = levenshteinDistance(normalizedQuery, candidate);
-  const threshold = Math.max(2, Math.floor(normalizedQuery.length / 3));
-
-  if (distance <= threshold) {
-    return 40 + distance;
-  }
-
-  return null;
-}
-
-function levenshteinDistance(a: string, b: string) {
-  const previous = Array.from({ length: b.length + 1 }, (_, index) => index);
-  const current = Array.from({ length: b.length + 1 }, () => 0);
-
-  for (let aIndex = 1; aIndex <= a.length; aIndex += 1) {
-    current[0] = aIndex;
-
-    for (let bIndex = 1; bIndex <= b.length; bIndex += 1) {
-      const cost = a[aIndex - 1] === b[bIndex - 1] ? 0 : 1;
-
-      current[bIndex] = Math.min(
-        current[bIndex - 1] + 1,
-        previous[bIndex] + 1,
-        previous[bIndex - 1] + cost,
-      );
-    }
-
-    previous.splice(0, previous.length, ...current);
-  }
-
-  return previous[b.length];
 }
