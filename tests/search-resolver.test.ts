@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
 import { Language, PartOfSpeech } from "@prisma/client";
+import { buildLemmaHref } from "@/lib/routes";
 import { normalizeSearchTerm } from "@/lib/search/normalize";
 import { resolveSearchQuery } from "@/lib/search/resolver";
 import type {
@@ -105,6 +106,27 @@ describe("resolveSearchQuery", () => {
     assert.equal(result.kind, "no_match");
     assert.ok(result.suggestions.length > 0);
     assert.equal(result.suggestions[0]?.lemma.text, "beber");
+  });
+});
+
+describe("buildLemmaHref", () => {
+  it("uses clean lemma URLs and preserves searched forms", () => {
+    assert.equal(buildLemmaHref(beber), "/pt/beber");
+    assert.equal(
+      buildLemmaHref(beber, { form: "bebo" }),
+      "/pt/beber?form=bebo",
+    );
+    assert.equal(
+      buildLemmaHref(casa, { form: "casas" }),
+      "/pt/casa?form=casas",
+    );
+  });
+
+  it("can use unique seeded slugs for ambiguous result links", () => {
+    assert.equal(
+      buildLemmaHref(comoAdverb, { unique: true }),
+      "/pt/como-adverb",
+    );
   });
 });
 

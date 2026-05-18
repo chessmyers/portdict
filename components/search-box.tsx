@@ -1,4 +1,8 @@
-export function SearchBox() {
+type SearchBoxProps = {
+  defaultQuery?: string;
+};
+
+export function SearchBox({ defaultQuery = "" }: SearchBoxProps) {
   return (
     <form
       action="/search"
@@ -11,6 +15,7 @@ export function SearchBox() {
         id="dictionary-search"
         name="q"
         type="search"
+        defaultValue={defaultQuery}
         placeholder="Try beber, casas, or como"
         className="min-h-12 flex-1 rounded-md border border-stone-200 px-4 text-base text-stone-950 outline-none transition focus:border-emerald-700 focus:ring-2 focus:ring-emerald-700/20"
       />
