@@ -1,7 +1,9 @@
-import { Language, type Prisma } from "@prisma/client";
+import { Language, PartOfSpeech, type Prisma } from "@prisma/client";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { ConjugationTable } from "@/components/conjugation-table";
 import { SearchBox } from "@/components/search-box";
+import { buildFormNotice } from "@/lib/lemma-detail";
 import { normalizeSearchTerm } from "@/lib/search";
 import { prisma } from "@/lib/prisma";
 
@@ -38,6 +40,12 @@ export default async function LemmaPage({
   }
 
   const searchedForm = getSingleParam(form).trim();
+  const formNotice = buildFormNotice({
+    aliases: lemma.aliases,
+    conjugations: lemma.conjugations,
+    lemmaText: lemma.text,
+    searchedForm,
+  });
 
   return (
     <main className="min-h-screen px-6 py-10">
@@ -53,16 +61,17 @@ export default async function LemmaPage({
         </div>
 
         <section className="mt-10">
-          {searchedForm ? (
+          {formNotice ? (
             <p className="mb-3 rounded-lg border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm text-emerald-950">
-              &ldquo;{searchedForm}&rdquo; resolves to the lemma{" "}
-              <strong>{lemma.text}</strong>.
+              You searched for &lsquo;{formNotice.form}&rsquo;,{" "}
+              {formNotice.description} of &lsquo;{formNotice.lemmaText}&rsquo;.
             </p>
           ) : null}
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div>
               <p className="text-sm font-semibold uppercase tracking-[0.16em] text-emerald-700">
-                {lemma.language} {formatPartOfSpeech(lemma.partOfSpeech)}
+                {formatLanguage(lemma.language)}{" "}
+                {formatPartOfSpeech(lemma.partOfSpeech)}
               </p>
               <h1 className="mt-2 text-4xl font-semibold text-stone-950">
                 {lemma.text}
@@ -72,14 +81,35 @@ export default async function LemmaPage({
               ) : null}
             </div>
           </div>
+          {lemma.source || lemma.attribution ? (
+            <dl className="mt-5 grid gap-2 rounded-lg border border-stone-200 bg-white px-4 py-3 text-sm text-stone-700 sm:grid-cols-2">
+              {lemma.source ? (
+                <div>
+                  <dt className="font-semibold text-stone-950">Source</dt>
+                  <dd>{lemma.source}</dd>
+                </div>
+              ) : null}
+              {lemma.attribution ? (
+                <div>
+                  <dt className="font-semibold text-stone-950">
+                    Attribution
+                  </dt>
+                  <dd>{lemma.attribution}</dd>
+                </div>
+              ) : null}
+            </dl>
+          ) : null}
         </section>
 
         <section className="mt-10 grid gap-6">
           <ContentPanel title="Definitions">
             {lemma.definitions.length > 0 ? (
               <ol className="grid gap-5">
-                {lemma.definitions.map((definition) => (
+                {lemma.definitions.map((definition, index) => (
                   <li key={definition.id}>
+                    <p className="text-sm font-semibold uppercase tracking-[0.12em] text-emerald-700">
+                      Sense {definition.order || index + 1}
+                    </p>
                     <p className="font-medium text-stone-950">
                       {definition.text}
                     </p>
@@ -131,45 +161,10 @@ export default async function LemmaPage({
             )}
           </ContentPanel>
 
-          {lemma.conjugations.length > 0 ? (
+          {lemma.partOfSpeech === PartOfSpeech.VERB &&
+          lemma.conjugations.length > 0 ? (
             <ContentPanel title="Conjugations">
-              <div className="overflow-x-auto">
-                <table className="w-full min-w-[640px] border-collapse text-left text-sm">
-                  <thead>
-                    <tr className="border-b border-stone-200 text-stone-600">
-                      <th className="py-2 pr-4 font-semibold">Form</th>
-                      <th className="py-2 pr-4 font-semibold">Mood</th>
-                      <th className="py-2 pr-4 font-semibold">Tense</th>
-                      <th className="py-2 pr-4 font-semibold">Person</th>
-                      <th className="py-2 pr-4 font-semibold">Number</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {lemma.conjugations.map((conjugation) => (
-                      <tr
-                        key={conjugation.id}
-                        className="border-b border-stone-100"
-                      >
-                        <td className="py-2 pr-4 font-medium text-stone-950">
-                          {conjugation.form}
-                        </td>
-                        <td className="py-2 pr-4 text-stone-700">
-                          {conjugation.mood}
-                        </td>
-                        <td className="py-2 pr-4 text-stone-700">
-                          {conjugation.tense}
-                        </td>
-                        <td className="py-2 pr-4 text-stone-700">
-                          {conjugation.person ?? "-"}
-                        </td>
-                        <td className="py-2 pr-4 text-stone-700">
-                          {conjugation.number ?? "-"}
-                        </td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
+              <ConjugationTable conjugations={lemma.conjugations} />
             </ContentPanel>
           ) : null}
         </section>
@@ -253,6 +248,11 @@ const lemmaPageInclude = {
       },
     },
   },
+  aliases: {
+    orderBy: {
+      term: "asc",
+    },
+  },
   conjugations: {
     orderBy: [{ mood: "asc" }, { tense: "asc" }, { form: "asc" }],
   },
@@ -280,4 +280,8 @@ function getSingleParam(value: string | string[] | undefined) {
 
 function formatPartOfSpeech(partOfSpeech: string) {
   return partOfSpeech.toLocaleLowerCase().replace(/_/g, " ");
+}
+
+function formatLanguage(language: Language) {
+  return language === Language.PT ? "Portuguese" : "English";
 }
