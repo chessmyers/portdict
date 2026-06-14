@@ -24,12 +24,14 @@ const comoAdverb = lemma(
   "como",
   Language.PT,
   PartOfSpeech.ADVERB,
+  "In what way or manner; how.",
 );
 const comoConjunction = lemma(
   "lemma-como-conjunction",
   "como",
   Language.PT,
   PartOfSpeech.CONJUNCTION,
+  "Used to indicate a comparison, role, or manner; as or like.",
 );
 
 describe("normalizeSearchTerm", () => {
@@ -83,22 +85,27 @@ describe("resolveSearchQuery", () => {
         text: match.lemma.text,
         partOfSpeech: match.lemma.partOfSpeech,
         matchKind: match.matchKind,
+        shortDefinition: match.lemma.shortDefinition,
       })),
       [
         {
           text: "como",
           partOfSpeech: PartOfSpeech.ADVERB,
           matchKind: "lemma",
+          shortDefinition: "In what way or manner; how.",
         },
         {
           text: "como",
           partOfSpeech: PartOfSpeech.CONJUNCTION,
           matchKind: "lemma",
+          shortDefinition:
+            "Used to indicate a comparison, role, or manner; as or like.",
         },
         {
           text: "comer",
           partOfSpeech: PartOfSpeech.VERB,
           matchKind: "conjugation",
+          shortDefinition: "comer definition.",
         },
       ],
     );
@@ -315,6 +322,7 @@ function lemma(
   text: string,
   language: Language,
   partOfSpeech: PartOfSpeech,
+  shortDefinition = `${text} definition.`,
 ): SearchLemma {
   const normalizedText = normalizeSearchTerm(text);
 
@@ -326,6 +334,7 @@ function lemma(
     partOfSpeech,
     slug: `${normalizedText}-${partOfSpeech.toLocaleLowerCase()}`,
     gender: null,
+    shortDefinition,
   };
 }
 

@@ -130,32 +130,69 @@ function MatchCard({
 }>) {
   const href = buildLemmaHref(match.lemma, {
     form: match.matchKind === "lemma" ? undefined : query,
-    unique: true,
+    unique: match.matchKind === "lemma",
   });
+  const isInflectedMatch = match.matchKind !== "lemma";
 
   return (
     <Link
       href={href}
       className="block rounded-lg border border-stone-300 bg-white p-5 shadow-sm transition hover:border-emerald-700 hover:shadow-md"
     >
-      <div className="flex flex-wrap items-center gap-2">
-        <h2 className="text-xl font-semibold text-stone-950">
-          {match.lemma.text}
-        </h2>
-        <span className="rounded-full bg-stone-100 px-2.5 py-1 text-xs font-semibold uppercase tracking-[0.08em] text-stone-700">
-          {formatPartOfSpeech(match.lemma.partOfSpeech)}
-        </span>
-        <span className="rounded-full bg-emerald-50 px-2.5 py-1 text-xs font-semibold uppercase tracking-[0.08em] text-emerald-800">
-          {match.lemma.language}
-        </span>
+      <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
+        <div className="min-w-0">
+          <p className="text-xs font-semibold uppercase tracking-[0.12em] text-emerald-700">
+            Matched term
+          </p>
+          <h2 className="mt-1 break-words text-2xl font-semibold text-stone-950">
+            {match.matchedText}
+          </h2>
+        </div>
+        <div className="flex flex-wrap gap-2">
+          <span className="rounded-full bg-stone-100 px-2.5 py-1 text-xs font-semibold uppercase tracking-[0.08em] text-stone-700">
+            {formatPartOfSpeech(match.lemma.partOfSpeech)}
+          </span>
+          <span className="rounded-full bg-emerald-50 px-2.5 py-1 text-xs font-semibold uppercase tracking-[0.08em] text-emerald-800">
+            {formatLanguage(match.lemma.language)}
+          </span>
+        </div>
       </div>
-      <p className="mt-3 text-sm text-stone-700">
-        {match.description ?? describeMatch(match)}
-      </p>
-      {match.morphology ? (
-        <p className="mt-2 text-sm text-stone-600">
-          {formatMorphology(match.morphology)}
+      <dl className="mt-4 grid gap-3 text-sm sm:grid-cols-3">
+        <div>
+          <dt className="font-semibold text-stone-950">Root lemma</dt>
+          <dd className="mt-1 text-stone-700">{match.lemma.text}</dd>
+        </div>
+        <div>
+          <dt className="font-semibold text-stone-950">Language</dt>
+          <dd className="mt-1 text-stone-700">
+            {formatLanguage(match.lemma.language)}
+          </dd>
+        </div>
+        <div>
+          <dt className="font-semibold text-stone-950">Part of speech</dt>
+          <dd className="mt-1 text-stone-700">
+            {formatPartOfSpeech(match.lemma.partOfSpeech)}
+          </dd>
+        </div>
+      </dl>
+      <div className="mt-4 grid gap-2 text-sm text-stone-700">
+        <p>
+          <span className="font-semibold text-stone-950">
+            Short definition:{" "}
+          </span>
+          {match.lemma.shortDefinition ?? describeMatch(match)}
         </p>
+        {isInflectedMatch ? (
+          <p>
+            <span className="font-semibold text-stone-950">
+              Inflected form:{" "}
+            </span>
+            {describeInflectedMatch(match)}
+          </p>
+        ) : null}
+      </div>
+      {match.description && !isInflectedMatch ? (
+        <p className="mt-3 text-sm text-stone-600">{match.description}</p>
       ) : null}
     </Link>
   );
@@ -219,15 +256,48 @@ function formatPartOfSpeech(partOfSpeech: string) {
   return partOfSpeech.toLocaleLowerCase().replace(/_/g, " ");
 }
 
+function formatLanguage(language: string) {
+  return language === "PT" ? "Portuguese" : "English";
+}
+
+function describeInflectedMatch(match: SearchMatch) {
+  if (match.morphology) {
+    const grammar = formatMorphology(match.morphology);
+    const description = match.description
+      ? ` (${trimSentence(match.description)})`
+      : "";
+
+    return `${grammar} of ${match.lemma.text}${description}.`;
+  }
+
+  return match.description ?? `Form of ${match.lemma.text}.`;
+}
+
 function formatMorphology(
   morphology: NonNullable<SearchMatch["morphology"]>,
 ) {
   return [
-    morphology.person,
+    formatPerson(morphology.person),
     morphology.number,
     morphology.tense,
     morphology.mood,
   ]
     .filter(Boolean)
     .join(" ");
+}
+
+function formatPerson(person: string | null) {
+  if (!person) {
+    return null;
+  }
+
+  if (["first", "second", "third"].includes(person)) {
+    return `${person}-person`;
+  }
+
+  return person;
+}
+
+function trimSentence(value: string) {
+  return value.trim().replace(/\.$/, "");
 }

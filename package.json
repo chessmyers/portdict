@@ -6,6 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
+    "app": "powershell -ExecutionPolicy Bypass -File scripts/run-app.ps1",
+    "app:setup": "powershell -ExecutionPolicy Bypass -File scripts/run-app.ps1 -SetupOnly",
     "test": "tsx --test tests/**/*.test.ts",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",

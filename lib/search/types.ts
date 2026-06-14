@@ -8,6 +8,7 @@ export type SearchLemma = {
   partOfSpeech: PartOfSpeech;
   slug: string;
   gender: string | null;
+  shortDefinition: string | null;
 };
 
 export type SearchMorphology = {

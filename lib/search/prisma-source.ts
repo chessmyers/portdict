@@ -1,4 +1,5 @@
 import { prisma } from "@/lib/prisma";
+import type { Prisma } from "@prisma/client";
 import type { SearchDataSource, SearchLemma } from "./types";
 
 const lemmaSelect = {
@@ -9,19 +10,32 @@ const lemmaSelect = {
   partOfSpeech: true,
   slug: true,
   gender: true,
-} as const;
+  definitions: {
+    select: {
+      text: true,
+    },
+    orderBy: {
+      order: "asc",
+    },
+    take: 1,
+  },
+} satisfies Prisma.LemmaSelect;
+
+type SelectedLemma = Prisma.LemmaGetPayload<{ select: typeof lemmaSelect }>;
 
 export const prismaSearchDataSource: SearchDataSource = {
-  findLemmasByNormalizedText(normalizedText) {
-    return prisma.lemma.findMany({
+  async findLemmasByNormalizedText(normalizedText) {
+    const lemmas = await prisma.lemma.findMany({
       where: { normalizedText },
       select: lemmaSelect,
       orderBy: [{ language: "asc" }, { text: "asc" }],
     });
+
+    return lemmas.map(toSearchLemma);
   },
 
-  findConjugationsByNormalizedForm(normalizedForm) {
-    return prisma.conjugationForm.findMany({
+  async findConjugationsByNormalizedForm(normalizedForm) {
+    const conjugations = await prisma.conjugationForm.findMany({
       where: { normalizedForm },
       select: {
         id: true,
@@ -38,10 +52,15 @@ export const prismaSearchDataSource: SearchDataSource = {
       },
       orderBy: [{ mood: "asc" }, { tense: "asc" }],
     });
+
+    return conjugations.map((conjugation) => ({
+      ...conjugation,
+      lemma: toSearchLemma(conjugation.lemma),
+    }));
   },
 
-  findAliasesByNormalizedTerm(normalizedTerm) {
-    return prisma.searchAlias.findMany({
+  async findAliasesByNormalizedTerm(normalizedTerm) {
+    const aliases = await prisma.searchAlias.findMany({
       where: { normalizedTerm },
       select: {
         id: true,
@@ -55,6 +74,11 @@ export const prismaSearchDataSource: SearchDataSource = {
       },
       orderBy: [{ language: "asc" }, { term: "asc" }],
     });
+
+    return aliases.map((alias) => ({
+      ...alias,
+      lemma: toSearchLemma(alias.lemma),
+    }));
   },
 
   async findSuggestionCandidates(normalizedTerm, limit) {
@@ -150,14 +174,7 @@ export const prismaSearchDataSource: SearchDataSource = {
     ]);
 
     return [
-      ...prefixLemmas.map((lemma) => ({
-        text: lemma.text,
-        normalizedText: lemma.normalizedText,
-        source: "lemma" as const,
-        formSource: null,
-        description: null,
-        lemma,
-      })),
+      ...prefixLemmas.map(toLemmaSuggestionCandidate),
       ...[
         ...prefixAliases,
         ...containsAliases,
@@ -168,25 +185,39 @@ export const prismaSearchDataSource: SearchDataSource = {
         ...containsConjugations,
         ...fallbackConjugations,
       ].map(conjugationToSuggestionCandidate),
-      ...containsLemmas.map((lemma) => ({
-        text: lemma.text,
-        normalizedText: lemma.normalizedText,
-        source: "lemma" as const,
-        formSource: null,
-        description: null,
-        lemma,
-      })),
-      ...fallbackLemmas.map((lemma) => ({
-        text: lemma.text,
-        normalizedText: lemma.normalizedText,
-        source: "lemma" as const,
-        formSource: null,
-        description: null,
-        lemma,
-      })),
+      ...containsLemmas.map(toLemmaSuggestionCandidate),
+      ...fallbackLemmas.map(toLemmaSuggestionCandidate),
     ];
   },
 };
+
+function toSearchLemma(lemma: SelectedLemma): SearchLemma {
+  const [definition] = lemma.definitions;
+
+  return {
+    id: lemma.id,
+    text: lemma.text,
+    normalizedText: lemma.normalizedText,
+    language: lemma.language,
+    partOfSpeech: lemma.partOfSpeech,
+    slug: lemma.slug,
+    gender: lemma.gender,
+    shortDefinition: definition?.text ?? null,
+  };
+}
+
+function toLemmaSuggestionCandidate(lemma: SelectedLemma) {
+  const searchLemma = toSearchLemma(lemma);
+
+  return {
+    text: searchLemma.text,
+    normalizedText: searchLemma.normalizedText,
+    source: "lemma" as const,
+    formSource: null,
+    description: null,
+    lemma: searchLemma,
+  };
+}
 
 const suggestionAliasSelect = {
   term: true,
@@ -211,7 +242,7 @@ function aliasToSuggestionCandidate(
     term: string;
     normalizedTerm: string;
     description: string | null;
-    lemma: SearchLemma;
+    lemma: SelectedLemma;
   },
 ) {
   return {
@@ -220,7 +251,7 @@ function aliasToSuggestionCandidate(
     source: "form" as const,
     formSource: "alias" as const,
     description: alias.description,
-    lemma: alias.lemma,
+    lemma: toSearchLemma(alias.lemma),
   };
 }
 
@@ -229,7 +260,7 @@ function conjugationToSuggestionCandidate(
     form: string;
     normalizedForm: string;
     description: string | null;
-    lemma: SearchLemma;
+    lemma: SelectedLemma;
   },
 ) {
   return {
@@ -238,6 +269,6 @@ function conjugationToSuggestionCandidate(
     source: "form" as const,
     formSource: "conjugation" as const,
     description: conjugation.description,
-    lemma: conjugation.lemma,
+    lemma: toSearchLemma(conjugation.lemma),
   };
 }
