@@ -1,30 +1,284 @@
+"use client";
+
+import { useEffect, useId, useRef, useState } from "react";
+import { useRouter } from "next/navigation";
+import type { SuggestionResponseItem } from "@/lib/search";
+
 type SearchBoxProps = {
   defaultQuery?: string;
 };
 
+type FetchState = "idle" | "loading" | "error";
+
+const DEBOUNCE_MS = 200;
+const SUGGESTION_LIMIT = 8;
+
 export function SearchBox({ defaultQuery = "" }: SearchBoxProps) {
+  const router = useRouter();
+  const generatedId = useId();
+  const inputId = `dictionary-search-${generatedId}`;
+  const listboxId = `dictionary-search-suggestions-${generatedId}`;
+  const [query, setQuery] = useState(defaultQuery);
+  const [suggestions, setSuggestions] = useState<SuggestionResponseItem[]>([]);
+  const [activeIndex, setActiveIndex] = useState(-1);
+  const [isOpen, setIsOpen] = useState(false);
+  const [fetchState, setFetchState] = useState<FetchState>("idle");
+  const latestQueryRef = useRef(defaultQuery);
+
+  useEffect(() => {
+    latestQueryRef.current = query;
+    const trimmedQuery = query.trim();
+
+    if (!trimmedQuery) {
+      return;
+    }
+
+    const controller = new AbortController();
+    const timeoutId = window.setTimeout(async () => {
+      setFetchState("loading");
+
+      try {
+        const params = new URLSearchParams({
+          q: trimmedQuery,
+          limit: String(SUGGESTION_LIMIT),
+        });
+        const response = await fetch(`/api/suggest?${params.toString()}`, {
+          signal: controller.signal,
+        });
+
+        if (!response.ok) {
+          throw new Error(`Suggestion request failed: ${response.status}`);
+        }
+
+        const nextSuggestions =
+          (await response.json()) as SuggestionResponseItem[];
+
+        if (latestQueryRef.current.trim() === trimmedQuery) {
+          setSuggestions(nextSuggestions);
+          setIsOpen(nextSuggestions.length > 0);
+          setFetchState("idle");
+        }
+      } catch (error) {
+        if (controller.signal.aborted) {
+          return;
+        }
+
+        console.error("Failed to load search suggestions.", error);
+        setSuggestions([]);
+        setIsOpen(false);
+        setFetchState("error");
+      }
+    }, DEBOUNCE_MS);
+
+    return () => {
+      controller.abort();
+      window.clearTimeout(timeoutId);
+    };
+  }, [query]);
+
+  function selectSuggestion(suggestion: SuggestionResponseItem) {
+    setQuery(suggestion.displayText);
+    setIsOpen(false);
+    setActiveIndex(-1);
+    router.push(suggestion.href);
+  }
+
+  function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
+    const activeSuggestion =
+      isOpen && activeIndex >= 0 ? suggestions[activeIndex] : undefined;
+
+    if (activeSuggestion) {
+      event.preventDefault();
+      selectSuggestion(activeSuggestion);
+    }
+  }
+
+  function handleKeyDown(event: React.KeyboardEvent<HTMLInputElement>) {
+    if (event.key === "Escape") {
+      if (isOpen) {
+        event.preventDefault();
+        setIsOpen(false);
+        setActiveIndex(-1);
+      }
+
+      return;
+    }
+
+    if (suggestions.length === 0) {
+      return;
+    }
+
+    if (event.key === "ArrowDown") {
+      event.preventDefault();
+      setIsOpen(true);
+      setActiveIndex((currentIndex) =>
+        currentIndex >= suggestions.length - 1 ? 0 : currentIndex + 1,
+      );
+      return;
+    }
+
+    if (event.key === "ArrowUp") {
+      event.preventDefault();
+      setIsOpen(true);
+      setActiveIndex((currentIndex) =>
+        currentIndex <= 0 ? suggestions.length - 1 : currentIndex - 1,
+      );
+    }
+  }
+
+  const activeSuggestionId =
+    isOpen && activeIndex >= 0
+      ? `${listboxId}-option-${activeIndex}`
+      : undefined;
+
   return (
     <form
       action="/search"
-      className="mx-auto flex w-full max-w-xl flex-col gap-3 rounded-lg border border-stone-300 bg-white p-3 shadow-sm sm:flex-row"
+      className="mx-auto flex w-full max-w-xl flex-col gap-3 rounded-lg border border-stone-300 bg-white p-3 shadow-sm sm:flex-row sm:items-start"
+      onSubmit={handleSubmit}
     >
-      <label className="sr-only" htmlFor="dictionary-search">
-        Search a word
-      </label>
-      <input
-        id="dictionary-search"
-        name="q"
-        type="search"
-        defaultValue={defaultQuery}
-        placeholder="Try beber, casas, or como"
-        className="min-h-12 flex-1 rounded-md border border-stone-200 px-4 text-base text-stone-950 outline-none transition focus:border-emerald-700 focus:ring-2 focus:ring-emerald-700/20"
-      />
+      <div
+        className="relative min-w-0 flex-1"
+        onBlur={(event) => {
+          if (!event.currentTarget.contains(event.relatedTarget)) {
+            setIsOpen(false);
+            setActiveIndex(-1);
+          }
+        }}
+      >
+        <label className="sr-only" htmlFor={inputId}>
+          Search a word
+        </label>
+        <input
+          aria-activedescendant={activeSuggestionId}
+          aria-autocomplete="list"
+          aria-controls={listboxId}
+          aria-expanded={isOpen}
+          aria-invalid={fetchState === "error" ? true : undefined}
+          autoComplete="off"
+          className="min-h-12 w-full rounded-md border border-stone-200 px-4 text-base text-stone-950 outline-none transition focus:border-emerald-700 focus:ring-2 focus:ring-emerald-700/20"
+          id={inputId}
+          name="q"
+          onChange={(event) => {
+            const nextQuery = event.target.value;
+
+            setQuery(nextQuery);
+            setActiveIndex(-1);
+            setIsOpen(false);
+
+            if (!nextQuery.trim()) {
+              setSuggestions([]);
+              setFetchState("idle");
+            }
+          }}
+          onFocus={() => {
+            if (suggestions.length > 0) {
+              setIsOpen(true);
+            }
+          }}
+          onKeyDown={handleKeyDown}
+          placeholder="Try beber, casas, or como"
+          role="combobox"
+          type="search"
+          value={query}
+        />
+        <SuggestionList
+          activeIndex={activeIndex}
+          fetchState={fetchState}
+          id={listboxId}
+          isOpen={isOpen}
+          onPointerEnter={setActiveIndex}
+          onSelect={selectSuggestion}
+          suggestions={suggestions}
+        />
+      </div>
       <button
         type="submit"
-        className="min-h-12 rounded-md bg-emerald-700 px-6 font-semibold text-white transition hover:bg-emerald-800 focus:outline-none focus:ring-2 focus:ring-emerald-700 focus:ring-offset-2"
+        className="min-h-12 w-full rounded-md bg-emerald-700 px-6 font-semibold text-white transition hover:bg-emerald-800 focus:outline-none focus:ring-2 focus:ring-emerald-700 focus:ring-offset-2 sm:w-auto"
       >
         Search
       </button>
     </form>
   );
+}
+
+function SuggestionList({
+  activeIndex,
+  fetchState,
+  id,
+  isOpen,
+  onPointerEnter,
+  onSelect,
+  suggestions,
+}: Readonly<{
+  activeIndex: number;
+  fetchState: FetchState;
+  id: string;
+  isOpen: boolean;
+  onPointerEnter: (index: number) => void;
+  onSelect: (suggestion: SuggestionResponseItem) => void;
+  suggestions: SuggestionResponseItem[];
+}>) {
+  if (!isOpen || suggestions.length === 0) {
+    return null;
+  }
+
+  return (
+    <ul
+      aria-busy={fetchState === "loading"}
+      className="mt-2 max-h-72 overflow-y-auto rounded-md border border-stone-200 bg-white py-2 text-left shadow-lg sm:absolute sm:left-0 sm:right-0 sm:top-full sm:z-20"
+      id={id}
+      role="listbox"
+    >
+      {suggestions.map((suggestion, index) => {
+        const optionId = `${id}-option-${index}`;
+        const isActive = activeIndex === index;
+
+        return (
+          <li
+            aria-selected={isActive}
+            id={optionId}
+            key={`${suggestion.href}:${suggestion.displayText}:${index}`}
+            role="option"
+          >
+            <button
+              className={`block w-full px-4 py-3 text-left transition ${
+                isActive ? "bg-emerald-50" : "hover:bg-stone-50"
+              }`}
+              onClick={() => onSelect(suggestion)}
+              onMouseEnter={() => onPointerEnter(index)}
+              type="button"
+            >
+              <span className="flex min-w-0 flex-wrap items-center gap-x-2 gap-y-1">
+                <span className="font-semibold text-stone-950">
+                  {suggestion.displayText}
+                </span>
+                <span className="rounded-full bg-stone-100 px-2 py-0.5 text-xs font-semibold uppercase tracking-[0.08em] text-stone-700">
+                  {formatPartOfSpeech(suggestion.partOfSpeech)}
+                </span>
+                <span className="rounded-full bg-emerald-50 px-2 py-0.5 text-xs font-semibold uppercase tracking-[0.08em] text-emerald-800">
+                  {suggestion.language}
+                </span>
+              </span>
+              <span className="mt-1 block text-sm text-stone-600">
+                {formatSuggestionDescription(suggestion)}
+              </span>
+            </button>
+          </li>
+        );
+      })}
+    </ul>
+  );
+}
+
+function formatSuggestionDescription(suggestion: SuggestionResponseItem) {
+  if (suggestion.rootLemma) {
+    return `${suggestion.description ?? "Inflected form"} of ${suggestion.rootLemma.text}.`;
+  }
+
+  return suggestion.description ?? "Open dictionary entry.";
+}
+
+function formatPartOfSpeech(partOfSpeech: string) {
+  return partOfSpeech.toLocaleLowerCase().replace(/_/g, " ");
 }
