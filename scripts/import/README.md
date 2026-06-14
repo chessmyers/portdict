@@ -1,0 +1,81 @@
+# Dictionary Import Pipeline
+
+The importer is split into source adapters and one normalized loading contract.
+Raw external formats should never write directly to Prisma. Each source module
+maps its upstream data into `NormalizedLexicalDataset`, then the local JSON
+loader writes that normalized shape into the current dictionary models.
+
+## Pipeline
+
+1. Download or curate a source-specific dataset outside this app.
+2. Convert that source into the normalized JSON shape in `scripts/import/types.ts`.
+3. Review license, attribution, language pair, and quality filters.
+4. Load the normalized JSON with:
+
+```powershell
+npm.cmd run import:json -- scripts/import/samples/basic-import.sample.json --replace-source
+```
+
+`--replace-source` deletes rows previously loaded with the same `source.sourceId`
+before importing the file. Use it for repeatable local imports and fixtures.
+
+## Normalized Shape
+
+The root object is:
+
+- `schemaVersion`: currently `1`.
+- `source`: dataset-level source, license, and attribution metadata.
+- `lexemes`: normalized lemma records independent of any one external source.
+
+Each lexeme can contain:
+
+- `forms`: inflected search aliases such as `casas` or `bebo`.
+- `senses`: definitions, examples, and translations.
+- `conjugations`: verb forms with mood, tense, person, and number.
+
+The loader maps these into the existing Prisma models:
+
+- `NormalizedLexeme` -> `Lemma`
+- `NormalizedForm` -> `SearchAlias`
+- `NormalizedSense` -> `Definition`
+- `NormalizedTranslation` -> `Translation`
+- `NormalizedExample` -> `ExampleSentence`
+- `NormalizedConjugation` -> `ConjugationForm`
+
+All rows support `source` and `attribution`. If a nested row omits those fields,
+the loader inherits them from the dataset-level `source` object.
+
+## Planned Sources
+
+- Wiktionary/Wiktextract: lexical entries, definitions, forms, and some
+  translations. Start from Wiktextract JSONL, filter to English and Portuguese,
+  and map entries into lexemes and senses.
+- Tatoeba: Portuguese-English example sentence pairs. Use only vetted linked
+  sentence pairs and attach them to senses or translations after review.
+- PanLex: broad translation pairs. Use as candidate translation edges, not as
+  final product copy without ranking and review.
+- Manual overrides: curated normalized JSON for corrections, preferred
+  definitions, disambiguation fixes, and product examples.
+
+Source modules live in `scripts/import/sources`. The external source modules are
+intentionally thin until real downloaded files and quality filters are selected.
+
+## Licensing Notes
+
+Verify licenses against the upstream sites before importing production data:
+
+- Wikimedia/Wiktionary content is under Wikimedia project terms, including
+  CC BY-SA/GFDL handling for contributed text and attribution/share-alike
+  obligations for reuse. Check
+  `https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use`.
+- Wiktextract is MIT-licensed tooling for extracting Wiktionary data; extracted
+  content keeps the Wiktionary content license. Check
+  `https://github.com/tatuylonen/wiktextract`.
+- Tatoeba downloads are published under CC BY 2.0 FR, with a CC0 subset and
+  separate audio licensing. Check `https://tatoeba.org/en/downloads`.
+- PanLex database content is published under CC BY-NC-SA 4.0 and requires
+  written permission for commercial use. Check `https://panlex.org/license/`.
+
+Do not mix incompatible sources in a production dataset without preserving
+source-specific attribution and confirming the app can satisfy redistribution
+requirements.

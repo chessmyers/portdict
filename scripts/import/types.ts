@@ -1,0 +1,87 @@
+import { Language, PartOfSpeech } from "@prisma/client";
+
+export const NORMALIZED_IMPORT_SCHEMA_VERSION = 1;
+
+export type SourceAttribution = {
+  sourceId: string;
+  name: string;
+  url?: string;
+  license?: string;
+  attribution: string;
+  retrievedAt?: string;
+};
+
+export type AttributedImportItem = {
+  source?: string;
+  attribution?: string;
+};
+
+export type NormalizedExample = AttributedImportItem & {
+  portuguese: string;
+  english: string;
+};
+
+export type NormalizedTranslation = AttributedImportItem & {
+  text: string;
+  language: Language;
+  targetLexemeKey?: string;
+  context?: string;
+  examples?: NormalizedExample[];
+};
+
+export type NormalizedSense = AttributedImportItem & {
+  key: string;
+  definition: string;
+  order?: number;
+  examples?: NormalizedExample[];
+  translations?: NormalizedTranslation[];
+};
+
+export type NormalizedForm = AttributedImportItem & {
+  form: string;
+  description?: string;
+};
+
+export type NormalizedConjugation = AttributedImportItem & {
+  form: string;
+  mood: string;
+  tense: string;
+  person?: string;
+  number?: string;
+  description?: string;
+};
+
+export type NormalizedLexeme = AttributedImportItem & {
+  key: string;
+  text: string;
+  language: Language;
+  partOfSpeech: PartOfSpeech;
+  gender?: string;
+  notes?: string;
+  forms?: NormalizedForm[];
+  senses?: NormalizedSense[];
+  conjugations?: NormalizedConjugation[];
+};
+
+export type NormalizedLexicalDataset = {
+  schemaVersion: typeof NORMALIZED_IMPORT_SCHEMA_VERSION;
+  source: SourceAttribution;
+  lexemes: NormalizedLexeme[];
+};
+
+export type ImportSourceAdapter<Input> = {
+  sourceId: string;
+  displayName: string;
+  plannedInput: string;
+  normalize(input: Input): NormalizedLexicalDataset;
+};
+
+export type ImportCounts = {
+  lemmas: number;
+  senses: number;
+  forms: number;
+  translations: number;
+  examples: number;
+  conjugations: number;
+};
+

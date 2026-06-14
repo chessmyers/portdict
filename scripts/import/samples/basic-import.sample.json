@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "sourceId": "sample-local-json",
+    "name": "Sample local normalized dictionary import",
+    "url": "local://scripts/import/samples/basic-import.sample.json",
+    "license": "Internal sample data only",
+    "attribution": "Sample data created for PortugueseSearchApp import testing."
+  },
+  "lexemes": [
+    {
+      "key": "pt-falar-verb",
+      "text": "falar",
+      "language": "PT",
+      "partOfSpeech": "VERB",
+      "notes": "Regular -ar verb used by the sample importer.",
+      "forms": [
+        {
+          "form": "falo",
+          "description": "First-person singular present indicative of falar."
+        }
+      ],
+      "senses": [
+        {
+          "key": "pt-falar-speak",
+          "definition": "To speak or talk.",
+          "order": 1,
+          "translations": [
+            {
+              "text": "speak",
+              "language": "EN",
+              "targetLexemeKey": "en-speak-verb",
+              "context": "General verb translation for speaking.",
+              "examples": [
+                {
+                  "portuguese": "Eu falo portugues todos os dias.",
+                  "english": "I speak Portuguese every day."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "conjugations": [
+        {
+          "form": "falo",
+          "mood": "indicative",
+          "tense": "present",
+          "person": "first",
+          "number": "singular",
+          "description": "eu falo"
+        },
+        {
+          "form": "fala",
+          "mood": "indicative",
+          "tense": "present",
+          "person": "third",
+          "number": "singular",
+          "description": "ele/ela/voce fala"
+        }
+      ]
+    },
+    {
+      "key": "en-speak-verb",
+      "text": "speak",
+      "language": "EN",
+      "partOfSpeech": "VERB",
+      "senses": [
+        {
+          "key": "en-speak-talk",
+          "definition": "To say words or communicate by talking.",
+          "order": 1,
+          "translations": [
+            {
+              "text": "falar",
+              "language": "PT",
+              "targetLexemeKey": "pt-falar-verb",
+              "context": "Portuguese verb for speaking.",
+              "examples": [
+                {
+                  "portuguese": "Ela fala com os amigos.",
+                  "english": "She speaks with her friends."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
+
