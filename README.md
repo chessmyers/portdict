@@ -34,10 +34,10 @@ Initial Next.js App Router scaffold for an English-Portuguese dictionary and tra
 
    Prisma reads `DATABASE_URL` from `.env` through `prisma.config.ts`.
 
-5. Start the development server:
+5. Prepare the database, seed dictionary data, and start the development server:
 
    ```bash
-   npm run dev
+   npm.cmd run app
    ```
 
 6. Open [http://localhost:3000](http://localhost:3000).
@@ -45,12 +45,17 @@ Initial Next.js App Router scaffold for an English-Portuguese dictionary and tra
 ## Useful Commands
 
 ```bash
-npm run dev
-npm run typecheck
-npm run lint
-npm run db:push
-npm run db:seed
+npm.cmd run app
+npm.cmd run dev
+npm.cmd run typecheck
+npm.cmd run lint
+npm.cmd run db:push
+npm.cmd run db:seed
 ```
+
+`npm.cmd run app` is safe to run repeatedly. It installs missing dependencies,
+generates the Prisma client, pushes the schema, reseeds the seed-owned dictionary
+data, and starts the development server.
 
 ## Current Scope
 
