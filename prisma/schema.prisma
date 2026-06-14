@@ -24,23 +24,26 @@ enum PartOfSpeech {
 }
 
 model Lemma {
-  id             String            @id @default(cuid())
-  text           String
-  normalizedText String
-  language       Language
-  partOfSpeech   PartOfSpeech
-  slug           String
-  gender         String?
-  source         String?
-  attribution    String?
-  notes          String?
-  createdAt      DateTime          @default(now())
-  updatedAt      DateTime          @updatedAt
-  definitions    Definition[]
-  aliases        SearchAlias[]
-  translations   Translation[]     @relation("SourceTranslations")
-  translatedBy   Translation[]     @relation("TargetTranslations")
-  conjugations   ConjugationForm[]
+  id               String            @id @default(cuid())
+  text             String
+  normalizedText   String
+  language         Language
+  partOfSpeech     PartOfSpeech
+  slug             String
+  gender           String?
+  source           String?
+  confidence       Int               @default(50)
+  sourceQuality    Int               @default(50)
+  isManualOverride Boolean           @default(false)
+  attribution      String?
+  notes            String?
+  createdAt        DateTime          @default(now())
+  updatedAt        DateTime          @updatedAt
+  definitions      Definition[]
+  aliases          SearchAlias[]
+  translations     Translation[]     @relation("SourceTranslations")
+  translatedBy     Translation[]     @relation("TargetTranslations")
+  conjugations     ConjugationForm[]
 
   @@unique([text, language, partOfSpeech])
   @@unique([language, slug])
@@ -52,16 +55,19 @@ model Lemma {
 }
 
 model SearchAlias {
-  id             String   @id @default(cuid())
-  term           String
-  normalizedTerm String
-  language       Language
-  description    String?
-  source         String?
-  attribution    String?
-  lemmaId        String
-  lemma          Lemma    @relation(fields: [lemmaId], references: [id], onDelete: Cascade)
-  createdAt      DateTime @default(now())
+  id               String   @id @default(cuid())
+  term             String
+  normalizedTerm   String
+  language         Language
+  description      String?
+  source           String?
+  confidence       Int      @default(50)
+  sourceQuality    Int      @default(50)
+  isManualOverride Boolean  @default(false)
+  attribution      String?
+  lemmaId          String
+  lemma            Lemma    @relation(fields: [lemmaId], references: [id], onDelete: Cascade)
+  createdAt        DateTime @default(now())
 
   @@index([term, language])
   @@index([normalizedTerm, language])
@@ -70,37 +76,43 @@ model SearchAlias {
 }
 
 model Definition {
-  id           String            @id @default(cuid())
-  lemmaId      String
-  lemma        Lemma             @relation(fields: [lemmaId], references: [id], onDelete: Cascade)
-  text         String
-  order        Int               @default(0)
-  source       String?
-  attribution  String?
-  examples     ExampleSentence[]
-  translations Translation[]
-  createdAt    DateTime          @default(now())
+  id               String            @id @default(cuid())
+  lemmaId          String
+  lemma            Lemma             @relation(fields: [lemmaId], references: [id], onDelete: Cascade)
+  text             String
+  order            Int               @default(0)
+  source           String?
+  confidence       Int               @default(50)
+  sourceQuality    Int               @default(50)
+  isManualOverride Boolean           @default(false)
+  attribution      String?
+  examples         ExampleSentence[]
+  translations     Translation[]
+  createdAt        DateTime          @default(now())
 
   @@index([lemmaId])
   @@index([source])
 }
 
 model Translation {
-  id             String            @id @default(cuid())
-  sourceLemmaId  String
-  definitionId   String?
-  targetLemmaId  String?
-  sourceLemma    Lemma             @relation("SourceTranslations", fields: [sourceLemmaId], references: [id], onDelete: Cascade)
-  definition     Definition?        @relation(fields: [definitionId], references: [id], onDelete: Cascade)
-  targetLemma    Lemma?             @relation("TargetTranslations", fields: [targetLemmaId], references: [id], onDelete: SetNull)
-  text           String
-  normalizedText String
-  language       Language
-  context        String?
-  source         String?
-  attribution    String?
-  examples       ExampleSentence[]
-  createdAt      DateTime          @default(now())
+  id               String            @id @default(cuid())
+  sourceLemmaId    String
+  definitionId     String?
+  targetLemmaId    String?
+  sourceLemma      Lemma             @relation("SourceTranslations", fields: [sourceLemmaId], references: [id], onDelete: Cascade)
+  definition       Definition?       @relation(fields: [definitionId], references: [id], onDelete: Cascade)
+  targetLemma      Lemma?            @relation("TargetTranslations", fields: [targetLemmaId], references: [id], onDelete: SetNull)
+  text             String
+  normalizedText   String
+  language         Language
+  context          String?
+  source           String?
+  confidence       Int               @default(50)
+  sourceQuality    Int               @default(50)
+  isManualOverride Boolean           @default(false)
+  attribution      String?
+  examples         ExampleSentence[]
+  createdAt        DateTime          @default(now())
 
   @@index([sourceLemmaId])
   @@index([definitionId])
@@ -110,34 +122,42 @@ model Translation {
 }
 
 model ExampleSentence {
-  id             String       @id @default(cuid())
-  portuguese     String
-  english        String
-  source         String?
-  attribution    String?
-  definitionId   String?
-  definition     Definition?  @relation(fields: [definitionId], references: [id], onDelete: Cascade)
-  translationId  String?
-  translation    Translation? @relation(fields: [translationId], references: [id], onDelete: Cascade)
-  createdAt      DateTime     @default(now())
+  id                   String       @id @default(cuid())
+  portuguese           String
+  normalizedPortuguese String       @default("")
+  english              String
+  normalizedEnglish    String       @default("")
+  source               String?
+  confidence           Int          @default(50)
+  sourceQuality        Int          @default(50)
+  isManualOverride     Boolean      @default(false)
+  attribution          String?
+  definitionId         String?
+  definition           Definition?  @relation(fields: [definitionId], references: [id], onDelete: Cascade)
+  translationId        String?
+  translation          Translation? @relation(fields: [translationId], references: [id], onDelete: Cascade)
+  createdAt            DateTime     @default(now())
 
   @@index([source])
 }
 
 model ConjugationForm {
-  id             String   @id @default(cuid())
-  lemmaId        String
-  lemma          Lemma    @relation(fields: [lemmaId], references: [id], onDelete: Cascade)
-  form           String
-  normalizedForm String
-  tense          String
-  mood           String
-  person         String?
-  number         String?
-  description    String?
-  source         String?
-  attribution    String?
-  createdAt      DateTime @default(now())
+  id               String   @id @default(cuid())
+  lemmaId          String
+  lemma            Lemma    @relation(fields: [lemmaId], references: [id], onDelete: Cascade)
+  form             String
+  normalizedForm   String
+  tense            String
+  mood             String
+  person           String?
+  number           String?
+  description      String?
+  source           String?
+  confidence       Int      @default(50)
+  sourceQuality    Int      @default(50)
+  isManualOverride Boolean  @default(false)
+  attribution      String?
+  createdAt        DateTime @default(now())
 
   @@index([form])
   @@index([normalizedForm])

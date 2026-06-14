@@ -218,7 +218,7 @@ async function findLemmaForPage(
     },
     include: lemmaPageInclude,
     take: 2,
-    orderBy: [{ partOfSpeech: "asc" }, { text: "asc" }],
+    orderBy: qualityOrderBy([{ partOfSpeech: "asc" }, { text: "asc" }]),
   });
 
   return cleanMatches.length === 1 ? cleanMatches[0] : null;
@@ -226,17 +226,17 @@ async function findLemmaForPage(
 
 const lemmaPageInclude = {
   definitions: {
-    orderBy: {
-      order: "asc",
-    },
+    orderBy: qualityOrderBy([{ order: "asc" }]),
     include: {
-      examples: true,
+      examples: {
+        orderBy: qualityOrderBy([{ portuguese: "asc" }]),
+      },
       translations: {
-        orderBy: {
-          text: "asc",
-        },
+        orderBy: qualityOrderBy([{ text: "asc" }]),
         include: {
-          examples: true,
+          examples: {
+            orderBy: qualityOrderBy([{ portuguese: "asc" }]),
+          },
           targetLemma: {
             select: {
               text: true,
@@ -249,14 +249,25 @@ const lemmaPageInclude = {
     },
   },
   aliases: {
-    orderBy: {
-      term: "asc",
-    },
+    orderBy: qualityOrderBy([{ term: "asc" }]),
   },
   conjugations: {
-    orderBy: [{ mood: "asc" }, { tense: "asc" }, { form: "asc" }],
+    orderBy: qualityOrderBy([
+      { mood: "asc" },
+      { tense: "asc" },
+      { form: "asc" },
+    ]),
   },
 } satisfies Prisma.LemmaInclude;
+
+function qualityOrderBy<T extends object>(orderBy: T[]) {
+  return [
+    { isManualOverride: "desc" as const },
+    { confidence: "desc" as const },
+    { sourceQuality: "desc" as const },
+    ...orderBy,
+  ];
+}
 
 function parseLanguageSegment(segment: string) {
   if (segment === "en") {

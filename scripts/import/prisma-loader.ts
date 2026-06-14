@@ -1,5 +1,11 @@
 import { PrismaClient, type Language, type PartOfSpeech } from "@prisma/client";
 import { normalizeSearchTerm } from "../../lib/search/normalize";
+import {
+  normalizeDedupeText,
+  resolveImportQuality,
+  shouldReplaceByQuality,
+  type QualityFields,
+} from "./dedupe";
 import type {
   AttributedImportItem,
   ImportCounts,
@@ -15,6 +21,10 @@ type LemmaIdentity = {
   text: string;
   language: Language;
   partOfSpeech: PartOfSpeech;
+};
+
+type ExistingQualityRow = QualityFields & {
+  id: string;
 };
 
 const emptyCounts = (): ImportCounts => ({
@@ -40,17 +50,18 @@ export async function importNormalizedLexicalDataset(
   const lemmaByKey = new Map<string, { id: string }>();
 
   for (const lexeme of dataset.lexemes) {
-    const existingLemma = await prisma.lemma.findUnique({
+    const existingLemma = await prisma.lemma.findFirst({
       where: {
-        text_language_partOfSpeech: {
-          text: lexeme.text,
-          language: lexeme.language,
-          partOfSpeech: lexeme.partOfSpeech,
-        },
+        normalizedText: normalizeSearchTerm(lexeme.text),
+        language: lexeme.language,
+        partOfSpeech: lexeme.partOfSpeech,
       },
       select: {
         id: true,
         slug: true,
+        confidence: true,
+        sourceQuality: true,
+        isManualOverride: true,
       },
     });
 
@@ -62,34 +73,30 @@ export async function importNormalizedLexicalDataset(
         partOfSpeech: lexeme.partOfSpeech,
       }));
 
-    const lemma = await prisma.lemma.upsert({
-      where: {
-        text_language_partOfSpeech: {
-          text: lexeme.text,
-          language: lexeme.language,
-          partOfSpeech: lexeme.partOfSpeech,
-        },
-      },
-      create: {
-        text: lexeme.text,
-        normalizedText: normalizeSearchTerm(lexeme.text),
-        language: lexeme.language,
-        partOfSpeech: lexeme.partOfSpeech,
-        slug,
-        gender: lexeme.gender,
-        notes: lexeme.notes,
-        ...sourceFields(dataset.source, lexeme),
-      },
-      update: {
-        normalizedText: normalizeSearchTerm(lexeme.text),
-        gender: lexeme.gender,
-        notes: lexeme.notes,
-        ...sourceFields(dataset.source, lexeme),
-      },
-      select: {
-        id: true,
-      },
-    });
+    const incomingFields = {
+      text: lexeme.text,
+      normalizedText: normalizeSearchTerm(lexeme.text),
+      language: lexeme.language,
+      partOfSpeech: lexeme.partOfSpeech,
+      slug,
+      gender: lexeme.gender,
+      notes: lexeme.notes,
+      ...sourceFields(dataset.source, lexeme),
+    };
+    const lemma =
+      existingLemma &&
+      !shouldReplaceByQuality(existingLemma, incomingFields)
+        ? existingLemma
+        : existingLemma
+          ? await prisma.lemma.update({
+              where: { id: existingLemma.id },
+              data: incomingFields,
+              select: { id: true },
+            })
+          : await prisma.lemma.create({
+              data: incomingFields,
+              select: { id: true },
+            });
 
     lemmaByKey.set(lexeme.key, lemma);
     counts.lemmas += 1;
@@ -103,58 +110,120 @@ export async function importNormalizedLexicalDataset(
     }
 
     for (const form of lexeme.forms ?? []) {
-      await prisma.searchAlias.create({
-        data: {
-          term: form.form,
-          normalizedTerm: normalizeSearchTerm(form.form),
-          language: lexeme.language,
-          description: form.description,
-          lemmaId: lemma.id,
-          ...sourceFields(dataset.source, form),
-        },
+      await upsertByQuality({
+        findExisting: () =>
+          prisma.searchAlias.findFirst({
+            where: {
+              lemmaId: lemma.id,
+              normalizedTerm: normalizeSearchTerm(form.form),
+              language: lexeme.language,
+            },
+            select: qualitySelect,
+          }),
+        create: () =>
+          prisma.searchAlias.create({
+            data: {
+              term: form.form,
+              normalizedTerm: normalizeSearchTerm(form.form),
+              language: lexeme.language,
+              description: form.description,
+              lemmaId: lemma.id,
+              ...sourceFields(dataset.source, form),
+            },
+            select: { id: true },
+          }),
+        update: (id) =>
+          prisma.searchAlias.update({
+            where: { id },
+            data: {
+              term: form.form,
+              normalizedTerm: normalizeSearchTerm(form.form),
+              description: form.description,
+              ...sourceFields(dataset.source, form),
+            },
+            select: { id: true },
+          }),
+        incoming: sourceFields(dataset.source, form),
       });
       counts.forms += 1;
     }
 
     for (const conjugation of lexeme.conjugations ?? []) {
-      await prisma.conjugationForm.create({
-        data: {
-          lemmaId: lemma.id,
-          form: conjugation.form,
-          normalizedForm: normalizeSearchTerm(conjugation.form),
-          mood: conjugation.mood,
-          tense: conjugation.tense,
-          person: conjugation.person,
-          number: conjugation.number,
-          description: conjugation.description,
-          ...sourceFields(dataset.source, conjugation),
-        },
+      const mood = normalizeDedupeText(conjugation.mood);
+      const tense = normalizeDedupeText(conjugation.tense);
+      const person = conjugation.person
+        ? normalizeDedupeText(conjugation.person)
+        : null;
+      const number = conjugation.number
+        ? normalizeDedupeText(conjugation.number)
+        : null;
+
+      await upsertByQuality({
+        findExisting: () =>
+          prisma.conjugationForm.findFirst({
+            where: {
+              lemmaId: lemma.id,
+              normalizedForm: normalizeSearchTerm(conjugation.form),
+              mood,
+              tense,
+              person,
+              number,
+            },
+            select: qualitySelect,
+          }),
+        create: () =>
+          prisma.conjugationForm.create({
+            data: {
+              lemmaId: lemma.id,
+              form: conjugation.form,
+              normalizedForm: normalizeSearchTerm(conjugation.form),
+              mood,
+              tense,
+              person,
+              number,
+              description: conjugation.description,
+              ...sourceFields(dataset.source, conjugation),
+            },
+            select: { id: true },
+          }),
+        update: (id) =>
+          prisma.conjugationForm.update({
+            where: { id },
+            data: {
+              form: conjugation.form,
+              normalizedForm: normalizeSearchTerm(conjugation.form),
+              mood,
+              tense,
+              person,
+              number,
+              description: conjugation.description,
+              ...sourceFields(dataset.source, conjugation),
+            },
+            select: { id: true },
+          }),
+        incoming: sourceFields(dataset.source, conjugation),
       });
       counts.conjugations += 1;
     }
 
     for (const sense of lexeme.senses ?? []) {
-      const definition = await prisma.definition.create({
-        data: {
-          lemmaId: lemma.id,
-          text: sense.definition,
-          order: sense.order ?? 0,
-          ...sourceFields(dataset.source, sense),
-        },
-        select: {
-          id: true,
-        },
+      const definition = await upsertDefinition(prisma, {
+        lemmaId: lemma.id,
+        text: sense.definition,
+        order: sense.order ?? 0,
+        source: dataset.source,
+        item: sense,
       });
       counts.senses += 1;
 
       for (const example of sense.examples ?? []) {
-        await prisma.exampleSentence.create({
-          data: {
-            portuguese: example.portuguese,
-            english: example.english,
-            definitionId: definition.id,
-            ...sourceFields(dataset.source, example),
-          },
+        await upsertExample(prisma, {
+          definitionId: definition.id,
+          translationId: null,
+          portuguese: example.portuguese,
+          english: example.english,
+          source: dataset.source,
+          item: example,
         });
         counts.examples += 1;
       }
@@ -170,32 +239,26 @@ export async function importNormalizedLexicalDataset(
           );
         }
 
-        const createdTranslation = await prisma.translation.create({
-          data: {
-            sourceLemmaId: lemma.id,
-            definitionId: definition.id,
-            targetLemmaId: targetLemma?.id,
-            text: translation.text,
-            normalizedText: normalizeSearchTerm(translation.text),
-            language: translation.language,
-            context: translation.context,
-            ...sourceFields(dataset.source, translation),
-          },
-          select: {
-            id: true,
-          },
+        const createdTranslation = await upsertTranslation(prisma, {
+          sourceLemmaId: lemma.id,
+          definitionId: definition.id,
+          targetLemmaId: targetLemma?.id,
+          text: translation.text,
+          language: translation.language,
+          context: translation.context,
+          source: dataset.source,
+          item: translation,
         });
         counts.translations += 1;
 
         for (const example of translation.examples ?? []) {
-          await prisma.exampleSentence.create({
-            data: {
-              portuguese: example.portuguese,
-              english: example.english,
-              definitionId: definition.id,
-              translationId: createdTranslation.id,
-              ...sourceFields(dataset.source, example),
-            },
+          await upsertExample(prisma, {
+            definitionId: definition.id,
+            translationId: createdTranslation.id,
+            portuguese: example.portuguese,
+            english: example.english,
+            source: dataset.source,
+            item: example,
           });
           counts.examples += 1;
         }
@@ -204,6 +267,218 @@ export async function importNormalizedLexicalDataset(
   }
 
   return counts;
+}
+
+const qualitySelect = {
+  id: true,
+  confidence: true,
+  sourceQuality: true,
+  isManualOverride: true,
+} as const;
+
+async function upsertDefinition(
+  prisma: PrismaClient,
+  {
+    lemmaId,
+    text,
+    order,
+    source,
+    item,
+  }: {
+    lemmaId: string;
+    text: string;
+    order: number;
+    source: SourceAttribution;
+    item: AttributedImportItem;
+  },
+) {
+  const normalizedText = normalizeDedupeText(text);
+  const existingDefinitions = await prisma.definition.findMany({
+    where: { lemmaId },
+    select: {
+      text: true,
+      ...qualitySelect,
+    },
+  });
+  const existing = existingDefinitions.find(
+    (definition) => normalizeDedupeText(definition.text) === normalizedText,
+  );
+  const incoming = sourceFields(source, item);
+
+  if (existing) {
+    if (shouldReplaceByQuality(existing, incoming)) {
+      return prisma.definition.update({
+        where: { id: existing.id },
+        data: {
+          text,
+          order,
+          ...incoming,
+        },
+        select: { id: true },
+      });
+    }
+
+    return { id: existing.id };
+  }
+
+  return prisma.definition.create({
+    data: {
+      lemmaId,
+      text,
+      order,
+      ...incoming,
+    },
+    select: { id: true },
+  });
+}
+
+async function upsertTranslation(
+  prisma: PrismaClient,
+  {
+    sourceLemmaId,
+    definitionId,
+    targetLemmaId,
+    text,
+    language,
+    context,
+    source,
+    item,
+  }: {
+    sourceLemmaId: string;
+    definitionId: string;
+    targetLemmaId?: string;
+    text: string;
+    language: Language;
+    context?: string;
+    source: SourceAttribution;
+    item: AttributedImportItem;
+  },
+) {
+  return upsertByQuality({
+    findExisting: () =>
+      prisma.translation.findFirst({
+        where: {
+          sourceLemmaId,
+          definitionId,
+          normalizedText: normalizeSearchTerm(text),
+          language,
+        },
+        select: qualitySelect,
+      }),
+    create: () =>
+      prisma.translation.create({
+        data: {
+          sourceLemmaId,
+          definitionId,
+          targetLemmaId,
+          text,
+          normalizedText: normalizeSearchTerm(text),
+          language,
+          context,
+          ...sourceFields(source, item),
+        },
+        select: { id: true },
+      }),
+    update: (id) =>
+      prisma.translation.update({
+        where: { id },
+        data: {
+          targetLemmaId,
+          text,
+          normalizedText: normalizeSearchTerm(text),
+          language,
+          context,
+          ...sourceFields(source, item),
+        },
+        select: { id: true },
+      }),
+    incoming: sourceFields(source, item),
+  });
+}
+
+async function upsertExample(
+  prisma: PrismaClient,
+  {
+    definitionId,
+    translationId,
+    portuguese,
+    english,
+    source,
+    item,
+  }: {
+    definitionId: string;
+    translationId: string | null;
+    portuguese: string;
+    english: string;
+    source: SourceAttribution;
+    item: AttributedImportItem;
+  },
+) {
+  const normalizedPortuguese = normalizeSearchTerm(portuguese);
+  const normalizedEnglish = normalizeSearchTerm(english);
+
+  return upsertByQuality({
+    findExisting: () =>
+      prisma.exampleSentence.findFirst({
+        where: {
+          definitionId,
+          translationId,
+          normalizedPortuguese,
+          normalizedEnglish,
+        },
+        select: qualitySelect,
+      }),
+    create: () =>
+      prisma.exampleSentence.create({
+        data: {
+          portuguese,
+          normalizedPortuguese,
+          english,
+          normalizedEnglish,
+          definitionId,
+          translationId,
+          ...sourceFields(source, item),
+        },
+        select: { id: true },
+      }),
+    update: (id) =>
+      prisma.exampleSentence.update({
+        where: { id },
+        data: {
+          portuguese,
+          normalizedPortuguese,
+          english,
+          normalizedEnglish,
+          ...sourceFields(source, item),
+        },
+        select: { id: true },
+      }),
+    incoming: sourceFields(source, item),
+  });
+}
+
+async function upsertByQuality({
+  findExisting,
+  create,
+  update,
+  incoming,
+}: {
+  findExisting: () => Promise<ExistingQualityRow | null>;
+  create: () => Promise<{ id: string }>;
+  update: (id: string) => Promise<{ id: string }>;
+  incoming: QualityFields;
+}) {
+  const existing = await findExisting();
+
+  if (!existing) {
+    return create();
+  }
+
+  if (!shouldReplaceByQuality(existing, incoming)) {
+    return { id: existing.id };
+  }
+
+  return update(existing.id);
 }
 
 async function deleteDataFromSource(prisma: PrismaClient, source: string) {
@@ -254,6 +529,6 @@ function sourceFields(
   return {
     source: item.source ?? source.sourceId,
     attribution: item.attribution ?? source.attribution,
+    ...resolveImportQuality(source, item),
   };
 }
-

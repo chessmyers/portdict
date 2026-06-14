@@ -31,6 +31,7 @@ export function parseNormalizedLexicalDataset(
     optionalString(value.source, "source.url", errors);
     optionalString(value.source, "source.license", errors);
     optionalString(value.source, "source.retrievedAt", errors);
+    optionalQualityFields(value.source, "source", errors);
   }
 
   if (!Array.isArray(value.lexemes)) {
@@ -235,6 +236,17 @@ function optionalSourceFields(
 ) {
   optionalString(value, `${path}.source`, errors);
   optionalString(value, `${path}.attribution`, errors);
+  optionalQualityFields(value, path, errors);
+}
+
+function optionalQualityFields(
+  value: Record<string, unknown>,
+  path: string,
+  errors: string[],
+) {
+  optionalNumber(value, `${path}.confidence`, errors);
+  optionalNumber(value, `${path}.sourceQuality`, errors);
+  optionalBoolean(value, `${path}.isManualOverride`, errors);
 }
 
 function requireString(
@@ -273,6 +285,18 @@ function optionalNumber(
   }
 }
 
+function optionalBoolean(
+  value: Record<string, unknown>,
+  path: string,
+  errors: string[],
+) {
+  const field = path.split(".").at(-1);
+
+  if (field && value[field] !== undefined && typeof value[field] !== "boolean") {
+    errors.push(`${path} must be a boolean when provided.`);
+  }
+}
+
 function requireEnum(
   value: Record<string, unknown>,
   path: string,
@@ -290,4 +314,3 @@ function requireEnum(
 function isRecord(value: unknown): value is Record<string, unknown> {
   return typeof value === "object" && value !== null && !Array.isArray(value);
 }
-

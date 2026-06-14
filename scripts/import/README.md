@@ -45,6 +45,12 @@ The loader maps these into the existing Prisma models:
 All rows support `source` and `attribution`. If a nested row omits those fields,
 the loader inherits them from the dataset-level `source` object.
 
+All source and row levels also accept optional `confidence`, `sourceQuality`,
+and `isManualOverride` fields. Scores are clamped from 0 to 100. Manual override
+datasets default to top priority, and the loader keeps higher-priority curated
+rows when later imports contain duplicate lexemes, forms, translations, examples,
+or conjugations.
+
 ## Planned Sources
 
 - Wiktionary/Wiktextract: lexical entries, definitions, forms, and some

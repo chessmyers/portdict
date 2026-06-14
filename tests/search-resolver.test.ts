@@ -19,6 +19,12 @@ import type {
 const beber = lemma("lemma-beber", "beber", Language.PT, PartOfSpeech.VERB);
 const comer = lemma("lemma-comer", "comer", Language.PT, PartOfSpeech.VERB);
 const casa = lemma("lemma-casa", "casa", Language.PT, PartOfSpeech.NOUN);
+const trustedCasa = {
+  ...casa,
+  id: "lemma-casa-trusted",
+  confidence: 95,
+  sourceQuality: 90,
+};
 const comoAdverb = lemma(
   "lemma-como-adverb",
   "como",
@@ -118,6 +124,44 @@ describe("resolveSearchQuery", () => {
     assert.ok(result.suggestions.length > 0);
     assert.equal(result.suggestions[0]?.lemma.text, "beber");
   });
+
+  it("orders ambiguous results by manual and confidence priority", async () => {
+    const imported = lemma(
+      "lemma-bank-imported",
+      "banco",
+      Language.PT,
+      PartOfSpeech.NOUN,
+    );
+    const manual = {
+      ...lemma(
+        "lemma-bank-manual",
+        "banco",
+        Language.PT,
+        PartOfSpeech.NOUN,
+      ),
+      confidence: 65,
+      sourceQuality: 65,
+      isManualOverride: true,
+    };
+    const result = await resolveSearchQuery("banco", {
+      ...testSource,
+      async findLemmasByNormalizedText() {
+        return [imported, manual];
+      },
+      async findConjugationsByNormalizedForm() {
+        return [];
+      },
+      async findAliasesByNormalizedTerm() {
+        return [];
+      },
+    });
+
+    assert.equal(result.kind, "ambiguous");
+    assert.deepEqual(
+      result.matches.map((match) => match.lemma.id),
+      ["lemma-bank-manual", "lemma-bank-imported"],
+    );
+  });
 });
 
 describe("rankSuggestions", () => {
@@ -214,6 +258,19 @@ describe("rankSuggestions", () => {
       ["beber", "bebo", "bebemos"],
     );
   });
+
+  it("uses confidence to break equivalent suggestion ties", () => {
+    const suggestions = rankSuggestions(
+      "casa",
+      [suggestion(casa), suggestion(trustedCasa)],
+      10,
+    );
+
+    assert.deepEqual(
+      suggestions.map((candidate) => candidate.lemma.id),
+      ["lemma-casa-trusted", "lemma-casa"],
+    );
+  });
 });
 
 describe("buildLemmaHref", () => {
@@ -274,6 +331,9 @@ const conjugations: SearchConjugationMatch[] = [
     person: "first",
     number: "singular",
     description: "eu bebo",
+    confidence: 50,
+    sourceQuality: 50,
+    isManualOverride: false,
   },
   {
     id: "conjugation-como",
@@ -285,6 +345,9 @@ const conjugations: SearchConjugationMatch[] = [
     person: "first",
     number: "singular",
     description: "eu como",
+    confidence: 50,
+    sourceQuality: 50,
+    isManualOverride: false,
   },
 ];
 
@@ -313,6 +376,9 @@ const suggestionCandidates: SearchSuggestionCandidate[] = [
     source: "form",
     formSource: "alias",
     description: "First-person singular present indicative of beber.",
+    confidence: 50,
+    sourceQuality: 50,
+    isManualOverride: false,
     lemma: beber,
   },
 ];
@@ -335,6 +401,9 @@ function lemma(
     slug: `${normalizedText}-${partOfSpeech.toLocaleLowerCase()}`,
     gender: null,
     shortDefinition,
+    confidence: 50,
+    sourceQuality: 50,
+    isManualOverride: false,
   };
 }
 
@@ -350,6 +419,9 @@ function alias(
     normalizedTerm: normalizeSearchTerm(term),
     language: lemmaValue.language,
     description,
+    confidence: 50,
+    sourceQuality: 50,
+    isManualOverride: false,
     lemma: lemmaValue,
   };
 }
@@ -361,6 +433,9 @@ function suggestion(lemmaValue: SearchLemma): SearchSuggestionCandidate {
     source: "lemma",
     formSource: null,
     description: null,
+    confidence: lemmaValue.confidence,
+    sourceQuality: lemmaValue.sourceQuality,
+    isManualOverride: lemmaValue.isManualOverride,
     lemma: lemmaValue,
   };
 }
@@ -377,6 +452,9 @@ function formSuggestion(
     source: "form",
     formSource,
     description,
+    confidence: 50,
+    sourceQuality: 50,
+    isManualOverride: false,
     lemma: lemmaValue,
   };
 }

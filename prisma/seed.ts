@@ -1234,7 +1234,9 @@ async function createTranslations(
         examples: {
           create: {
             portuguese: translation.example.portuguese,
+            normalizedPortuguese: normalize(translation.example.portuguese),
             english: translation.example.english,
+            normalizedEnglish: normalize(translation.example.english),
             definitionId: definition.id,
           },
         },

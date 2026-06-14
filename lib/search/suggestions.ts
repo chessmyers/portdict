@@ -1,5 +1,6 @@
 import { buildLemmaHref } from "@/lib/routes";
 import { normalizeSearchTerm } from "./normalize";
+import { compareSearchQuality } from "./quality";
 import type {
   SearchDataSource,
   SearchSuggestion,
@@ -107,7 +108,12 @@ export function rankSuggestions(
     };
     const existing = suggestionsByKey.get(key);
 
-    if (!existing || suggestion.score < existing.score) {
+    if (
+      !existing ||
+      suggestion.score < existing.score ||
+      (suggestion.score === existing.score &&
+        compareSearchQuality(suggestion, existing) < 0)
+    ) {
       suggestionsByKey.set(key, suggestion);
     }
   }
@@ -159,6 +165,12 @@ function compareSuggestions(a: SearchSuggestion, b: SearchSuggestion) {
 
   if (scoreDifference !== 0) {
     return scoreDifference;
+  }
+
+  const qualityDifference = compareSearchQuality(a, b);
+
+  if (qualityDifference !== 0) {
+    return qualityDifference;
   }
 
   const languageDifference = a.lemma.language.localeCompare(b.lemma.language);

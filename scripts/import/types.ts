@@ -9,11 +9,17 @@ export type SourceAttribution = {
   license?: string;
   attribution: string;
   retrievedAt?: string;
+  confidence?: number;
+  sourceQuality?: number;
+  isManualOverride?: boolean;
 };
 
 export type AttributedImportItem = {
   source?: string;
   attribution?: string;
+  confidence?: number;
+  sourceQuality?: number;
+  isManualOverride?: boolean;
 };
 
 export type NormalizedExample = AttributedImportItem & {
@@ -84,4 +90,3 @@ export type ImportCounts = {
   examples: number;
   conjugations: number;
 };
-

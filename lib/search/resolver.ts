@@ -1,4 +1,5 @@
 import { normalizeSearchTerm } from "./normalize";
+import { compareSearchQuality } from "./quality";
 import { rankSuggestions } from "./suggestions";
 import type {
   SearchAliasMatch,
@@ -103,6 +104,9 @@ function lemmaToMatch(lemma: SearchLemma): SearchMatch {
     normalizedMatchedText: lemma.normalizedText,
     description: null,
     morphology: null,
+    confidence: lemma.confidence,
+    sourceQuality: lemma.sourceQuality,
+    isManualOverride: lemma.isManualOverride,
   };
 }
 
@@ -118,6 +122,9 @@ function conjugationToMatch(
     normalizedMatchedText: conjugation.normalizedForm,
     description: conjugation.description,
     morphology,
+    confidence: conjugation.confidence,
+    sourceQuality: conjugation.sourceQuality,
+    isManualOverride: conjugation.isManualOverride,
   };
 }
 
@@ -129,6 +136,9 @@ function aliasToMatch(alias: SearchAliasMatch): SearchMatch {
     normalizedMatchedText: alias.normalizedTerm,
     description: alias.description,
     morphology: null,
+    confidence: alias.confidence,
+    sourceQuality: alias.sourceQuality,
+    isManualOverride: alias.isManualOverride,
   };
 }
 
@@ -152,7 +162,7 @@ function dedupeMatches(matches: SearchMatch[]) {
   for (const match of matches) {
     const existing = byLemma.get(match.lemma.id);
 
-    if (!existing || matchPriority(match) > matchPriority(existing)) {
+    if (!existing || compareSameLemmaMatches(match, existing) < 0) {
       byLemma.set(match.lemma.id, match);
     }
   }
@@ -172,6 +182,12 @@ function matchPriority(match: SearchMatch) {
 }
 
 function compareMatches(a: SearchMatch, b: SearchMatch) {
+  const qualityDifference = compareSearchQuality(a, b);
+
+  if (qualityDifference !== 0) {
+    return qualityDifference;
+  }
+
   const priorityDifference = matchPriority(b) - matchPriority(a);
 
   if (priorityDifference !== 0) {
@@ -191,4 +207,14 @@ function compareMatches(a: SearchMatch, b: SearchMatch) {
   }
 
   return a.lemma.partOfSpeech.localeCompare(b.lemma.partOfSpeech);
+}
+
+function compareSameLemmaMatches(a: SearchMatch, b: SearchMatch) {
+  const priorityDifference = matchPriority(b) - matchPriority(a);
+
+  if (priorityDifference !== 0) {
+    return priorityDifference;
+  }
+
+  return compareSearchQuality(a, b);
 }
