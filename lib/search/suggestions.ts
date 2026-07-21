@@ -1,6 +1,7 @@
 import { buildLemmaHref } from "@/lib/routes";
 import { normalizeSearchTerm } from "./normalize";
 import { compareSearchQuality } from "./quality";
+import { isSearchQueryTooLong } from "./validation";
 import type {
   SearchDataSource,
   SearchSuggestion,
@@ -34,6 +35,10 @@ export async function suggestSearch(
     source?: SearchDataSource;
   } = {},
 ) {
+  if (isSearchQueryTooLong(query)) {
+    return [];
+  }
+
   const normalizedQuery = normalizeSearchTerm(query);
   const limit = clampSuggestionLimit(
     options.limit ?? DEFAULT_SUGGESTION_LIMIT,

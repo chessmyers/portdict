@@ -2,6 +2,13 @@ import { prismaSearchDataSource } from "./prisma-source";
 import { resolveSearchQuery } from "./resolver";
 
 export { normalizeSearchTerm } from "./normalize";
+export {
+  MAX_LEMMA_SLUG_LENGTH,
+  MAX_SEARCH_QUERY_LENGTH,
+  validateLemmaSlug,
+  validateSearchQuery,
+} from "./validation";
+export type { SearchQueryValidation } from "./validation";
 export { resolveSearchQuery } from "./resolver";
 export {
   rankSuggestions,

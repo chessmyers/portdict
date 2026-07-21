@@ -6,7 +6,11 @@ import { cache } from "react";
 import { ConjugationTable } from "@/components/conjugation-table";
 import { SearchBox } from "@/components/search-box";
 import { buildFormNotice } from "@/lib/lemma-detail";
-import { normalizeSearchTerm } from "@/lib/search";
+import {
+  normalizeSearchTerm,
+  validateLemmaSlug,
+  validateSearchQuery,
+} from "@/lib/search";
 import { buildLemmaSeo } from "@/lib/seo";
 import { prisma } from "@/lib/prisma";
 
@@ -69,7 +73,8 @@ export default async function LemmaPage({
     notFound();
   }
 
-  const searchedForm = getSingleParam(form).trim();
+  const formValidation = validateSearchQuery(getSingleParam(form));
+  const searchedForm = formValidation.ok ? formValidation.query : "";
   const formNotice = buildFormNotice({
     aliases: lemma.aliases,
     conjugations: lemma.conjugations,
@@ -366,7 +371,12 @@ async function findLemmaForPage(
   language: Language,
   rawSlug: string,
 ): Promise<LemmaPageData | null> {
-  const slug = decodeURIComponent(rawSlug);
+  const slug = validateLemmaSlug(rawSlug);
+
+  if (!slug) {
+    return null;
+  }
+
   const directSlugMatch = await prisma.lemma.findUnique({
     where: {
       language_slug: {

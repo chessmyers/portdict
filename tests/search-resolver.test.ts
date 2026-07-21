@@ -66,6 +66,18 @@ describe("resolveSearchQuery", () => {
     });
   });
 
+  it("safely rejects overly long input without hitting the data source", async () => {
+    const query = "a".repeat(101);
+    const result = await resolveSearchQuery(query, throwingSource);
+
+    assert.deepEqual(result, {
+      kind: "no_match",
+      query,
+      normalizedQuery: "",
+      suggestions: [],
+    });
+  });
+
   it("returns a direct lemma match for exact lexemes", async () => {
     const result = await resolveSearchQuery(" BeBeR ", testSource);
 

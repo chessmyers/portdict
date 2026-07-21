@@ -53,3 +53,53 @@ test("suggest endpoint ranks bebo as an inflected beber suggestion", async ({
     ]),
   );
 });
+
+test("search handles case and surrounding punctuation consistently", async ({
+  request,
+}) => {
+  const response = await request.get("/search?q=%E2%80%9CBEBER!%E2%80%9D");
+
+  await expect(response).toBeOK();
+  expect(response.url()).toMatch(/\/pt\/beber$/);
+});
+
+test("very long searches are rejected with a friendly page", async ({
+  request,
+}) => {
+  const query = "a".repeat(101);
+  const response = await request.get(`/search?q=${query}`);
+
+  await expect(response).toBeOK();
+  expect(await response.text()).toContain(
+    "Searches must be 100 characters or fewer.",
+  );
+});
+
+test("suggest endpoint validates long queries and invalid limits", async ({
+  request,
+}) => {
+  const longResponse = await request.get(
+    `/api/suggest?q=${"a".repeat(101)}`,
+  );
+  const invalidLimitResponse = await request.get(
+    "/api/suggest?q=beb&limit=5oops",
+  );
+
+  expect(longResponse.status()).toBe(400);
+  expect(await longResponse.json()).toEqual({
+    error: "Searches must be 100 characters or fewer.",
+  });
+  expect(invalidLimitResponse.status()).toBe(400);
+  expect(await invalidLimitResponse.json()).toEqual({
+    error: "Limit must be a whole number from 1 to 10.",
+  });
+});
+
+test("unknown entries render the friendly not-found page", async ({ request }) => {
+  const response = await request.get("/pt/not-a-real-lemma");
+
+  expect(response.status()).toBe(404);
+  expect(await response.text()).toContain(
+    "We could not find that dictionary entry.",
+  );
+});

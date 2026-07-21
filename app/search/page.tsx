@@ -3,7 +3,7 @@ import Link from "next/link";
 import { redirect } from "next/navigation";
 import { SearchBox } from "@/components/search-box";
 import { buildLemmaHref } from "@/lib/routes";
-import { resolveSearch } from "@/lib/search";
+import { resolveSearch, validateSearchQuery } from "@/lib/search";
 import type { SearchMatch, SearchSuggestion } from "@/lib/search";
 
 export const dynamic = "force-dynamic";
@@ -29,20 +29,24 @@ type SearchPageProps = {
 
 export default async function SearchPage({ searchParams }: SearchPageProps) {
   const { q } = await searchParams;
-  const query = getSingleParam(q).trim();
+  const validation = validateSearchQuery(getSingleParam(q));
 
-  if (!query) {
+  if (!validation.ok) {
+    const isEmpty = validation.code === "empty";
+
     return (
       <SearchPageShell query="">
         <section className="rounded-lg border border-stone-300 bg-white p-5 shadow-sm sm:p-6">
           <p className="text-xs font-semibold uppercase tracking-[0.16em] text-emerald-700">
-            Empty search
+            {isEmpty ? "Empty search" : "Search not accepted"}
           </p>
           <h1 className="mt-3 text-2xl font-semibold text-stone-950 sm:text-3xl">
-            Enter a word to search.
+            {validation.message}
           </h1>
           <p className="mt-3 max-w-2xl leading-7 text-stone-700">
-            Try an English or Portuguese lemma, plural, or conjugated form.
+            {isEmpty
+              ? "Try an English or Portuguese lemma, plural, or conjugated form."
+              : "Short, plain-text words and phrases work best."}
           </p>
           <SearchTips />
         </section>
@@ -50,7 +54,30 @@ export default async function SearchPage({ searchParams }: SearchPageProps) {
     );
   }
 
-  const result = await resolveSearch(query);
+  const { query } = validation;
+  let result;
+
+  try {
+    result = await resolveSearch(query);
+  } catch (error) {
+    console.error("Search failed.", error);
+
+    return (
+      <SearchPageShell query={query}>
+        <section className="rounded-lg border border-stone-300 bg-white p-5 shadow-sm sm:p-6">
+          <p className="text-xs font-semibold uppercase tracking-[0.16em] text-emerald-700">
+            Search unavailable
+          </p>
+          <h1 className="mt-3 text-2xl font-semibold text-stone-950 sm:text-3xl">
+            We could not complete this search.
+          </h1>
+          <p className="mt-3 max-w-2xl leading-7 text-stone-700">
+            Please try again in a moment.
+          </p>
+        </section>
+      </SearchPageShell>
+    );
+  }
 
   if (result.kind === "direct") {
     redirect(buildLemmaHref(result.match.lemma));

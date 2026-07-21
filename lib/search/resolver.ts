@@ -1,6 +1,7 @@
 import { normalizeSearchTerm } from "./normalize";
 import { compareSearchQuality } from "./quality";
 import { rankSuggestions } from "./suggestions";
+import { isSearchQueryTooLong } from "./validation";
 import type {
   SearchAliasMatch,
   SearchConjugationMatch,
@@ -22,6 +23,15 @@ export async function resolveSearchQuery(
   source: SearchDataSource,
   options: ResolveSearchOptions = {},
 ): Promise<SearchResolutionResult> {
+  if (isSearchQueryTooLong(query)) {
+    return {
+      kind: "no_match",
+      query,
+      normalizedQuery: "",
+      suggestions: [],
+    };
+  }
+
   const normalizedQuery = normalizeSearchTerm(query);
   const suggestionLimit =
     options.suggestionLimit ?? DEFAULT_SUGGESTION_LIMIT;

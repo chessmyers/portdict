@@ -3,6 +3,7 @@
 import { useEffect, useId, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import type { SuggestionResponseItem } from "@/lib/search";
+import { MAX_SEARCH_QUERY_LENGTH } from "@/lib/search/validation";
 
 type SearchBoxProps = {
   defaultQuery?: string;
@@ -163,6 +164,7 @@ export function SearchBox({ defaultQuery = "" }: SearchBoxProps) {
           autoComplete="off"
           className="min-h-12 w-full rounded-md border border-stone-200 px-4 text-base text-stone-950 outline-none transition focus:border-emerald-700 focus:ring-2 focus:ring-emerald-700/20"
           id={inputId}
+          maxLength={MAX_SEARCH_QUERY_LENGTH}
           name="q"
           onChange={(event) => {
             const nextQuery = event.target.value;
