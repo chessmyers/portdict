@@ -8,7 +8,7 @@ type SearchBoxProps = {
   defaultQuery?: string;
 };
 
-type FetchState = "idle" | "loading" | "error";
+type FetchState = "idle" | "loading" | "empty" | "error";
 
 const DEBOUNCE_MS = 200;
 const SUGGESTION_LIMIT = 8;
@@ -24,6 +24,7 @@ export function SearchBox({ defaultQuery = "" }: SearchBoxProps) {
   const [isOpen, setIsOpen] = useState(false);
   const [fetchState, setFetchState] = useState<FetchState>("idle");
   const latestQueryRef = useRef(defaultQuery);
+  const isFocusedRef = useRef(false);
 
   useEffect(() => {
     latestQueryRef.current = query;
@@ -55,8 +56,11 @@ export function SearchBox({ defaultQuery = "" }: SearchBoxProps) {
 
         if (latestQueryRef.current.trim() === trimmedQuery) {
           setSuggestions(nextSuggestions);
-          setIsOpen(nextSuggestions.length > 0);
-          setFetchState("idle");
+          setIsOpen(
+            isFocusedRef.current &&
+              (nextSuggestions.length > 0 || trimmedQuery.length > 1),
+          );
+          setFetchState(nextSuggestions.length > 0 ? "idle" : "empty");
         }
       } catch (error) {
         if (controller.signal.aborted) {
@@ -141,6 +145,7 @@ export function SearchBox({ defaultQuery = "" }: SearchBoxProps) {
         className="relative min-w-0 flex-1"
         onBlur={(event) => {
           if (!event.currentTarget.contains(event.relatedTarget)) {
+            isFocusedRef.current = false;
             setIsOpen(false);
             setActiveIndex(-1);
           }
@@ -164,15 +169,19 @@ export function SearchBox({ defaultQuery = "" }: SearchBoxProps) {
 
             setQuery(nextQuery);
             setActiveIndex(-1);
-            setIsOpen(false);
+            setIsOpen(Boolean(nextQuery.trim()));
+            setSuggestions([]);
 
             if (!nextQuery.trim()) {
-              setSuggestions([]);
               setFetchState("idle");
+            } else {
+              setFetchState("loading");
             }
           }}
           onFocus={() => {
-            if (suggestions.length > 0) {
+            isFocusedRef.current = true;
+
+            if (suggestions.length > 0 || fetchState !== "idle") {
               setIsOpen(true);
             }
           }}
@@ -219,7 +228,10 @@ function SuggestionList({
   onSelect: (suggestion: SuggestionResponseItem) => void;
   suggestions: SuggestionResponseItem[];
 }>) {
-  if (!isOpen || suggestions.length === 0) {
+  const shouldShowState =
+    fetchState === "loading" || fetchState === "empty" || fetchState === "error";
+
+  if (!isOpen || (suggestions.length === 0 && !shouldShowState)) {
     return null;
   }
 
@@ -230,6 +242,21 @@ function SuggestionList({
       id={id}
       role="listbox"
     >
+      {fetchState === "loading" ? (
+        <li className="px-4 py-3 text-sm text-stone-600" role="presentation">
+          Loading suggestions...
+        </li>
+      ) : null}
+      {fetchState === "error" ? (
+        <li className="px-4 py-3 text-sm text-red-700" role="presentation">
+          Suggestions are unavailable. Press Search to continue.
+        </li>
+      ) : null}
+      {fetchState === "empty" ? (
+        <li className="px-4 py-3 text-sm text-stone-600" role="presentation">
+          No suggestions found. Press Search for full results.
+        </li>
+      ) : null}
       {suggestions.map((suggestion, index) => {
         const optionId = `${id}-option-${index}`;
         const isActive = activeIndex === index;

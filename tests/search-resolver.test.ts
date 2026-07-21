@@ -42,11 +42,30 @@ const comoConjunction = lemma(
 
 describe("normalizeSearchTerm", () => {
   it("trims, lowercases, collapses whitespace, and removes accents", () => {
-    assert.equal(normalizeSearchTerm("  ÁGUA   Fria  "), "agua fria");
+    assert.equal(normalizeSearchTerm("  \u00c1GUA   Fria  "), "agua fria");
+  });
+
+  it("normalizes composed and decomposed diacritics the same way", () => {
+    assert.equal(normalizeSearchTerm("cafe\u0301"), "cafe");
+    assert.equal(
+      normalizeSearchTerm("CAF\u00c9\tCOM\nLEITE"),
+      "cafe com leite",
+    );
   });
 });
 
 describe("resolveSearchQuery", () => {
+  it("returns no match for blank input without hitting the data source", async () => {
+    const result = await resolveSearchQuery("   ", throwingSource);
+
+    assert.deepEqual(result, {
+      kind: "no_match",
+      query: "   ",
+      normalizedQuery: "",
+      suggestions: [],
+    });
+  });
+
   it("returns a direct lemma match for exact lexemes", async () => {
     const result = await resolveSearchQuery(" BeBeR ", testSource);
 
@@ -79,6 +98,25 @@ describe("resolveSearchQuery", () => {
     assert.equal(result.redirectTo.text, "casa");
     assert.equal(result.match.matchKind, "alias");
     assert.equal(result.match.description, "Plural form of casa.");
+  });
+
+  it("prefers a direct lemma match over an alias for the same lemma", async () => {
+    const result = await resolveSearchQuery("beber", {
+      ...testSource,
+      async findAliasesByNormalizedTerm() {
+        return [
+          alias(
+            "alias-beber-self",
+            "beber",
+            beber,
+            "Search alias for beber.",
+          ),
+        ];
+      },
+    });
+
+    assert.equal(result.kind, "direct");
+    assert.equal(result.match.matchKind, "lemma");
   });
 
   it("returns multiple possible results for como", async () => {
@@ -248,7 +286,7 @@ describe("rankSuggestions", () => {
           "First-person singular present indicative of beber.",
           "alias",
         ),
-        formSuggestion("bebemos", beber, "nós bebemos", "conjugation"),
+        formSuggestion("bebemos", beber, "nos bebemos", "conjugation"),
       ],
       10,
     );
@@ -269,6 +307,39 @@ describe("rankSuggestions", () => {
     assert.deepEqual(
       suggestions.map((candidate) => candidate.lemma.id),
       ["lemma-casa-trusted", "lemma-casa"],
+    );
+  });
+
+  it("keeps the best duplicate candidate for a lemma and display form", () => {
+    const importedBebo = formSuggestion("bebo", beber, "Imported form.", "alias");
+    const curatedBebo = {
+      ...formSuggestion("bebo", beber, "Curated form.", "conjugation"),
+      confidence: 95,
+      sourceQuality: 95,
+      isManualOverride: true,
+    };
+
+    const suggestions = rankSuggestions("bebo", [importedBebo, curatedBebo], 10);
+
+    assert.equal(suggestions.length, 1);
+    assert.equal(suggestions[0]?.description, "Curated form.");
+    assert.equal(suggestions[0]?.formSource, "conjugation");
+  });
+
+  it("includes close fuzzy matches and filters distant candidates", () => {
+    const suggestions = rankSuggestions(
+      "bebr",
+      [
+        suggestion(beber),
+        formSuggestion("bebo", beber, "eu bebo", "conjugation"),
+        suggestion(casa),
+      ],
+      10,
+    );
+
+    assert.deepEqual(
+      suggestions.map((candidate) => candidate.text),
+      ["bebo", "beber"],
     );
   });
 });
@@ -318,6 +389,21 @@ const testSource: SearchDataSource = {
   },
 };
 
+const throwingSource: SearchDataSource = {
+  async findLemmasByNormalizedText() {
+    throw new Error("blank queries must not load lemmas");
+  },
+  async findConjugationsByNormalizedForm() {
+    throw new Error("blank queries must not load conjugations");
+  },
+  async findAliasesByNormalizedTerm() {
+    throw new Error("blank queries must not load aliases");
+  },
+  async findSuggestionCandidates() {
+    throw new Error("blank queries must not load suggestions");
+  },
+};
+
 const allLemmas = [beber, comer, casa, comoAdverb, comoConjunction];
 
 const conjugations: SearchConjugationMatch[] = [
@@ -352,9 +438,19 @@ const conjugations: SearchConjugationMatch[] = [
 ];
 
 const aliases: SearchAliasMatch[] = [
-  alias("alias-bebo", "bebo", beber, "First-person singular present indicative of beber."),
+  alias(
+    "alias-bebo",
+    "bebo",
+    beber,
+    "First-person singular present indicative of beber.",
+  ),
   alias("alias-casas", "casas", casa, "Plural form of casa."),
-  alias("alias-como-comer", "como", comer, "First-person singular present indicative of comer."),
+  alias(
+    "alias-como-comer",
+    "como",
+    comer,
+    "First-person singular present indicative of comer.",
+  ),
   alias("alias-como-adverb", "como", comoAdverb, "Portuguese adverb meaning how."),
   alias(
     "alias-como-conjunction",

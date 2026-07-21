@@ -128,13 +128,13 @@ export function ConjugationTable({ conjugations }: ConjugationTableProps) {
       {sections.map((section) => (
         <section
           key={`${section.mood}:${section.tense}`}
-          className="overflow-hidden rounded-md border border-stone-200"
+          className="min-w-0 overflow-hidden rounded-md border border-stone-300 bg-white shadow-sm"
         >
           <div className="border-b border-stone-200 bg-stone-50 px-4 py-3">
-            <h3 className="text-base font-semibold text-stone-950">
+            <h3 className="break-words text-base font-semibold text-stone-950">
               {section.label.tense.portuguese}
             </h3>
-            <p className="mt-0.5 text-xs font-medium uppercase tracking-[0.12em] text-stone-500">
+            <p className="mt-0.5 break-words text-xs font-medium uppercase tracking-[0.12em] text-stone-500">
               {section.label.mood.portuguese} ·{" "}
               {section.label.tense.english} {section.label.mood.english}
             </p>
@@ -158,20 +158,20 @@ export function ConjugationTable({ conjugations }: ConjugationTableProps) {
                     key={`${section.mood}:${section.tense}:${row.person}:${row.number}`}
                     className="grid grid-cols-[minmax(0,1fr)_auto] gap-x-3 gap-y-1 px-4 py-2.5 sm:grid-cols-[minmax(10rem,1.4fr)_minmax(7rem,0.8fr)_minmax(10rem,1fr)] sm:items-center"
                   >
-                    <div className="min-w-0 font-medium text-stone-800">
+                    <div className="min-w-0 break-words font-medium text-stone-800">
                       <span>{row.portuguese}</span>
                       <span className="ml-2 text-xs font-normal text-stone-500">
                         {row.english}
                       </span>
                     </div>
-                    <div className="font-semibold text-stone-950 sm:text-left">
+                    <div className="min-w-0 break-words font-semibold text-stone-950 sm:text-left">
                       {conjugation?.form ?? (
                         <span className="font-normal text-stone-400">
                           Sem forma
                         </span>
                       )}
                     </div>
-                    <div className="col-span-2 text-xs text-stone-600 sm:col-span-1 sm:text-sm">
+                    <div className="col-span-2 min-w-0 break-words text-xs text-stone-600 sm:col-span-1 sm:text-sm">
                       {conjugation?.description ?? (
                         <span className="text-stone-400">
                           Não usado nesta pessoa.
