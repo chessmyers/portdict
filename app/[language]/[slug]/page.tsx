@@ -229,10 +229,7 @@ export default async function LemmaPage({
               aria-labelledby="conjugations-heading"
               className="mt-8 border-t border-stone-300 pt-6"
             >
-              <SectionHeading
-                id="conjugations-heading"
-                title="Conjugations"
-              />
+              <SectionHeading id="conjugations-heading" title="Conjugations" />
               <div className="mt-5">
                 {lemma.conjugations.length > 0 ? (
                   <ConjugationTable conjugations={lemma.conjugations} />
@@ -245,15 +242,16 @@ export default async function LemmaPage({
               </div>
             </section>
           ) : null}
-
-          <SourceAttribution items={sourceAttributions} />
         </article>
       </div>
     </main>
   );
 }
 
-function SectionHeading({ id, title }: Readonly<{ id: string; title: string }>) {
+function SectionHeading({
+  id,
+  title,
+}: Readonly<{ id: string; title: string }>) {
   return (
     <h2 className="text-xl font-semibold text-stone-950 sm:text-2xl" id={id}>
       {title}
