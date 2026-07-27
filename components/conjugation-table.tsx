@@ -32,6 +32,7 @@ type ConjugationSection = {
     tense: Label;
   };
   formsBySlot: Map<string, Conjugation>;
+  unscopedForms: Conjugation[];
 };
 
 const PERSON_ROWS: PersonRow[] = [
@@ -74,6 +75,14 @@ const PERSON_ROWS: PersonRow[] = [
 ];
 
 const MOOD_LABELS: Record<string, Label> = {
+  conditional: {
+    portuguese: "Condicional",
+    english: "Conditional",
+  },
+  gerund: {
+    portuguese: "Gerúndio",
+    english: "Gerund",
+  },
   imperative: {
     portuguese: "Imperativo",
     english: "Imperative",
@@ -81,6 +90,14 @@ const MOOD_LABELS: Record<string, Label> = {
   indicative: {
     portuguese: "Indicativo",
     english: "Indicative",
+  },
+  infinitive: {
+    portuguese: "Infinitivo",
+    english: "Infinitive",
+  },
+  participle: {
+    portuguese: "Particípio",
+    english: "Participle",
   },
   subjunctive: {
     portuguese: "Subjuntivo",
@@ -97,9 +114,29 @@ const TENSE_LABELS: Record<string, Label> = {
     portuguese: "Futuro",
     english: "Future",
   },
+  impersonal: {
+    portuguese: "Impessoal",
+    english: "Impersonal",
+  },
   imperfect: {
     portuguese: "Imperfeito",
     english: "Imperfect",
+  },
+  negative: {
+    portuguese: "Negativo",
+    english: "Negative",
+  },
+  past: {
+    portuguese: "Passado",
+    english: "Past",
+  },
+  personal: {
+    portuguese: "Pessoal",
+    english: "Personal",
+  },
+  pluperfect: {
+    portuguese: "Mais-que-perfeito",
+    english: "Pluperfect",
   },
   present: {
     portuguese: "Presente",
@@ -115,9 +152,18 @@ const SECTION_ORDER = [
   "indicative:present",
   "indicative:preterite",
   "indicative:imperfect",
+  "indicative:pluperfect",
   "indicative:future",
+  "conditional:present",
   "subjunctive:present",
+  "subjunctive:imperfect",
+  "subjunctive:future",
   "imperative:affirmative",
+  "imperative:negative",
+  "infinitive:personal",
+  "infinitive:impersonal",
+  "gerund:present",
+  "participle:past",
 ];
 
 export function ConjugationTable({ conjugations }: ConjugationTableProps) {
@@ -140,49 +186,69 @@ export function ConjugationTable({ conjugations }: ConjugationTableProps) {
             </p>
           </div>
 
-          <div className="text-sm">
-            <div className="hidden border-b border-stone-200 px-4 py-2 text-xs font-semibold uppercase tracking-[0.08em] text-stone-500 sm:grid sm:grid-cols-[minmax(10rem,1.4fr)_minmax(7rem,0.8fr)_minmax(10rem,1fr)]">
-              <span>Pessoa</span>
-              <span>Forma</span>
-              <span>Uso</span>
-            </div>
+          {section.formsBySlot.size > 0 ? (
+            <div className="text-sm">
+              <div className="hidden border-b border-stone-200 px-4 py-2 text-xs font-semibold uppercase tracking-[0.08em] text-stone-500 sm:grid sm:grid-cols-[minmax(10rem,1.4fr)_minmax(7rem,0.8fr)_minmax(10rem,1fr)]">
+                <span>Pessoa</span>
+                <span>Forma</span>
+                <span>Uso</span>
+              </div>
 
-            <div className="divide-y divide-stone-100">
-              {PERSON_ROWS.map((row) => {
-                const conjugation = section.formsBySlot.get(
-                  getSlotKey(row.person, row.number),
-                );
+              <div className="divide-y divide-stone-100">
+                {PERSON_ROWS.map((row) => {
+                  const conjugation = section.formsBySlot.get(
+                    getSlotKey(row.person, row.number),
+                  );
 
-                return (
-                  <div
-                    key={`${section.mood}:${section.tense}:${row.person}:${row.number}`}
-                    className="grid grid-cols-[minmax(0,1fr)_auto] gap-x-3 gap-y-1 px-4 py-2.5 sm:grid-cols-[minmax(10rem,1.4fr)_minmax(7rem,0.8fr)_minmax(10rem,1fr)] sm:items-center"
-                  >
-                    <div className="min-w-0 break-words font-medium text-stone-800">
-                      <span>{row.portuguese}</span>
-                      <span className="ml-2 text-xs font-normal text-stone-500">
-                        {row.english}
-                      </span>
-                    </div>
-                    <div className="min-w-0 break-words font-semibold text-stone-950 sm:text-left">
-                      {conjugation?.form ?? (
-                        <span className="font-normal text-stone-400">
-                          Sem forma
+                  return (
+                    <div
+                      key={`${section.mood}:${section.tense}:${row.person}:${row.number}`}
+                      className="grid grid-cols-[minmax(0,1fr)_auto] gap-x-3 gap-y-1 px-4 py-2.5 sm:grid-cols-[minmax(10rem,1.4fr)_minmax(7rem,0.8fr)_minmax(10rem,1fr)] sm:items-center"
+                    >
+                      <div className="min-w-0 break-words font-medium text-stone-800">
+                        <span>{row.portuguese}</span>
+                        <span className="ml-2 text-xs font-normal text-stone-500">
+                          {row.english}
                         </span>
-                      )}
+                      </div>
+                      <div className="min-w-0 break-words font-semibold text-stone-950 sm:text-left">
+                        {conjugation?.form ?? (
+                          <span className="font-normal text-stone-400">
+                            Sem forma
+                          </span>
+                        )}
+                      </div>
+                      <div className="col-span-2 min-w-0 break-words text-xs text-stone-600 sm:col-span-1 sm:text-sm">
+                        {conjugation?.description ?? (
+                          <span className="text-stone-400">
+                            Não usado nesta pessoa.
+                          </span>
+                        )}
+                      </div>
                     </div>
-                    <div className="col-span-2 min-w-0 break-words text-xs text-stone-600 sm:col-span-1 sm:text-sm">
-                      {conjugation?.description ?? (
-                        <span className="text-stone-400">
-                          Não usado nesta pessoa.
-                        </span>
-                      )}
-                    </div>
-                  </div>
-                );
-              })}
+                  );
+                })}
+              </div>
             </div>
-          </div>
+          ) : null}
+
+          {section.unscopedForms.length > 0 ? (
+            <ul className="divide-y divide-stone-100 text-sm">
+              {section.unscopedForms.map((conjugation) => (
+                <li
+                  className="grid gap-1 px-4 py-3 sm:grid-cols-[minmax(7rem,0.8fr)_minmax(10rem,1fr)]"
+                  key={conjugation.id}
+                >
+                  <span className="break-words font-semibold text-stone-950">
+                    {conjugation.form}
+                  </span>
+                  <span className="break-words text-stone-600">
+                    {conjugation.description}
+                  </span>
+                </li>
+              ))}
+            </ul>
+          ) : null}
         </section>
       ))}
     </div>
@@ -204,6 +270,8 @@ function groupConjugations(conjugations: Conjugation[]) {
         getSlotKey(conjugation.person, conjugation.number),
         conjugation,
       );
+    } else {
+      section.unscopedForms.push(conjugation);
     }
 
     if (!existingSection) {
@@ -223,6 +291,7 @@ function createSection(mood: string, tense: string): ConjugationSection {
       tense: TENSE_LABELS[tense] ?? formatFallbackLabel(tense),
     },
     formsBySlot: new Map(),
+    unscopedForms: [],
   };
 }
 

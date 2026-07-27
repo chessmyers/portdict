@@ -32,7 +32,7 @@ export type NormalizedTranslation = AttributedImportItem & {
   language: Language;
   targetLexemeKey?: string;
   context?: string;
-  examples?: NormalizedExample[];
+  examples: NormalizedExample[];
 };
 
 export type NormalizedSense = AttributedImportItem & {

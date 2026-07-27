@@ -14,3 +14,7 @@ That command runs:
 The e2e script runs `db:push`, reseeds the dictionary, and then Playwright
 starts a Next dev server on `127.0.0.1:3100`. `DATABASE_URL` must point at a
 PostgreSQL database that is safe for seeded test data.
+
+The browser suite verifies direct and inflected search, plural aliases,
+autocomplete selection, ambiguity selection, bilingual lemma details,
+conjugation rendering, validation, no-results, and not-found behavior.

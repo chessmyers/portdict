@@ -17,5 +17,53 @@ test("searching bebo lands on beber with form notice and conjugations", async ({
   await expect(
     page.getByRole("heading", { name: "Conjugations" }),
   ).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Mais-que-perfeito" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Gerúndio" })).toBeVisible();
   await expect(page.getByText("bebo").first()).toBeVisible();
+});
+
+test("autocomplete opens a selected inflected form", async ({ page }) => {
+  await page.goto("/");
+
+  const search = page.getByRole("combobox", { name: "Search a word" });
+  await search.fill("bebo");
+
+  const option = page.getByRole("option").filter({ hasText: "bebo" });
+  await expect(option).toHaveCount(1);
+  await option.getByRole("button").click();
+
+  await expect(page).toHaveURL(/\/pt\/beber\?form=bebo$/);
+  await expect(page.getByRole("heading", { name: "beber" })).toBeVisible();
+});
+
+test("autocomplete keeps recovery guidance visible when suggestions fail", async ({
+  page,
+}) => {
+  await page.route("**/api/suggest?**", async (route) => {
+    await route.fulfill({ status: 500, json: { error: "Unavailable" } });
+  });
+  await page.goto("/");
+
+  await page.getByRole("combobox", { name: "Search a word" }).fill("bebo");
+
+  await expect(
+    page.getByText("Suggestions are unavailable. Press Search to continue."),
+  ).toBeVisible();
+});
+
+test("an ambiguity result can be opened as its intended lemma", async ({
+  page,
+}) => {
+  await page.goto("/search?q=como");
+
+  await expect(
+    page.getByRole("heading", { name: "Choose the meaning for “como”." }),
+  ).toBeVisible();
+
+  const comerMatch = page.locator('a[href="/pt/comer?form=como"]');
+  await expect(comerMatch).toHaveCount(1);
+  await comerMatch.click();
+
+  await expect(page).toHaveURL(/\/pt\/comer\?form=como$/);
+  await expect(page.getByRole("heading", { name: "comer" })).toBeVisible();
 });

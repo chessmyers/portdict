@@ -57,11 +57,13 @@ export function buildFormNotice({
     (candidate) => candidate.normalizedTerm === normalizedForm,
   );
 
+  if (!alias) {
+    return null;
+  }
+
   return {
     form,
-    description: alias
-      ? formatAliasDescription(alias.description, lemmaText)
-      : "a search form",
+    description: formatAliasDescription(alias.description, lemmaText),
     lemmaText,
   };
 }

@@ -165,11 +165,18 @@ function validateTranslations(
     );
     optionalString(translation, `${translationPath}.context`, errors);
     optionalSourceFields(translation, translationPath, errors);
-    validateExamples(
-      translation.examples,
-      `${translationPath}.examples`,
-      errors,
-    );
+    const examplesPath = `${translationPath}.examples`;
+
+    if (
+      !Array.isArray(translation.examples) ||
+      translation.examples.length === 0
+    ) {
+      errors.push(
+        `${examplesPath} must contain at least one Portuguese-English example pair.`,
+      );
+    } else {
+      validateExamples(translation.examples, examplesPath, errors);
+    }
   });
 }
 

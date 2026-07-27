@@ -9,6 +9,7 @@ import {
   type Translation,
 } from "@prisma/client";
 import { PrismaPg } from "@prisma/adapter-pg";
+import { buildRegularErSupplement } from "../lib/regular-er-conjugation";
 
 const connectionString = process.env.DATABASE_URL;
 
@@ -1117,6 +1118,17 @@ const comerConjugations: ConjugationSeed[] = [
   },
 ];
 
+const supplementalConjugations: ConjugationSeed[] = [
+  ...buildRegularErSupplement("beber").map((conjugation) => ({
+    lemmaKey: "beber" as const,
+    ...conjugation,
+  })),
+  ...buildRegularErSupplement("comer").map((conjugation) => ({
+    lemmaKey: "comer" as const,
+    ...conjugation,
+  })),
+];
+
 async function resetSeedData() {
   await prisma.lemma.deleteMany({
     where: {
@@ -1250,7 +1262,11 @@ async function createTranslations(
 }
 
 async function createConjugations(lemmaByKey: Map<LemmaKey, Lemma>) {
-  for (const conjugation of [...beberConjugations, ...comerConjugations]) {
+  for (const conjugation of [
+    ...beberConjugations,
+    ...comerConjugations,
+    ...supplementalConjugations,
+  ]) {
     const lemma = lemmaByKey.get(conjugation.lemmaKey);
 
     if (!lemma) {
@@ -1288,7 +1304,9 @@ async function main() {
 
   console.info(
     `Seeded ${lemmas.length} lemmas, ${definitions.length} definitions, ${translations.length} translations, ${aliases.length} search aliases, and ${
-      beberConjugations.length + comerConjugations.length
+      beberConjugations.length +
+      comerConjugations.length +
+      supplementalConjugations.length
     } conjugation forms.`,
   );
 }

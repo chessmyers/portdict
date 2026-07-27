@@ -13,6 +13,16 @@ test("search route redirects inflected forms to root lemma pages", async ({
   expect(body).toContain("Conjugations");
 });
 
+test("plural aliases resolve to their singular root lemma", async ({
+  request,
+}) => {
+  const response = await request.get("/search?q=casas");
+
+  await expect(response).toBeOK();
+  expect(response.url()).toMatch(/\/pt\/casa\?form=casas$/);
+  expect(await response.text()).toContain("plural form");
+});
+
 test("search route renders ambiguous results instead of redirecting", async ({
   request,
 }) => {
@@ -102,4 +112,27 @@ test("unknown entries render the friendly not-found page", async ({ request }) =
   expect(await response.text()).toContain(
     "We could not find that dictionary entry.",
   );
+});
+
+test("lemma pages render translations and bilingual examples", async ({
+  request,
+}) => {
+  const response = await request.get("/en/house");
+
+  await expect(response).toBeOK();
+
+  const body = await response.text();
+  expect(body).toContain("Definitions and translations");
+  expect(body).toContain("casa");
+  expect(body).toContain("A casa fica perto da escola.");
+  expect(body).toContain("The house is near the school.");
+});
+
+test("unknown searches render a useful no-results state", async ({
+  request,
+}) => {
+  const response = await request.get("/search?q=zzzzzz");
+
+  await expect(response).toBeOK();
+  expect(await response.text()).toContain("No results for");
 });

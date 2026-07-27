@@ -65,4 +65,16 @@ describe("buildFormNotice", () => {
       null,
     );
   });
+
+  it("does not describe an unrelated query-string value as an inflection", () => {
+    assert.equal(
+      buildFormNotice({
+        lemmaText: "beber",
+        searchedForm: "house",
+        aliases: [],
+        conjugations: [],
+      }),
+      null,
+    );
+  });
 });

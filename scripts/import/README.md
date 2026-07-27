@@ -33,6 +33,10 @@ Each lexeme can contain:
 - `senses`: definitions, examples, and translations.
 - `conjugations`: verb forms with mood, tense, person, and number.
 
+Each translation must contain a non-empty `examples` array. Every example must
+provide both `portuguese` and `english`; the loader rejects the dataset before
+writing if either side is missing.
+
 The loader maps these into the existing Prisma models:
 
 - `NormalizedLexeme` -> `Lemma`

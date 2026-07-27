@@ -10,6 +10,30 @@ inflected forms, meanings, translations, examples, and verb conjugations.
 - PostgreSQL
 - Prisma ORM with the PostgreSQL driver adapter
 
+## Product status
+
+The starter application implements the original end-to-end dictionary flows:
+
+- English and Portuguese search with accent, case, and surrounding-punctuation
+  normalization.
+- Root-lemma resolution for seeded plurals and Portuguese verb forms, including
+  `casas` -> `casa` and `bebo` -> `beber` with morphology details.
+- An ambiguity page for terms such as `como`, where direct meanings and the
+  conjugated form of `comer` remain separate choices.
+- Debounced autocomplete with keyboard and pointer support, root-lemma context,
+  loading, empty, and recoverable-error states.
+- Server-rendered lemma pages with definitions, translations, Portuguese
+  examples, English example translations, source attribution, and SEO metadata.
+- Expanded conjugation tables for the seeded regular Portuguese verbs `beber`
+  and `comer`, covering simple indicative, conditional, subjunctive, imperative,
+  personal and impersonal infinitive, gerund, and participle forms.
+- Friendly validation, no-results, not-found, and runtime-error states without
+  exposing server stack traces.
+
+The checked-in seed is deliberately small: 11 lemmas intended to prove product
+behavior, not to provide production dictionary breadth. Use the reviewed import
+pipeline to add real lexical coverage.
+
 ## Prerequisites
 
 - A current Node.js LTS release
@@ -109,6 +133,10 @@ The seed is repeatable: it replaces rows owned by the
 It is not run automatically during builds or migrations, so production data is
 never rewritten just because the app redeploys.
 
+Every imported translation must include at least one example pair containing a
+Portuguese sentence and its English translation. Invalid normalized datasets
+are rejected before any database writes begin.
+
 To load a reviewed normalized dictionary dataset:
 
 ```bash
@@ -143,6 +171,22 @@ npm.cmd run test:e2e
 ```
 
 Never point the e2e command at production.
+
+The browser suite covers direct and inflected search, plural resolution,
+autocomplete selection, ambiguity selection, bilingual lemma content, input
+validation, no-results, and not-found routes.
+
+## Future work
+
+- Implement the Wiktextract, Tatoeba, and PanLex source adapters and run a
+  licensed, reviewed production-scale import. The current adapter modules are
+  explicit stubs; local normalized JSON import is the supported ingestion path.
+- Add compound Portuguese tenses and broad irregular-verb conjugation data.
+  The starter verbs currently provide full simple and non-finite paradigms.
+- Add production observability, database backups/restore drills, and a CI job
+  with an isolated PostgreSQL service for the Playwright suite.
+- Add pronunciation/audio and richer morphology only after reliable lexical
+  source data and licensing are in place.
 
 ## Deploy with Vercel and managed PostgreSQL
 

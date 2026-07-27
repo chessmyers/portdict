@@ -70,7 +70,6 @@ export function SearchBox({ defaultQuery = "" }: SearchBoxProps) {
 
         console.error("Failed to load search suggestions.", error);
         setSuggestions([]);
-        setIsOpen(false);
         setFetchState("error");
       }
     }, DEBOUNCE_MS);
