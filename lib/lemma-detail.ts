@@ -28,6 +28,38 @@ export type FormNotice = {
   lemmaText: string;
 };
 
+export type VerbNominalForm = {
+  name: string;
+  englishName: string;
+  conjugatedVerb: string;
+};
+
+const PT_NOMINAL_FORM_SLOTS = [
+  {
+    name: "Infinitivo",
+    englishName: "Infinitive",
+  },
+  {
+    name: "Gerúndio",
+    englishName: "Gerund",
+  },
+  {
+    name: "Particípio",
+    englishName: "Participle",
+  },
+] as const;
+
+export function getVerbNominalForms(conjugations: ??): VerbNominalForm[] {
+  return PT_NOMINAL_FORM_SLOTS.flatMap(({ name, englishName, tense }) => {
+    const conjugation = conjugations.find(
+      (candidate) =>
+        candidate.mood === englishName && candidate.tense === tense,
+    );
+
+    return conjugation ? [{ name, form: conjugation.form }] : [];
+  });
+}
+
 export function buildFormNotice({
   aliases,
   conjugations,
@@ -78,10 +110,7 @@ function formatConjugationDescription(conjugation: FormMatch) {
     .join(" ");
 }
 
-function formatPersonNumber(
-  person: string | null,
-  number: string | null,
-) {
+function formatPersonNumber(person: string | null, number: string | null) {
   if (person && number) {
     return `${person}-person ${number}`;
   }
@@ -89,10 +118,7 @@ function formatPersonNumber(
   return person ?? number;
 }
 
-function formatAliasDescription(
-  description: string | null,
-  lemmaText: string,
-) {
+function formatAliasDescription(description: string | null, lemmaText: string) {
   if (!description) {
     return "a search alias";
   }

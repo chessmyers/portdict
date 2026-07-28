@@ -1,10 +1,6 @@
 import { PartOfSpeech } from "@prisma/client";
 import Pill from "./ui/pill";
-
-type VerbNominalForm = {
-  name: string; // e.g. Gerúndio
-  form: string; // comendo
-};
+import { VerbNominalForm } from "@/lib/lemma-detail";
 
 type WordHeaderCardProps = {
   language: string; // e.g. Portuguese
@@ -49,10 +45,12 @@ const WordHeaderCard = ({
         {verbNominalForms.map((n) => (
           <div key={n.name} className="bg-card px-4 py-3">
             <p className="text-xs uppercase tracking-wide text-muted-foreground">
-              {n.name}
+              <span className="text-primary">{n.name}</span>
+              <span className="px-1.5 text-muted-foreground/40">·</span>
+              <span className="italic">{n.englishName}</span>
             </p>
             <p className="mt-0.5 font-serif text-xl text-card-foreground">
-              {n.form}
+              {n.conjugatedVerb}
             </p>
           </div>
         ))}
