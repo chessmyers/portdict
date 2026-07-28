@@ -14,6 +14,7 @@ import {
 import { buildLemmaSeo } from "@/lib/seo";
 import { prisma } from "@/lib/prisma";
 import SearchContextBanner from "@/components/search-context-banner";
+import WordHeaderCard from "@/components/word-header-card";
 
 export const dynamic = "force-dynamic";
 
@@ -107,6 +108,26 @@ export default async function LemmaPage({
               lemmaText={formNotice.lemmaText}
             />
           ) : null}
+
+          <WordHeaderCard
+            language={formatLanguage(lemma.language)}
+            partOfSpeech={lemma.partOfSpeech}
+            lemma={lemma.text}
+            verbGerundForm={
+              lemma.conjugations.find(
+                ({ mood, tense }) =>
+                  mood === "gerund" && tense === "present",
+              )?.form ?? null
+            }
+            verbParticipleForm={
+              lemma.conjugations.find(
+                ({ mood, tense }) =>
+                  mood === "participle" && tense === "past",
+              )?.form ?? null
+            }
+            gender={lemma.gender}
+            summary={lemma.notes}
+          />
 
           <section
             aria-labelledby="definitions-heading"
