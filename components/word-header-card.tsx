@@ -1,4 +1,5 @@
 import { PartOfSpeech } from "@prisma/client";
+import Pill from "./ui/pill";
 
 type VerbNominalForm = {
   name: string; // e.g. Gerúndio
@@ -8,6 +9,7 @@ type VerbNominalForm = {
 type WordHeaderCardProps = {
   language: string; // e.g. Portuguese
   partOfSpeech: string; // e.g. Verb
+  gender: string; // e.g. feminine
   infinitive: string; // e.g. Comer
   summary: string; // e.g. Regular -er verb meaning to eat.
   verbNominalForms: VerbNominalForm[];
@@ -16,6 +18,7 @@ type WordHeaderCardProps = {
 const WordHeaderCard = ({
   language,
   partOfSpeech,
+  gender,
   infinitive,
   summary,
   verbNominalForms,
@@ -34,12 +37,9 @@ const WordHeaderCard = ({
         </p>
       </div>
       <div className="flex flex-wrap gap-2">
-        <span className="rounded-full border border-border bg-secondary px-3 py-1 text-xs font-medium text-secondary-foreground">
-          {language}
-        </span>
-        <span className="rounded-full border border-border bg-secondary px-3 py-1 text-xs font-medium text-secondary-foreground">
-          {partOfSpeech}
-        </span>
+        <Pill text={language} />
+        <Pill text={partOfSpeech} />
+        <Pill text={gender} />
       </div>
     </div>
 
