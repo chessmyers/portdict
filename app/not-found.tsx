@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { SearchBox } from "@/components/search-box";
+import { SearchBox } from "@/components/search/search-box";
 
 export default function NotFound() {
   return (

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { redirect } from "next/navigation";
-import { SearchBox } from "@/components/search-box";
+import { SearchBox } from "@/components/search/search-box";
 import { buildLemmaHref } from "@/lib/routes";
 import { resolveSearch, validateSearchQuery } from "@/lib/search";
 import type { SearchMatch, SearchSuggestion } from "@/lib/search";
@@ -274,9 +274,7 @@ function MatchCard({
           {match.description}
         </p>
       ) : null}
-      <p className="mt-4 text-sm font-semibold text-emerald-800">
-        Open entry
-      </p>
+      <p className="mt-4 text-sm font-semibold text-emerald-800">Open entry</p>
     </Link>
   );
 }
@@ -356,9 +354,7 @@ function describeInflectedMatch(match: SearchMatch) {
   return match.description ?? `Form of ${match.lemma.text}.`;
 }
 
-function formatMorphology(
-  morphology: NonNullable<SearchMatch["morphology"]>,
-) {
+function formatMorphology(morphology: NonNullable<SearchMatch["morphology"]>) {
   return [
     formatPerson(morphology.person),
     morphology.number,

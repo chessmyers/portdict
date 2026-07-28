@@ -1,4 +1,4 @@
-import { SearchBox } from "@/components/search-box";
+import { SearchBox } from "@/components/search/search-box";
 import Link from "next/link";
 
 export default function Home() {
@@ -12,8 +12,8 @@ export default function Home() {
           Search words, forms, and translations.
         </h1>
         <p className="mt-4 max-w-2xl text-base leading-7 text-stone-700">
-          Enter an English or Portuguese word. Inflected Portuguese forms resolve
-          to their root lemma when the dictionary can identify them.
+          Enter an English or Portuguese word. Inflected Portuguese forms
+          resolve to their root lemma when the dictionary can identify them.
         </p>
         <div className="mt-7">
           <SearchBox />
@@ -48,9 +48,7 @@ export default function Home() {
               </dd>
             </div>
             <div>
-              <dt className="text-sm font-semibold text-stone-950">
-                Examples
-              </dt>
+              <dt className="text-sm font-semibold text-stone-950">Examples</dt>
               <dd className="mt-1 text-sm leading-6 text-stone-700">
                 Portuguese sentences with English translations.
               </dd>

@@ -1,5 +1,5 @@
 import { PartOfSpeech } from "@prisma/client";
-import Pill from "./ui/pill";
+import Pill from "../ui/pill";
 
 type WordHeaderCardProps = {
   language: string; // e.g. Portuguese

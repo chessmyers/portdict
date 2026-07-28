@@ -3,8 +3,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { cache } from "react";
-import { ConjugationTable } from "@/components/conjugation-table";
-import { SearchBox } from "@/components/search-box";
+import { ConjugationTable } from "@/components/dictionary/conjugation-table";
+import { SearchBox } from "@/components/search/search-box";
 import { buildFormNotice } from "@/lib/lemma-detail";
 import {
   normalizeSearchTerm,
@@ -13,8 +13,8 @@ import {
 } from "@/lib/search";
 import { buildLemmaSeo } from "@/lib/seo";
 import { prisma } from "@/lib/prisma";
-import SearchContextBanner from "@/components/search-context-banner";
-import WordHeaderCard from "@/components/word-header-card";
+import SearchContextBanner from "@/components/search/search-context-banner";
+import WordHeaderCard from "@/components/dictionary/word-header-card";
 
 export const dynamic = "force-dynamic";
 
@@ -115,14 +115,12 @@ export default async function LemmaPage({
             lemma={lemma.text}
             verbGerundForm={
               lemma.conjugations.find(
-                ({ mood, tense }) =>
-                  mood === "gerund" && tense === "present",
+                ({ mood, tense }) => mood === "gerund" && tense === "present",
               )?.form ?? null
             }
             verbParticipleForm={
               lemma.conjugations.find(
-                ({ mood, tense }) =>
-                  mood === "participle" && tense === "past",
+                ({ mood, tense }) => mood === "participle" && tense === "past",
               )?.form ?? null
             }
             gender={lemma.gender}
