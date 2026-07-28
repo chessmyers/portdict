@@ -13,6 +13,7 @@ import {
 } from "@/lib/search";
 import { buildLemmaSeo } from "@/lib/seo";
 import { prisma } from "@/lib/prisma";
+import SearchContextBanner from "@/components/search-context-banner";
 
 export const dynamic = "force-dynamic";
 
@@ -100,10 +101,11 @@ export default async function LemmaPage({
 
         <article aria-labelledby="lemma-heading" className="mt-8 min-w-0">
           {formNotice ? (
-            <p className="mb-3 rounded-lg border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm text-emerald-950">
-              You searched for &lsquo;{formNotice.form}&rsquo;,{" "}
-              {formNotice.description} of &lsquo;{formNotice.lemmaText}&rsquo;.
-            </p>
+            <SearchContextBanner
+              queriedWord={formNotice.form}
+              description={formNotice.description}
+              lemmaText={formNotice.lemmaText}
+            />
           ) : null}
           <header className="rounded-lg border border-stone-300 bg-white p-5 shadow-sm sm:p-6">
             <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
