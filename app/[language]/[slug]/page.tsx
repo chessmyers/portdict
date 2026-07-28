@@ -107,49 +107,6 @@ export default async function LemmaPage({
               lemmaText={formNotice.lemmaText}
             />
           ) : null}
-          <header className="rounded-lg border border-stone-300 bg-white p-5 shadow-sm sm:p-6">
-            <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
-              <div className="min-w-0">
-                <p className="text-xs font-semibold uppercase tracking-[0.16em] text-emerald-700">
-                  {formatLanguage(lemma.language)}{" "}
-                  {formatPartOfSpeech(lemma.partOfSpeech)}
-                </p>
-                <h1
-                  className="mt-2 break-words text-4xl font-semibold text-stone-950 sm:text-5xl"
-                  id="lemma-heading"
-                >
-                  {lemma.text}
-                </h1>
-                {lemma.notes ? (
-                  <p className="mt-3 max-w-3xl break-words text-sm leading-6 text-stone-700 sm:text-base">
-                    {lemma.notes}
-                  </p>
-                ) : null}
-              </div>
-              <dl className="flex flex-wrap gap-2 text-sm">
-                <div className="rounded-md bg-stone-100 px-3 py-2">
-                  <dt className="sr-only">Language</dt>
-                  <dd className="font-semibold text-stone-800">
-                    {formatLanguage(lemma.language)}
-                  </dd>
-                </div>
-                <div className="rounded-md bg-stone-100 px-3 py-2">
-                  <dt className="sr-only">Part of speech</dt>
-                  <dd className="font-semibold text-stone-800">
-                    {formatPartOfSpeech(lemma.partOfSpeech)}
-                  </dd>
-                </div>
-                {lemma.gender ? (
-                  <div className="rounded-md bg-stone-100 px-3 py-2">
-                    <dt className="sr-only">Gender</dt>
-                    <dd className="font-semibold text-stone-800">
-                      {lemma.gender}
-                    </dd>
-                  </div>
-                ) : null}
-              </dl>
-            </div>
-          </header>
 
           <section
             aria-labelledby="definitions-heading"
