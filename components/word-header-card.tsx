@@ -9,9 +9,9 @@ type VerbNominalForm = {
 type WordHeaderCardProps = {
   language: string; // e.g. Portuguese
   partOfSpeech: string; // e.g. Verb
-  gender: string; // e.g. feminine
-  infinitive: string; // e.g. Comer
-  summary: string; // e.g. Regular -er verb meaning to eat.
+  lemma: string; // e.g. Comer
+  gender: string | null; // e.g. feminine
+  summary: string | null; // e.g. Regular -er verb meaning to eat.
   verbNominalForms: VerbNominalForm[];
 };
 
@@ -19,7 +19,7 @@ const WordHeaderCard = ({
   language,
   partOfSpeech,
   gender,
-  infinitive,
+  lemma,
   summary,
   verbNominalForms,
 }: WordHeaderCardProps) => (
@@ -30,7 +30,7 @@ const WordHeaderCard = ({
           {language} {partOfSpeech}
         </p>
         <h1 className="mt-1 font-serif text-5xl leading-none text-card-foreground sm:text-6xl">
-          {infinitive}
+          {lemma}
         </h1>
         <p className="mt-3 text-lg text-muted-foreground text-pretty">
           {summary}
@@ -39,7 +39,7 @@ const WordHeaderCard = ({
       <div className="flex flex-wrap gap-2">
         <Pill text={language} />
         <Pill text={partOfSpeech} />
-        <Pill text={gender} />
+        {gender && <Pill text={gender} />}
       </div>
     </div>
 
