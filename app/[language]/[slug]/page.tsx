@@ -128,6 +128,7 @@ export default async function LemmaPage({
             summary={lemma.notes}
           />
 
+          <SectionHeading id="definitions-heading" title="Definitions &amp; translations" />
           <DefinitionsSection senses={lemma.definitions} />
 
           {lemma.partOfSpeech === PartOfSpeech.VERB ? (
@@ -159,7 +160,10 @@ function SectionHeading({
   title,
 }: Readonly<{ id: string; title: string }>) {
   return (
-    <h2 className="text-xl font-semibold text-stone-950 sm:text-2xl" id={id}>
+    <h2
+      id={id}
+      className="mb-4 font-serif text-2xl text-foreground"
+    >
       {title}
     </h2>
   );

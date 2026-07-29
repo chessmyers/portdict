@@ -24,13 +24,6 @@ type DefinitionsSectionProps = {
 
 const DefinitionsSection = ({ senses }: DefinitionsSectionProps) => (
   <section aria-labelledby="definitions-heading" className="mb-10">
-    <h2
-      id="definitions-heading"
-      className="mb-4 font-serif text-2xl text-foreground"
-    >
-      Definitions &amp; translations
-    </h2>
-
     {senses.length > 0 ? (
       <div className="grid grid-cols-1 gap-4">
         {senses.map((sense, index) => (
