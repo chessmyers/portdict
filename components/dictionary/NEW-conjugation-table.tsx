@@ -14,10 +14,9 @@ const MOOD_ORDER = [
   "conditional",
   "subjunctive",
   "imperative",
-  "infinitive",
-  "gerund",
-  "participle",
 ];
+
+const HIDDEN_MOODS = new Set(["infinitive", "gerund", "participle"]);
 
 const TENSE_ORDER = [
   "present",
@@ -65,8 +64,14 @@ const PERSON_ROWS = [
 ] as const;
 
 const NewConjugationTable = ({ lemma }: NewConjugationTableProps) => {
-  const moods = [...new Set(lemma.conjugations.map(({ mood }) => mood))].sort(
-    (left, right) => compareByPreferredOrder(left, right, MOOD_ORDER),
+  const moods = [
+    ...new Set(
+      lemma.conjugations
+        .filter(({ mood }) => !HIDDEN_MOODS.has(mood))
+        .map(({ mood }) => mood),
+    ),
+  ].sort((left, right) =>
+    compareByPreferredOrder(left, right, MOOD_ORDER),
   );
   const [activeMood, setActiveMood] = useState(moods[0] ?? "");
   const selectedMood = moods.includes(activeMood) ? activeMood : moods[0];
