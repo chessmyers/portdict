@@ -17,6 +17,7 @@ import { prisma } from "@/lib/prisma";
 import SearchContextBanner from "@/components/search/search-context-banner";
 import WordHeaderCard from "@/components/dictionary/word-header-card";
 import SectionHeading from "@/components/dictionary/section-heading";
+import TextPanel from "@/components/ui/text-panel";
 
 export const dynamic = "force-dynamic";
 
@@ -141,7 +142,7 @@ export default async function LemmaPage({
                 {lemma.conjugations.length > 0 ? (
                   <NewConjugationTable lemma={lemma} />
                 ) : (
-                  <EmptyPanel
+                  <TextPanel
                     title="No conjugation table yet"
                     body="This verb entry has not been seeded with conjugation forms."
                   />
@@ -155,20 +156,7 @@ export default async function LemmaPage({
   );
 }
 
-function EmptyPanel({
-  body,
-  title,
-}: Readonly<{
-  body: string;
-  title: string;
-}>) {
-  return (
-    <div className="mt-5 rounded-lg border border-stone-300 bg-white p-5 text-sm shadow-sm">
-      <h3 className="font-semibold text-stone-950">{title}</h3>
-      <p className="mt-2 leading-6 text-stone-700">{body}</p>
-    </div>
-  );
-}
+
 
 type LemmaPageData = Prisma.LemmaGetPayload<{
   include: typeof lemmaPageInclude;
