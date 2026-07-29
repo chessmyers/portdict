@@ -3,7 +3,7 @@
 import type { ConjugationForm, Lemma } from "@prisma/client";
 import { useState } from "react";
 
-type NewConjugationTableProps = {
+type ConjugationTableProps = {
   lemma: Lemma & {
     conjugations: ConjugationForm[];
   };
@@ -63,7 +63,7 @@ const PERSON_ROWS = [
   { person: "third", number: "plural", pronoun: "eles/elas/vocês" },
 ] as const;
 
-const NewConjugationTable = ({ lemma }: NewConjugationTableProps) => {
+const ConjugationTable = ({ lemma }: ConjugationTableProps) => {
   const moods = [
     ...new Set(
       lemma.conjugations
@@ -139,7 +139,7 @@ const NewConjugationTable = ({ lemma }: NewConjugationTableProps) => {
   );
 };
 
-export default NewConjugationTable;
+export default ConjugationTable;
 
 function FormText({ form, stem }: { form: string; stem: string }) {
   if (form === "—") {
@@ -174,7 +174,7 @@ export function TenseCard({
   stem,
 }: {
   tense: string;
-  conjugations: NewConjugationTableProps["lemma"]["conjugations"];
+  conjugations: ConjugationTableProps["lemma"]["conjugations"];
   stem: string;
 }) {
   const [name, english] = getLabel(TENSE_LABELS, tense);

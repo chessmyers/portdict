@@ -4,7 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { cache } from "react";
 import DefinitionsSection from "@/components/dictionary/definitions-section";
-import NewConjugationTable from "@/components/dictionary/NEW-conjugation-table";
+import ConjugationTable from "@/components/dictionary/conjugation-table";
 import { SearchBox } from "@/components/search/search-box";
 import { buildFormNotice } from "@/lib/lemma-detail";
 import {
@@ -140,7 +140,7 @@ export default async function LemmaPage({
               <SectionHeading id="conjugations-heading" title="Conjugations" />
               <div className="mt-5">
                 {lemma.conjugations.length > 0 ? (
-                  <NewConjugationTable lemma={lemma} />
+                  <ConjugationTable lemma={lemma} />
                 ) : (
                   <TextPanel
                     title="No conjugation table yet"
@@ -155,8 +155,6 @@ export default async function LemmaPage({
     </main>
   );
 }
-
-
 
 type LemmaPageData = Prisma.LemmaGetPayload<{
   include: typeof lemmaPageInclude;
