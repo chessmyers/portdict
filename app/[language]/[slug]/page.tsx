@@ -85,7 +85,6 @@ export default async function LemmaPage({
     lemmaText: lemma.text,
     searchedForm,
   });
-  const sourceAttributions = collectSourceAttributions(lemma);
 
   return (
     <main className="min-h-screen px-4 py-5 sm:px-6 sm:py-8">
@@ -171,96 +170,9 @@ function EmptyPanel({
   );
 }
 
-type SourceAttributionItem = {
-  label: string;
-  source: string | null;
-  attribution: string | null;
-};
-
-function SourceAttribution({
-  items,
-}: Readonly<{
-  items: SourceAttributionItem[];
-}>) {
-  return (
-    <footer className="mt-8 border-t border-stone-300 pt-6">
-      <h2 className="text-base font-semibold text-stone-950">
-        Source attribution
-      </h2>
-      {items.length > 0 ? (
-        <dl className="mt-3 grid gap-3 rounded-lg border border-stone-300 bg-white p-4 text-sm shadow-sm">
-          {items.map((item) => (
-            <div
-              className="min-w-0"
-              key={`${item.label}:${item.source}:${item.attribution}`}
-            >
-              <dt className="font-semibold text-stone-950">{item.label}</dt>
-              <dd className="mt-1 break-words leading-6 text-stone-700">
-                {[item.source, item.attribution].filter(Boolean).join(" - ")}
-              </dd>
-            </div>
-          ))}
-        </dl>
-      ) : (
-        <p className="mt-3 rounded-lg border border-stone-300 bg-white p-4 text-sm leading-6 text-stone-700 shadow-sm">
-          Source information has not been added for this entry yet.
-        </p>
-      )}
-    </footer>
-  );
-}
-
 type LemmaPageData = Prisma.LemmaGetPayload<{
   include: typeof lemmaPageInclude;
 }>;
-
-function collectSourceAttributions(lemma: LemmaPageData) {
-  const items: SourceAttributionItem[] = [];
-  const seen = new Set<string>();
-
-  function add(
-    label: string,
-    source: string | null,
-    attribution: string | null,
-  ) {
-    if (!source && !attribution) {
-      return;
-    }
-
-    const key = `${label}:${source ?? ""}:${attribution ?? ""}`;
-
-    if (seen.has(key)) {
-      return;
-    }
-
-    seen.add(key);
-    items.push({ label, source, attribution });
-  }
-
-  add("Entry", lemma.source, lemma.attribution);
-
-  for (const definition of lemma.definitions) {
-    add("Definition", definition.source, definition.attribution);
-
-    for (const translation of definition.translations) {
-      add("Translation", translation.source, translation.attribution);
-
-      for (const example of translation.examples) {
-        add("Example sentence", example.source, example.attribution);
-      }
-    }
-
-    for (const example of definition.examples) {
-      add("Example sentence", example.source, example.attribution);
-    }
-  }
-
-  for (const conjugation of lemma.conjugations) {
-    add("Conjugation table", conjugation.source, conjugation.attribution);
-  }
-
-  return items;
-}
 
 async function findLemmaForPage(
   language: Language,
