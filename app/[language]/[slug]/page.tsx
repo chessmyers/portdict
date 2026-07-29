@@ -3,8 +3,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { cache } from "react";
-import { ConjugationTable } from "@/components/dictionary/conjugation-table";
 import DefinitionsSection from "@/components/dictionary/definitions-section";
+import NewConjugationTable from "@/components/dictionary/NEW-conjugation-table";
 import { SearchBox } from "@/components/search/search-box";
 import { buildFormNotice } from "@/lib/lemma-detail";
 import {
@@ -140,7 +140,7 @@ export default async function LemmaPage({
               <SectionHeading id="conjugations-heading" title="Conjugations" />
               <div className="mt-5">
                 {lemma.conjugations.length > 0 ? (
-                  <ConjugationTable conjugations={lemma.conjugations} />
+                  <NewConjugationTable lemma={lemma} />
                 ) : (
                   <EmptyPanel
                     title="No conjugation table yet"
