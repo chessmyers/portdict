@@ -1,27 +1,11 @@
-type DefinitionExample = {
-  id: string;
-  portuguese: string;
-  english: string;
-};
-
-type DefinitionTranslation = {
-  id: string;
-  text: string;
-  context: string | null;
-  examples: readonly DefinitionExample[];
-};
-
-export type DefinitionSense = {
-  id: string;
-  order: number;
-  text: string;
-  translations: readonly DefinitionTranslation[];
-  examples: readonly DefinitionExample[];
-};
+import type {
+  DefinitionExample,
+  DefinitionSense,
+} from "@/lib/dictionary/types";
 
 type ExampleBlockProps = {
   example: DefinitionExample;
-}
+};
 
 const ExampleBlock = ({ example }: ExampleBlockProps) => (
   <blockquote className="border-l-2 border-primary pl-3">
