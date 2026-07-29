@@ -16,6 +16,7 @@ import { buildLemmaSeo } from "@/lib/seo";
 import { prisma } from "@/lib/prisma";
 import SearchContextBanner from "@/components/search/search-context-banner";
 import WordHeaderCard from "@/components/dictionary/word-header-card";
+import SectionHeading from "@/components/dictionary/section-heading";
 
 export const dynamic = "force-dynamic";
 
@@ -152,20 +153,6 @@ export default async function LemmaPage({
         </article>
       </div>
     </main>
-  );
-}
-
-function SectionHeading({
-  id,
-  title,
-}: Readonly<{ id: string; title: string }>) {
-  return (
-    <h2
-      id={id}
-      className="mb-4 font-serif text-2xl text-foreground"
-    >
-      {title}
-    </h2>
   );
 }
 
