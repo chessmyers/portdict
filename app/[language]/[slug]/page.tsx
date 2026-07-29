@@ -4,6 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { cache } from "react";
 import { ConjugationTable } from "@/components/dictionary/conjugation-table";
+import DefinitionsSection from "@/components/dictionary/definitions-section";
 import { SearchBox } from "@/components/search/search-box";
 import { buildFormNotice } from "@/lib/lemma-detail";
 import {
@@ -127,80 +128,7 @@ export default async function LemmaPage({
             summary={lemma.notes}
           />
 
-          <section
-            aria-labelledby="definitions-heading"
-            className="mt-8 border-t border-stone-300 pt-6"
-          >
-            <SectionHeading
-              id="definitions-heading"
-              title="Definitions and translations"
-            />
-            {lemma.definitions.length > 0 ? (
-              <ol className="mt-5 divide-y divide-stone-200 rounded-lg border border-stone-300 bg-white shadow-sm">
-                {lemma.definitions.map((definition, index) => (
-                  <li className="min-w-0 p-5 sm:p-6" key={definition.id}>
-                    <p className="text-xs font-semibold uppercase tracking-[0.12em] text-emerald-700">
-                      Sense {definition.order || index + 1}
-                    </p>
-                    <p className="mt-2 break-words text-lg font-semibold leading-7 text-stone-950">
-                      {definition.text}
-                    </p>
-                    {definition.translations.length > 0 ? (
-                      <div className="mt-5 grid gap-3">
-                        {definition.translations.map((translation) => (
-                          <div
-                            key={translation.id}
-                            className="min-w-0 rounded-md border border-stone-200 bg-stone-50 p-4"
-                          >
-                            <p className="text-xs font-semibold uppercase tracking-[0.08em] text-stone-600">
-                              Translation
-                            </p>
-                            <p className="mt-1 break-words text-lg font-semibold text-stone-950">
-                              {translation.text}
-                            </p>
-                            {translation.context ? (
-                              <p className="mt-2 break-words text-sm leading-6 text-stone-700">
-                                {translation.context}
-                              </p>
-                            ) : null}
-                            {translation.examples.map((example) => (
-                              <blockquote
-                                key={example.id}
-                                className="mt-3 min-w-0 border-l-2 border-emerald-700 pl-3 text-sm leading-6 text-stone-700"
-                              >
-                                <p className="break-words font-medium text-stone-950">
-                                  {example.portuguese}
-                                </p>
-                                <p className="mt-1 break-words">
-                                  {example.english}
-                                </p>
-                              </blockquote>
-                            ))}
-                          </div>
-                        ))}
-                      </div>
-                    ) : null}
-                    {definition.examples.map((example) => (
-                      <blockquote
-                        key={example.id}
-                        className="mt-4 min-w-0 border-l-2 border-stone-300 pl-3 text-sm leading-6 text-stone-700"
-                      >
-                        <p className="break-words font-medium text-stone-950">
-                          {example.portuguese}
-                        </p>
-                        <p className="mt-1 break-words">{example.english}</p>
-                      </blockquote>
-                    ))}
-                  </li>
-                ))}
-              </ol>
-            ) : (
-              <EmptyPanel
-                title="No definitions yet"
-                body="This entry exists, but no definitions have been seeded for it."
-              />
-            )}
-          </section>
+          <DefinitionsSection senses={lemma.definitions} />
 
           {lemma.partOfSpeech === PartOfSpeech.VERB ? (
             <section
@@ -395,6 +323,9 @@ const lemmaPageInclude = {
     orderBy: qualityOrderBy([{ order: "asc" }]),
     include: {
       examples: {
+        where: {
+          translationId: null,
+        },
         orderBy: qualityOrderBy([{ portuguese: "asc" }]),
       },
       translations: {
