@@ -11,9 +11,9 @@ type NewConjugationTableProps = {
 
 const MOOD_ORDER = [
   "indicative",
-  "conditional",
   "subjunctive",
   "imperative",
+  "conditional",
 ];
 
 const HIDDEN_MOODS = new Set(["infinitive", "gerund", "participle"]);
