@@ -5,6 +5,7 @@ import { SearchBox } from "@/components/search/search-box";
 import { buildLemmaHref } from "@/lib/routes";
 import { resolveSearch, validateSearchQuery } from "@/lib/search";
 import type { SearchMatch, SearchSuggestion } from "@/lib/search";
+import { formatPartOfSpeech, formatLanguage } from "@/lib/dictionary/formatters";
 
 export const dynamic = "force-dynamic";
 
@@ -254,14 +255,14 @@ function MatchCard({
         </div>
       </dl>
       <div className="mt-4 grid min-w-0 gap-2 text-sm leading-6 text-stone-700">
-        <p className="break-words">
+        <p className="wrap-break-word">
           <span className="font-semibold text-stone-950">
             Short definition:{" "}
           </span>
           {match.lemma.shortDefinition ?? describeMatch(match)}
         </p>
         {isInflectedMatch ? (
-          <p className="break-words">
+          <p className="wrap-break-word">
             <span className="font-semibold text-stone-950">
               Inflected form:{" "}
             </span>
@@ -270,7 +271,7 @@ function MatchCard({
         ) : null}
       </div>
       {match.description && !isInflectedMatch ? (
-        <p className="mt-3 break-words text-sm leading-6 text-stone-600">
+        <p className="mt-3 wrap-break-word text-sm leading-6 text-stone-600">
           {match.description}
         </p>
       ) : null}
@@ -294,14 +295,14 @@ function SuggestionCard({
       className="block min-w-0 rounded-lg border border-stone-300 bg-white p-4 shadow-sm transition hover:border-emerald-700 hover:shadow-md sm:p-5"
     >
       <div className="flex min-w-0 flex-wrap items-center gap-2">
-        <h2 className="break-words text-xl font-semibold text-stone-950">
+        <h2 className="wrap-break-word text-xl font-semibold text-stone-950">
           {suggestion.text}
         </h2>
         <span className="rounded-full bg-stone-100 px-2.5 py-1 text-xs font-semibold uppercase tracking-[0.08em] text-stone-700">
           {formatPartOfSpeech(suggestion.lemma.partOfSpeech)}
         </span>
       </div>
-      <p className="mt-3 break-words text-sm leading-6 text-stone-700">
+      <p className="mt-3 wrap-break-word text-sm leading-6 text-stone-700">
         {suggestion.description ??
           `Open ${suggestion.lemma.text} in the dictionary.`}
       </p>
@@ -331,14 +332,6 @@ function describeMatch(match: SearchMatch) {
   }
 
   return `Search alias for ${match.lemma.text}.`;
-}
-
-function formatPartOfSpeech(partOfSpeech: string) {
-  return partOfSpeech.toLocaleLowerCase().replace(/_/g, " ");
-}
-
-function formatLanguage(language: string) {
-  return language === "PT" ? "Portuguese" : "English";
 }
 
 function describeInflectedMatch(match: SearchMatch) {

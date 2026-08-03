@@ -1,3 +1,5 @@
+import { formatPartOfSpeech } from "./dictionary/formatters";
+
 type LemmaSeoInput = {
   text: string;
   language: "EN" | "PT";
@@ -55,10 +57,6 @@ export function buildLemmaSeo(lemma: LemmaSeoInput): LemmaSeo {
     description: finishDescription(descriptionParts.join(". ")),
     canonicalPath: `/${languageSegment}/${encodeURIComponent(lemma.slug)}`,
   };
-}
-
-function formatPartOfSpeech(partOfSpeech: string) {
-  return partOfSpeech.toLocaleLowerCase().replace(/_/g, " ");
 }
 
 function trimFragment(value: string, maxLength: number) {

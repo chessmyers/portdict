@@ -28,6 +28,17 @@ export type FormNotice = {
   lemmaText: string;
 };
 
+type NominalFormSource = {
+  form: string;
+  mood: string;
+  tense: string;
+};
+
+export type VerbNominalForms = {
+  gerund: string | null;
+  participle: string | null;
+};
+
 export function buildFormNotice({
   aliases,
   conjugations,
@@ -104,4 +115,22 @@ function lowercaseFirst(value: string) {
 
 function escapeRegExp(value: string) {
   return value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+}
+
+export function getVerbNominalForms(
+  conjugations: readonly NominalFormSource[],
+): VerbNominalForms {
+  function findForm(mood: string, tense: string) {
+    return (
+      conjugations.find(
+        (candidate) =>
+          candidate.mood === mood && candidate.tense === tense,
+      )?.form ?? null
+    );
+  }
+
+  return {
+    gerund: findForm("gerund", "present"),
+    participle: findForm("participle", "past"),
+  };
 }

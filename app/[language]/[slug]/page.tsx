@@ -1,4 +1,4 @@
-import { Language, PartOfSpeech, type Prisma } from "@prisma/client";
+import { Language, PartOfSpeech } from "@prisma/client";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -6,18 +6,15 @@ import { cache } from "react";
 import DefinitionsSection from "@/components/dictionary/definitions-section";
 import ConjugationTable from "@/components/dictionary/conjugation-table";
 import { SearchBox } from "@/components/search/search-box";
-import { buildFormNotice } from "@/lib/lemma-detail";
-import {
-  normalizeSearchTerm,
-  validateLemmaSlug,
-  validateSearchQuery,
-} from "@/lib/search";
+import { buildFormNotice, getVerbNominalForms } from "@/lib/lemma-detail";
+import { validateSearchQuery } from "@/lib/search";
 import { buildLemmaSeo } from "@/lib/seo";
-import { prisma } from "@/lib/prisma";
 import SearchContextBanner from "@/components/search/search-context-banner";
 import WordHeaderCard from "@/components/dictionary/word-header-card";
 import SectionHeading from "@/components/dictionary/section-heading";
 import TextPanel from "@/components/ui/text-panel";
+import { findLemmaForPage } from "@/lib/dictionary/lemma-page-query";
+import { formatLanguage } from "@/lib/dictionary/formatters";
 
 export const dynamic = "force-dynamic";
 
@@ -86,6 +83,7 @@ export default async function LemmaPage({
     lemmaText: lemma.text,
     searchedForm,
   });
+  const nominalForms = getVerbNominalForms(lemma.conjugations);
 
   return (
     <main className="min-h-screen px-4 py-5 sm:px-6 sm:py-8">
@@ -115,16 +113,8 @@ export default async function LemmaPage({
             language={formatLanguage(lemma.language)}
             partOfSpeech={lemma.partOfSpeech}
             lemma={lemma.text}
-            verbGerundForm={
-              lemma.conjugations.find(
-                ({ mood, tense }) => mood === "gerund" && tense === "present",
-              )?.form ?? null
-            }
-            verbParticipleForm={
-              lemma.conjugations.find(
-                ({ mood, tense }) => mood === "participle" && tense === "past",
-              )?.form ?? null
-            }
+            verbGerundForm={nominalForms.gerund}
+            verbParticipleForm={nominalForms.participle}
             gender={lemma.gender}
             summary={lemma.notes}
           />
@@ -156,47 +146,6 @@ export default async function LemmaPage({
   );
 }
 
-type LemmaPageData = Prisma.LemmaGetPayload<{
-  include: typeof lemmaPageInclude;
-}>;
-
-async function findLemmaForPage(
-  language: Language,
-  rawSlug: string,
-): Promise<LemmaPageData | null> {
-  const slug = validateLemmaSlug(rawSlug);
-
-  if (!slug) {
-    return null;
-  }
-
-  const directSlugMatch = await prisma.lemma.findUnique({
-    where: {
-      language_slug: {
-        language,
-        slug,
-      },
-    },
-    include: lemmaPageInclude,
-  });
-
-  if (directSlugMatch) {
-    return directSlugMatch;
-  }
-
-  const cleanMatches = await prisma.lemma.findMany({
-    where: {
-      language,
-      normalizedText: normalizeSearchTerm(slug.replace(/-/g, " ")),
-    },
-    include: lemmaPageInclude,
-    take: 2,
-    orderBy: qualityOrderBy([{ partOfSpeech: "asc" }, { text: "asc" }]),
-  });
-
-  return cleanMatches.length === 1 ? cleanMatches[0] : null;
-}
-
 const getLemmaForPage = cache(findLemmaForPage);
 
 const missingEntryMetadata: Metadata = {
@@ -206,54 +155,6 @@ const missingEntryMetadata: Metadata = {
     follow: false,
   },
 };
-
-const lemmaPageInclude = {
-  definitions: {
-    orderBy: qualityOrderBy([{ order: "asc" }]),
-    include: {
-      examples: {
-        where: {
-          translationId: null,
-        },
-        orderBy: qualityOrderBy([{ portuguese: "asc" }]),
-      },
-      translations: {
-        orderBy: qualityOrderBy([{ text: "asc" }]),
-        include: {
-          examples: {
-            orderBy: qualityOrderBy([{ portuguese: "asc" }]),
-          },
-          targetLemma: {
-            select: {
-              text: true,
-              language: true,
-              slug: true,
-            },
-          },
-        },
-      },
-    },
-  },
-  aliases: {
-    orderBy: qualityOrderBy([{ term: "asc" }]),
-  },
-  conjugations: {
-    orderBy: qualityOrderBy([
-      { mood: "asc" },
-      { tense: "asc" },
-      { form: "asc" },
-    ]),
-  },
-} satisfies Prisma.LemmaInclude;
-
-function qualityOrderBy<T extends object>(orderBy: T[]) {
-  return [
-    { isManualOverride: "desc" as const },
-    { confidence: "desc" as const },
-    { sourceQuality: "desc" as const },
-    ...orderBy,
-  ];
-}
 
 function parseLanguageSegment(segment: string) {
   if (segment === "en") {
@@ -273,12 +174,4 @@ function getSingleParam(value: string | string[] | undefined) {
   }
 
   return value ?? "";
-}
-
-function formatPartOfSpeech(partOfSpeech: string) {
-  return partOfSpeech.toLocaleLowerCase().replace(/_/g, " ");
-}
-
-function formatLanguage(language: Language) {
-  return language === Language.PT ? "Portuguese" : "English";
 }

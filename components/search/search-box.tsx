@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import Pill from "@/components/ui/pill";
 import type { SuggestionResponseItem } from "@/lib/search";
 import { MAX_SEARCH_QUERY_LENGTH } from "@/lib/search/validation";
+import { formatLanguage, formatPartOfSpeech } from "@/lib/dictionary/formatters";
 
 type SearchBoxProps = {
   defaultQuery?: string;
@@ -308,12 +309,4 @@ function formatSuggestionDescription(suggestion: SuggestionResponseItem) {
   }
 
   return suggestion.description ?? "Open dictionary entry.";
-}
-
-function formatPartOfSpeech(partOfSpeech: string) {
-  return partOfSpeech.toLocaleLowerCase().replace(/_/g, " ");
-}
-
-function formatLanguage(language: SuggestionResponseItem["language"]) {
-  return language === "PT" ? "Portuguese" : "English";
 }
