@@ -5,10 +5,22 @@ type LemmaHrefOptions = {
   unique?: boolean;
 };
 
-const languageSegments = {
+type DictionaryLanguage = SearchLemma["language"];
+
+const LANGUAGE_SEGMENTS = {
   EN: "en",
   PT: "pt",
 } satisfies Record<SearchLemma["language"], string>;
+
+export function parseLanguageSegment(
+  segment: string,
+): DictionaryLanguage | null {
+  const language = (Object.keys(LANGUAGE_SEGMENTS) as DictionaryLanguage[]).find(
+    (candidate) => LANGUAGE_SEGMENTS[candidate] === segment,
+  );
+
+  return language ?? null;
+}
 
 export function buildLemmaHref(
   lemma: Pick<
@@ -17,7 +29,7 @@ export function buildLemmaHref(
   >,
   options: LemmaHrefOptions = {},
 ) {
-  const language = languageSegments[lemma.language];
+  const language = LANGUAGE_SEGMENTS[lemma.language];
   const segment = options.unique ? lemma.slug : cleanLemmaSegment(lemma);
   const path = `/${language}/${encodeURIComponent(segment)}`;
   const params = new URLSearchParams();

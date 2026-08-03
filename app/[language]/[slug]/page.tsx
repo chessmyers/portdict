@@ -16,6 +16,7 @@ import TextPanel from "@/components/ui/text-panel";
 import { findLemmaForPage } from "@/lib/dictionary/lemma-page-query";
 import { formatLanguage } from "@/lib/dictionary/formatters";
 import { getSingleParam } from "@/lib/http/search-params";
+import { parseLanguageSegment } from "@/lib/routes";
 
 export const dynamic = "force-dynamic";
 
@@ -156,15 +157,3 @@ const missingEntryMetadata: Metadata = {
     follow: false,
   },
 };
-
-function parseLanguageSegment(segment: string) {
-  if (segment === "en") {
-    return Language.EN;
-  }
-
-  if (segment === "pt") {
-    return Language.PT;
-  }
-
-  return null;
-}
