@@ -15,6 +15,7 @@ import SectionHeading from "@/components/dictionary/section-heading";
 import TextPanel from "@/components/ui/text-panel";
 import { findLemmaForPage } from "@/lib/dictionary/lemma-page-query";
 import { formatLanguage } from "@/lib/dictionary/formatters";
+import { getSingleParam } from "@/lib/http/search-params";
 
 export const dynamic = "force-dynamic";
 
@@ -166,12 +167,4 @@ function parseLanguageSegment(segment: string) {
   }
 
   return null;
-}
-
-function getSingleParam(value: string | string[] | undefined) {
-  if (Array.isArray(value)) {
-    return value[0] ?? "";
-  }
-
-  return value ?? "";
 }

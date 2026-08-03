@@ -6,6 +6,7 @@ import { buildLemmaHref } from "@/lib/routes";
 import { resolveSearch, validateSearchQuery } from "@/lib/search";
 import type { SearchMatch, SearchSuggestion } from "@/lib/search";
 import { formatPartOfSpeech, formatLanguage } from "@/lib/dictionary/formatters";
+import { getSingleParam } from "@/lib/http/search-params";
 
 export const dynamic = "force-dynamic";
 
@@ -308,14 +309,6 @@ function SuggestionCard({
       </p>
     </Link>
   );
-}
-
-function getSingleParam(value: string | string[] | undefined) {
-  if (Array.isArray(value)) {
-    return value[0] ?? "";
-  }
-
-  return value ?? "";
 }
 
 function matchKey(match: SearchMatch) {
