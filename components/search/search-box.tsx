@@ -2,6 +2,7 @@
 
 import { useEffect, useId, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
+import Pill from "@/components/ui/pill";
 import type { SuggestionResponseItem } from "@/lib/search";
 import { MAX_SEARCH_QUERY_LENGTH } from "@/lib/search/validation";
 
@@ -138,7 +139,7 @@ export function SearchBox({ defaultQuery = "" }: SearchBoxProps) {
   return (
     <form
       action="/search"
-      className="mx-auto flex w-full max-w-xl flex-col gap-3 rounded-lg border border-stone-300 bg-white p-3 shadow-sm sm:flex-row sm:items-start"
+      className="mx-auto flex w-full max-w-xl flex-col gap-2 rounded-xl border border-border bg-card p-2 transition-colors focus-within:border-primary/40 sm:flex-row sm:items-start"
       onSubmit={handleSubmit}
     >
       <div
@@ -161,7 +162,7 @@ export function SearchBox({ defaultQuery = "" }: SearchBoxProps) {
           aria-expanded={isOpen}
           aria-invalid={fetchState === "error" ? true : undefined}
           autoComplete="off"
-          className="min-h-12 w-full rounded-md border border-stone-200 px-4 text-base text-stone-950 outline-none transition focus:border-emerald-700 focus:ring-2 focus:ring-emerald-700/20"
+          className="min-h-12 w-full rounded-lg border border-border bg-background px-4 text-base text-foreground outline-none transition-colors placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15"
           id={inputId}
           maxLength={MAX_SEARCH_QUERY_LENGTH}
           name="q"
@@ -204,7 +205,7 @@ export function SearchBox({ defaultQuery = "" }: SearchBoxProps) {
       </div>
       <button
         type="submit"
-        className="min-h-12 w-full rounded-md bg-emerald-700 px-6 font-semibold text-white transition hover:bg-emerald-800 focus:outline-none focus:ring-2 focus:ring-emerald-700 focus:ring-offset-2 sm:w-auto"
+        className="min-h-12 w-full rounded-lg bg-primary px-6 font-semibold text-primary-foreground transition-colors hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-background sm:w-auto"
       >
         Search
       </button>
@@ -239,12 +240,15 @@ function SuggestionList({
   return (
     <ul
       aria-busy={fetchState === "loading"}
-      className="mt-2 max-h-72 overflow-y-auto rounded-md border border-stone-200 bg-white py-2 text-left shadow-lg sm:absolute sm:left-0 sm:right-0 sm:top-full sm:z-20"
+      className="mt-2 max-h-72 overflow-y-auto rounded-xl border border-border bg-card py-2 text-left shadow-lg sm:absolute sm:left-0 sm:right-0 sm:top-full sm:z-20"
       id={id}
       role="listbox"
     >
       {fetchState === "loading" ? (
-        <li className="px-4 py-3 text-sm text-stone-600" role="presentation">
+        <li
+          className="px-4 py-3 text-sm text-muted-foreground"
+          role="presentation"
+        >
           Loading suggestions...
         </li>
       ) : null}
@@ -254,7 +258,10 @@ function SuggestionList({
         </li>
       ) : null}
       {fetchState === "empty" ? (
-        <li className="px-4 py-3 text-sm text-stone-600" role="presentation">
+        <li
+          className="px-4 py-3 text-sm text-muted-foreground"
+          role="presentation"
+        >
           No suggestions found. Press Search for full results.
         </li>
       ) : null}
@@ -271,24 +278,20 @@ function SuggestionList({
           >
             <button
               className={`block w-full px-4 py-3 text-left transition ${
-                isActive ? "bg-emerald-50" : "hover:bg-stone-50"
+                isActive ? "bg-primary/10" : "hover:bg-secondary/60"
               }`}
               onClick={() => onSelect(suggestion)}
               onMouseEnter={() => onPointerEnter(index)}
               type="button"
             >
               <span className="flex min-w-0 flex-wrap items-center gap-x-2 gap-y-1">
-                <span className="font-semibold text-stone-950">
+                <span className="font-serif text-lg text-card-foreground">
                   {suggestion.displayText}
                 </span>
-                <span className="rounded-full bg-stone-100 px-2 py-0.5 text-xs font-semibold uppercase tracking-[0.08em] text-stone-700">
-                  {formatPartOfSpeech(suggestion.partOfSpeech)}
-                </span>
-                <span className="rounded-full bg-emerald-50 px-2 py-0.5 text-xs font-semibold uppercase tracking-[0.08em] text-emerald-800">
-                  {suggestion.language}
-                </span>
+                <Pill text={formatPartOfSpeech(suggestion.partOfSpeech)} />
+                <Pill text={formatLanguage(suggestion.language)} />
               </span>
-              <span className="mt-1 block text-sm text-stone-600">
+              <span className="mt-1 block text-sm text-muted-foreground">
                 {formatSuggestionDescription(suggestion)}
               </span>
             </button>
@@ -309,4 +312,8 @@ function formatSuggestionDescription(suggestion: SuggestionResponseItem) {
 
 function formatPartOfSpeech(partOfSpeech: string) {
   return partOfSpeech.toLocaleLowerCase().replace(/_/g, " ");
+}
+
+function formatLanguage(language: SuggestionResponseItem["language"]) {
+  return language === "PT" ? "Portuguese" : "English";
 }
