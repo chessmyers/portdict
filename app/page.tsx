@@ -5,17 +5,14 @@ export default function Home() {
   return (
     <main className="min-h-screen px-4 py-6 sm:px-6 sm:py-10">
       <section className="mx-auto w-full max-w-3xl">
-        <p className="text-sm font-semibold uppercase tracking-[0.16em] text-emerald-700">
-          English-Portuguese Dictionary
-        </p>
-        <h1 className="mt-3 text-3xl font-semibold text-stone-950 sm:text-4xl">
+        <h1 className="text-3xl font-semibold text-stone-950 sm:text-4xl">
           Search words, forms, and translations.
         </h1>
         <p className="mt-4 max-w-2xl text-base leading-7 text-stone-700">
           Enter an English or Portuguese word. Inflected Portuguese forms
           resolve to their root lemma when the dictionary can identify them.
         </p>
-        <div className="mt-7">
+        <div id="dictionary-search" className="mt-7 scroll-mt-24">
           <SearchBox />
         </div>
         <div className="mt-5 flex flex-wrap items-center gap-2 text-sm">

@@ -164,15 +164,7 @@ function SearchPageShell({
     <main className="min-h-screen px-4 py-5 sm:px-6 sm:py-8">
       <div className="mx-auto max-w-4xl">
         <header className="border-b border-stone-300 pb-6">
-          <Link
-            href="/"
-            className="text-sm font-semibold text-emerald-800 hover:text-emerald-950"
-          >
-            English-Portuguese Dictionary
-          </Link>
-          <div className="mt-5">
-            <SearchBox defaultQuery={query} />
-          </div>
+          <SearchBox defaultQuery={query} />
         </header>
         <div className="mt-8">{children}</div>
       </div>

@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { SearchBox } from "@/components/search/search-box";
 
 export default function LemmaLoading() {
@@ -6,15 +5,7 @@ export default function LemmaLoading() {
     <main className="min-h-screen px-4 py-5 sm:px-6 sm:py-8">
       <div className="mx-auto max-w-5xl">
         <header className="border-b border-stone-300 pb-6">
-          <Link
-            href="/"
-            className="text-sm font-semibold text-emerald-800 hover:text-emerald-950"
-          >
-            English-Portuguese Dictionary
-          </Link>
-          <div className="mt-5">
-            <SearchBox />
-          </div>
+          <SearchBox />
         </header>
         <article className="mt-8">
           <section className="rounded-lg border border-stone-300 bg-white p-5 shadow-sm sm:p-6">

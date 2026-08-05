@@ -1,6 +1,5 @@
 import { Language, PartOfSpeech } from "@prisma/client";
 import type { Metadata } from "next";
-import Link from "next/link";
 import { notFound } from "next/navigation";
 import { cache } from "react";
 import DefinitionsSection from "@/components/dictionary/definitions-section";
@@ -91,15 +90,7 @@ export default async function LemmaPage({
     <main className="min-h-screen px-4 py-5 sm:px-6 sm:py-8">
       <div className="mx-auto max-w-5xl">
         <header className="border-b border-stone-300 pb-6">
-          <Link
-            href="/"
-            className="text-sm font-semibold text-emerald-800 hover:text-emerald-950"
-          >
-            English-Portuguese Dictionary
-          </Link>
-          <div className="mt-5">
-            <SearchBox defaultQuery={searchedForm || lemma.text} />
-          </div>
+          <SearchBox defaultQuery={searchedForm || lemma.text} />
         </header>
 
         <article aria-labelledby="lemma-heading" className="mt-8 min-w-0">
