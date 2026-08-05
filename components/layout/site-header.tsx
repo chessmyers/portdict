@@ -26,7 +26,7 @@ const SiteHeader = () => (
 
       <nav aria-label="Primary navigation">
         <Link
-          href="/#dictionary-search"
+          href="/"
           className="inline-flex min-h-10 items-center rounded-lg px-3 text-sm font-semibold text-secondary-foreground transition-colors hover:bg-secondary hover:text-accent-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
         >
           Search
