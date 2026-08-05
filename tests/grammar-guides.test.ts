@@ -1,0 +1,102 @@
+import assert from "node:assert/strict";
+import { describe, it } from "node:test";
+import {
+  GRAMMAR_GUIDES,
+  HEADER_GRAMMAR_PATHS,
+  NOMINAL_FORM_GUIDE_PATHS,
+  getConjugationGuideHref,
+  getGrammarGuideBySegments,
+  getGuideByPath,
+} from "@/lib/grammar/guides";
+
+describe("grammar guide registry", () => {
+  it("contains unique, connected routes for the approved guide hierarchy", () => {
+    const paths = GRAMMAR_GUIDES.map((guide) => guide.path);
+
+    assert.equal(new Set(paths).size, paths.length);
+    assert.deepEqual(
+      GRAMMAR_GUIDES.filter((guide) => guide.path.startsWith("/grammar/"))
+        .map((guide) => guide.path)
+        .sort(),
+      expectedGrammarPaths.sort(),
+    );
+
+    for (const guide of GRAMMAR_GUIDES) {
+      if (guide.parentPath) {
+        assert.ok(
+          getGuideByPath(guide.parentPath),
+          `Missing parent guide for ${guide.path}`,
+        );
+      }
+    }
+  });
+
+  it("resolves configured route segments and rejects unknown routes", () => {
+    assert.equal(
+      getGrammarGuideBySegments([
+        "verb-conjugations",
+        "indicative",
+        "preterite-perfect",
+      ])?.titlePt,
+      "Pretérito perfeito simples",
+    );
+    assert.equal(getGrammarGuideBySegments(["not-configured"]), null);
+  });
+
+  it("maps every displayed finite conjugation section to a guide", () => {
+    assert.equal(
+      getConjugationGuideHref("indicative", "present"),
+      "/grammar/verb-conjugations/indicative/present",
+    );
+    assert.equal(
+      getConjugationGuideHref("subjunctive", "future"),
+      "/grammar/verb-conjugations/subjunctive/future",
+    );
+    assert.equal(
+      getConjugationGuideHref("imperative", "affirmative"),
+      "/grammar/verb-conjugations/imperative#affirmative",
+    );
+    assert.equal(
+      getConjugationGuideHref("imperative", "negative"),
+      "/grammar/verb-conjugations/imperative#negative",
+    );
+    assert.equal(
+      getConjugationGuideHref("conditional", "present"),
+      "/grammar/verb-conjugations/conditional",
+    );
+    assert.equal(getConjugationGuideHref("unknown", "future"), null);
+  });
+
+  it("keeps header and nominal-form destinations in the guide registry", () => {
+    for (const path of [
+      ...HEADER_GRAMMAR_PATHS,
+      ...Object.values(NOMINAL_FORM_GUIDE_PATHS),
+    ]) {
+      assert.ok(getGuideByPath(path), `Missing configured guide for ${path}`);
+    }
+  });
+});
+
+const expectedGrammarPaths = [
+  "/grammar/ambiguity-and-context",
+  "/grammar/gender-and-number",
+  "/grammar/lemmas-and-forms",
+  "/grammar/parts-of-speech",
+  "/grammar/verb-conjugations",
+  "/grammar/verb-conjugations/conditional",
+  "/grammar/verb-conjugations/imperative",
+  "/grammar/verb-conjugations/indicative",
+  "/grammar/verb-conjugations/indicative/future",
+  "/grammar/verb-conjugations/indicative/imperfect",
+  "/grammar/verb-conjugations/indicative/pluperfect",
+  "/grammar/verb-conjugations/indicative/present",
+  "/grammar/verb-conjugations/indicative/preterite-perfect",
+  "/grammar/verb-conjugations/non-finite-forms",
+  "/grammar/verb-conjugations/non-finite-forms/gerund",
+  "/grammar/verb-conjugations/non-finite-forms/infinitive",
+  "/grammar/verb-conjugations/non-finite-forms/past-participle",
+  "/grammar/verb-conjugations/subjunctive",
+  "/grammar/verb-conjugations/subjunctive/future",
+  "/grammar/verb-conjugations/subjunctive/imperfect",
+  "/grammar/verb-conjugations/subjunctive/present",
+];

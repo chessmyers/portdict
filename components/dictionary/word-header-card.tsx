@@ -1,4 +1,6 @@
 import { PartOfSpeech } from "@prisma/client";
+import Link from "next/link";
+import { NOMINAL_FORM_GUIDE_PATHS } from "@/lib/grammar/guides";
 import Pill from "../ui/pill";
 
 type WordHeaderCardProps = {
@@ -44,25 +46,37 @@ const WordHeaderCard = ({
     {partOfSpeech == PartOfSpeech.VERB && (
       <div className="mt-6 grid grid-cols-1 gap-px overflow-hidden rounded-xl border border-border bg-border sm:grid-cols-3">
         <div className="bg-card px-4 py-3">
-          <p className="text-xs uppercase tracking-wide text-muted-foreground">
+          <Link
+            href={NOMINAL_FORM_GUIDE_PATHS.infinitive}
+            aria-label="Learn about the Portuguese infinitive"
+            className="inline-flex rounded-sm text-xs uppercase tracking-wide text-muted-foreground hover:text-accent-foreground hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+          >
             Infinitivo
-          </p>
+          </Link>
           <p className="mt-0.5 font-serif text-xl text-card-foreground">
             {lemma}
           </p>
         </div>
         <div className="bg-card px-4 py-3">
-          <p className="text-xs uppercase tracking-wide text-muted-foreground">
+          <Link
+            href={NOMINAL_FORM_GUIDE_PATHS.gerund}
+            aria-label="Learn about the Portuguese gerund"
+            className="inline-flex rounded-sm text-xs uppercase tracking-wide text-muted-foreground hover:text-accent-foreground hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+          >
             Gerúndio
-          </p>
+          </Link>
           <p className="mt-0.5 font-serif text-xl text-card-foreground">
             {verbGerundForm}
           </p>
         </div>
         <div className="bg-card px-4 py-3">
-          <p className="text-xs uppercase tracking-wide text-muted-foreground">
+          <Link
+            href={NOMINAL_FORM_GUIDE_PATHS.participle}
+            aria-label="Learn about the Portuguese past participle"
+            className="inline-flex rounded-sm text-xs uppercase tracking-wide text-muted-foreground hover:text-accent-foreground hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+          >
             Particípio
-          </p>
+          </Link>
           <p className="mt-0.5 font-serif text-xl text-card-foreground">
             {verbParticipleForm}
           </p>

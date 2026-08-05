@@ -1,4 +1,5 @@
 import Link from "next/link";
+import HeaderNavigation from "@/components/layout/header-navigation";
 
 const SiteHeader = () => (
   <header className="border-b border-border bg-card">
@@ -24,14 +25,7 @@ const SiteHeader = () => (
         </span>
       </Link>
 
-      <nav aria-label="Primary navigation">
-        <Link
-          href="/"
-          className="inline-flex min-h-10 items-center rounded-lg px-3 text-sm font-semibold text-secondary-foreground transition-colors hover:bg-secondary hover:text-accent-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
-        >
-          Search
-        </Link>
-      </nav>
+      <HeaderNavigation />
     </div>
   </header>
 );

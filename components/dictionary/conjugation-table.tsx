@@ -1,7 +1,9 @@
 "use client";
 
 import type { ConjugationForm, Lemma } from "@prisma/client";
+import Link from "next/link";
 import { useState } from "react";
+import { getConjugationGuideHref } from "@/lib/grammar/guides";
 
 type ConjugationTableProps = {
   lemma: Lemma & {
@@ -125,6 +127,7 @@ const ConjugationTable = ({ lemma }: ConjugationTableProps) => {
         {tenses.map((tense) => (
           <TenseCard
             key={`${selectedMood}:${tense}`}
+            mood={selectedMood}
             tense={tense}
             conjugations={lemma.conjugations.filter(
               (conjugation) =>
@@ -169,15 +172,18 @@ function FormText({ form, stem }: { form: string; stem: string }) {
 }
 
 export function TenseCard({
+  mood,
   tense,
   conjugations,
   stem,
 }: {
+  mood: string;
   tense: string;
   conjugations: ConjugationTableProps["lemma"]["conjugations"];
   stem: string;
 }) {
   const [name, english] = getLabel(TENSE_LABELS, tense);
+  const guideHref = getConjugationGuideHref(mood, tense);
   const hasPersonalForms = conjugations.some(
     ({ person, number }) => person && number,
   );
@@ -189,6 +195,15 @@ export function TenseCard({
           {name}
         </h3>
         <p className="mt-0.5 text-xs text-primary">{english}</p>
+        {guideHref ? (
+          <Link
+            href={guideHref}
+            aria-label={`Learn how to use ${name}`}
+            className="mt-2 inline-flex rounded-sm text-xs font-semibold text-accent-foreground hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+          >
+            Learn how to use this form →
+          </Link>
+        ) : null}
       </div>
 
       {hasPersonalForms ? (
