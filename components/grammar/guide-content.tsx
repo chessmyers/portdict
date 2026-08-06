@@ -46,7 +46,7 @@ export function VariantNote({ children }: { children: ReactNode }) {
   return (
     <aside
       aria-labelledby="variant-note-heading"
-      className="rounded-xl border border-sky-200 bg-sky-50 p-5 text-sky-950"
+      className="rounded-xl border border-sky-200 bg-sky-50 p-5 my-3 text-sky-950"
     >
       <h3 id="variant-note-heading" className="font-semibold">
         Portuguese variant note
