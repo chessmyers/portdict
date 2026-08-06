@@ -35,7 +35,7 @@ const DefinitionsSection = ({ senses }: DefinitionsSectionProps) => (
               Sense {sense.order || index + 1}
             </span>
 
-            <p className="mt-3 break-words text-pretty text-lg font-medium leading-relaxed text-card-foreground">
+            <p className="mt-3 wrap-break-word text-pretty text-lg font-medium leading-relaxed text-card-foreground">
               {sense.text}
             </p>
 
@@ -49,11 +49,11 @@ const DefinitionsSection = ({ senses }: DefinitionsSectionProps) => (
                     <p className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
                       Translation
                     </p>
-                    <p className="mt-1 break-words font-serif text-xl text-foreground">
+                    <p className="mt-1 wrap-break-word font-serif text-xl text-foreground">
                       {translation.text}
                     </p>
                     {translation.context ? (
-                      <p className="mt-1 break-words text-pretty text-sm text-muted-foreground">
+                      <p className="mt-1 wrap-break-word text-pretty text-sm text-muted-foreground">
                         {translation.context}
                       </p>
                     ) : null}
