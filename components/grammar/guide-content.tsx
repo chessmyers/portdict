@@ -11,7 +11,7 @@ export function Example({
   note?: string;
 }) {
   return (
-    <figure className="rounded-xl border border-border bg-card p-5">
+    <figure className="rounded-xl border border-border bg-card p-5 my-3">
       <blockquote
         lang="pt-BR"
         className="font-serif text-xl leading-8 text-card-foreground"
@@ -30,7 +30,7 @@ export function CommonMistake({ children }: { children: ReactNode }) {
   return (
     <aside
       aria-labelledby="common-mistake-heading"
-      className="rounded-xl border border-amber-300 bg-amber-50 p-5 text-amber-950"
+      className="rounded-xl border border-amber-300 bg-amber-50 p-5 my-3 text-amber-950"
     >
       <h3 id="common-mistake-heading" className="font-semibold">
         Common mistake
@@ -64,7 +64,7 @@ export function TryDictionary({
   return (
     <Link
       href={`/search?q=${encodeURIComponent(term)}`}
-      className="inline-flex min-h-10 items-center rounded-lg bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground transition-colors hover:bg-emerald-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+      className="inline-flex min-h-10 items-center rounded-lg bg-primary px-4 py-2 my-3 text-sm font-semibold text-primary-foreground transition-colors hover:bg-emerald-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
     >
       {label ?? `Look up “${term}” in the dictionary`}
     </Link>
