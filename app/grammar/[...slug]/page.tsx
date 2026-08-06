@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import GrammarGuideStub from "@/components/grammar/grammar-guide-stub";
+import GrammarGuideLayout from "@/components/grammar/grammar-guide-page";
+import { loadGuideContent } from "@/lib/grammar/content";
 import {
   GRAMMAR_GUIDES,
   getGrammarGuideBySegments,
 } from "@/lib/grammar/guides";
+import { buildGuideMetadata } from "@/lib/grammar/metadata";
 
 type GrammarGuidePageProps = {
   params: Promise<{ slug: string[] }>;
@@ -29,12 +31,7 @@ export async function generateMetadata({
     };
   }
 
-  return {
-    title: `${guide.titleEn} | English-Portuguese Dictionary`,
-    description: guide.summary,
-    alternates: { canonical: guide.path },
-    robots: { index: false, follow: true },
-  };
+  return buildGuideMetadata(guide);
 }
 
 export default async function GrammarGuidePage({
@@ -46,5 +43,11 @@ export default async function GrammarGuidePage({
     notFound();
   }
 
-  return <GrammarGuideStub guide={guide} />;
+  const Content = await loadGuideContent(guide.path);
+
+  return (
+    <GrammarGuideLayout guide={guide}>
+      <Content />
+    </GrammarGuideLayout>
+  );
 }

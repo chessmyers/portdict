@@ -1,4 +1,5 @@
 import Link from "next/link";
+import type { ReactNode } from "react";
 import {
   getGuideBreadcrumbs,
   getGuideChildren,
@@ -6,14 +7,16 @@ import {
   type GrammarGuide,
 } from "@/lib/grammar/guides";
 
-type GrammarGuideStubProps = {
+type GrammarGuidePageProps = {
   guide: GrammarGuide;
+  children: ReactNode;
 };
 
-const GrammarGuideStub = ({ guide }: GrammarGuideStubProps) => {
+const GrammarGuidePage = ({ guide, children }: GrammarGuidePageProps) => {
   const breadcrumbs = getGuideBreadcrumbs(guide);
-  const children = getGuideChildren(guide.path);
-  const relatedGuides = children.length === 0 ? getGuideSiblings(guide) : [];
+  const childGuides = getGuideChildren(guide.path);
+  const relatedGuides =
+    childGuides.length === 0 ? getGuideSiblings(guide) : [];
 
   return (
     <main className="min-h-screen px-4 py-6 sm:px-6 sm:py-10">
@@ -73,54 +76,10 @@ const GrammarGuideStub = ({ guide }: GrammarGuideStubProps) => {
           </p>
         </header>
 
-        <section
-          aria-labelledby="coming-soon-heading"
-          className="mt-6 rounded-xl border border-border bg-secondary/60 p-5 sm:p-6"
-        >
-          <h2
-            id="coming-soon-heading"
-            className="font-serif text-2xl text-foreground"
-          >
-            Guide coming soon
-          </h2>
-          <p className="mt-2 leading-7 text-muted-foreground">
-            This page is ready for a full explanation, formation patterns,
-            bilingual examples, common mistakes, and dictionary practice.
-          </p>
-        </section>
+        <div className="mt-8">{children}</div>
 
-        {guide.sections && guide.sections.length > 0 ? (
-          <section aria-labelledby="sections-heading" className="mt-8">
-            <h2
-              id="sections-heading"
-              className="font-serif text-2xl text-foreground"
-            >
-              This guide will cover
-            </h2>
-            <div className="mt-4 grid gap-4 sm:grid-cols-2">
-              {guide.sections.map((section) => (
-                <div
-                  id={section.id}
-                  key={section.id}
-                  className="scroll-mt-24 rounded-xl border border-border bg-card p-5"
-                >
-                  <h3 className="font-serif text-xl text-card-foreground">
-                    {section.titlePt}
-                  </h3>
-                  <p className="mt-1 text-sm font-medium text-primary">
-                    {section.titleEn}
-                  </p>
-                </div>
-              ))}
-            </div>
-          </section>
-        ) : null}
-
-        {children.length > 0 ? (
-          <GuideLinks
-            heading="Explore this topic"
-            guides={children}
-          />
+        {childGuides.length > 0 ? (
+          <GuideLinks heading="Explore this topic" guides={childGuides} />
         ) : relatedGuides.length > 0 ? (
           <GuideLinks heading="Related guides" guides={relatedGuides} />
         ) : null}
@@ -129,7 +88,7 @@ const GrammarGuideStub = ({ guide }: GrammarGuideStubProps) => {
   );
 };
 
-export default GrammarGuideStub;
+export default GrammarGuidePage;
 
 function GuideLinks({
   heading,
@@ -139,7 +98,7 @@ function GuideLinks({
   guides: readonly GrammarGuide[];
 }) {
   return (
-    <section aria-labelledby="guide-links-heading" className="mt-8">
+    <section aria-labelledby="guide-links-heading" className="mt-10">
       <h2
         id="guide-links-heading"
         className="font-serif text-2xl text-foreground"

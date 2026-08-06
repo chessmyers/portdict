@@ -4,6 +4,7 @@ export type GrammarGuide = {
   titleEn: string;
   summary: string;
   parentPath: string | null;
+  status: "draft" | "published";
   sectionLabel: "Grammar guide" | "Dictionary guide";
   sections?: readonly {
     id: string;
@@ -20,6 +21,7 @@ export const GRAMMAR_GUIDES = [
     summary:
       "Explore the word forms and grammatical patterns that appear throughout the dictionary.",
     parentPath: null,
+    status: "draft",
     sectionLabel: "Grammar guide",
   },
   {
@@ -29,6 +31,7 @@ export const GRAMMAR_GUIDES = [
     summary:
       "Learn how dictionary headwords relate to plurals, conjugations, and other inflected forms.",
     parentPath: "/grammar",
+    status: "draft",
     sectionLabel: "Grammar guide",
   },
   {
@@ -38,6 +41,7 @@ export const GRAMMAR_GUIDES = [
     summary:
       "Understand the grammatical labels used for nouns, verbs, adjectives, adverbs, and other words.",
     parentPath: "/grammar",
+    status: "draft",
     sectionLabel: "Grammar guide",
   },
   {
@@ -47,6 +51,7 @@ export const GRAMMAR_GUIDES = [
     summary:
       "See how Portuguese words change for masculine, feminine, singular, and plural agreement.",
     parentPath: "/grammar",
+    status: "draft",
     sectionLabel: "Grammar guide",
   },
   {
@@ -56,6 +61,7 @@ export const GRAMMAR_GUIDES = [
     summary:
       "Learn why one spelling can have several meanings or grammatical roles and how context resolves it.",
     parentPath: "/grammar",
+    status: "draft",
     sectionLabel: "Grammar guide",
   },
   {
@@ -65,6 +71,7 @@ export const GRAMMAR_GUIDES = [
     summary:
       "Learn how Portuguese verb forms express mood, tense, person, and number.",
     parentPath: "/grammar",
+    status: "draft",
     sectionLabel: "Grammar guide",
   },
   {
@@ -74,6 +81,7 @@ export const GRAMMAR_GUIDES = [
     summary:
       "Explore the forms generally used for statements, facts, descriptions, and expected events.",
     parentPath: "/grammar/verb-conjugations",
+    status: "draft",
     sectionLabel: "Grammar guide",
   },
   {
@@ -83,6 +91,7 @@ export const GRAMMAR_GUIDES = [
     summary:
       "Learn how the present indicative describes current actions, habits, and general truths.",
     parentPath: "/grammar/verb-conjugations/indicative",
+    status: "draft",
     sectionLabel: "Grammar guide",
   },
   {
@@ -92,6 +101,7 @@ export const GRAMMAR_GUIDES = [
     summary:
       "Learn how the preterite presents completed actions and events in the past.",
     parentPath: "/grammar/verb-conjugations/indicative",
+    status: "draft",
     sectionLabel: "Grammar guide",
   },
   {
@@ -101,6 +111,7 @@ export const GRAMMAR_GUIDES = [
     summary:
       "Learn how the imperfect describes ongoing, repeated, or background situations in the past.",
     parentPath: "/grammar/verb-conjugations/indicative",
+    status: "draft",
     sectionLabel: "Grammar guide",
   },
   {
@@ -110,6 +121,7 @@ export const GRAMMAR_GUIDES = [
     summary:
       "Learn how the pluperfect places one past action before another past event.",
     parentPath: "/grammar/verb-conjugations/indicative",
+    status: "draft",
     sectionLabel: "Grammar guide",
   },
   {
@@ -119,6 +131,7 @@ export const GRAMMAR_GUIDES = [
     summary:
       "Learn how the future indicative expresses events expected to happen later.",
     parentPath: "/grammar/verb-conjugations/indicative",
+    status: "draft",
     sectionLabel: "Grammar guide",
   },
   {
@@ -128,6 +141,7 @@ export const GRAMMAR_GUIDES = [
     summary:
       "Explore forms used for uncertainty, wishes, conditions, reactions, and dependent ideas.",
     parentPath: "/grammar/verb-conjugations",
+    status: "draft",
     sectionLabel: "Grammar guide",
   },
   {
@@ -137,6 +151,7 @@ export const GRAMMAR_GUIDES = [
     summary:
       "Learn how the present subjunctive expresses current or future wishes, doubts, and reactions.",
     parentPath: "/grammar/verb-conjugations/subjunctive",
+    status: "draft",
     sectionLabel: "Grammar guide",
   },
   {
@@ -146,6 +161,7 @@ export const GRAMMAR_GUIDES = [
     summary:
       "Learn how the imperfect subjunctive appears in hypothetical, conditional, and past-dependent clauses.",
     parentPath: "/grammar/verb-conjugations/subjunctive",
+    status: "draft",
     sectionLabel: "Grammar guide",
   },
   {
@@ -155,6 +171,7 @@ export const GRAMMAR_GUIDES = [
     summary:
       "Learn how the future subjunctive describes uncertain future situations and conditions.",
     parentPath: "/grammar/verb-conjugations/subjunctive",
+    status: "draft",
     sectionLabel: "Grammar guide",
   },
   {
@@ -164,6 +181,7 @@ export const GRAMMAR_GUIDES = [
     summary:
       "Learn how affirmative and negative imperative forms express instructions, requests, and advice.",
     parentPath: "/grammar/verb-conjugations",
+    status: "draft",
     sectionLabel: "Grammar guide",
     sections: [
       {
@@ -185,6 +203,7 @@ export const GRAMMAR_GUIDES = [
     summary:
       "Learn how the conditional describes hypothetical results, polite requests, and future events viewed from the past.",
     parentPath: "/grammar/verb-conjugations",
+    status: "draft",
     sectionLabel: "Grammar guide",
   },
   {
@@ -194,6 +213,7 @@ export const GRAMMAR_GUIDES = [
     summary:
       "Explore the infinitive, gerund, and participle forms shown with Portuguese verb entries.",
     parentPath: "/grammar/verb-conjugations",
+    status: "draft",
     sectionLabel: "Grammar guide",
   },
   {
@@ -203,6 +223,7 @@ export const GRAMMAR_GUIDES = [
     summary:
       "Learn how the Portuguese infinitive works both without and with an expressed grammatical person.",
     parentPath: "/grammar/verb-conjugations/non-finite-forms",
+    status: "draft",
     sectionLabel: "Grammar guide",
     sections: [
       {
@@ -224,6 +245,7 @@ export const GRAMMAR_GUIDES = [
     summary:
       "Learn how the Portuguese gerund presents an action as ongoing or in progress.",
     parentPath: "/grammar/verb-conjugations/non-finite-forms",
+    status: "draft",
     sectionLabel: "Grammar guide",
   },
   {
@@ -233,6 +255,7 @@ export const GRAMMAR_GUIDES = [
     summary:
       "Learn how past participles contribute to compound verb forms and adjective-like expressions.",
     parentPath: "/grammar/verb-conjugations/non-finite-forms",
+    status: "draft",
     sectionLabel: "Grammar guide",
   },
   {
@@ -242,6 +265,7 @@ export const GRAMMAR_GUIDES = [
     summary:
       "Learn how to search inflected forms, interpret ambiguous results, and read dictionary entries.",
     parentPath: null,
+    status: "draft",
     sectionLabel: "Dictionary guide",
   },
 ] satisfies readonly GrammarGuide[];

@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
+import { GUIDE_CONTENT_PATHS } from "@/lib/grammar/content";
 import {
   GRAMMAR_GUIDES,
   HEADER_GRAMMAR_PATHS,
@@ -8,6 +9,7 @@ import {
   getGrammarGuideBySegments,
   getGuideByPath,
 } from "@/lib/grammar/guides";
+import { buildGuideMetadata } from "@/lib/grammar/metadata";
 
 describe("grammar guide registry", () => {
   it("contains unique, connected routes for the approved guide hierarchy", () => {
@@ -74,6 +76,28 @@ describe("grammar guide registry", () => {
     ]) {
       assert.ok(getGuideByPath(path), `Missing configured guide for ${path}`);
     }
+  });
+
+  it("maps exactly one editable content module to every guide", () => {
+    assert.deepEqual(
+      [...GUIDE_CONTENT_PATHS].sort(),
+      GRAMMAR_GUIDES.map((guide) => guide.path).sort(),
+    );
+  });
+
+  it("keeps drafts out of search indexes until a guide is published", () => {
+    const draftGuide = GRAMMAR_GUIDES[0];
+
+    assert.ok(draftGuide);
+    assert.equal(draftGuide.status, "draft");
+    assert.deepEqual(buildGuideMetadata(draftGuide).robots, {
+      index: false,
+      follow: true,
+    });
+    assert.deepEqual(
+      buildGuideMetadata({ ...draftGuide, status: "published" }).robots,
+      { index: true, follow: true },
+    );
   });
 });
 

@@ -47,7 +47,7 @@ test("mobile navigation fits the viewport and closes on Escape", async ({
   await expect(menuButton).toBeFocused();
 });
 
-test("all configured guide stubs render and unknown grammar routes are missing", async ({
+test("all configured guides render starter content and unknown routes are missing", async ({
   request,
 }) => {
   for (const guide of GRAMMAR_GUIDES) {
@@ -56,7 +56,7 @@ test("all configured guide stubs render and unknown grammar routes are missing",
     await expect(response, guide.path).toBeOK();
     const body = await response.text();
     expect(body, guide.path).toContain(guide.titlePt);
-    expect(body, guide.path).toContain("Guide coming soon");
+    expect(body, guide.path).not.toContain("Guide coming soon");
     expect(body, guide.path).toContain("noindex");
   }
 
@@ -64,6 +64,42 @@ test("all configured guide stubs render and unknown grammar routes are missing",
   const missingBody = await missingResponse.text();
   expect(missingBody).toContain("We could not find that dictionary entry.");
   expect(missingBody).toContain("noindex");
+});
+
+test("a tense lesson follows the authoring order and exposes bilingual practice", async ({
+  page,
+}) => {
+  await page.goto(
+    "/grammar/verb-conjugations/indicative/preterite-perfect",
+  );
+
+  for (const heading of [
+    "When it is used",
+    "How it is formed",
+    "Bilingual examples",
+    "Comparison with related forms",
+    "Common mistakes",
+    "Try it in the dictionary",
+    "Related guides",
+  ]) {
+    await expect(page.getByRole("heading", { name: heading })).toBeVisible();
+  }
+
+  await expect(page.locator('blockquote[lang="pt-BR"]')).toHaveCount(3);
+  await expect(page.getByText("I drank coffee yesterday.")).toBeVisible();
+  await expect(
+    page.getByRole("link", { name: "Look up “bebi” in the dictionary" }),
+  ).toHaveAttribute("href", "/search?q=bebi");
+});
+
+test("grouped imperative links retain their section anchors", async ({ page }) => {
+  await page.goto("/grammar/verb-conjugations/imperative#negative");
+
+  const negativeSection = page.locator("#negative");
+  await expect(negativeSection).toBeVisible();
+  await expect(
+    negativeSection.getByRole("heading", { name: "Imperativo negativo" }),
+  ).toBeVisible();
 });
 
 test("dictionary verb forms link to their matching grammar guides", async ({
