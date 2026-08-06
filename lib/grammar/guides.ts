@@ -259,6 +259,16 @@ export const GRAMMAR_GUIDES = [
     sectionLabel: "Grammar guide",
   },
   {
+    path: "/grammar/brazilian-vs-european-portuguese",
+    titlePt: "Português brasileiro e português europeu",
+    titleEn: "Brazilian vs. European Portuguese",
+    summary:
+      "Compare common differences in pronunciation, grammar, vocabulary, and spelling, and learn how the dictionary presents regional usage.",
+    parentPath: "/grammar",
+    status: "draft",
+    sectionLabel: "Grammar guide",
+  },
+  {
     path: "/guides/how-to-use-the-dictionary",
     titlePt: "Como usar o dicionário",
     titleEn: "How to use the dictionary",
@@ -277,6 +287,7 @@ export const HEADER_GRAMMAR_PATHS = [
   "/grammar/gender-and-number",
   "/grammar/parts-of-speech",
   "/grammar/ambiguity-and-context",
+  "/grammar/brazilian-vs-european-portuguese",
 ] as const;
 
 export const HOW_TO_USE_PATH = "/guides/how-to-use-the-dictionary";

@@ -26,6 +26,7 @@ Titles, summaries, navigation, canonical URLs, and publishing status live in
   portuguese="Eu bebo água."
   english="I drink water."
   note="Optional learner note."
+  lang="pt-BR"
 />
 
 <CommonMistake>
@@ -41,6 +42,9 @@ Titles, summaries, navigation, canonical URLs, and publishing status live in
 
 Use `GuideSection` only for a page that needs a stable deep-link target, such
 as the affirmative and negative imperative sections.
+
+`Example` defaults to `lang="pt-BR"`. Set `lang="pt-PT"` for European
+Portuguese so assistive technology receives the correct language tag.
 
 ## Lesson order
 

@@ -17,6 +17,8 @@ const GUIDE_CONTENT_LOADERS: Record<
     import("@/content/grammar/gender-and-number.mdx"),
   "/grammar/ambiguity-and-context": () =>
     import("@/content/grammar/ambiguity-and-context.mdx"),
+  "/grammar/brazilian-vs-european-portuguese": () =>
+    import("@/content/grammar/brazilian-vs-european-portuguese.mdx"),
   "/grammar/verb-conjugations": () =>
     import("@/content/grammar/verb-conjugations/index.mdx"),
   "/grammar/verb-conjugations/indicative": () =>

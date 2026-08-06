@@ -15,6 +15,9 @@ test("desktop navigation opens the grammar menu and reaches its hub", async ({
     name: "Verb conjugations",
   });
   await expect(verbConjugations).toBeVisible();
+  await expect(
+    page.getByRole("link", { name: "Brazilian vs. European Portuguese" }),
+  ).toBeVisible();
   await verbConjugations.click();
 
   await expect(page).toHaveURL(/\/grammar\/verb-conjugations$/);
@@ -34,6 +37,9 @@ test("mobile navigation fits the viewport and closes on Escape", async ({
   await expect(
     page.getByRole("link", { name: "Portuguese grammar" }),
   ).toBeVisible();
+  await expect(
+    page.getByRole("link", { name: "Brazilian vs. European Portuguese" }),
+  ).toBeVisible();
   expect(
     await page.evaluate(
       () => document.documentElement.scrollWidth <= window.innerWidth,
@@ -45,6 +51,40 @@ test("mobile navigation fits the viewport and closes on Escape", async ({
     page.getByRole("link", { name: "Portuguese grammar" }),
   ).toBeHidden();
   await expect(menuButton).toBeFocused();
+});
+
+test("the Brazilian and European Portuguese guide compares both varieties accessibly", async ({
+  page,
+}) => {
+  await page.goto("/grammar/brazilian-vs-european-portuguese");
+
+  await expect(
+    page.getByRole("heading", {
+      name: "Português brasileiro e português europeu",
+    }),
+  ).toBeVisible();
+  await expect(page.getByRole("heading", { name: "At a glance" })).toBeVisible();
+  await expect(page.locator('blockquote[lang="pt-BR"]')).toHaveCount(4);
+  await expect(page.locator('blockquote[lang="pt-PT"]')).toHaveCount(4);
+  await expect(
+    page.getByRole("link", {
+      name: "Compare pronouns in the beber conjugation table",
+    }),
+  ).toHaveAttribute("href", "/search?q=beber");
+  await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(
+    "href",
+    /\/grammar\/brazilian-vs-european-portuguese$/,
+  );
+
+  const breadcrumb = page.getByRole("navigation", { name: "Breadcrumb" });
+  await expect(
+    breadcrumb.getByRole("link", { name: "Portuguese grammar" }),
+  ).toHaveAttribute("href", "/grammar");
+
+  await page.goto("/grammar");
+  await expect(
+    page.getByRole("link", { name: /Brazilian vs\. European Portuguese/ }),
+  ).toHaveAttribute("href", "/grammar/brazilian-vs-european-portuguese");
 });
 
 test("all configured guides render starter content and unknown routes are missing", async ({

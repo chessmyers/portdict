@@ -5,15 +5,17 @@ export function Example({
   portuguese,
   english,
   note,
+  lang = "pt-BR",
 }: {
   portuguese: string;
   english: string;
   note?: string;
+  lang?: "pt-BR" | "pt-PT";
 }) {
   return (
     <figure className="rounded-xl border border-border bg-card p-5 my-3">
       <blockquote
-        lang="pt-BR"
+        lang={lang}
         className="font-serif text-xl leading-8 text-card-foreground"
       >
         {portuguese}

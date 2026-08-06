@@ -103,6 +103,7 @@ describe("grammar guide registry", () => {
 
 const expectedGrammarPaths = [
   "/grammar/ambiguity-and-context",
+  "/grammar/brazilian-vs-european-portuguese",
   "/grammar/gender-and-number",
   "/grammar/lemmas-and-forms",
   "/grammar/parts-of-speech",
