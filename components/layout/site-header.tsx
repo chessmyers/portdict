@@ -14,7 +14,7 @@ const SiteHeader = () => (
           aria-hidden="true"
           className="flex size-9 shrink-0 items-center justify-center rounded-lg bg-primary text-xs font-bold tracking-wide text-primary-foreground transition-colors group-hover:bg-emerald-800"
         >
-          PL
+          PD
         </span>
         <span className="min-w-0 leading-tight">
           <span className="block font-serif text-lg font-semibold text-card-foreground">

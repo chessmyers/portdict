@@ -10,7 +10,7 @@ export default function Home() {
         </h1>
         <p className="mt-4 max-w-2xl text-base leading-7 text-stone-700">
           Enter an English or Portuguese word. Inflected Portuguese forms
-          resolve to their root lemma when the dictionary can identify them.
+          resolve to their root lemma.
         </p>
         <div id="dictionary-search" className="mt-7 scroll-mt-24">
           <SearchBox />
