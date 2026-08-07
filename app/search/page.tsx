@@ -7,11 +7,12 @@ import { resolveSearch, validateSearchQuery } from "@/lib/search";
 import type { SearchMatch, SearchSuggestion } from "@/lib/search";
 import { formatPartOfSpeech, formatLanguage } from "@/lib/dictionary/formatters";
 import { getSingleParam } from "@/lib/http/search-params";
+import { buildSiteTitle } from "@/lib/site";
 
 export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
-  title: "Search - English-Portuguese Dictionary",
+  title: buildSiteTitle("Search"),
   description:
     "Search English and Portuguese dictionary entries, inflected forms, and translations.",
   alternates: {

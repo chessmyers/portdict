@@ -16,6 +16,7 @@ import { findLemmaForPage } from "@/lib/dictionary/lemma-page-query";
 import { formatLanguage } from "@/lib/dictionary/formatters";
 import { getSingleParam } from "@/lib/http/search-params";
 import { parseLanguageSegment } from "@/lib/routes";
+import { buildSiteTitle } from "@/lib/site";
 
 export const dynamic = "force-dynamic";
 
@@ -142,7 +143,7 @@ export default async function LemmaPage({
 const getLemmaForPage = cache(findLemmaForPage);
 
 const missingEntryMetadata: Metadata = {
-  title: "Dictionary entry not found",
+  title: buildSiteTitle("Dictionary entry not found"),
   robots: {
     index: false,
     follow: false,

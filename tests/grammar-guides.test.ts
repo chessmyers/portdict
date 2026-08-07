@@ -92,6 +92,10 @@ describe("grammar guide registry", () => {
 
     assert.ok(draftGuide);
     assert.equal(draftGuide.status, "draft");
+    assert.equal(
+      buildGuideMetadata(draftGuide).title,
+      `${draftGuide.titleEn} | PortDict.com`,
+    );
     assert.deepEqual(buildGuideMetadata(draftGuide).robots, {
       index: false,
       follow: true,

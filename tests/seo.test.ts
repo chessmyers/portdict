@@ -1,6 +1,14 @@
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
 import { buildLemmaSeo } from "@/lib/seo";
+import { buildSiteTitle, SITE_DESCRIPTOR, SITE_NAME } from "@/lib/site";
+
+describe("site branding", () => {
+  it("builds consistent default and page titles", () => {
+    assert.equal(buildSiteTitle(), `${SITE_NAME} | ${SITE_DESCRIPTOR}`);
+    assert.equal(buildSiteTitle("Search"), `Search | ${SITE_NAME}`);
+  });
+});
 
 describe("buildLemmaSeo", () => {
   it("builds Portuguese-to-English metadata from lexical content", () => {
@@ -17,7 +25,10 @@ describe("buildLemmaSeo", () => {
       ],
     });
 
-    assert.equal(seo.title, "beber - Portuguese-English Dictionary");
+    assert.equal(
+      seo.title,
+      "beber - Portuguese-English Dictionary | PortDict.com",
+    );
     assert.equal(seo.canonicalPath, "/pt/beber");
     assert.match(seo.description, /To take liquid/);
     assert.match(seo.description, /English translation: drink/);
@@ -37,7 +48,10 @@ describe("buildLemmaSeo", () => {
       ],
     });
 
-    assert.equal(seo.title, "house - English-Portuguese Dictionary");
+    assert.equal(
+      seo.title,
+      "house - English-Portuguese Dictionary | PortDict.com",
+    );
     assert.equal(seo.canonicalPath, "/en/house");
     assert.match(seo.description, /A building for people to live in/);
     assert.match(seo.description, /Portuguese translation: casa/);
@@ -53,6 +67,9 @@ describe("buildLemmaSeo", () => {
     });
 
     assert.equal(seo.canonicalPath, "/pt/como-conjunction");
-    assert.match(seo.description, /meanings, translations, examples, and usage/);
+    assert.match(
+      seo.description,
+      /meanings, translations, examples, and usage/,
+    );
   });
 });

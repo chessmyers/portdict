@@ -1,4 +1,5 @@
 import { formatPartOfSpeech } from "./dictionary/formatters";
+import { buildSiteTitle } from "./site";
 
 type LemmaSeoInput = {
   text: string;
@@ -53,7 +54,9 @@ export function buildLemmaSeo(lemma: LemmaSeoInput): LemmaSeo {
   const languageSegment = lemma.language === "PT" ? "pt" : "en";
 
   return {
-    title: `${lemma.text} - ${dictionaryDirection} Dictionary`,
+    title: buildSiteTitle(
+      `${lemma.text} - ${dictionaryDirection} Dictionary`,
+    ),
     description: finishDescription(descriptionParts.join(". ")),
     canonicalPath: `/${languageSegment}/${encodeURIComponent(lemma.slug)}`,
   };

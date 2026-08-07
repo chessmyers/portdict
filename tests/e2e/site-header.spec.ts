@@ -1,11 +1,21 @@
 import { expect, test } from "@playwright/test";
 import { GRAMMAR_GUIDES } from "../../lib/grammar/guides";
+import { SITE_DESCRIPTOR, SITE_NAME } from "../../lib/site";
 
 test("desktop navigation opens the grammar menu and reaches a guide", async ({
   page,
 }) => {
   await page.setViewportSize({ width: 1280, height: 800 });
   await page.goto("/");
+
+  const homeLink = page.getByRole("link", { name: `${SITE_NAME} home` });
+  await expect(homeLink).toBeVisible();
+  await expect(homeLink.getByText("PL", { exact: true })).toBeVisible();
+  await expect(homeLink.getByText(SITE_NAME, { exact: true })).toBeVisible();
+  await expect(
+    homeLink.getByText(SITE_DESCRIPTOR, { exact: true }),
+  ).toBeVisible();
+  await expect(page).toHaveTitle(`${SITE_NAME} | ${SITE_DESCRIPTOR}`);
 
   const grammarButton = page.getByRole("button", { name: "Grammar" });
   await expect(grammarButton).toBeVisible();
@@ -37,6 +47,21 @@ test("mobile navigation fits the viewport and closes on Escape", async ({
 }) => {
   await page.setViewportSize({ width: 375, height: 812 });
   await page.goto("/");
+
+  const homeLink = page.getByRole("link", { name: `${SITE_NAME} home` });
+  await expect(homeLink).toBeVisible();
+  const descriptor = homeLink.getByText(SITE_DESCRIPTOR, { exact: true });
+  await expect(descriptor).toBeVisible();
+  expect(
+    await descriptor.evaluate(
+      (element) => element.scrollWidth <= element.clientWidth,
+    ),
+  ).toBe(true);
+  expect(
+    await page.evaluate(
+      () => document.documentElement.scrollWidth <= window.innerWidth,
+    ),
+  ).toBe(true);
 
   const menuButton = page.getByRole("button", { name: "Menu" });
   await menuButton.click();

@@ -1,7 +1,8 @@
-# English-Portuguese Dictionary
+# PortDict.com
 
-A Next.js dictionary application for resolving English and Portuguese lemmas,
-inflected forms, meanings, translations, examples, and verb conjugations.
+PortDict.com is a Next.js English–Portuguese dictionary application for
+resolving lemmas, inflected forms, meanings, translations, examples, and verb
+conjugations.
 
 ## Stack
 
@@ -46,10 +47,10 @@ pipeline to add real lexical coverage.
 Copy `.env.example` to `.env` for local development. Do not commit `.env` or
 production credentials.
 
-| Variable | Required | Purpose |
-| --- | --- | --- |
-| `DATABASE_URL` | Always | PostgreSQL connection string used by Prisma at build time, runtime, migration, seed, and import time. Production URLs should require SSL. Use the provider's pooled runtime URL when it is compatible with Prisma's `pg` adapter. |
-| `SITE_URL` | Production | Exact public origin used for canonical metadata, for example `https://dictionary.example.com`. Include the scheme and omit the trailing slash. |
+| Variable       | Required   | Purpose                                                                                                                                                                                                                           |
+| -------------- | ---------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `DATABASE_URL` | Always     | PostgreSQL connection string used by Prisma at build time, runtime, migration, seed, and import time. Production URLs should require SSL. Use the provider's pooled runtime URL when it is compatible with Prisma's `pg` adapter. |
+| `SITE_URL`     | Production | Exact public origin used for canonical metadata, for example `https://portdict.com`. Include the scheme and omit the trailing slash.                                                                                              |
 
 If a managed database integration creates a connection variable with another
 name, copy or map its value to `DATABASE_URL`. Keep production and preview

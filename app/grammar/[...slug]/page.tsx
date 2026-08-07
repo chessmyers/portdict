@@ -7,6 +7,7 @@ import {
   getGrammarGuideBySegments,
 } from "@/lib/grammar/guides";
 import { buildGuideMetadata } from "@/lib/grammar/metadata";
+import { buildSiteTitle } from "@/lib/site";
 
 type GrammarGuidePageProps = {
   params: Promise<{ slug: string[] }>;
@@ -26,7 +27,7 @@ export async function generateMetadata({
 
   if (!guide) {
     return {
-      title: "Grammar guide not found",
+      title: buildSiteTitle("Grammar guide not found"),
       robots: { index: false, follow: false },
     };
   }
