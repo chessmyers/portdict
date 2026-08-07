@@ -43,6 +43,8 @@ describe("grammar guide registry", () => {
       "Pretérito perfeito simples",
     );
     assert.equal(getGrammarGuideBySegments(["not-configured"]), null);
+    assert.equal(getGuideByPath("/grammar"), null);
+    assert.equal(getGuideByPath("/grammar/ambiguity-and-context"), null);
   });
 
   it("maps every displayed finite conjugation section to a guide", () => {
@@ -102,7 +104,6 @@ describe("grammar guide registry", () => {
 });
 
 const expectedGrammarPaths = [
-  "/grammar/ambiguity-and-context",
   "/grammar/brazilian-vs-european-portuguese",
   "/grammar/gender-and-number",
   "/grammar/lemmas-and-forms",

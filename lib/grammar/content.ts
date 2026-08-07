@@ -8,15 +8,12 @@ const GUIDE_CONTENT_LOADERS: Record<
   string,
   () => Promise<GuideContentModule>
 > = {
-  "/grammar": () => import("@/content/grammar/index.mdx"),
   "/grammar/lemmas-and-forms": () =>
     import("@/content/grammar/lemmas-and-forms.mdx"),
   "/grammar/parts-of-speech": () =>
     import("@/content/grammar/parts-of-speech.mdx"),
   "/grammar/gender-and-number": () =>
     import("@/content/grammar/gender-and-number.mdx"),
-  "/grammar/ambiguity-and-context": () =>
-    import("@/content/grammar/ambiguity-and-context.mdx"),
   "/grammar/brazilian-vs-european-portuguese": () =>
     import("@/content/grammar/brazilian-vs-european-portuguese.mdx"),
   "/grammar/verb-conjugations": () =>

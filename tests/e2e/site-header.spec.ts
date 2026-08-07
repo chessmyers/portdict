@@ -1,7 +1,7 @@
 import { expect, test } from "@playwright/test";
 import { GRAMMAR_GUIDES } from "../../lib/grammar/guides";
 
-test("desktop navigation opens the grammar menu and reaches its hub", async ({
+test("desktop navigation opens the grammar menu and reaches a guide", async ({
   page,
 }) => {
   await page.setViewportSize({ width: 1280, height: 800 });
@@ -18,6 +18,12 @@ test("desktop navigation opens the grammar menu and reaches its hub", async ({
   await expect(
     page.getByRole("link", { name: "Brazilian vs. European Portuguese" }),
   ).toBeVisible();
+  await expect(
+    page.getByRole("link", { name: "Portuguese grammar" }),
+  ).toHaveCount(0);
+  await expect(
+    page.getByRole("link", { name: "Ambiguity and context" }),
+  ).toHaveCount(0);
   await verbConjugations.click();
 
   await expect(page).toHaveURL(/\/grammar\/verb-conjugations$/);
@@ -35,7 +41,7 @@ test("mobile navigation fits the viewport and closes on Escape", async ({
   const menuButton = page.getByRole("button", { name: "Menu" });
   await menuButton.click();
   await expect(
-    page.getByRole("link", { name: "Portuguese grammar" }),
+    page.getByRole("link", { name: "Verb conjugations" }),
   ).toBeVisible();
   await expect(
     page.getByRole("link", { name: "Brazilian vs. European Portuguese" }),
@@ -48,7 +54,7 @@ test("mobile navigation fits the viewport and closes on Escape", async ({
 
   await page.keyboard.press("Escape");
   await expect(
-    page.getByRole("link", { name: "Portuguese grammar" }),
+    page.getByRole("link", { name: "Verb conjugations" }),
   ).toBeHidden();
   await expect(menuButton).toBeFocused();
 });
@@ -78,13 +84,11 @@ test("the Brazilian and European Portuguese guide compares both varieties access
 
   const breadcrumb = page.getByRole("navigation", { name: "Breadcrumb" });
   await expect(
-    breadcrumb.getByRole("link", { name: "Portuguese grammar" }),
-  ).toHaveAttribute("href", "/grammar");
-
-  await page.goto("/grammar");
+    breadcrumb.getByRole("link", { name: "Dictionary" }),
+  ).toHaveAttribute("href", "/");
   await expect(
-    page.getByRole("link", { name: /Brazilian vs\. European Portuguese/ }),
-  ).toHaveAttribute("href", "/grammar/brazilian-vs-european-portuguese");
+    breadcrumb.getByRole("link", { name: "Portuguese grammar" }),
+  ).toHaveCount(0);
 });
 
 test("all configured guides render starter content and unknown routes are missing", async ({
@@ -104,6 +108,14 @@ test("all configured guides render starter content and unknown routes are missin
   const missingBody = await missingResponse.text();
   expect(missingBody).toContain("We could not find that dictionary entry.");
   expect(missingBody).toContain("noindex");
+
+  for (const removedPath of [
+    "/grammar",
+    "/grammar/ambiguity-and-context",
+  ]) {
+    const removedResponse = await request.get(removedPath);
+    expect(removedResponse.status(), removedPath).toBe(404);
+  }
 });
 
 test("a tense lesson follows the authoring order and exposes bilingual practice", async ({

@@ -15,22 +15,12 @@ export type GrammarGuide = {
 
 export const GRAMMAR_GUIDES = [
   {
-    path: "/grammar",
-    titlePt: "Gramática portuguesa",
-    titleEn: "Portuguese grammar",
-    summary:
-      "Explore the word forms and grammatical patterns that appear throughout the dictionary.",
-    parentPath: null,
-    status: "draft",
-    sectionLabel: "Grammar guide",
-  },
-  {
     path: "/grammar/lemmas-and-forms",
     titlePt: "Lemas e formas",
     titleEn: "Lemmas and word forms",
     summary:
       "Learn how dictionary headwords relate to plurals, conjugations, and other inflected forms.",
-    parentPath: "/grammar",
+    parentPath: null,
     status: "draft",
     sectionLabel: "Grammar guide",
   },
@@ -40,7 +30,7 @@ export const GRAMMAR_GUIDES = [
     titleEn: "Parts of speech",
     summary:
       "Understand the grammatical labels used for nouns, verbs, adjectives, adverbs, and other words.",
-    parentPath: "/grammar",
+    parentPath: null,
     status: "draft",
     sectionLabel: "Grammar guide",
   },
@@ -50,17 +40,7 @@ export const GRAMMAR_GUIDES = [
     titleEn: "Gender and number",
     summary:
       "See how Portuguese words change for masculine, feminine, singular, and plural agreement.",
-    parentPath: "/grammar",
-    status: "draft",
-    sectionLabel: "Grammar guide",
-  },
-  {
-    path: "/grammar/ambiguity-and-context",
-    titlePt: "Ambiguidade e contexto",
-    titleEn: "Ambiguity and context",
-    summary:
-      "Learn why one spelling can have several meanings or grammatical roles and how context resolves it.",
-    parentPath: "/grammar",
+    parentPath: null,
     status: "draft",
     sectionLabel: "Grammar guide",
   },
@@ -70,7 +50,7 @@ export const GRAMMAR_GUIDES = [
     titleEn: "Verb conjugations",
     summary:
       "Learn how Portuguese verb forms express mood, tense, person, and number.",
-    parentPath: "/grammar",
+    parentPath: null,
     status: "draft",
     sectionLabel: "Grammar guide",
   },
@@ -264,7 +244,7 @@ export const GRAMMAR_GUIDES = [
     titleEn: "Brazilian vs. European Portuguese",
     summary:
       "Compare common differences in pronunciation, grammar, vocabulary, and spelling, and learn how the dictionary presents regional usage.",
-    parentPath: "/grammar",
+    parentPath: null,
     status: "draft",
     sectionLabel: "Grammar guide",
   },
@@ -281,12 +261,10 @@ export const GRAMMAR_GUIDES = [
 ] satisfies readonly GrammarGuide[];
 
 export const HEADER_GRAMMAR_PATHS = [
-  "/grammar",
   "/grammar/verb-conjugations",
   "/grammar/lemmas-and-forms",
   "/grammar/gender-and-number",
   "/grammar/parts-of-speech",
-  "/grammar/ambiguity-and-context",
   "/grammar/brazilian-vs-european-portuguese",
 ] as const;
 

@@ -70,7 +70,7 @@ const HeaderNavigation = () => {
   }, [openMenu]);
 
   const closeMenu = () => setOpenMenu(null);
-  const grammarIsActive = pathname === "/grammar" || pathname.startsWith("/grammar/");
+  const grammarIsActive = pathname.startsWith("/grammar/");
 
   return (
     <nav
