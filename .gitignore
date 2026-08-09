@@ -3,7 +3,10 @@ node_modules
 out
 dist
 coverage
+.venv-dictionary/
 .env
 .env*.local
 *.tsbuildinfo
 .next-dev.*.log
+scripts/dictionary-generation/output/
+scripts/dictionary-generation/work/
