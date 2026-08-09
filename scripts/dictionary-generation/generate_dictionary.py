@@ -24,11 +24,10 @@ from functools import lru_cache
 from pathlib import Path
 from typing import Any, Iterable, Sequence
 
-
 SCHEMA_VERSION = 1
 RUN_STATE_VERSION = 1
 DEFAULT_MODEL = "gpt-5.6-luna"
-DEFAULT_SPACY_MODEL = "pt_core_news_sm"
+DEFAULT_SPACY_MODEL = "pt_core_news_lg"
 DEFAULT_BATCH_SIZE = 1_000
 DEFAULT_MAX_ATTEMPTS = 3
 DEFAULT_POLL_SECONDS = 60
@@ -90,18 +89,28 @@ def _build_expected_verb_slots() -> tuple[tuple[str, str, str | None, str | None
     slots: list[tuple[str, str, str | None, str | None]] = []
 
     for tense in ("present", "preterite", "imperfect", "pluperfect", "future"):
-        slots.extend(("indicative", tense, person, number) for person, number in PERSON_SLOTS)
+        slots.extend(
+            ("indicative", tense, person, number) for person, number in PERSON_SLOTS
+        )
 
-    slots.extend(("conditional", "present", person, number) for person, number in PERSON_SLOTS)
+    slots.extend(
+        ("conditional", "present", person, number) for person, number in PERSON_SLOTS
+    )
 
     for tense in ("present", "imperfect", "future"):
-        slots.extend(("subjunctive", tense, person, number) for person, number in PERSON_SLOTS)
+        slots.extend(
+            ("subjunctive", tense, person, number) for person, number in PERSON_SLOTS
+        )
 
     imperative_slots = PERSON_SLOTS[1:]
     for tense in ("affirmative", "negative"):
-        slots.extend(("imperative", tense, person, number) for person, number in imperative_slots)
+        slots.extend(
+            ("imperative", tense, person, number) for person, number in imperative_slots
+        )
 
-    slots.extend(("infinitive", "personal", person, number) for person, number in PERSON_SLOTS)
+    slots.extend(
+        ("infinitive", "personal", person, number) for person, number in PERSON_SLOTS
+    )
     slots.extend(
         (
             ("infinitive", "impersonal", None, None),
@@ -188,7 +197,9 @@ def normalize_search_term(value: str) -> str:
 
     value = value.strip().lower()
     value = unicodedata.normalize("NFD", value)
-    value = "".join(character for character in value if not "\u0300" <= character <= "\u036f")
+    value = "".join(
+        character for character in value if not "\u0300" <= character <= "\u036f"
+    )
     value = _trim_edge_punctuation_symbols_and_space(value)
     return re.sub(r"\s+", " ", value)
 
@@ -249,7 +260,9 @@ def read_word_file(path: Path, limit: int | None = None) -> tuple[list[str], int
     return words, blank_count, duplicate_count
 
 
-def analyze_words_with_spacy(words: Sequence[str], model_name: str) -> list[list[dict[str, str]]]:
+def analyze_words_with_spacy(
+    words: Sequence[str], model_name: str
+) -> list[list[dict[str, str]]]:
     try:
         import spacy  # type: ignore[import-not-found]
     except ImportError as error:
@@ -281,7 +294,9 @@ def analyze_words_with_spacy(words: Sequence[str], model_name: str) -> list[list
         analyses.append(tokens)
 
     if len(analyses) != len(words):
-        raise GenerationError("spaCy returned a different number of documents than requested.")
+        raise GenerationError(
+            "spaCy returned a different number of documents than requested."
+        )
     return analyses
 
 
@@ -295,7 +310,9 @@ def make_initial_specs(
             normalized_word=normalize_search_term(word),
             spacy_analysis=analysis,
         )
-        for index, (word, analysis) in enumerate(zip(words, analyses, strict=True), start=1)
+        for index, (word, analysis) in enumerate(
+            zip(words, analyses, strict=True), start=1
+        )
     ]
 
 
@@ -305,7 +322,9 @@ def make_repair_specs(
 ) -> list[WordRequestSpec]:
     specs: list[WordRequestSpec] = []
 
-    for (lemma, part_of_speech), analysis in zip(missing_identities, analyses, strict=True):
+    for (lemma, part_of_speech), analysis in zip(
+        missing_identities, analyses, strict=True
+    ):
         digest = hashlib.sha256(
             f"{surface_identity(lemma)}\0{part_of_speech}".encode("utf-8")
         ).hexdigest()[:20]
@@ -490,7 +509,9 @@ def _validate_analysis(analysis: Any, surface_word: str, path: str) -> None:
     if analysis.get("gender") not in {*GENDERS, None}:
         raise ResponseValidationError(f"{path}.gender is invalid")
     if not _is_optional_string(analysis.get("formDescription")):
-        raise ResponseValidationError(f"{path}.formDescription must be a string or null")
+        raise ResponseValidationError(
+            f"{path}.formDescription must be a string or null"
+        )
 
     morphology = analysis.get("morphology")
     _validate_morphology(morphology, f"{path}.morphology")
@@ -505,9 +526,7 @@ def _validate_analysis(analysis: Any, surface_word: str, path: str) -> None:
     for sense_index, sense in enumerate(senses):
         _validate_sense(sense, f"{path}.senses[{sense_index}]")
     for conjugation_index, conjugation in enumerate(conjugations):
-        _validate_conjugation(
-            conjugation, f"{path}.conjugations[{conjugation_index}]"
-        )
+        _validate_conjugation(conjugation, f"{path}.conjugations[{conjugation_index}]")
 
     is_headword = surface_identity(surface_word) == surface_identity(lemma)
     if is_headword:
@@ -522,9 +541,10 @@ def _validate_analysis(analysis: Any, surface_word: str, path: str) -> None:
             raise ResponseValidationError(
                 f"{path} is an inflected analysis and must not contain senses or conjugations"
             )
-        if not isinstance(analysis.get("formDescription"), str) or not analysis[
-            "formDescription"
-        ].strip():
+        if (
+            not isinstance(analysis.get("formDescription"), str)
+            or not analysis["formDescription"].strip()
+        ):
             raise ResponseValidationError(
                 f"{path} is an inflected analysis and needs formDescription"
             )
@@ -561,7 +581,9 @@ def _validate_sense(value: Any, path: str) -> None:
             raise ResponseValidationError(f"{translation_path}.context is invalid")
         examples = translation.get("examples")
         if not isinstance(examples, list) or not examples:
-            raise ResponseValidationError(f"{translation_path}.examples must not be empty")
+            raise ResponseValidationError(
+                f"{translation_path}.examples must not be empty"
+            )
         for example_index, example in enumerate(examples):
             example_path = f"{translation_path}.examples[{example_index}]"
             if not isinstance(example, dict):
@@ -581,11 +603,15 @@ def _validate_conjugation(value: Any, path: str) -> None:
         raise ResponseValidationError(f"{path}.description must be a string or null")
 
 
-def _validate_complete_verb_table(conjugations: Sequence[dict[str, Any]], path: str) -> None:
+def _validate_complete_verb_table(
+    conjugations: Sequence[dict[str, Any]], path: str
+) -> None:
     slots = [_conjugation_slot(item) for item in conjugations]
     duplicates = {slot for slot in slots if slots.count(slot) > 1}
     if duplicates:
-        raise ResponseValidationError(f"{path} has duplicate conjugation slots: {duplicates}")
+        raise ResponseValidationError(
+            f"{path} has duplicate conjugation slots: {duplicates}"
+        )
 
     missing = EXPECTED_VERB_SLOT_SET.difference(slots)
     extra = set(slots).difference(EXPECTED_VERB_SLOT_SET)
@@ -616,7 +642,9 @@ def _is_optional_string(value: Any) -> bool:
 
 
 def _is_headword_analysis(surface_word: str, analysis: dict[str, Any]) -> bool:
-    return surface_identity(surface_word) == surface_identity(analysis["canonicalLemma"])
+    return surface_identity(surface_word) == surface_identity(
+        analysis["canonicalLemma"]
+    )
 
 
 def chunk_request_specs_for_batch(
@@ -632,7 +660,9 @@ def chunk_request_specs_for_batch(
             raise GenerationError(
                 f"Request {spec.custom_id} alone exceeds the 200 MB Batch input limit."
             )
-        if current and (len(current) >= size or current_bytes + line_bytes > MAX_BATCH_FILE_BYTES):
+        if current and (
+            len(current) >= size or current_bytes + line_bytes > MAX_BATCH_FILE_BYTES
+        ):
             chunks.append(current)
             current = []
             current_bytes = 0
@@ -700,9 +730,13 @@ def process_batch_result_files(
                     )
                 body = response.get("body")
                 if not isinstance(body, dict):
-                    raise ResponseValidationError("batch response body must be an object")
+                    raise ResponseValidationError(
+                        "batch response body must be an object"
+                    )
                 payload = json.loads(extract_response_text(body))
-                successes[custom_id] = validate_word_analysis(payload, spec_by_id[custom_id])
+                successes[custom_id] = validate_word_analysis(
+                    payload, spec_by_id[custom_id]
+                )
                 failures.pop(custom_id, None)
             except (json.JSONDecodeError, ResponseValidationError, TypeError) as error:
                 failures[custom_id] = f"line {line_number}: {error}"
@@ -712,7 +746,9 @@ def process_batch_result_files(
             custom_id = line.get("custom_id")
             if isinstance(custom_id, str) and custom_id in spec_by_id:
                 seen.add(custom_id)
-                failures[custom_id] = f"error line {line_number}: {line.get('error', line)}"
+                failures[custom_id] = (
+                    f"error line {line_number}: {line.get('error', line)}"
+                )
 
     for custom_id in spec_by_id.keys() - seen:
         failures[custom_id] = "batch returned no output or error line"
@@ -730,7 +766,9 @@ def _read_jsonl(path: Path) -> Iterable[tuple[int, dict[str, Any]]]:
             try:
                 value = json.loads(raw_line)
             except json.JSONDecodeError as error:
-                raise GenerationError(f"Invalid JSONL in {path}:{line_number}: {error}") from error
+                raise GenerationError(
+                    f"Invalid JSONL in {path}:{line_number}: {error}"
+                ) from error
             if isinstance(value, dict):
                 yield line_number, value
 
@@ -749,7 +787,10 @@ def find_missing_lemma_identities(
         if not spec:
             continue
         for analysis in payload["analyses"]:
-            display_identity = (analysis["canonicalLemma"].strip(), analysis["partOfSpeech"])
+            display_identity = (
+                analysis["canonicalLemma"].strip(),
+                analysis["partOfSpeech"],
+            )
             identity = _lexeme_identity(*display_identity)
             referenced.setdefault(identity, display_identity)
             if _is_headword_analysis(spec.surface_word, analysis):
@@ -763,7 +804,9 @@ def find_missing_lemma_identities(
         for analysis in payload["analyses"]
     }
     missing = referenced_by_inputs.difference(full_identities)
-    return sorted((referenced[identity] for identity in missing), key=_identity_sort_key)
+    return sorted(
+        (referenced[identity] for identity in missing), key=_identity_sort_key
+    )
 
 
 def _lexeme_identity(lemma: str, part_of_speech: str) -> tuple[str, str]:
@@ -771,7 +814,9 @@ def _lexeme_identity(lemma: str, part_of_speech: str) -> tuple[str, str]:
 
 
 def _identity_sort_key(identity: tuple[str, str]) -> tuple[str, int]:
-    return normalize_search_term(identity[0]), PART_OF_SPEECH_ORDER.get(identity[1], 999)
+    return normalize_search_term(identity[0]), PART_OF_SPEECH_ORDER.get(
+        identity[1], 999
+    )
 
 
 def assemble_dataset(
@@ -872,7 +917,10 @@ def _merge_headword_analysis(builder: dict[str, Any], analysis: dict[str, Any]) 
         _merge_translations(existing["translations"], sense["translations"])
 
     for conjugation in analysis["conjugations"]:
-        key = (*_conjugation_slot(conjugation), normalize_search_term(conjugation["form"]))
+        key = (
+            *_conjugation_slot(conjugation),
+            normalize_search_term(conjugation["form"]),
+        )
         builder["conjugations"].setdefault(key, _clean_conjugation(conjugation))
 
 
@@ -932,7 +980,11 @@ def _attach_inflected_form(
     description = _clean_optional_string(analysis.get("formDescription"))
     morphology = analysis["morphology"]
 
-    if analysis["partOfSpeech"] == "VERB" and morphology["mood"] and morphology["tense"]:
+    if (
+        analysis["partOfSpeech"] == "VERB"
+        and morphology["mood"]
+        and morphology["tense"]
+    ):
         slot = (
             morphology["mood"],
             morphology["tense"],
@@ -962,7 +1014,7 @@ def _attach_inflected_form(
 
 
 def _assign_lexeme_keys(
-    builders: dict[tuple[str, str], dict[str, Any]]
+    builders: dict[tuple[str, str], dict[str, Any]],
 ) -> dict[tuple[str, str], str]:
     assigned: dict[tuple[str, str], str] = {}
     used: set[str] = set()
@@ -996,7 +1048,9 @@ def _finalize_lexeme(builder: dict[str, Any], lexeme_key: str) -> dict[str, Any]
     if builder.get("gender"):
         lexeme["gender"] = builder["gender"]
 
-    forms = sorted(builder["forms"].values(), key=lambda item: normalize_search_term(item["form"]))
+    forms = sorted(
+        builder["forms"].values(), key=lambda item: normalize_search_term(item["form"])
+    )
     if forms:
         lexeme["forms"] = [_without_none_values(item) for item in forms]
 
@@ -1102,14 +1156,18 @@ def validate_final_dataset(dataset: Any) -> None:
                 continue
             for sense_index, sense in enumerate(senses):
                 sense_path = f"{path}.senses[{sense_index}]"
-                translations = sense.get("translations") if isinstance(sense, dict) else None
+                translations = (
+                    sense.get("translations") if isinstance(sense, dict) else None
+                )
                 if not isinstance(translations, list) or not translations:
                     errors.append(f"{sense_path}.translations must be non-empty")
                     continue
                 for translation_index, translation in enumerate(translations):
                     translation_path = f"{sense_path}.translations[{translation_index}]"
                     examples = (
-                        translation.get("examples") if isinstance(translation, dict) else None
+                        translation.get("examples")
+                        if isinstance(translation, dict)
+                        else None
                     )
                     if not isinstance(examples, list) or not examples:
                         errors.append(f"{translation_path}.examples must be non-empty")
@@ -1180,7 +1238,9 @@ def _load_result_log(path: Path) -> dict[str, dict[str, Any]]:
     return results
 
 
-def _write_batch_input(path: Path, specs: Sequence[WordRequestSpec], model: str) -> None:
+def _write_batch_input(
+    path: Path, specs: Sequence[WordRequestSpec], model: str
+) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("w", encoding="utf-8", newline="\n") as handle:
         for spec in specs:
@@ -1419,7 +1479,9 @@ def _new_run(
         raise GenerationError(
             f"Work directory already exists: {work_dir}. Use --resume or choose another output name."
         )
-    words, blank_count, duplicate_count = read_word_file(options.input_path, options.limit)
+    words, blank_count, duplicate_count = read_word_file(
+        options.input_path, options.limit
+    )
     print(
         f"Loaded {len(words)} distinct words "
         f"({blank_count} blank and {duplicate_count} duplicate lines skipped).",
@@ -1467,9 +1529,7 @@ def _resume_run(
         "limit": options.limit,
     }
     mismatches = [
-        field
-        for field, value in expected.items()
-        if manifest.get(field) != value
+        field for field, value in expected.items() if manifest.get(field) != value
     ]
     if mismatches:
         raise GenerationError(
@@ -1493,7 +1553,9 @@ def run(options: CliOptions) -> None:
     manifest_path = work_dir / "manifest.json"
     requests_path = work_dir / "requests.json"
     results_path = work_dir / "results.jsonl"
-    failure_path = options.output_path.with_suffix(options.output_path.suffix + ".failures.json")
+    failure_path = options.output_path.with_suffix(
+        options.output_path.suffix + ".failures.json"
+    )
 
     if options.resume:
         manifest, all_specs = _resume_run(options, manifest_path, requests_path)
@@ -1538,7 +1600,9 @@ def run(options: CliOptions) -> None:
         if _lexeme_identity(*identity) not in existing_repairs
     ]
     if new_missing:
-        print(f"Preparing {len(new_missing)} missing-lemma repair requests.", flush=True)
+        print(
+            f"Preparing {len(new_missing)} missing-lemma repair requests.", flush=True
+        )
         repair_analyses = analyze_words_with_spacy(
             [identity[0] for identity in new_missing], options.spacy_model
         )
@@ -1572,7 +1636,9 @@ def run(options: CliOptions) -> None:
         unresolved_specs = [
             spec
             for spec in repair_specs
-            if _lexeme_identity(spec.required_lemma or "", spec.required_part_of_speech or "")
+            if _lexeme_identity(
+                spec.required_lemma or "", spec.required_part_of_speech or ""
+            )
             in {_lexeme_identity(*identity) for identity in remaining_missing}
         ]
         _write_failure_report(failure_path, unresolved_specs, manifest)
@@ -1596,13 +1662,23 @@ def parse_args(argv: Sequence[str] | None = None) -> CliOptions:
     parser = argparse.ArgumentParser(
         description="Generate an import-ready Portuguese dictionary JSON file through OpenAI Batch."
     )
-    parser.add_argument("input", type=Path, help="UTF-8 text file with one word per line")
-    parser.add_argument("output", type=Path, help="Final normalized dictionary JSON file")
+    parser.add_argument(
+        "input", type=Path, help="UTF-8 text file with one word per line"
+    )
+    parser.add_argument(
+        "output", type=Path, help="Final normalized dictionary JSON file"
+    )
     parser.add_argument("--batch-size", type=int, default=DEFAULT_BATCH_SIZE)
     parser.add_argument("--max-attempts", type=int, default=DEFAULT_MAX_ATTEMPTS)
     parser.add_argument("--poll-seconds", type=int, default=DEFAULT_POLL_SECONDS)
-    parser.add_argument("--limit", type=int, help="Only process the first N distinct words")
-    parser.add_argument("--resume", action="store_true", help="Resume the saved run for this output name")
+    parser.add_argument(
+        "--limit", type=int, help="Only process the first N distinct words"
+    )
+    parser.add_argument(
+        "--resume",
+        action="store_true",
+        help="Resume the saved run for this output name",
+    )
     args = parser.parse_args(argv)
 
     if not 1 <= args.batch_size <= MAX_BATCH_REQUESTS:
