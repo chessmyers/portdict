@@ -3,9 +3,29 @@ import { Fraunces, Geist } from 'next/font/google'
 import "./globals.css";
 import SiteHeader from "@/components/layout/site-header";
 import { buildSiteTitle, SITE_NAME } from "@/lib/site";
+import { THEME_STORAGE_KEY } from "@/lib/theme";
 
 const geist = Geist({ subsets: ['latin'], variable: '--font-sans' })
 const fraunces = Fraunces({ subsets: ['latin'], variable: '--font-serif' })
+
+const themeInitializationScript = `
+  (function () {
+    var savedTheme = null;
+
+    try {
+      savedTheme = window.localStorage.getItem(${JSON.stringify(THEME_STORAGE_KEY)});
+    } catch (_) {}
+
+    var theme = savedTheme === "light" || savedTheme === "dark"
+      ? savedTheme
+      : window.matchMedia("(prefers-color-scheme: dark)").matches
+        ? "dark"
+        : "light";
+
+    document.documentElement.dataset.theme = theme;
+    document.documentElement.style.colorScheme = theme;
+  })();
+`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(
@@ -28,7 +48,14 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`bg-background ${geist.variable} ${fraunces.variable}`}>
+    <html
+      lang="en"
+      className={`bg-background ${geist.variable} ${fraunces.variable}`}
+      suppressHydrationWarning
+    >
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: themeInitializationScript }} />
+      </head>
       <body className="font-sans antialiased">
         <SiteHeader />
         {children}

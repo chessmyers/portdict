@@ -254,7 +254,7 @@ function SuggestionList({
         </li>
       ) : null}
       {fetchState === "error" ? (
-        <li className="px-4 py-3 text-sm text-red-700" role="presentation">
+        <li className="px-4 py-3 text-sm text-destructive" role="presentation">
           Suggestions are unavailable. Press Search to continue.
         </li>
       ) : null}

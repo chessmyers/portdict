@@ -12,6 +12,11 @@
   --color-muted-foreground: var(--muted-foreground);
   --color-accent-foreground: var(--accent-foreground);
   --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+  --color-info: var(--info);
+  --color-info-foreground: var(--info-foreground);
 }
 
 :root {
@@ -26,6 +31,40 @@
   --muted-foreground: #57534e;
   --accent-foreground: #047857;
   --border: #d6d3d1;
+  --destructive: #b91c1c;
+  --warning: #b45309;
+  --warning-foreground: #78350f;
+  --info: #0369a1;
+  --info-foreground: #0c4a6e;
+  color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+  --background: #111713;
+  --foreground: #ecf3ee;
+  --card: #18201b;
+  --card-foreground: #f7faf8;
+  --primary: #34d399;
+  --primary-foreground: #052e22;
+  --secondary: #263129;
+  --secondary-foreground: #d6e0d9;
+  --muted-foreground: #a7b4ab;
+  --accent-foreground: #6ee7b7;
+  --border: #3b4740;
+  --destructive: #f87171;
+  --warning: #f59e0b;
+  --warning-foreground: #fde68a;
+  --info: #38bdf8;
+  --info-foreground: #bae6fd;
+  color-scheme: dark;
+}
+
+:root[data-theme="dark"] .theme-toggle-moon {
+  display: none;
+}
+
+:root[data-theme="dark"] .theme-toggle-sun {
+  display: block;
 }
 
 html {

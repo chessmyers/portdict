@@ -8,6 +8,7 @@ import {
   HOW_TO_USE_PATH,
   getGuideByPath,
 } from "@/lib/grammar/guides";
+import ThemeToggle from "@/components/layout/theme-toggle";
 
 const grammarLinks = HEADER_GRAMMAR_PATHS.map((path) => {
   const guide = getGuideByPath(path);
@@ -76,7 +77,7 @@ const HeaderNavigation = () => {
     <nav
       ref={navigationRef}
       aria-label="Primary navigation"
-      className="relative shrink-0"
+      className="relative flex shrink-0 items-center gap-1"
     >
       <div className="hidden items-center gap-1 md:flex">
         <HeaderLink
@@ -140,7 +141,7 @@ const HeaderNavigation = () => {
         onClick={() =>
           setOpenMenu((current) => (current === "mobile" ? null : "mobile"))
         }
-        className={`${navigationControlClass(false)} md:hidden`}
+        className={`${navigationControlClass(false, true)} md:hidden`}
       >
         Menu
         <ChevronIcon isOpen={openMenu === "mobile"} />
@@ -181,6 +182,8 @@ const HeaderNavigation = () => {
           </HeaderMenuLink>
         </div>
       ) : null}
+
+      <ThemeToggle />
     </nav>
   );
 };
@@ -237,8 +240,8 @@ function HeaderMenuLink({
   );
 }
 
-function navigationControlClass(isActive: boolean) {
-  return `inline-flex min-h-10 items-center gap-1 rounded-lg px-3 text-sm font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary ${
+function navigationControlClass(isActive: boolean, isCompact = false) {
+  return `inline-flex min-h-10 items-center gap-1 rounded-lg ${isCompact ? "px-2" : "px-3"} text-sm font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary ${
     isActive
       ? "bg-secondary text-accent-foreground"
       : "text-secondary-foreground hover:bg-secondary hover:text-accent-foreground"

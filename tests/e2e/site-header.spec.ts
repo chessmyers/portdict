@@ -1,6 +1,53 @@
 import { expect, test } from "@playwright/test";
 import { GRAMMAR_GUIDES } from "../../lib/grammar/guides";
 import { SITE_DESCRIPTOR, SITE_NAME } from "../../lib/site";
+import { THEME_STORAGE_KEY } from "../../lib/theme";
+
+test("theme follows the system preference and persists an explicit choice", async ({
+  page,
+}) => {
+  await page.emulateMedia({ colorScheme: "light" });
+  await page.goto("/");
+
+  const root = page.locator("html");
+  const toggle = page.locator("[data-theme-toggle]");
+
+  await expect(root).toHaveAttribute("data-theme", "light");
+  await expect(toggle).toHaveAccessibleName("Switch to dark mode");
+  await expect(toggle.locator(".theme-toggle-moon")).toBeVisible();
+  await expect(toggle.locator(".theme-toggle-sun")).toBeHidden();
+
+  await page.emulateMedia({ colorScheme: "dark" });
+  await page.reload();
+
+  await expect(root).toHaveAttribute("data-theme", "dark");
+  await expect(toggle).toBeVisible();
+  await expect(toggle).toHaveAccessibleName("Switch to light mode");
+  await expect(toggle.locator(".theme-toggle-sun")).toBeVisible();
+  await expect(toggle.locator(".theme-toggle-moon")).toBeHidden();
+
+  await toggle.click();
+
+  await expect(root).toHaveAttribute("data-theme", "light");
+  await expect(
+    page.getByRole("button", { name: "Switch to dark mode" }),
+  ).toBeVisible();
+  await expect(toggle.locator(".theme-toggle-moon")).toBeVisible();
+  await expect(toggle.locator(".theme-toggle-sun")).toBeHidden();
+  expect(
+    await page.evaluate(
+      (storageKey) => localStorage.getItem(storageKey),
+      THEME_STORAGE_KEY,
+    ),
+  ).toBe("light");
+
+  await page.reload();
+
+  await expect(root).toHaveAttribute("data-theme", "light");
+  await expect(
+    page.getByRole("button", { name: "Switch to dark mode" }),
+  ).toBeVisible();
+});
 
 test("desktop navigation opens the grammar menu and reaches a guide", async ({
   page,
@@ -10,7 +57,7 @@ test("desktop navigation opens the grammar menu and reaches a guide", async ({
 
   const homeLink = page.getByRole("link", { name: `${SITE_NAME} home` });
   await expect(homeLink).toBeVisible();
-  await expect(homeLink.getByText("PL", { exact: true })).toBeVisible();
+  await expect(homeLink.getByText("PD", { exact: true })).toBeVisible();
   await expect(homeLink.getByText(SITE_NAME, { exact: true })).toBeVisible();
   await expect(
     homeLink.getByText(SITE_DESCRIPTOR, { exact: true }),
@@ -19,6 +66,15 @@ test("desktop navigation opens the grammar menu and reaches a guide", async ({
 
   const grammarButton = page.getByRole("button", { name: "Grammar" });
   await expect(grammarButton).toBeVisible();
+  const themeToggle = page.getByRole("button", { name: /Switch to .* mode/ });
+  const howToUseLink = page.getByRole("link", { name: "How to use" });
+  const [themeBox, howToUseBox] = await Promise.all([
+    themeToggle.boundingBox(),
+    howToUseLink.boundingBox(),
+  ]);
+  expect(themeBox).not.toBeNull();
+  expect(howToUseBox).not.toBeNull();
+  expect(themeBox!.x).toBeGreaterThan(howToUseBox!.x);
   await grammarButton.click();
 
   const verbConjugations = page.getByRole("link", {
@@ -64,6 +120,14 @@ test("mobile navigation fits the viewport and closes on Escape", async ({
   ).toBe(true);
 
   const menuButton = page.getByRole("button", { name: "Menu" });
+  const themeToggle = page.getByRole("button", { name: /Switch to .* mode/ });
+  const [themeBox, menuBox] = await Promise.all([
+    themeToggle.boundingBox(),
+    menuButton.boundingBox(),
+  ]);
+  expect(themeBox).not.toBeNull();
+  expect(menuBox).not.toBeNull();
+  expect(themeBox!.x).toBeGreaterThan(menuBox!.x);
   await menuButton.click();
   await expect(
     page.getByRole("link", { name: "Verb conjugations" }),

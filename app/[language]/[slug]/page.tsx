@@ -90,7 +90,7 @@ export default async function LemmaPage({
   return (
     <main className="min-h-screen px-4 py-5 sm:px-6 sm:py-8">
       <div className="mx-auto max-w-5xl">
-        <header className="border-b border-stone-300 pb-6">
+        <header className="border-b border-border pb-6">
           <SearchBox defaultQuery={searchedForm || lemma.text} />
         </header>
 
@@ -119,7 +119,7 @@ export default async function LemmaPage({
           {lemma.partOfSpeech === PartOfSpeech.VERB ? (
             <section
               aria-labelledby="conjugations-heading"
-              className="mt-8 border-t border-stone-300 pt-6"
+              className="mt-8 border-t border-border pt-6"
             >
               <SectionHeading id="conjugations-heading" title="Conjugations" />
               <div className="mt-5">

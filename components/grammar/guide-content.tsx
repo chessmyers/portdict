@@ -32,7 +32,7 @@ export function CommonMistake({ children }: { children: ReactNode }) {
   return (
     <aside
       aria-labelledby="common-mistake-heading"
-      className="rounded-xl border border-amber-300 bg-amber-50 p-5 my-3 text-amber-950"
+      className="my-3 rounded-xl border border-warning/40 bg-warning/10 p-5 text-warning-foreground"
     >
       <h3 id="common-mistake-heading" className="font-semibold">
         Common mistake
@@ -46,7 +46,7 @@ export function VariantNote({ children }: { children: ReactNode }) {
   return (
     <aside
       aria-labelledby="variant-note-heading"
-      className="rounded-xl border border-sky-200 bg-sky-50 p-5 my-3 text-sky-950"
+      className="my-3 rounded-xl border border-info/40 bg-info/10 p-5 text-info-foreground"
     >
       <h3 id="variant-note-heading" className="font-semibold">
         Portuguese variant note
@@ -66,7 +66,7 @@ export function TryDictionary({
   return (
     <Link
       href={`/search?q=${encodeURIComponent(term)}`}
-      className="inline-flex min-h-10 items-center rounded-lg bg-primary px-4 py-2 my-3 text-sm font-semibold text-primary-foreground transition-colors hover:bg-emerald-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+      className="my-3 inline-flex min-h-10 items-center rounded-lg bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
     >
       {label ?? `Look up “${term}” in the dictionary`}
     </Link>
