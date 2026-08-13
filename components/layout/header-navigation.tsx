@@ -166,7 +166,7 @@ function HeaderMenuLink({
       closeOnClick
       aria-current={isActive ? "page" : undefined}
       render={<Link href={href} />}
-      className="block rounded-lg px-3 py-2.5 text-sm font-medium text-secondary-foreground data-active:bg-secondary data-active:text-accent-foreground hover:bg-secondary hover:text-accent-foreground"
+      className="block rounded-lg px-3 py-2.5 text-sm font-medium text-foreground transition-colors data-active:bg-primary/10 data-active:text-primary data-active:hover:bg-primary/15 data-active:focus:bg-primary/15 hover:bg-primary/10 hover:text-primary focus:bg-primary/10 focus:text-primary"
     >
       {children}
     </NavigationMenuLink>
@@ -174,7 +174,7 @@ function HeaderMenuLink({
 }
 
 const navigationControlClass =
-  "min-h-10 gap-1 rounded-lg px-3 text-sm font-semibold text-secondary-foreground transition-colors hover:bg-secondary hover:text-accent-foreground data-active:bg-secondary data-active:text-accent-foreground focus:bg-secondary focus:text-accent-foreground";
+  "min-h-10 gap-1 rounded-lg px-3 text-sm font-semibold text-foreground transition-colors hover:bg-primary/10 hover:text-primary data-active:bg-primary/10 data-active:text-primary data-popup-open:bg-primary/10 data-popup-open:text-primary data-popup-open:hover:bg-primary/15 data-open:bg-primary/10 data-open:text-primary data-open:hover:bg-primary/15 focus:bg-primary/10 focus:text-primary";
 
 const navigationControlActiveClass =
-  "bg-secondary text-accent-foreground";
+  "bg-primary/10 text-primary";

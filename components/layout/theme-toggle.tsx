@@ -38,7 +38,7 @@ const ThemeToggle = () => {
         theme ? `Switch to ${theme === "dark" ? "light" : "dark"} mode` : "Toggle color theme"
       }
       onClick={toggleTheme}
-      className="inline-flex size-10 shrink-0 items-center justify-center rounded-lg text-secondary-foreground transition-colors hover:bg-secondary hover:text-accent-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+      className="inline-flex size-10 shrink-0 items-center justify-center rounded-lg text-foreground transition-colors hover:bg-primary/10 hover:text-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
     >
       <MoonIcon />
       <SunIcon />
