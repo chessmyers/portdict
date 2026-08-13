@@ -4,8 +4,9 @@ import "./globals.css";
 import SiteHeader from "@/components/layout/site-header";
 import { buildSiteTitle, SITE_NAME } from "@/lib/site";
 import { THEME_STORAGE_KEY } from "@/lib/theme";
+import { cn } from "@/lib/utils";
 
-const geist = Geist({ subsets: ['latin'], variable: '--font-sans' })
+const geist = Geist({subsets:['latin'],variable:'--font-sans'})
 const fraunces = Fraunces({ subsets: ['latin'], variable: '--font-serif' })
 
 const themeInitializationScript = `
@@ -50,7 +51,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`bg-background ${geist.variable} ${fraunces.variable}`}
+      className={cn("bg-background", fraunces.variable, "font-sans", geist.variable)}
       suppressHydrationWarning
     >
       <head>
