@@ -1,7 +1,7 @@
 import { SearchBox } from "@/components/search/search-box";
+import SearchTermButton from "@/components/search/search-term-button";
 import { Pill } from "@/components/ui/pill";
-import { Search, Sparkles } from "lucide-react";
-import Link from "next/link";
+import { Sparkles } from "lucide-react";
 
 export default function Home() {
   return (
@@ -15,11 +15,7 @@ export default function Home() {
         <div className="text-center">
           <Pill
             icon={
-              <Sparkles
-                aria-hidden="true"
-                className="size-4"
-                strokeWidth={2}
-              />
+              <Sparkles aria-hidden="true" className="size-4" strokeWidth={2} />
             }
             text="Your bridge between English and Portuguese"
           />
@@ -46,14 +42,11 @@ export default function Home() {
               { label: "como", href: "/search?q=como" },
               { label: "drink", href: "/search?q=drink" },
             ].map((example) => (
-              <Link
-                className="inline-flex min-h-11 items-center gap-2 rounded-xl border border-border bg-card px-4 py-2 font-semibold text-primary shadow-sm transition-[border-color,background-color,box-shadow] hover:border-primary/50 hover:bg-primary/5 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background"
-                href={example.href}
+              <SearchTermButton
                 key={example.href}
-              >
-                <Search aria-hidden="true" className="size-4" strokeWidth={2} />
-                {example.label}
-              </Link>
+                href={example.href}
+                label={example.label}
+              />
             ))}
           </div>
         </div>
