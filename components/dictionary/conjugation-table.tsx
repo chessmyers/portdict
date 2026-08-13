@@ -2,7 +2,12 @@
 
 import type { ConjugationForm, Lemma } from "@prisma/client";
 import Link from "next/link";
-import { useState } from "react";
+import {
+  Tabs,
+  TabsContent,
+  TabsList,
+  TabsTrigger,
+} from "@/components/ui/tabs";
 import { getConjugationGuideHref } from "@/lib/grammar/guides";
 
 type ConjugationTableProps = {
@@ -75,70 +80,68 @@ const ConjugationTable = ({ lemma }: ConjugationTableProps) => {
   ].sort((left, right) =>
     compareByPreferredOrder(left, right, MOOD_ORDER),
   );
-  const [activeMood, setActiveMood] = useState(moods[0] ?? "");
-  const selectedMood = moods.includes(activeMood) ? activeMood : moods[0];
-  const tenses = [
-    ...new Set(
-      lemma.conjugations
-        .filter(({ mood }) => mood === selectedMood)
-        .map(({ tense }) => tense),
-    ),
-  ].sort((left, right) =>
-    compareByPreferredOrder(left, right, TENSE_ORDER),
-  );
   const stem = getVerbStem(lemma.text);
 
   return (
-    <div>
+    <Tabs defaultValue={moods[0]} className="gap-0">
       <div className="sticky top-0 z-10 -mx-4 mb-6 bg-background/85 px-4 py-3 backdrop-blur">
-        <div
-          role="tablist"
+        <TabsList
           aria-label="Verb moods"
-          className="flex gap-1 overflow-x-auto rounded-lg border border-border bg-secondary/60 p-1"
+          className="h-auto w-full justify-start gap-1 overflow-x-auto overflow-y-hidden border border-border bg-secondary/60 p-1 group-data-horizontal/tabs:h-auto"
         >
           {moods.map((mood) => {
-            const isActive = mood === selectedMood;
             const [name, english] = getLabel(MOOD_LABELS, mood);
 
             return (
-              <button
+              <TabsTrigger
                 key={mood}
-                type="button"
-                role="tab"
-                aria-selected={isActive}
-                onClick={() => setActiveMood(mood)}
-                className={`flex-1 whitespace-nowrap rounded-md px-4 py-2 text-sm font-medium transition-colors ${
-                  isActive
-                    ? "bg-primary text-primary-foreground shadow-sm"
-                    : "text-muted-foreground hover:text-foreground"
-                }`}
+                value={mood}
+                className="px-4 py-2 text-muted-foreground data-active:bg-primary data-active:text-primary-foreground dark:data-active:bg-primary dark:data-active:text-primary-foreground"
               >
                 {name}
                 <span className="ml-1.5 hidden text-xs opacity-70 sm:inline">
                   {english}
                 </span>
-              </button>
+              </TabsTrigger>
             );
           })}
-        </div>
+        </TabsList>
       </div>
 
-      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        {tenses.map((tense) => (
-          <TenseCard
-            key={`${selectedMood}:${tense}`}
-            mood={selectedMood}
-            tense={tense}
-            conjugations={lemma.conjugations.filter(
-              (conjugation) =>
-                conjugation.mood === selectedMood &&
-                conjugation.tense === tense,
-            )}
-            stem={stem}
-          />
-        ))}
-      </div>
-    </div>
+      {moods.map((mood) => {
+        const tenses = [
+          ...new Set(
+            lemma.conjugations
+              .filter((conjugation) => conjugation.mood === mood)
+              .map(({ tense }) => tense),
+          ),
+        ].sort((left, right) =>
+          compareByPreferredOrder(left, right, TENSE_ORDER),
+        );
+
+        return (
+          <TabsContent
+            key={mood}
+            value={mood}
+            className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3"
+          >
+            {tenses.map((tense) => (
+              <TenseCard
+                key={`${mood}:${tense}`}
+                mood={mood}
+                tense={tense}
+                conjugations={lemma.conjugations.filter(
+                  (conjugation) =>
+                    conjugation.mood === mood &&
+                    conjugation.tense === tense,
+                )}
+                stem={stem}
+              />
+            ))}
+          </TabsContent>
+        );
+      })}
+    </Tabs>
   );
 };
 
