@@ -66,7 +66,7 @@ const components = {
     </div>
   ),
   thead: (props: ComponentPropsWithoutRef<"thead">) => (
-    <thead className="bg-secondary text-foreground" {...props} />
+    <thead className="bg-primary/10 text-foreground" {...props} />
   ),
   th: (props: ComponentPropsWithoutRef<"th">) => (
     <th className="border-b border-border px-4 py-3 font-semibold" {...props} />
