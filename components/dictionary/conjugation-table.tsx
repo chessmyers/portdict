@@ -119,7 +119,7 @@ const ConjugationTable = ({ lemma }: ConjugationTableProps) => {
       <div className="sticky top-0 z-10 -mx-4 mb-6 bg-background/85 px-4 py-3 backdrop-blur">
         <TabsList
           aria-label="Verb moods"
-          className="h-auto w-full justify-start gap-1 overflow-x-auto overflow-y-hidden border border-border bg-secondary/60 p-1 group-data-horizontal/tabs:h-auto"
+          className="h-auto w-full justify-start gap-1 overflow-x-auto overflow-y-hidden border border-border bg-muted p-1 shadow-sm group-data-horizontal/tabs:h-auto"
         >
           {moods.map((mood) => {
             const [name, english] = getLabel(MOOD_LABELS, mood);
@@ -128,7 +128,7 @@ const ConjugationTable = ({ lemma }: ConjugationTableProps) => {
               <TabsTrigger
                 key={mood}
                 value={mood}
-                className="px-4 py-2 text-muted-foreground data-active:bg-primary data-active:text-primary-foreground dark:data-active:bg-primary dark:data-active:text-primary-foreground"
+                className="conjugation-mood-tab px-4 py-2 text-muted-foreground data-active:shadow-sm"
               >
                 {name}
                 <span className="ml-1.5 hidden text-xs opacity-70 sm:inline">

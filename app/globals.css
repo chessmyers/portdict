@@ -144,6 +144,31 @@ input {
   font: inherit;
 }
 
+.conjugation-mood-tab[data-active] {
+  --conjugation-tab-check: rgb(0 0 0 / 6%);
+  background-color: var(--primary);
+  background-image:
+    linear-gradient(
+      45deg,
+      var(--conjugation-tab-check) 25%,
+      transparent 25%,
+      transparent 75%,
+      var(--conjugation-tab-check) 75%
+    ),
+    linear-gradient(
+      45deg,
+      var(--conjugation-tab-check) 25%,
+      transparent 25%,
+      transparent 75%,
+      var(--conjugation-tab-check) 75%
+    );
+  background-position:
+    0 0,
+    0.25rem 0.25rem;
+  background-size: 0.5rem 0.5rem;
+  color: var(--primary-foreground);
+}
+
 .dark {
   --background: oklch(0.145 0 0);
   --foreground: oklch(0.985 0 0);
