@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
+import SearchTermButton from "../search/search-term-button";
 
 export function Example({
   portuguese,
@@ -64,12 +65,10 @@ export function TryDictionary({
   label?: string;
 }) {
   return (
-    <Link
-      href={`/search?q=${encodeURIComponent(term)}`}
-      className="my-3 inline-flex min-h-10 items-center rounded-lg bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
-    >
-      {label ?? `Look up “${term}” in the dictionary`}
-    </Link>
+    <SearchTermButton
+      term={term}
+      label={label ?? `Look up “${term}” in the dictionary`}
+    />
   );
 }
 

@@ -3,6 +3,8 @@ import SearchTermButton from "@/components/search/search-term-button";
 import { Pill } from "@/components/ui/pill";
 import { Sparkles } from "lucide-react";
 
+const TRY_IT_TERMS = ["bebo", "casas", "como", "drink"] as const;
+
 export default function Home() {
   return (
     <main className="relative flex flex-1 items-center px-4 py-6 sm:px-6 sm:py-10">
@@ -36,17 +38,8 @@ export default function Home() {
           </div>
           <div className="mt-6 flex flex-wrap items-center justify-center gap-3 text-sm">
             <span className="mr-1 text-muted-foreground">Try</span>
-            {[
-              { label: "bebo", href: "/search?q=bebo" },
-              { label: "casas", href: "/search?q=casas" },
-              { label: "como", href: "/search?q=como" },
-              { label: "drink", href: "/search?q=drink" },
-            ].map((example) => (
-              <SearchTermButton
-                key={example.href}
-                href={example.href}
-                label={example.label}
-              />
+            {TRY_IT_TERMS.map((term) => (
+              <SearchTermButton key={term} term={term} />
             ))}
           </div>
         </div>
