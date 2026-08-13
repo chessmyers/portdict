@@ -1,4 +1,5 @@
 import { SearchBox } from "@/components/search/search-box";
+import { Badge } from "@/components/ui/badge";
 import { Sparkles } from "lucide-react";
 import Link from "next/link";
 
@@ -7,10 +8,13 @@ export default function Home() {
     <main className="min-h-screen px-4 py-6 sm:px-6 sm:py-10">
       <section className="mx-auto w-full max-w-7xl">
         <div className="text-center">
-          <div className="inline-flex items-center gap-2 rounded-full border border-border bg-card px-4 py-2 text-sm font-medium text-primary shadow-sm">
+          <Badge
+            variant="secondary"
+            className="gap-2 bg-card px-4 py-2 text-sm text-primary shadow-sm [&>svg]:size-4!"
+          >
             <Sparkles aria-hidden="true" className="size-4" strokeWidth={2} />
             <span>Your bridge between English and Portuguese</span>
-          </div>
+          </Badge>
           <h1 className="mx-auto mt-6 font-serif text-4xl leading-[1.05] text-foreground sm:text-5xl lg:whitespace-nowrap lg:text-[clamp(3rem,4vw,3.75rem)]">
             Search words, forms, and{" "}
             <span className="text-primary">translations.</span>
