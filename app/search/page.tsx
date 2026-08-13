@@ -8,7 +8,10 @@ import SearchNoExactMatchFound, {
 import { buildLemmaHref } from "@/lib/routes";
 import { resolveSearch, validateSearchQuery } from "@/lib/search";
 import type { SearchMatch } from "@/lib/search";
-import { formatPartOfSpeech, formatLanguage } from "@/lib/dictionary/formatters";
+import {
+  formatPartOfSpeech,
+  formatLanguage,
+} from "@/lib/dictionary/formatters";
 import { getSingleParam } from "@/lib/http/search-params";
 import { buildSiteTitle } from "@/lib/site";
 
@@ -119,10 +122,7 @@ export default async function SearchPage({ searchParams }: SearchPageProps) {
 
   return (
     <SearchPageShell query={query}>
-      <SearchNoExactMatchFound
-        query={query}
-        suggestions={result.suggestions}
-      />
+      <SearchNoExactMatchFound query={query} suggestions={result.suggestions} />
     </SearchPageShell>
   );
 }
@@ -137,7 +137,7 @@ function SearchPageShell({
   return (
     <main className="min-h-screen px-4 py-5 sm:px-6 sm:py-8">
       <div className="mx-auto max-w-4xl">
-        <header className="border-b border-border pb-6">
+        <header>
           <SearchBox defaultQuery={query} />
         </header>
         <div className="mt-8">{children}</div>

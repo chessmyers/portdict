@@ -11,14 +11,10 @@ type DictionaryLoadingProps = {
   width: keyof typeof pageWidthClasses;
 };
 
-const DictionaryLoading = ({
-  label,
-  title,
-  width,
-}: DictionaryLoadingProps) => (
+const DictionaryLoading = ({ label, title, width }: DictionaryLoadingProps) => (
   <main className="min-h-screen px-4 py-5 sm:px-6 sm:py-8">
     <div className={`mx-auto ${pageWidthClasses[width]}`}>
-      <header className="border-b border-border pb-6">
+      <header>
         <SearchBox />
       </header>
       <section

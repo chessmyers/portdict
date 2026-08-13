@@ -90,7 +90,7 @@ export default async function LemmaPage({
   return (
     <main className="min-h-screen px-4 py-5 sm:px-6 sm:py-8">
       <div className="mx-auto max-w-5xl">
-        <header className="border-b border-border pb-6">
+        <header>
           <SearchBox defaultQuery={searchedForm || lemma.text} />
         </header>
 
@@ -113,7 +113,10 @@ export default async function LemmaPage({
             summary={lemma.notes}
           />
 
-          <SectionHeading id="definitions-heading" title="Definitions &amp; translations" />
+          <SectionHeading
+            id="definitions-heading"
+            title="Definitions &amp; translations"
+          />
           <DefinitionsSection senses={lemma.definitions} image={lemma.image} />
 
           {lemma.partOfSpeech === PartOfSpeech.VERB ? (
