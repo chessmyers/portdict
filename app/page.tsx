@@ -5,7 +5,7 @@ export default function Home() {
   return (
     <main className="min-h-screen px-4 py-6 sm:px-6 sm:py-10">
       <section className="mx-auto w-full max-w-3xl">
-        <h1 className="text-3xl font-semibold text-foreground sm:text-4xl">
+        <h1 className="font-serif text-3xl leading-none text-foreground sm:text-6xl">
           Search words, forms, and translations.
         </h1>
         <p className="mt-4 max-w-2xl text-base leading-7 text-muted-foreground">
@@ -34,7 +34,7 @@ export default function Home() {
         </div>
 
         <div className="mt-10 border-t border-border pt-6">
-          <h2 className="text-base font-semibold text-foreground">
+          <h2 className="font-serif text-2xl text-foreground">
             Dictionary entries include
           </h2>
           <dl className="mt-4 grid gap-4 sm:grid-cols-3">
@@ -45,7 +45,9 @@ export default function Home() {
               </dd>
             </div>
             <div>
-              <dt className="text-sm font-semibold text-foreground">Examples</dt>
+              <dt className="text-sm font-semibold text-foreground">
+                Examples
+              </dt>
               <dd className="mt-1 text-sm leading-6 text-muted-foreground">
                 Portuguese sentences with English translations.
               </dd>
