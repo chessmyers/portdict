@@ -235,8 +235,9 @@ export function SearchBox({ defaultQuery = "" }: SearchBoxProps) {
         />
       </div>
       <button
+        data-active=""
         type="submit"
-        className="min-h-14 w-full rounded-lg bg-primary px-8 font-semibold text-primary-foreground shadow-sm transition-[background-color,box-shadow] hover:bg-primary/90 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-card sm:w-auto"
+        className="conjugation-mood-tab min-h-14 w-full cursor-pointer rounded-lg bg-primary px-8 font-semibold text-primary-foreground shadow-sm transition-[box-shadow,filter,transform] hover:-translate-y-0.5 hover:brightness-110 hover:shadow-md active:translate-y-0 active:brightness-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-card sm:w-auto"
       >
         Search
       </button>
