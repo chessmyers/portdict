@@ -11,7 +11,7 @@ export default function Home() {
         className="pointer-events-none absolute inset-0 bg-[url('/images/homepagebackground.webp')] bg-cover bg-center bg-no-repeat opacity-20"
       />
 
-      <section className="relative mx-auto w-full max-w-7xl">
+      <section className="relative mx-auto w-full max-w-7xl -translate-y-12 sm:-translate-y-14">
         <div className="text-center">
           <Badge
             variant="secondary"
