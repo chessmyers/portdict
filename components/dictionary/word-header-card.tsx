@@ -64,9 +64,9 @@ const WordHeaderCard = ({
         </p>
       </div>
       <div className="flex flex-wrap gap-2">
-        <LanguagePill language={language} />
+        <LanguagePill language={toTitleCase(language)} />
         <Pill text={toTitleCase(partOfSpeech)} />
-        {gender && <Pill text={gender} />}
+        {gender && <Pill text={toTitleCase(gender)} />}
       </div>
     </div>
 
