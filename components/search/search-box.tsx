@@ -2,7 +2,7 @@
 
 import { useEffect, useId, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
-import Pill from "@/components/ui/pill";
+import { Badge } from "@/components/ui/badge";
 import type { SuggestionResponseItem } from "@/lib/search";
 import { MAX_SEARCH_QUERY_LENGTH } from "@/lib/search/validation";
 import { formatLanguage, formatPartOfSpeech } from "@/lib/dictionary/formatters";
@@ -289,8 +289,12 @@ function SuggestionList({
                 <span className="font-serif text-lg text-card-foreground">
                   {suggestion.displayText}
                 </span>
-                <Pill text={formatPartOfSpeech(suggestion.partOfSpeech)} />
-                <Pill text={formatLanguage(suggestion.language)} />
+                <Badge variant="secondary">
+                  {formatPartOfSpeech(suggestion.partOfSpeech)}
+                </Badge>
+                <Badge variant="secondary">
+                  {formatLanguage(suggestion.language)}
+                </Badge>
               </span>
               <span className="mt-1 block text-sm text-muted-foreground">
                 {formatSuggestionDescription(suggestion)}
