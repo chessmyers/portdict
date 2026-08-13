@@ -1,7 +1,25 @@
 import { SearchBox } from "@/components/search/search-box";
 import { Badge } from "@/components/ui/badge";
-import { Search, Sparkles } from "lucide-react";
+import { BookOpen, Leaf, MessageCircle, Search, Sparkles, Table2 } from "lucide-react";
 import Link from "next/link";
+
+const dictionaryFeatures = [
+  {
+    title: "Lemmas",
+    description: "Root forms for plurals, conjugations, and aliases.",
+    icon: BookOpen,
+  },
+  {
+    title: "Examples",
+    description: "Portuguese sentences with English translations.",
+    icon: MessageCircle,
+  },
+  {
+    title: "Verb tables",
+    description: "Conjugations for seeded Portuguese verb entries.",
+    icon: Table2,
+  },
+];
 
 export default function Home() {
   return (
@@ -48,38 +66,49 @@ export default function Home() {
               </Link>
             ))}
           </div>
+        </div>
 
-          <div className="mt-10 border-t border-border pt-6">
-            <h2 className="font-serif text-2xl text-foreground">
+        <div className="mt-10 border-t border-border pt-8 sm:mt-12 sm:pt-10">
+          <div className="flex items-center justify-center gap-3 text-primary sm:gap-4">
+            <Leaf
+              aria-hidden="true"
+              className="size-5 -rotate-12 opacity-45 sm:size-6"
+              strokeWidth={1.75}
+            />
+            <h2 className="text-center font-serif text-2xl">
               Dictionary entries include
             </h2>
-            <dl className="mt-4 grid gap-4 sm:grid-cols-3">
-              <div>
-                <dt className="text-sm font-semibold text-foreground">
-                  Lemmas
-                </dt>
-                <dd className="mt-1 text-sm leading-6 text-muted-foreground">
-                  Root forms for plurals, conjugations, and aliases.
-                </dd>
-              </div>
-              <div>
-                <dt className="text-sm font-semibold text-foreground">
-                  Examples
-                </dt>
-                <dd className="mt-1 text-sm leading-6 text-muted-foreground">
-                  Portuguese sentences with English translations.
-                </dd>
-              </div>
-              <div>
-                <dt className="text-sm font-semibold text-foreground">
-                  Verb tables
-                </dt>
-                <dd className="mt-1 text-sm leading-6 text-muted-foreground">
-                  Conjugations for seeded Portuguese verb entries.
-                </dd>
-              </div>
-            </dl>
+            <Leaf
+              aria-hidden="true"
+              className="size-5 rotate-12 scale-x-[-1] opacity-45 sm:size-6"
+              strokeWidth={1.75}
+            />
           </div>
+
+          <dl className="mx-auto mt-6 grid w-full max-w-6xl gap-4 md:grid-cols-3 sm:mt-7 sm:gap-5">
+            {dictionaryFeatures.map((feature) => {
+              const Icon = feature.icon;
+
+              return (
+                <div
+                  className="flex items-start gap-4 rounded-2xl border border-border bg-card p-5 shadow-sm sm:p-6"
+                  key={feature.title}
+                >
+                  <div className="flex size-14 shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary">
+                    <Icon aria-hidden="true" className="size-7" strokeWidth={2} />
+                  </div>
+                  <div className="pt-1">
+                    <dt className="font-semibold text-card-foreground">
+                      {feature.title}
+                    </dt>
+                    <dd className="mt-1 text-sm leading-6 text-muted-foreground">
+                      {feature.description}
+                    </dd>
+                  </div>
+                </div>
+              );
+            })}
+          </dl>
         </div>
       </section>
     </main>
