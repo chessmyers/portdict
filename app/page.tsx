@@ -5,23 +5,24 @@ import Link from "next/link";
 export default function Home() {
   return (
     <main className="min-h-screen px-4 py-6 sm:px-6 sm:py-10">
-      <section className="mx-auto w-full max-w-5xl">
+      <section className="mx-auto w-full max-w-7xl">
         <div className="text-center">
           <div className="inline-flex items-center gap-2 rounded-full border border-border bg-card px-4 py-2 text-sm font-medium text-primary shadow-sm">
             <Sparkles aria-hidden="true" className="size-4" strokeWidth={2} />
             <span>Your bridge between English and Portuguese</span>
           </div>
-          <h1 className="mx-auto mt-6 max-w-5xl font-serif text-4xl leading-[1.05] text-foreground sm:text-5xl lg:text-6xl">
+          <h1 className="mx-auto mt-6 font-serif text-4xl leading-[1.05] text-foreground sm:text-5xl lg:whitespace-nowrap lg:text-[clamp(3rem,4vw,3.75rem)]">
             Search words, forms, and{" "}
             <span className="text-primary">translations.</span>
           </h1>
         </div>
 
+        <p className="mx-auto mt-5 max-w-4xl text-center text-base leading-7 text-muted-foreground lg:whitespace-nowrap">
+          Enter an English or Portuguese word. Inflected Portuguese forms
+          resolve to their root lemma.
+        </p>
+
         <div className="mx-auto w-full max-w-3xl">
-          <p className="mx-auto mt-5 max-w-2xl text-center text-base leading-7 text-muted-foreground">
-            Enter an English or Portuguese word. Inflected Portuguese forms
-            resolve to their root lemma.
-          </p>
           <div id="dictionary-search" className="mt-7 scroll-mt-24">
             <SearchBox />
           </div>
