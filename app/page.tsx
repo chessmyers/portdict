@@ -1,6 +1,13 @@
 import { SearchBox } from "@/components/search/search-box";
 import { Badge } from "@/components/ui/badge";
-import { BookOpen, Leaf, MessageCircle, Search, Sparkles, Table2 } from "lucide-react";
+import {
+  BookOpen,
+  Leaf,
+  MessageCircle,
+  Search,
+  Sparkles,
+  Table2,
+} from "lucide-react";
 import Link from "next/link";
 
 const dictionaryFeatures = [
@@ -23,8 +30,13 @@ const dictionaryFeatures = [
 
 export default function Home() {
   return (
-    <main className="min-h-screen px-4 py-6 sm:px-6 sm:py-10">
-      <section className="mx-auto w-full max-w-7xl">
+    <main className="relative min-h-screen px-4 py-6 sm:px-6 sm:py-10">
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 bg-[url('/images/homepagebackground.webp')] bg-cover bg-center bg-no-repeat opacity-20"
+      />
+
+      <section className="relative mx-auto w-full max-w-7xl">
         <div className="text-center">
           <Badge
             variant="secondary"
@@ -68,7 +80,7 @@ export default function Home() {
           </div>
         </div>
 
-        <div className="mt-10 border-t border-border pt-8 sm:mt-12 sm:pt-10">
+        <div className="mt-10 pt-8 sm:mt-12 sm:pt-10">
           <div className="flex items-center justify-center gap-3 text-primary sm:gap-4">
             <Leaf
               aria-hidden="true"
@@ -95,7 +107,11 @@ export default function Home() {
                   key={feature.title}
                 >
                   <div className="flex size-14 shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary">
-                    <Icon aria-hidden="true" className="size-7" strokeWidth={2} />
+                    <Icon
+                      aria-hidden="true"
+                      className="size-7"
+                      strokeWidth={2}
+                    />
                   </div>
                   <div className="pt-1">
                     <dt className="font-semibold text-card-foreground">
