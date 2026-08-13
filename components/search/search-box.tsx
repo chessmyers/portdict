@@ -7,7 +7,10 @@ import { Pill } from "@/components/ui/pill";
 import { Input } from "@/components/ui/input";
 import type { SuggestionResponseItem } from "@/lib/search";
 import { MAX_SEARCH_QUERY_LENGTH } from "@/lib/search/validation";
-import { formatLanguage, formatPartOfSpeech } from "@/lib/dictionary/formatters";
+import {
+  formatLanguage,
+  formatPartOfSpeech,
+} from "@/lib/dictionary/formatters";
 
 type SearchBoxProps = {
   defaultQuery?: string;
@@ -237,7 +240,7 @@ export function SearchBox({ defaultQuery = "" }: SearchBoxProps) {
       <button
         data-active=""
         type="submit"
-        className="conjugation-mood-tab min-h-14 w-full cursor-pointer rounded-lg bg-primary px-8 font-semibold text-primary-foreground shadow-sm transition-[box-shadow,filter,transform] hover:-translate-y-0.5 hover:brightness-110 hover:shadow-md active:translate-y-0 active:brightness-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-card sm:w-auto"
+        className="conjugation-mood-tab min-h-14 w-full cursor-pointer rounded-lg bg-primary px-8 font-semibold text-primary-foreground shadow-sm transition-[box-shadow,filter,transform] duration-200 ease-out hover:-translate-y-0.5 hover:brightness-110 hover:shadow-md active:translate-y-0 active:brightness-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-card sm:w-auto"
       >
         Search
       </button>
@@ -263,7 +266,9 @@ function SuggestionList({
   suggestions: SuggestionResponseItem[];
 }>) {
   const shouldShowState =
-    fetchState === "loading" || fetchState === "empty" || fetchState === "error";
+    fetchState === "loading" ||
+    fetchState === "empty" ||
+    fetchState === "error";
 
   if (!isOpen || (suggestions.length === 0 && !shouldShowState)) {
     return null;
@@ -320,9 +325,7 @@ function SuggestionList({
                 <span className="font-serif text-lg text-card-foreground">
                   {suggestion.displayText}
                 </span>
-                <Pill
-                  text={formatPartOfSpeech(suggestion.partOfSpeech)}
-                />
+                <Pill text={formatPartOfSpeech(suggestion.partOfSpeech)} />
                 <Pill text={formatLanguage(suggestion.language)} />
               </span>
               <span className="mt-1 block text-sm text-muted-foreground">
