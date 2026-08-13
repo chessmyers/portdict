@@ -7,6 +7,7 @@ type LemmaPageData = Prisma.LemmaGetPayload<{
 }>;
 
 const lemmaPageInclude = {
+  image: true,
   definitions: {
     orderBy: qualityOrderBy([{ order: "asc" }]),
     include: {

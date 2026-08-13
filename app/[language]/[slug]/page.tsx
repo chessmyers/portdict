@@ -114,7 +114,7 @@ export default async function LemmaPage({
           />
 
           <SectionHeading id="definitions-heading" title="Definitions &amp; translations" />
-          <DefinitionsSection senses={lemma.definitions} />
+          <DefinitionsSection senses={lemma.definitions} image={lemma.image} />
 
           {lemma.partOfSpeech === PartOfSpeech.VERB ? (
             <section
