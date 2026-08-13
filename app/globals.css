@@ -139,9 +139,11 @@ body {
   min-height: 100vh;
 }
 
-button,
-input {
-  font: inherit;
+@layer base {
+  button,
+  input {
+    font: inherit;
+  }
 }
 
 .conjugation-mood-tab[data-active] {
