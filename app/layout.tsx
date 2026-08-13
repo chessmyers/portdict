@@ -57,7 +57,7 @@ export default function RootLayout({
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeInitializationScript }} />
       </head>
-      <body className="font-sans antialiased">
+      <body className="flex min-h-svh flex-col font-sans antialiased">
         <SiteHeader />
         {children}
       </body>
