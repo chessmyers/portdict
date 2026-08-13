@@ -2,6 +2,7 @@ import { PartOfSpeech } from "@prisma/client";
 import Link from "next/link";
 import { Pill } from "@/components/ui/pill";
 import { NOMINAL_FORM_GUIDE_PATHS } from "@/lib/grammar/guides";
+import { toTitleCase } from "@/lib/utils";
 
 type WordHeaderCardProps = {
   language: string; // e.g. Portuguese
@@ -36,8 +37,8 @@ const WordHeaderCard = ({
         </p>
       </div>
       <div className="flex flex-wrap gap-2">
-        <Pill text={language} />
-        <Pill text={partOfSpeech} />
+        <Pill text={toTitleCase(language)} />
+        <Pill text={toTitleCase(partOfSpeech)} />
         {gender && <Pill text={gender} />}
       </div>
     </div>
