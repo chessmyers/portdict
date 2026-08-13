@@ -34,17 +34,12 @@ function Badge({
   children,
   ...props
 }: useRender.ComponentProps<"span"> & VariantProps<typeof badgeVariants>) {
-  const content =
-    typeof children === "string"
-      ? children.charAt(0).toUpperCase() + children.slice(1).toLowerCase()
-      : children
-
   return useRender({
     defaultTagName: "span",
     props: mergeProps<"span">(
       {
         className: cn(badgeVariants({ variant }), className),
-        children: content,
+        children,
       },
       props
     ),

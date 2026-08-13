@@ -1,5 +1,5 @@
 import { SearchBox } from "@/components/search/search-box";
-import { Badge } from "@/components/ui/badge";
+import { Pill } from "@/components/ui/pill";
 import { Search, Sparkles } from "lucide-react";
 import Link from "next/link";
 
@@ -13,13 +13,16 @@ export default function Home() {
 
       <section className="relative mx-auto w-full max-w-7xl -translate-y-12 sm:-translate-y-14">
         <div className="text-center">
-          <Badge
-            variant="secondary"
-            className="gap-2 bg-card px-4 py-2 text-sm text-primary shadow-sm [&>svg]:size-4!"
-          >
-            <Sparkles aria-hidden="true" className="size-4" strokeWidth={2} />
-            <span>Your bridge between English and Portuguese</span>
-          </Badge>
+          <Pill
+            icon={
+              <Sparkles
+                aria-hidden="true"
+                className="size-4"
+                strokeWidth={2}
+              />
+            }
+            text="Your bridge between English and Portuguese"
+          />
           <h1 className="mx-auto mt-6 font-serif text-4xl leading-[1.05] text-foreground sm:text-5xl lg:whitespace-nowrap lg:text-[clamp(3rem,4vw,3.75rem)]">
             Search words, forms, and{" "}
             <span className="text-primary">translations.</span>

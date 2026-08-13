@@ -1,6 +1,6 @@
 import { PartOfSpeech } from "@prisma/client";
 import Link from "next/link";
-import { Badge } from "@/components/ui/badge";
+import { Pill } from "@/components/ui/pill";
 import { NOMINAL_FORM_GUIDE_PATHS } from "@/lib/grammar/guides";
 
 type WordHeaderCardProps = {
@@ -36,11 +36,9 @@ const WordHeaderCard = ({
         </p>
       </div>
       <div className="flex flex-wrap gap-2">
-        <Badge variant="secondary">{language}</Badge>
-        <Badge variant="secondary">{partOfSpeech}</Badge>
-        {gender && (
-          <Badge variant="secondary">{gender}</Badge>
-        )}
+        <Pill text={language} />
+        <Pill text={partOfSpeech} />
+        {gender && <Pill text={gender} />}
       </div>
     </div>
 

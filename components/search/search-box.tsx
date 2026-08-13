@@ -3,7 +3,7 @@
 import { useEffect, useId, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import { Search, X } from "lucide-react";
-import { Badge } from "@/components/ui/badge";
+import { Pill } from "@/components/ui/pill";
 import { Input } from "@/components/ui/input";
 import type { SuggestionResponseItem } from "@/lib/search";
 import { MAX_SEARCH_QUERY_LENGTH } from "@/lib/search/validation";
@@ -319,12 +319,10 @@ function SuggestionList({
                 <span className="font-serif text-lg text-card-foreground">
                   {suggestion.displayText}
                 </span>
-                <Badge variant="secondary">
-                  {formatPartOfSpeech(suggestion.partOfSpeech)}
-                </Badge>
-                <Badge variant="secondary">
-                  {formatLanguage(suggestion.language)}
-                </Badge>
+                <Pill
+                  text={formatPartOfSpeech(suggestion.partOfSpeech)}
+                />
+                <Pill text={formatLanguage(suggestion.language)} />
               </span>
               <span className="mt-1 block text-sm text-muted-foreground">
                 {formatSuggestionDescription(suggestion)}
