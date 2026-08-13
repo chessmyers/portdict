@@ -1,6 +1,6 @@
 import { SearchBox } from "@/components/search/search-box";
 import { Badge } from "@/components/ui/badge";
-import { Sparkles } from "lucide-react";
+import { Search, Sparkles } from "lucide-react";
 import Link from "next/link";
 
 export default function Home() {
@@ -30,8 +30,8 @@ export default function Home() {
           <div id="dictionary-search" className="mt-7 scroll-mt-24">
             <SearchBox />
           </div>
-          <div className="mt-5 flex flex-wrap items-center gap-2 text-sm">
-            <span className="text-muted-foreground">Try</span>
+          <div className="mt-6 flex flex-wrap items-center justify-center gap-3 text-sm">
+            <span className="mr-1 text-muted-foreground">Try</span>
             {[
               { label: "bebo", href: "/search?q=bebo" },
               { label: "casas", href: "/search?q=casas" },
@@ -39,10 +39,11 @@ export default function Home() {
               { label: "drink", href: "/search?q=drink" },
             ].map((example) => (
               <Link
-                className="rounded-md border border-border bg-card px-3 py-1.5 font-medium text-secondary-foreground transition hover:border-primary hover:text-accent-foreground"
+                className="inline-flex min-h-11 items-center gap-2 rounded-xl border border-border bg-card px-4 py-2 font-semibold text-primary shadow-sm transition-[border-color,background-color,box-shadow] hover:border-primary/50 hover:bg-primary/5 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background"
                 href={example.href}
                 key={example.href}
               >
+                <Search aria-hidden="true" className="size-4" strokeWidth={2} />
                 {example.label}
               </Link>
             ))}
