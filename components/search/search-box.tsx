@@ -2,7 +2,9 @@
 
 import { useEffect, useId, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
+import { Search, X } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
+import { Input } from "@/components/ui/input";
 import type { SuggestionResponseItem } from "@/lib/search";
 import { MAX_SEARCH_QUERY_LENGTH } from "@/lib/search/validation";
 import { formatLanguage, formatPartOfSpeech } from "@/lib/dictionary/formatters";
@@ -28,6 +30,7 @@ export function SearchBox({ defaultQuery = "" }: SearchBoxProps) {
   const [fetchState, setFetchState] = useState<FetchState>("idle");
   const latestQueryRef = useRef(defaultQuery);
   const isFocusedRef = useRef(false);
+  const inputRef = useRef<HTMLInputElement>(null);
 
   useEffect(() => {
     latestQueryRef.current = query;
@@ -99,6 +102,15 @@ export function SearchBox({ defaultQuery = "" }: SearchBoxProps) {
     }
   }
 
+  function clearQuery() {
+    setQuery("");
+    setSuggestions([]);
+    setActiveIndex(-1);
+    setIsOpen(false);
+    setFetchState("idle");
+    inputRef.current?.focus();
+  }
+
   function handleKeyDown(event: React.KeyboardEvent<HTMLInputElement>) {
     if (event.key === "Escape") {
       if (isOpen) {
@@ -140,7 +152,7 @@ export function SearchBox({ defaultQuery = "" }: SearchBoxProps) {
   return (
     <form
       action="/search"
-      className="mx-auto flex w-full max-w-xl flex-col gap-2 rounded-xl border border-border bg-card p-2 transition-colors focus-within:border-primary/40 sm:flex-row sm:items-start"
+      className="mx-auto flex w-full max-w-3xl flex-col gap-2 rounded-xl border border-border bg-card p-2 shadow-sm transition-[border-color,box-shadow] focus-within:border-primary/40 focus-within:ring-3 focus-within:ring-primary/10 sm:flex-row sm:items-start"
       onSubmit={handleSubmit}
     >
       <div
@@ -153,47 +165,65 @@ export function SearchBox({ defaultQuery = "" }: SearchBoxProps) {
           }
         }}
       >
-        <label className="sr-only" htmlFor={inputId}>
-          Search a word
-        </label>
-        <input
-          aria-activedescendant={activeSuggestionId}
-          aria-autocomplete="list"
-          aria-controls={listboxId}
-          aria-expanded={isOpen}
-          aria-invalid={fetchState === "error" ? true : undefined}
-          autoComplete="off"
-          className="min-h-12 w-full rounded-lg border border-border bg-background px-4 text-base text-foreground outline-none transition-colors placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15"
-          id={inputId}
-          maxLength={MAX_SEARCH_QUERY_LENGTH}
-          name="q"
-          onChange={(event) => {
-            const nextQuery = event.target.value;
+        <div className="relative">
+          <label className="sr-only" htmlFor={inputId}>
+            Search a word
+          </label>
+          <Search
+            aria-hidden="true"
+            className="pointer-events-none absolute left-4 top-1/2 z-10 size-5 -translate-y-1/2 text-muted-foreground"
+            strokeWidth={2}
+          />
+          <Input
+            aria-activedescendant={activeSuggestionId}
+            aria-autocomplete="list"
+            aria-controls={listboxId}
+            aria-expanded={isOpen}
+            aria-invalid={fetchState === "error" ? true : undefined}
+            autoComplete="off"
+            className="h-14 rounded-lg border-0 bg-transparent pl-12 pr-12 text-base text-foreground shadow-none placeholder:text-muted-foreground focus-visible:border-transparent focus-visible:ring-0 md:text-base dark:bg-transparent [&::-webkit-search-cancel-button]:hidden"
+            id={inputId}
+            maxLength={MAX_SEARCH_QUERY_LENGTH}
+            name="q"
+            onChange={(event) => {
+              const nextQuery = event.target.value;
 
-            setQuery(nextQuery);
-            setActiveIndex(-1);
-            setIsOpen(Boolean(nextQuery.trim()));
-            setSuggestions([]);
+              setQuery(nextQuery);
+              setActiveIndex(-1);
+              setIsOpen(Boolean(nextQuery.trim()));
+              setSuggestions([]);
 
-            if (!nextQuery.trim()) {
-              setFetchState("idle");
-            } else {
-              setFetchState("loading");
-            }
-          }}
-          onFocus={() => {
-            isFocusedRef.current = true;
+              if (!nextQuery.trim()) {
+                setFetchState("idle");
+              } else {
+                setFetchState("loading");
+              }
+            }}
+            onFocus={() => {
+              isFocusedRef.current = true;
 
-            if (suggestions.length > 0 || fetchState !== "idle") {
-              setIsOpen(true);
-            }
-          }}
-          onKeyDown={handleKeyDown}
-          placeholder="Try beber, casas, or como"
-          role="combobox"
-          type="search"
-          value={query}
-        />
+              if (suggestions.length > 0 || fetchState !== "idle") {
+                setIsOpen(true);
+              }
+            }}
+            onKeyDown={handleKeyDown}
+            placeholder="Try beber, casas, or como"
+            ref={inputRef}
+            role="combobox"
+            type="search"
+            value={query}
+          />
+          {query ? (
+            <button
+              aria-label="Clear search"
+              className="absolute right-3 top-1/2 z-10 inline-flex size-9 -translate-y-1/2 items-center justify-center rounded-md text-muted-foreground transition-colors hover:bg-muted hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+              onClick={clearQuery}
+              type="button"
+            >
+              <X aria-hidden="true" className="size-5" strokeWidth={2} />
+            </button>
+          ) : null}
+        </div>
         <SuggestionList
           activeIndex={activeIndex}
           fetchState={fetchState}
@@ -206,7 +236,7 @@ export function SearchBox({ defaultQuery = "" }: SearchBoxProps) {
       </div>
       <button
         type="submit"
-        className="min-h-12 w-full rounded-lg bg-primary px-6 font-semibold text-primary-foreground transition-colors hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-background sm:w-auto"
+        className="min-h-14 w-full rounded-lg bg-primary px-8 font-semibold text-primary-foreground shadow-sm transition-[background-color,box-shadow] hover:bg-primary/90 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-card sm:w-auto"
       >
         Search
       </button>
