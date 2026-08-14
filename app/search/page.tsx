@@ -103,7 +103,7 @@ export default async function SearchPage({ searchParams }: SearchPageProps) {
           <p className="text-xs font-semibold uppercase tracking-[0.16em] text-primary">
             Multiple matches
           </p>
-          <h1 className="mt-3 break-words text-2xl font-semibold text-foreground sm:text-3xl">
+          <h1 className="mt-3 wrap-break-word text-2xl font-semibold text-foreground sm:text-3xl">
             Choose the meaning for &ldquo;{query}&rdquo;.
           </h1>
           <p className="mt-3 max-w-2xl leading-7 text-muted-foreground">
@@ -185,19 +185,19 @@ function MatchCard({
       <dl className="mt-4 grid min-w-0 gap-3 text-sm sm:grid-cols-3">
         <div className="min-w-0">
           <dt className="font-semibold text-card-foreground">Root lemma</dt>
-          <dd className="mt-1 break-words text-muted-foreground">
+          <dd className="mt-1 wrap-break-word text-muted-foreground">
             {match.lemma.text}
           </dd>
         </div>
         <div className="min-w-0">
           <dt className="font-semibold text-card-foreground">Language</dt>
-          <dd className="mt-1 break-words text-muted-foreground">
+          <dd className="mt-1 wrap-break-word text-muted-foreground">
             {formatLanguage(match.lemma.language)}
           </dd>
         </div>
         <div className="min-w-0">
           <dt className="font-semibold text-card-foreground">Part of speech</dt>
-          <dd className="mt-1 break-words text-muted-foreground">
+          <dd className="mt-1 wrap-break-word text-muted-foreground">
             {formatPartOfSpeech(match.lemma.partOfSpeech)}
           </dd>
         </div>
