@@ -13,7 +13,6 @@ import WordHeaderCard from "@/components/dictionary/word-header-card";
 import SectionHeading from "@/components/dictionary/section-heading";
 import TextPanel from "@/components/ui/text-panel";
 import { findLemmaForPage } from "@/lib/dictionary/lemma-page-query";
-import { formatLanguage } from "@/lib/dictionary/formatters";
 import { getSingleParam } from "@/lib/http/search-params";
 import { parseLanguageSegment } from "@/lib/routes";
 import { buildSiteTitle } from "@/lib/site";
@@ -104,7 +103,7 @@ export default async function LemmaPage({
           ) : null}
 
           <WordHeaderCard
-            language={formatLanguage(lemma.language)}
+            language={lemma.language}
             partOfSpeech={lemma.partOfSpeech}
             lemma={lemma.text}
             verbGerundForm={nominalForms.gerund}
@@ -113,10 +112,7 @@ export default async function LemmaPage({
             summary={lemma.notes}
           />
 
-          <SectionHeading
-            id="definitions-heading"
-            title="Definitions"
-          />
+          <SectionHeading id="definitions-heading" title="Definitions" />
           <DefinitionsSection senses={lemma.definitions} image={lemma.image} />
 
           {lemma.partOfSpeech === PartOfSpeech.VERB ? (
