@@ -47,7 +47,8 @@ type LemmaSeed = {
 type DefinitionSeed = {
   key: string;
   lemmaKey: LemmaKey;
-  text: string;
+  textEn: string;
+  textPt: string;
   order: number;
 };
 
@@ -169,67 +170,78 @@ const definitions: DefinitionSeed[] = [
   {
     key: "beber.consume-liquid",
     lemmaKey: "beber",
-    text: "To take liquid into the mouth and swallow it.",
+    textEn: "To take liquid into the mouth and swallow it.",
+    textPt: "Levar um líquido à boca e engoli-lo.",
     order: 1,
   },
   {
     key: "comer.consume-food",
     lemmaKey: "comer",
-    text: "To consume food; to eat.",
+    textEn: "To consume food; to eat.",
+    textPt: "Consumir alimento; alimentar-se.",
     order: 1,
   },
   {
     key: "casa.dwelling",
     lemmaKey: "casa",
-    text: "A building or place where people live; a house or home.",
+    textEn: "A building or place where people live; a house or home.",
+    textPt: "Edifício ou lugar onde as pessoas moram; uma residência ou lar.",
     order: 1,
   },
   {
     key: "comoAdverb.manner",
     lemmaKey: "comoAdverb",
-    text: "In what way or manner; how.",
+    textEn: "In what way or manner; how.",
+    textPt: "De que maneira ou modo; como.",
     order: 1,
   },
   {
     key: "comoConjunction.comparison",
     lemmaKey: "comoConjunction",
-    text: "Used to indicate a comparison, role, or manner; as or like.",
+    textEn: "Used to indicate a comparison, role, or manner; as or like.",
+    textPt: "Usado para indicar comparação, função ou modo; como ou tal qual.",
     order: 1,
   },
   {
     key: "drink.consume-liquid",
     lemmaKey: "drink",
-    text: "To swallow a liquid.",
+    textEn: "To swallow a liquid.",
+    textPt: "Engolir um líquido.",
     order: 1,
   },
   {
     key: "eat.consume-food",
     lemmaKey: "eat",
-    text: "To take food into the body.",
+    textEn: "To take food into the body.",
+    textPt: "Ingerir alimento.",
     order: 1,
   },
   {
     key: "house.dwelling",
     lemmaKey: "house",
-    text: "A building for people to live in.",
+    textEn: "A building for people to live in.",
+    textPt: "Edifício destinado à moradia de pessoas.",
     order: 1,
   },
   {
     key: "home.place",
     lemmaKey: "home",
-    text: "The place where someone lives or feels they belong.",
+    textEn: "The place where someone lives or feels they belong.",
+    textPt: "Lugar onde alguém mora ou sente que pertence.",
     order: 1,
   },
   {
     key: "how.manner",
     lemmaKey: "how",
-    text: "In what way or by what means.",
+    textEn: "In what way or by what means.",
+    textPt: "De que maneira ou por quais meios.",
     order: 1,
   },
   {
     key: "as.role",
     lemmaKey: "as",
-    text: "Used to describe a role, function, similarity, or manner.",
+    textEn: "Used to describe a role, function, similarity, or manner.",
+    textPt: "Usado para descrever uma função, semelhança ou modo.",
     order: 1,
   },
 ];
@@ -1174,7 +1186,8 @@ async function createDefinitions(lemmaByKey: Map<LemmaKey, Lemma>) {
     const createdDefinition = await prisma.definition.create({
       data: {
         lemmaId: lemma.id,
-        text: definition.text,
+        textEn: definition.textEn,
+        textPt: definition.textPt,
         order: definition.order,
       },
     });
@@ -1270,9 +1283,7 @@ async function createConjugations(lemmaByKey: Map<LemmaKey, Lemma>) {
     const lemma = lemmaByKey.get(conjugation.lemmaKey);
 
     if (!lemma) {
-      throw new Error(
-        `Missing lemma for conjugation ${conjugation.form}.`,
-      );
+      throw new Error(`Missing lemma for conjugation ${conjugation.form}.`);
     }
 
     await prisma.conjugationForm.create({

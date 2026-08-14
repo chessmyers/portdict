@@ -97,7 +97,8 @@ model Definition {
   id               String            @id @default(cuid())
   lemmaId          String
   lemma            Lemma             @relation(fields: [lemmaId], references: [id], onDelete: Cascade)
-  text             String
+  textEn           String            @map("text")
+  textPt           String?
   order            Int               @default(0)
   source           String?
   confidence       Int               @default(50)

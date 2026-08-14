@@ -7,7 +7,7 @@ type LemmaSeoInput = {
   partOfSpeech: string;
   slug: string;
   definitions: Array<{
-    text: string;
+    textEn: string;
     translations: Array<{
       text: string;
     }>;
@@ -26,7 +26,9 @@ export function buildLemmaSeo(lemma: LemmaSeoInput): LemmaSeo {
   const dictionaryDirection =
     lemma.language === "PT" ? "Portuguese-English" : "English-Portuguese";
   const partOfSpeech = formatPartOfSpeech(lemma.partOfSpeech);
-  const definition = lemma.definitions.find((item) => item.text.trim())?.text;
+  const definition = lemma.definitions.find(
+    (item) => item.textEn.trim(),
+  )?.textEn;
   const translations = unique(
     lemma.definitions.flatMap((item) =>
       item.translations.map((translation) => translation.text.trim()),
