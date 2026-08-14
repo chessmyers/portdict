@@ -15,7 +15,7 @@ const lemmaSelect = {
   isManualOverride: true,
   definitions: {
     select: {
-      text: true,
+      textEn: true,
     },
     orderBy: [
       { isManualOverride: "desc" },
@@ -214,7 +214,7 @@ function toSearchLemma(lemma: SelectedLemma): SearchLemma {
     partOfSpeech: lemma.partOfSpeech,
     slug: lemma.slug,
     gender: lemma.gender,
-    shortDefinition: definition?.text ?? null,
+    shortDefinition: definition?.textEn ?? null,
     confidence: lemma.confidence,
     sourceQuality: lemma.sourceQuality,
     isManualOverride: lemma.isManualOverride,
