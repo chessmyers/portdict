@@ -3,17 +3,22 @@ import type {
   DefinitionSense,
   DefinitionTranslation,
 } from "@/lib/dictionary/types";
-import { Volume2 } from "lucide-react";
+import { Badge } from "@/components/ui/badge";
+import LanguagePill from "./language-pill";
+import PlayAloudButton from "../ui/play-aloud-button";
 
 type ExampleBlockProps = {
   example: DefinitionExample;
 };
 
 const ExampleBlock = ({ example }: ExampleBlockProps) => (
-  <blockquote className="border-l-2 border-primary py-0.5 pl-4">
+  <blockquote className="border-l-2 border-primary py-0.5 pl-4 sm:flex sm:flex-wrap sm:items-baseline sm:gap-x-3">
     <p className="wrap-break-word text-base font-medium leading-relaxed text-card-foreground">
       {example.portuguese}
     </p>
+    <span aria-hidden="true" className="hidden text-border sm:inline">
+      &mdash;
+    </span>
     <p className="wrap-break-word text-base leading-relaxed text-muted-foreground">
       {example.english}
     </p>
@@ -32,11 +37,9 @@ type DefinitionsSectionProps = {
   image?: DefinitionImage | null;
 };
 
-type TranslationCardProps = {
-  definition: string;
+type TranslationItemProps = {
   translation: DefinitionTranslation;
-  examples: readonly DefinitionExample[];
-  image?: DefinitionImage | null;
+  index: number;
 };
 
 const DefinitionIllustration = ({ image }: { image: DefinitionImage }) => (
@@ -59,119 +62,132 @@ const DefinitionIllustration = ({ image }: { image: DefinitionImage }) => (
   </figure>
 );
 
-const TranslationCard = ({
-  definition,
-  translation,
-  examples,
-  image,
-}: TranslationCardProps) => (
-  <article className="min-w-0 rounded-xl border border-border bg-card p-5 sm:p-7">
-    <div
-      className={
-        image
-          ? "grid min-w-0 gap-6 sm:grid-cols-[minmax(0,1fr)_10rem] sm:items-center"
-          : "min-w-0"
-      }
-    >
-      <div className="min-w-0">
-        <p className="text-xs font-semibold uppercase tracking-widest text-muted-foreground">
-          Translation
+const BilingualDefinition = ({
+  definitionEn,
+  definitionPt,
+}: {
+  definitionEn: string;
+  definitionPt: string | null;
+}) => (
+  <div className="space-y-3">
+    <div className="grid grid-cols-[auto_minmax(0,1fr)] items-start gap-3">
+      <Badge variant="outline" className="mt-0.5 min-w-9 px-2">
+        EN
+      </Badge>
+      <p className="wrap-break-word text-pretty text-base leading-relaxed text-card-foreground">
+        {definitionEn}
+      </p>
+    </div>
+    {definitionPt ? (
+      <div
+        lang="pt-BR"
+        className="grid grid-cols-[auto_minmax(0,1fr)] items-start gap-3"
+      >
+        <Badge variant="outline" className="mt-0.5 min-w-9 px-2">
+          PT
+        </Badge>
+        <p className="wrap-break-word text-pretty text-base leading-relaxed text-card-foreground">
+          {definitionPt}
         </p>
+      </div>
+    ) : null}
+  </div>
+);
 
-        <div className="mt-3 flex min-w-0 items-center gap-3">
-          <h3 className="wrap-break-word min-w-0 font-serif text-3xl leading-none text-card-foreground">
-            {translation.text}
-          </h3>
-          <button
-            type="button"
-            aria-label={`Pronunciation audio for ${translation.text} is coming soon`}
-            title="Audio playback coming soon"
-            disabled
-            className="inline-flex size-10 shrink-0 items-center justify-center rounded-full border border-border bg-background text-primary shadow-sm transition-colors hover:bg-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
-          >
-            <Volume2 aria-hidden="true" className="size-5" strokeWidth={2} />
-          </button>
-        </div>
-
-        {translation.context ? (
-          <p className="mt-3 wrap-break-word text-pretty text-base leading-relaxed text-muted-foreground">
-            {translation.context}
-          </p>
-        ) : null}
-
-        <p className="sr-only">Definition: {definition}</p>
-
-        {examples.length > 0 ? (
-          <div className="mt-6 grid grid-cols-1 gap-4">
-            {examples.map((example) => (
-              <ExampleBlock key={example.id} example={example} />
-            ))}
-          </div>
-        ) : null}
+const TranslationItem = ({ translation, index }: TranslationItemProps) => (
+  <div className="grid grid-cols-[1.25rem_minmax(0,1fr)] gap-2 py-4 first:pt-0 last:pb-0">
+    <span
+      aria-hidden="true"
+      className="pt-1 font-serif text-lg font-semibold text-muted-foreground"
+    >
+      {String.fromCharCode(97 + index)}.
+    </span>
+    <div className="min-w-0">
+      <div className="flex min-w-0 flex-wrap items-center gap-3">
+        <h4
+          lang={translation.language === "PT" ? "pt-BR" : "en"}
+          className="wrap-break-word min-w-0 font-serif text-2xl font-semibold leading-none text-primary"
+        >
+          {translation.text}
+        </h4>
+        <LanguagePill language={translation.language} />
+        {/*Todo: add audio for each term*/}
+        <PlayAloudButton />
       </div>
 
-      {image ? <DefinitionIllustration image={image} /> : null}
+      {translation.examples.length > 0 ? (
+        <div className="mt-4 grid grid-cols-1 gap-4">
+          {translation.examples.map((example) => (
+            <ExampleBlock key={example.id} example={example} />
+          ))}
+        </div>
+      ) : null}
     </div>
-  </article>
+  </div>
 );
 
 const DefinitionsSection = ({ senses, image }: DefinitionsSectionProps) => {
-  const firstTranslationId = senses.find(
-    (sense) => sense.translations.length > 0,
-  )?.translations[0]?.id;
-
   return (
     <section aria-labelledby="definitions-heading" className="mb-10">
       {senses.length > 0 ? (
-        <div className="grid grid-cols-1 gap-4">
-          {senses.map((sense, index) =>
-            sense.translations.length > 0 ? (
-              sense.translations.map((translation, translationIndex) => (
-                <TranslationCard
-                  key={translation.id}
-                  definition={sense.text}
-                  translation={translation}
-                  examples={[
-                    ...translation.examples,
-                    ...(translationIndex === 0 ? sense.examples : []),
-                  ]}
-                  image={translation.id === firstTranslationId ? image : null}
-                />
-              ))
-            ) : (
-              <article
-                key={sense.id}
-                className="min-w-0 rounded-xl border border-border bg-card p-5 sm:p-7"
+        <div className="overflow-hidden rounded-xl border border-border bg-card">
+          {senses.map((sense, index) => (
+            <article
+              key={sense.id}
+              aria-labelledby={`definition-${sense.id}`}
+              className="min-w-0 border-t border-border p-5 first:border-t-0 sm:p-7"
+            >
+              <div
+                className={
+                  index === 0 && image
+                    ? "grid min-w-0 gap-6 sm:grid-cols-[minmax(0,1fr)_10rem] sm:items-start"
+                    : "min-w-0"
+                }
               >
-                <div
-                  className={
-                    !firstTranslationId && index === 0 && image
-                      ? "grid min-w-0 gap-6 sm:grid-cols-[minmax(0,1fr)_10rem] sm:items-center"
-                      : "min-w-0"
-                  }
-                >
+                <div className="grid min-w-0 grid-cols-[2rem_minmax(0,1fr)] gap-3 sm:gap-4">
+                  <h3
+                    id={`definition-${sense.id}`}
+                    className="font-serif text-xl font-semibold leading-6 text-primary"
+                  >
+                    <span className="sr-only">Definition </span>
+                    {sense.order || index + 1}.
+                  </h3>
                   <div className="min-w-0">
-                    <p className="text-xs font-semibold uppercase tracking-widest text-muted-foreground">
-                      Definition {sense.order || index + 1}
-                    </p>
-                    <p className="mt-3 wrap-break-word text-pretty text-lg font-medium leading-relaxed text-card-foreground">
-                      {sense.text}
-                    </p>
+                    <BilingualDefinition
+                      definitionEn={sense.textEn}
+                      definitionPt={sense.textPt}
+                    />
+
+                    {sense.translations.length > 0 ? (
+                      <div className="mt-5 divide-y divide-border">
+                        {sense.translations.map(
+                          (translation, translationIndex) => (
+                            <TranslationItem
+                              key={translation.id}
+                              translation={translation}
+                              index={translationIndex}
+                            />
+                          ),
+                        )}
+                      </div>
+                    ) : null}
+
                     {sense.examples.length > 0 ? (
-                      <div className="mt-6 grid grid-cols-1 gap-4">
+                      <div className="mt-5 grid grid-cols-1 gap-4">
                         {sense.examples.map((example) => (
                           <ExampleBlock key={example.id} example={example} />
                         ))}
                       </div>
                     ) : null}
                   </div>
-                  {!firstTranslationId && index === 0 && image ? (
-                    <DefinitionIllustration image={image} />
-                  ) : null}
                 </div>
-              </article>
-            ),
-          )}
+
+                {index === 0 && image ? (
+                  <DefinitionIllustration image={image} />
+                ) : null}
+              </div>
+            </article>
+          ))}
         </div>
       ) : (
         <div className="rounded-xl border border-border bg-card p-5 sm:p-6">
