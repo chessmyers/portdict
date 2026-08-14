@@ -1,44 +1,18 @@
-import { PartOfSpeech } from "@prisma/client";
-import Image from "next/image";
+import { Language, PartOfSpeech } from "@prisma/client";
 import Link from "next/link";
-import { Pill } from "@/components/ui/pill";
 import { NOMINAL_FORM_GUIDE_PATHS } from "@/lib/grammar/guides";
 import { toTitleCase } from "@/lib/utils";
+import { Pill } from "@/components/ui/pill";
+import LanguagePill from "./language-pill";
 
 type WordHeaderCardProps = {
-  language: string; // e.g. Portuguese
+  language: Language; // e.g. PT
   partOfSpeech: string; // e.g. Verb
   lemma: string; // e.g. Comer
   verbGerundForm: string | null; // e.g. comendo
   verbParticipleForm: string | null; // e.g. comido
   gender: string | null; // e.g. feminine
   summary: string | null; // e.g. Regular -er verb meaning to eat.
-};
-
-const LANGUAGE_ICON_PATHS: Record<string, string> = {
-  english: "/images/usaicon.png",
-  portuguese: "/images/pticon.png",
-};
-
-const LanguagePill = ({ language }: Pick<WordHeaderCardProps, "language">) => {
-  const iconPath = LANGUAGE_ICON_PATHS[language.toLocaleLowerCase()];
-
-  return (
-    <Pill
-      text={toTitleCase(language)}
-      icon={
-        iconPath ? (
-          <Image
-            src={iconPath}
-            alt=""
-            width={16}
-            height={16}
-            className="size-4 shrink-0"
-          />
-        ) : undefined
-      }
-    />
-  );
 };
 
 const WordHeaderCard = ({
@@ -64,7 +38,7 @@ const WordHeaderCard = ({
         </p>
       </div>
       <div className="flex flex-wrap gap-2">
-        <LanguagePill language={toTitleCase(language)} />
+        <LanguagePill language={language} />
         <Pill text={toTitleCase(partOfSpeech)} />
         {gender && <Pill text={toTitleCase(gender)} />}
       </div>
