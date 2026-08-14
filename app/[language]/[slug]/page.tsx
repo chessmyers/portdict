@@ -115,7 +115,7 @@ export default async function LemmaPage({
 
           <SectionHeading
             id="definitions-heading"
-            title="Definitions &amp; translations"
+            title="Definitions"
           />
           <DefinitionsSection senses={lemma.definitions} image={lemma.image} />
 
