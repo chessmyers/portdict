@@ -1,3 +1,5 @@
+import { Language } from "@prisma/client";
+
 export type DefinitionExample = {
   id: string;
   portuguese: string;
@@ -7,6 +9,7 @@ export type DefinitionExample = {
 export type DefinitionTranslation = {
   id: string;
   text: string;
+  language: Language;
   context: string | null;
   examples: readonly DefinitionExample[];
 };
@@ -14,7 +17,8 @@ export type DefinitionTranslation = {
 export type DefinitionSense = {
   id: string;
   order: number;
-  text: string;
+  textEn: string;
+  textPt: string | null;
   translations: readonly DefinitionTranslation[];
   examples: readonly DefinitionExample[];
 };
