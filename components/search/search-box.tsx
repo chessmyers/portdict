@@ -7,10 +7,8 @@ import { Pill } from "@/components/ui/pill";
 import { Input } from "@/components/ui/input";
 import type { SuggestionResponseItem } from "@/lib/search";
 import { MAX_SEARCH_QUERY_LENGTH } from "@/lib/search/validation";
-import {
-  formatLanguage,
-  formatPartOfSpeech,
-} from "@/lib/dictionary/formatters";
+import { formatPartOfSpeech } from "@/lib/dictionary/formatters";
+import LanguagePill from "../dictionary/language-pill";
 
 type SearchBoxProps = {
   defaultQuery?: string;
@@ -326,7 +324,7 @@ function SuggestionList({
                   {suggestion.displayText}
                 </span>
                 <Pill text={formatPartOfSpeech(suggestion.partOfSpeech)} />
-                <Pill text={formatLanguage(suggestion.language)} />
+                <LanguagePill language={suggestion.language} />
               </span>
               <span className="mt-1 block text-sm text-muted-foreground">
                 {formatSuggestionDescription(suggestion)}
