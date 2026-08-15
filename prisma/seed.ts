@@ -73,7 +73,7 @@ type AliasSeed = {
 };
 
 type ConjugationSeed = {
-  lemmaKey: Extract<LemmaKey, "beber" | "comer">;
+  lemmaKey: Extract<LemmaKey, "beber" | "comer" | "drink">;
   form: string;
   tense: string;
   mood: string;
@@ -1151,6 +1151,27 @@ const supplementalConjugations: ConjugationSeed[] = [
   })),
 ];
 
+const drinkConjugations: ConjugationSeed[] = [
+  {
+    lemmaKey: "drink",
+    form: "drink",
+    mood: "infinitive",
+    tense: "impersonal",
+  },
+  {
+    lemmaKey: "drink",
+    form: "drinking",
+    mood: "gerund",
+    tense: "present",
+  },
+  {
+    lemmaKey: "drink",
+    form: "drunk",
+    mood: "participle",
+    tense: "past",
+  },
+];
+
 async function resetSeedData() {
   await prisma.lemma.deleteMany({
     where: {
@@ -1289,6 +1310,7 @@ async function createConjugations(lemmaByKey: Map<LemmaKey, Lemma>) {
     ...beberConjugations,
     ...comerConjugations,
     ...supplementalConjugations,
+    ...drinkConjugations,
   ]) {
     const lemma = lemmaByKey.get(conjugation.lemmaKey);
 
@@ -1327,7 +1349,8 @@ async function main() {
     `Seeded ${lemmas.length} lemmas, ${definitions.length} definitions, ${translations.length} translations, ${aliases.length} search aliases, and ${
       beberConjugations.length +
       comerConjugations.length +
-      supplementalConjugations.length
+      supplementalConjugations.length +
+      drinkConjugations.length
     } conjugation forms.`,
   );
 }
