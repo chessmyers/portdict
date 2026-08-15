@@ -4,10 +4,11 @@ import { NOMINAL_FORM_GUIDE_PATHS } from "@/lib/grammar/guides";
 import { toTitleCase } from "@/lib/utils";
 import { Pill } from "@/components/ui/pill";
 import LanguagePill from "./language-pill";
+import PartOfSpeechPill from "./part-of-speech-pill";
 
 type WordHeaderCardProps = {
   language: Language; // e.g. PT
-  partOfSpeech: string; // e.g. Verb
+  partOfSpeech: PartOfSpeech; // e.g. Verb
   lemma: string; // e.g. Comer
   verbGerundForm: string | null; // e.g. comendo
   verbParticipleForm: string | null; // e.g. comido
@@ -27,9 +28,6 @@ const WordHeaderCard = ({
   <header className="mb-8 rounded-xl border border-border bg-card p-6 sm:p-8">
     <div className="flex flex-wrap items-start justify-between gap-4">
       <div>
-        <p className="text-xs font-semibold uppercase tracking-widest text-primary">
-          {language} {partOfSpeech}
-        </p>
         <h1 className="mt-1 font-serif text-5xl leading-none text-card-foreground sm:text-6xl">
           {lemma}
         </h1>
@@ -39,7 +37,7 @@ const WordHeaderCard = ({
       </div>
       <div className="flex flex-wrap gap-2">
         <LanguagePill language={language} />
-        <Pill text={toTitleCase(partOfSpeech)} />
+        <PartOfSpeechPill partOfSpeech={partOfSpeech} />
         {gender && <Pill text={toTitleCase(gender)} />}
       </div>
     </div>
