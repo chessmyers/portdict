@@ -104,12 +104,19 @@ const TranslationItem = ({ translation, index }: TranslationItemProps) => (
     </span>
     <div className="min-w-0">
       <div className="flex min-w-0 flex-wrap items-center gap-3">
-        <h4
-          lang={translation.language === "PT" ? "pt-BR" : "en"}
-          className="wrap-break-word min-w-0 font-serif text-2xl font-semibold leading-none text-primary"
-        >
-          {translation.text}
-        </h4>
+        <div className="flex min-w-0 flex-wrap items-baseline gap-x-2 gap-y-1">
+          <h4
+            lang={translation.language === "PT" ? "pt-BR" : "en"}
+            className="wrap-break-word min-w-0 font-serif text-2xl font-semibold leading-none text-primary"
+          >
+            {translation.text}
+          </h4>
+          {translation.context ? (
+            <span className="wrap-break-word text-sm leading-5 text-muted-foreground">
+              ({translation.context})
+            </span>
+          ) : null}
+        </div>
         <LanguagePill language={translation.language} />
         {/*Todo: add audio for each term*/}
         <PlayAloudButton />

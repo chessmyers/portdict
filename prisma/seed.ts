@@ -58,7 +58,7 @@ type TranslationSeed = {
   targetLemmaKey?: LemmaKey;
   text: string;
   language: Language;
-  context: string;
+  context?: string;
   example: {
     portuguese: string;
     english: string;
@@ -361,7 +361,7 @@ const translations: TranslationSeed[] = [
     targetLemmaKey: "drink",
     text: "drink",
     language: Language.EN,
-    context: "General verb translation for consuming liquids.",
+    context: "for liquids",
     example: {
       portuguese: "Eu bebo água de manhã.",
       english: "I drink water in the morning.",
@@ -373,7 +373,7 @@ const translations: TranslationSeed[] = [
     targetLemmaKey: "drink",
     text: "drink",
     language: Language.EN,
-    context: "Used specifically for consuming alcohol, often without an object.",
+    context: "alcohol; often without an object",
     example: {
       portuguese: "Ele parou de beber no ano passado.",
       english: "He stopped drinking last year.",
@@ -385,7 +385,6 @@ const translations: TranslationSeed[] = [
     targetLemmaKey: "eat",
     text: "eat",
     language: Language.EN,
-    context: "General verb translation for consuming food.",
     example: {
       portuguese: "Nós comemos arroz no almoço.",
       english: "We eat rice at lunch.",
@@ -397,7 +396,7 @@ const translations: TranslationSeed[] = [
     targetLemmaKey: "house",
     text: "house",
     language: Language.EN,
-    context: "A physical dwelling or residential building.",
+    context: "a physical building",
     example: {
       portuguese: "A casa tem duas janelas.",
       english: "The house has two windows.",
@@ -409,7 +408,7 @@ const translations: TranslationSeed[] = [
     targetLemmaKey: "home",
     text: "home",
     language: Language.EN,
-    context: "The place where someone lives or belongs.",
+    context: "the place where someone lives or belongs",
     example: {
       portuguese: "Depois do trabalho, volto para casa.",
       english: "After work, I return home.",
@@ -421,7 +420,6 @@ const translations: TranslationSeed[] = [
     targetLemmaKey: "how",
     text: "how",
     language: Language.EN,
-    context: "Used to ask about manner or method.",
     example: {
       portuguese: "Como você aprendeu português?",
       english: "How did you learn Portuguese?",
@@ -433,7 +431,6 @@ const translations: TranslationSeed[] = [
     targetLemmaKey: "as",
     text: "as",
     language: Language.EN,
-    context: "Used to describe a role, comparison, or manner.",
     example: {
       portuguese: "Ela trabalha como professora.",
       english: "She works as a teacher.",
@@ -445,7 +442,6 @@ const translations: TranslationSeed[] = [
     targetLemmaKey: "beber",
     text: "beber",
     language: Language.PT,
-    context: "Portuguese verb for drinking liquids.",
     example: {
       portuguese: "Eles bebem café todos os dias.",
       english: "They drink coffee every day.",
@@ -457,7 +453,6 @@ const translations: TranslationSeed[] = [
     targetLemmaKey: "comer",
     text: "comer",
     language: Language.PT,
-    context: "Portuguese verb for eating food.",
     example: {
       portuguese: "Quero comer uma maçã.",
       english: "I want to eat an apple.",
@@ -469,7 +464,6 @@ const translations: TranslationSeed[] = [
     targetLemmaKey: "casa",
     text: "casa",
     language: Language.PT,
-    context: "Portuguese noun for a residential building.",
     example: {
       portuguese: "A casa fica perto da escola.",
       english: "The house is near the school.",
@@ -481,7 +475,6 @@ const translations: TranslationSeed[] = [
     targetLemmaKey: "casa",
     text: "casa",
     language: Language.PT,
-    context: "Portuguese noun used for home in many everyday contexts.",
     example: {
       portuguese: "Minha casa é tranquila.",
       english: "My home is quiet.",
@@ -493,7 +486,6 @@ const translations: TranslationSeed[] = [
     targetLemmaKey: "comoAdverb",
     text: "como",
     language: Language.PT,
-    context: "Portuguese adverb used to ask how.",
     example: {
       portuguese: "Como funciona este aplicativo?",
       english: "How does this app work?",
@@ -505,7 +497,6 @@ const translations: TranslationSeed[] = [
     targetLemmaKey: "comoConjunction",
     text: "como",
     language: Language.PT,
-    context: "Portuguese conjunction for as, like, or in the role of.",
     example: {
       portuguese: "Usei a mesa como escritório.",
       english: "I used the table as a desk.",
