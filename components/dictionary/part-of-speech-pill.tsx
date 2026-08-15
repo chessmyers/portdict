@@ -36,7 +36,7 @@ const PartOfSpeechPill = ({ partOfSpeech }: PartOfSpeechPillProps) => {
   return (
     <Pill
       text={toTitleCase(partOfSpeech)}
-      icon={<Icon aria-hidden="true" className="shrink-0" />}
+      icon={<Icon strokeWidth={2.5} aria-hidden="true" className="shrink-0" />}
     />
   );
 };
