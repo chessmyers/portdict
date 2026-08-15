@@ -1,19 +1,29 @@
-import Image from "next/image";
-import { PartOfSpeech } from "@prisma/client";
-import { Pill } from "../ui/pill";
+import type { PartOfSpeech } from "@prisma/client";
+import {
+  Gauge,
+  Link2,
+  MapPin,
+  MessageCircleMore,
+  Quote,
+  Sparkles,
+  Tag,
+  UserRound,
+  Zap,
+  type LucideIcon,
+} from "lucide-react";
+import { Pill } from "@/components/ui/pill";
 import { toTitleCase } from "@/lib/utils";
 
-const PART_OF_SPEECH_ICON_PATHS: Record<PartOfSpeech, string> = {
-  // todo--add appropriate lucide-react icons
-  NOUN: "",
-  VERB: "",
-  ADJECTIVE: "",
-  ADVERB: "",
-  CONJUNCTION: "",
-  PREPOSITION: "",
-  PRONOUN: "",
-  INTERJECTION: "",
-  PHRASE: "",
+const PART_OF_SPEECH_ICONS: Record<PartOfSpeech, LucideIcon> = {
+  NOUN: Tag,
+  VERB: Zap,
+  ADJECTIVE: Sparkles,
+  ADVERB: Gauge,
+  CONJUNCTION: Link2,
+  PREPOSITION: MapPin,
+  PRONOUN: UserRound,
+  INTERJECTION: MessageCircleMore,
+  PHRASE: Quote,
 };
 
 type PartOfSpeechPillProps = {
@@ -21,20 +31,12 @@ type PartOfSpeechPillProps = {
 };
 
 const PartOfSpeechPill = ({ partOfSpeech }: PartOfSpeechPillProps) => {
-  const iconPath = PART_OF_SPEECH_ICON_PATHS[partOfSpeech];
+  const Icon = PART_OF_SPEECH_ICONS[partOfSpeech];
 
   return (
     <Pill
       text={toTitleCase(partOfSpeech)}
-      icon={
-        <Image
-          src={iconPath}
-          alt=""
-          width={16}
-          height={16}
-          className="size-4 shrink-0"
-        />
-      }
+      icon={<Icon aria-hidden="true" className="shrink-0" />}
     />
   );
 };
