@@ -23,7 +23,8 @@
       "senses": [
         {
           "key": "pt-falar-speak",
-          "definition": "To speak or talk.",
+          "definitionEn": "To speak or talk.",
+          "definitionPt": "Expressar-se por meio de palavras; conversar.",
           "order": 1,
           "translations": [
             {
@@ -68,7 +69,8 @@
       "senses": [
         {
           "key": "en-speak-talk",
-          "definition": "To say words or communicate by talking.",
+          "definitionEn": "To say words or communicate by talking.",
+          "definitionPt": "Dizer palavras ou comunicar-se falando.",
           "order": 1,
           "translations": [
             {
@@ -89,4 +91,3 @@
     }
   ]
 }
-

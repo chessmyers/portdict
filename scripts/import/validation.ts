@@ -117,7 +117,8 @@ function validateSenses(value: unknown, path: string, errors: string[]) {
     }
 
     requireString(sense, `${sensePath}.key`, errors);
-    requireString(sense, `${sensePath}.definition`, errors);
+    requireString(sense, `${sensePath}.definitionEn`, errors);
+    requireString(sense, `${sensePath}.definitionPt`, errors);
     optionalNumber(sense, `${sensePath}.order`, errors);
     optionalSourceFields(sense, sensePath, errors);
     validateExamples(sense.examples, `${sensePath}.examples`, errors);

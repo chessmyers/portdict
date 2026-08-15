@@ -19,7 +19,7 @@ describe("buildLemmaSeo", () => {
       slug: "beber",
       definitions: [
         {
-          text: "To take liquid into the mouth and swallow it.",
+          textEn: "To take liquid into the mouth and swallow it.",
           translations: [{ text: "drink" }],
         },
       ],
@@ -42,7 +42,7 @@ describe("buildLemmaSeo", () => {
       slug: "house",
       definitions: [
         {
-          text: "A building for people to live in.",
+          textEn: "A building for people to live in.",
           translations: [{ text: "casa" }],
         },
       ],

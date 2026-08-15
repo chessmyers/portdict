@@ -18,7 +18,8 @@ const dataset = {
       senses: [
         {
           key: "dwelling",
-          definition: "A place where someone lives.",
+          definitionEn: "A place where someone lives.",
+          definitionPt: "Um lugar onde alguém mora.",
           translations: [
             {
               text: "house",
@@ -49,6 +50,20 @@ describe("normalized import validation", () => {
     assert.throws(
       () => parseNormalizedLexicalDataset(withoutExamples),
       /must contain at least one Portuguese-English example pair/,
+    );
+  });
+
+  it("requires both English and Portuguese definitions", () => {
+    const withoutPortugueseDefinition = structuredClone(dataset);
+    delete (
+      withoutPortugueseDefinition.lexemes[0].senses[0] as {
+        definitionPt?: string;
+      }
+    ).definitionPt;
+
+    assert.throws(
+      () => parseNormalizedLexicalDataset(withoutPortugueseDefinition),
+      /definitionPt must be a non-empty string/,
     );
   });
 });

@@ -209,7 +209,8 @@ export async function importNormalizedLexicalDataset(
     for (const sense of lexeme.senses ?? []) {
       const definition = await upsertDefinition(prisma, {
         lemmaId: lemma.id,
-        text: sense.definition,
+        textEn: sense.definitionEn,
+        textPt: sense.definitionPt,
         order: sense.order ?? 0,
         source: dataset.source,
         item: sense,
@@ -280,28 +281,32 @@ async function upsertDefinition(
   prisma: PrismaClient,
   {
     lemmaId,
-    text,
+    textEn,
+    textPt,
     order,
     source,
     item,
   }: {
     lemmaId: string;
-    text: string;
+    textEn: string;
+    textPt: string;
     order: number;
     source: SourceAttribution;
     item: AttributedImportItem;
   },
 ) {
-  const normalizedText = normalizeDedupeText(text);
+  const normalizedTextEn = normalizeDedupeText(textEn);
   const existingDefinitions = await prisma.definition.findMany({
     where: { lemmaId },
     select: {
-      text: true,
+      textEn: true,
+      textPt: true,
       ...qualitySelect,
     },
   });
   const existing = existingDefinitions.find(
-    (definition) => normalizeDedupeText(definition.text) === normalizedText,
+    (definition) =>
+      normalizeDedupeText(definition.textEn) === normalizedTextEn,
   );
   const incoming = sourceFields(source, item);
 
@@ -310,10 +315,19 @@ async function upsertDefinition(
       return prisma.definition.update({
         where: { id: existing.id },
         data: {
-          text,
+          textEn,
+          textPt,
           order,
           ...incoming,
         },
+        select: { id: true },
+      });
+    }
+
+    if (!existing.textPt) {
+      return prisma.definition.update({
+        where: { id: existing.id },
+        data: { textPt },
         select: { id: true },
       });
     }
@@ -324,7 +338,8 @@ async function upsertDefinition(
   return prisma.definition.create({
     data: {
       lemmaId,
-      text,
+      textEn,
+      textPt,
       order,
       ...incoming,
     },

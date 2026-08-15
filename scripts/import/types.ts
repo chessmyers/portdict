@@ -37,7 +37,8 @@ export type NormalizedTranslation = AttributedImportItem & {
 
 export type NormalizedSense = AttributedImportItem & {
   key: string;
-  definition: string;
+  definitionEn: string;
+  definitionPt: string;
   order?: number;
   examples?: NormalizedExample[];
   translations?: NormalizedTranslation[];
