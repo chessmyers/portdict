@@ -3,6 +3,7 @@ import Link from "next/link";
 import { NOMINAL_FORM_GUIDE_PATHS } from "@/lib/grammar/guides";
 import { toTitleCase } from "@/lib/utils";
 import { Pill } from "@/components/ui/pill";
+import PlayAloudButton from "@/components/ui/play-aloud-button";
 import LanguagePill from "./language-pill";
 import PartOfSpeechPill from "./part-of-speech-pill";
 
@@ -28,9 +29,12 @@ const WordHeaderCard = ({
   <header className="mb-8 rounded-xl border border-border bg-card p-6 sm:p-8">
     <div className="flex flex-wrap items-start justify-between gap-4">
       <div>
-        <h1 className="mt-1 font-serif text-5xl leading-none text-card-foreground sm:text-6xl">
-          {lemma}
-        </h1>
+        <div className="flex items-center gap-3 sm:gap-4">
+          <h1 className="mt-1 font-serif text-5xl leading-none text-card-foreground sm:text-6xl">
+            {lemma}
+          </h1>
+          <PlayAloudButton />
+        </div>
         <p className="mt-3 text-lg text-muted-foreground text-pretty">
           {summary}
         </p>

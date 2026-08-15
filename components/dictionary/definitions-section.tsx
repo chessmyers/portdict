@@ -5,7 +5,6 @@ import type {
 } from "@/lib/dictionary/types";
 import { Badge } from "@/components/ui/badge";
 import LanguagePill from "./language-pill";
-import PlayAloudButton from "../ui/play-aloud-button";
 
 type ExampleBlockProps = {
   example: DefinitionExample;
@@ -118,8 +117,6 @@ const TranslationItem = ({ translation, index }: TranslationItemProps) => (
           ) : null}
         </div>
         <LanguagePill language={translation.language} />
-        {/*Todo: add audio for each term*/}
-        <PlayAloudButton />
       </div>
 
       {translation.examples.length > 0 ? (
