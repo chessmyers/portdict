@@ -171,7 +171,7 @@ function FormText({ form, stem }: { form: string; stem: string }) {
           <span className="text-muted-foreground">{particle} </span>
         ) : null}
         <span>{root}</span>
-        <span className="text-accent-foreground">{ending}</span>
+        <span className="text-primary">{ending}</span>
       </span>
     );
   }

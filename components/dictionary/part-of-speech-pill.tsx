@@ -1,12 +1,12 @@
 import type { PartOfSpeech } from "@prisma/client";
 import {
   Gauge,
+  Box,
   Link2,
   MapPin,
   MessageCircleMore,
   Quote,
   Sparkles,
-  Tag,
   UserRound,
   Zap,
   type LucideIcon,
@@ -15,7 +15,7 @@ import { Pill } from "@/components/ui/pill";
 import { toTitleCase } from "@/lib/utils";
 
 const PART_OF_SPEECH_ICONS: Record<PartOfSpeech, LucideIcon> = {
-  NOUN: Tag,
+  NOUN: Box,
   VERB: Zap,
   ADJECTIVE: Sparkles,
   ADVERB: Gauge,

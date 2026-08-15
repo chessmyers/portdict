@@ -3,12 +3,11 @@
 import { useEffect, useId, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import { Search, X } from "lucide-react";
-import { Pill } from "@/components/ui/pill";
 import { Input } from "@/components/ui/input";
 import type { SuggestionResponseItem } from "@/lib/search";
 import { MAX_SEARCH_QUERY_LENGTH } from "@/lib/search/validation";
-import { formatPartOfSpeech } from "@/lib/dictionary/formatters";
 import LanguagePill from "../dictionary/language-pill";
+import PartOfSpeechPill from "../dictionary/part-of-speech-pill";
 
 type SearchBoxProps = {
   defaultQuery?: string;
@@ -323,8 +322,8 @@ function SuggestionList({
                 <span className="font-serif text-lg text-card-foreground">
                   {suggestion.displayText}
                 </span>
-                <Pill text={formatPartOfSpeech(suggestion.partOfSpeech)} />
                 <LanguagePill language={suggestion.language} />
+                <PartOfSpeechPill partOfSpeech={suggestion.partOfSpeech} />
               </span>
               <span className="mt-1 block text-sm text-muted-foreground">
                 {formatSuggestionDescription(suggestion)}
