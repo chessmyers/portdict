@@ -139,6 +139,10 @@ body {
   min-height: 100vh;
 }
 
+[data-page="home"] + .site-footer {
+  display: none;
+}
+
 @layer base {
   button,
   input {

@@ -7,7 +7,10 @@ const TRY_IT_TERMS = ["bebo", "casas", "como", "drink"] as const;
 
 export default function Home() {
   return (
-    <main className="relative flex flex-1 items-center px-4 py-6 sm:px-6 sm:py-10">
+    <main
+      data-page="home"
+      className="relative flex flex-1 items-center px-4 py-6 sm:px-6 sm:py-10"
+    >
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 bg-[url('/images/homepagebackground.webp')] bg-cover bg-center bg-no-repeat opacity-20"

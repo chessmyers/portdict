@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Fraunces, Geist } from 'next/font/google'
 import "./globals.css";
+import SiteFooter from "@/components/layout/site-footer";
 import SiteHeader from "@/components/layout/site-header";
 import { buildSiteTitle, SITE_NAME } from "@/lib/site";
 import { THEME_STORAGE_KEY } from "@/lib/theme";
@@ -60,6 +61,7 @@ export default function RootLayout({
       <body className="flex min-h-svh flex-col font-sans antialiased">
         <SiteHeader />
         {children}
+        <SiteFooter />
       </body>
     </html>
   );
