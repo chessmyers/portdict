@@ -8,6 +8,7 @@ import {
   TabsList,
   TabsTrigger,
 } from "@/components/ui/tabs";
+import { formatLabelFromKey } from "@/lib/dictionary/formatters";
 
 type ConjugationTableProps = {
   lemma: Lemma & {
@@ -149,13 +150,5 @@ function getLabel(
   labels: Record<string, readonly [string, string]>,
   value: string,
 ) {
-  return labels[value] ?? [formatFallbackLabel(value), formatFallbackLabel(value)];
-}
-
-function formatFallbackLabel(value: string) {
-  return value
-    .split(/[\s_-]+/)
-    .filter(Boolean)
-    .map((word) => word.charAt(0).toLocaleUpperCase() + word.slice(1))
-    .join(" ");
+  return labels[value] ?? [formatLabelFromKey(value), formatLabelFromKey(value)];
 }

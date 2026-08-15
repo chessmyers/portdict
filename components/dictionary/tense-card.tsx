@@ -14,6 +14,7 @@ import {
 } from "lucide-react";
 import Link from "next/link";
 import { getConjugationGuideHref } from "@/lib/grammar/guides";
+import { formatLabelFromKey } from "@/lib/dictionary/formatters";
 
 const TENSE_LABELS: Record<string, readonly [string, string]> = {
   affirmative: ["Afirmativo", "Affirmative"],
@@ -179,15 +180,7 @@ function FormText({ form, stem }: { form: string; stem: string }) {
 }
 
 function getTenseLabel(tense: string) {
-  const fallbackLabel = formatFallbackLabel(tense);
+  const fallbackLabel = formatLabelFromKey(tense);
 
   return TENSE_LABELS[tense] ?? [fallbackLabel, fallbackLabel];
-}
-
-function formatFallbackLabel(value: string) {
-  return value
-    .split(/[\s_-]+/)
-    .filter(Boolean)
-    .map((word) => word.charAt(0).toLocaleUpperCase() + word.slice(1))
-    .join(" ");
 }

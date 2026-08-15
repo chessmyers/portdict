@@ -7,3 +7,11 @@ export function formatPartOfSpeech(partOfSpeech: string) {
 export function formatLanguage(language: Language) {
   return language === Language.PT ? "Portuguese" : "English";
 }
+
+export function formatLabelFromKey(value: string) {
+  return value
+    .split(/[\s_-]+/)
+    .filter(Boolean)
+    .map((word) => word.charAt(0).toLocaleUpperCase() + word.slice(1))
+    .join(" ");
+}
