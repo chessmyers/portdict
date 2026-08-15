@@ -175,6 +175,13 @@ const definitions: DefinitionSeed[] = [
     order: 1,
   },
   {
+    key: "beber.consume-alcohol",
+    lemmaKey: "beber",
+    textEn: "To consume alcoholic beverages, especially habitually.",
+    textPt: "Consumir bebidas alcoólicas, especialmente com frequência.",
+    order: 2,
+  },
+  {
     key: "comer.consume-food",
     lemmaKey: "comer",
     textEn: "To consume food; to eat.",
@@ -358,6 +365,18 @@ const translations: TranslationSeed[] = [
     example: {
       portuguese: "Eu bebo água de manhã.",
       english: "I drink water in the morning.",
+    },
+  },
+  {
+    sourceLemmaKey: "beber",
+    definitionKey: "beber.consume-alcohol",
+    targetLemmaKey: "drink",
+    text: "drink",
+    language: Language.EN,
+    context: "Used specifically for consuming alcohol, often without an object.",
+    example: {
+      portuguese: "Ele parou de beber no ano passado.",
+      english: "He stopped drinking last year.",
     },
   },
   {
