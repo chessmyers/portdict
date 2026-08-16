@@ -134,9 +134,10 @@ The seed is repeatable: it replaces rows owned by the
 It is not run automatically during builds or migrations, so production data is
 never rewritten just because the app redeploys.
 
-Every imported translation must include at least one example pair containing a
-Portuguese sentence and its English translation. Invalid normalized datasets
-are rejected before any database writes begin.
+Every imported sense must include at least one example pair containing a
+Portuguese sentence and its English translation. Translation-specific examples
+remain optional. Invalid normalized datasets are rejected before any database
+writes begin.
 
 To load a reviewed normalized dictionary dataset:
 
