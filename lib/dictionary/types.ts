@@ -11,6 +11,7 @@ export type DefinitionTranslation = {
   text: string;
   language: Language;
   context: string | null;
+  order: number;
   examples: readonly DefinitionExample[];
 };
 
