@@ -169,7 +169,7 @@ function MatchCard({
           <p className="text-xs font-semibold uppercase tracking-[0.12em] text-primary">
             Matched term
           </p>
-          <h2 className="mt-1 break-words text-xl font-semibold text-card-foreground sm:text-2xl">
+          <h2 className="mt-1 wrap-break-word text-xl font-semibold text-card-foreground sm:text-2xl">
             {match.matchedText}
           </h2>
         </div>

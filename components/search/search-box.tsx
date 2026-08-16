@@ -5,6 +5,12 @@ import { useRouter } from "next/navigation";
 import { Search, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import {
+  Tooltip,
+  TooltipContent,
+  TooltipProvider,
+  TooltipTrigger,
+} from "@/components/ui/tooltip";
 import type { SuggestionResponseItem } from "@/lib/search";
 import { MAX_SEARCH_QUERY_LENGTH } from "@/lib/search/validation";
 import LanguagePill from "../dictionary/language-pill";
@@ -94,6 +100,11 @@ export function SearchBox({ defaultQuery = "" }: SearchBoxProps) {
   }
 
   function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
+    if (!query.trim()) {
+      event.preventDefault();
+      return;
+    }
+
     const activeSuggestion =
       isOpen && activeIndex >= 0 ? suggestions[activeIndex] : undefined;
 
@@ -149,6 +160,7 @@ export function SearchBox({ defaultQuery = "" }: SearchBoxProps) {
     isOpen && activeIndex >= 0
       ? `${listboxId}-option-${activeIndex}`
       : undefined;
+  const isSearchDisabled = !query.trim();
 
   return (
     <form
@@ -235,13 +247,35 @@ export function SearchBox({ defaultQuery = "" }: SearchBoxProps) {
           suggestions={suggestions}
         />
       </div>
-      <Button
-        data-active=""
-        type="submit"
-        className="conjugation-mood-tab min-h-14 w-full cursor-pointer rounded-lg bg-primary px-8 text-base font-semibold text-primary-foreground shadow-sm transition-[box-shadow,filter,transform] duration-200 ease-out hover:-translate-y-0.5 hover:bg-primary hover:brightness-110 hover:shadow-md active:translate-y-0 active:brightness-95 focus-visible:border-transparent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-card sm:w-auto"
-      >
-        Search
-      </Button>
+      <TooltipProvider delay={0}>
+        <Tooltip disabled={!isSearchDisabled}>
+          <TooltipTrigger
+            aria-label={
+              isSearchDisabled
+                ? "Search unavailable: enter a word to search"
+                : undefined
+            }
+            className={
+              isSearchDisabled
+                ? "block w-full cursor-not-allowed sm:w-auto"
+                : "block w-full sm:w-auto"
+            }
+            render={<span tabIndex={isSearchDisabled ? 0 : undefined} />}
+          >
+            <Button
+              className="conjugation-mood-tab min-h-14 w-full cursor-pointer rounded-lg bg-primary px-8 text-base font-semibold text-primary-foreground shadow-sm transition-[box-shadow,filter,transform] duration-200 ease-out hover:-translate-y-0.5 hover:bg-primary hover:brightness-110 hover:shadow-md active:translate-y-0 active:brightness-95 focus-visible:border-transparent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-card disabled:pointer-events-none disabled:cursor-not-allowed disabled:hover:translate-y-0 disabled:hover:brightness-100 disabled:hover:shadow-sm sm:w-auto"
+              data-active=""
+              disabled={isSearchDisabled}
+              type="submit"
+            >
+              Search
+            </Button>
+          </TooltipTrigger>
+          <TooltipContent sideOffset={8}>
+            Enter a word to search.
+          </TooltipContent>
+        </Tooltip>
+      </TooltipProvider>
     </form>
   );
 }
