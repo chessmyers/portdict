@@ -1160,6 +1160,22 @@ const drinkConjugations: ConjugationSeed[] = [
   },
   {
     lemmaKey: "drink",
+    form: "drinks",
+    mood: "indicative",
+    tense: "present",
+    person: "third",
+    number: "singular",
+    description: "third-person singular present indicative",
+  },
+  {
+    lemmaKey: "drink",
+    form: "drank",
+    mood: "indicative",
+    tense: "past",
+    description: "simple past",
+  },
+  {
+    lemmaKey: "drink",
     form: "drinking",
     mood: "gerund",
     tense: "present",

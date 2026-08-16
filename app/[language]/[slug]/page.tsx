@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { cache } from "react";
 import DefinitionsSection from "@/components/dictionary/definitions-section";
 import ConjugationTable from "@/components/dictionary/conjugation-table";
+import EnglishVerbForms from "@/components/dictionary/english-verb-forms";
 import { SearchBox } from "@/components/search/search-box";
 import { buildFormNotice, getVerbNominalForms } from "@/lib/lemma-detail";
 import { validateSearchQuery } from "@/lib/search";
@@ -123,7 +124,11 @@ export default async function LemmaPage({
               <SectionHeading id="conjugations-heading" title="Conjugations" />
               <div className="mt-5">
                 {lemma.conjugations.length > 0 ? (
-                  <ConjugationTable lemma={lemma} />
+                  lemma.language === Language.EN ? (
+                    <EnglishVerbForms lemma={lemma} />
+                  ) : (
+                    <ConjugationTable lemma={lemma} />
+                  )
                 ) : (
                   <TextPanel
                     title="No conjugation table yet"

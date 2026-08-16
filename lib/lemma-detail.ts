@@ -31,12 +31,22 @@ export type FormNotice = {
 type NominalFormSource = {
   form: string;
   mood: string;
+  number?: string | null;
+  person?: string | null;
   tense: string;
 };
 
 export type VerbNominalForms = {
   gerund: string | null;
   participle: string | null;
+};
+
+export type EnglishPrincipalParts = {
+  base: string | null;
+  pastParticiple: string | null;
+  presentParticiple: string | null;
+  simplePast: string | null;
+  thirdPersonSingular: string | null;
 };
 
 export function buildFormNotice({
@@ -132,5 +142,39 @@ export function getVerbNominalForms(
   return {
     gerund: findForm("gerund", "present"),
     participle: findForm("participle", "past"),
+  };
+}
+
+export function getEnglishPrincipalParts(
+  conjugations: readonly NominalFormSource[],
+): EnglishPrincipalParts {
+  function findForm({
+    mood,
+    number,
+    person,
+    tense,
+  }: Omit<NominalFormSource, "form">) {
+    return (
+      conjugations.find(
+        (candidate) =>
+          candidate.mood === mood &&
+          candidate.tense === tense &&
+          (person === undefined || candidate.person === person) &&
+          (number === undefined || candidate.number === number),
+      )?.form ?? null
+    );
+  }
+
+  return {
+    base: findForm({ mood: "infinitive", tense: "impersonal" }),
+    thirdPersonSingular: findForm({
+      mood: "indicative",
+      tense: "present",
+      person: "third",
+      number: "singular",
+    }),
+    simplePast: findForm({ mood: "indicative", tense: "past" }),
+    pastParticiple: findForm({ mood: "participle", tense: "past" }),
+    presentParticiple: findForm({ mood: "gerund", tense: "present" }),
   };
 }

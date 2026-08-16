@@ -15,6 +15,10 @@ import {
 import Link from "next/link";
 import { getConjugationGuideHref } from "@/lib/grammar/guides";
 import { formatLabelFromKey } from "@/lib/dictionary/formatters";
+import {
+  VerbFormCard,
+  VerbFormText,
+} from "@/components/dictionary/verb-form-card";
 
 const TENSE_LABELS: Record<string, readonly [string, string]> = {
   affirmative: ["Afirmativo", "Affirmative"],
@@ -82,23 +86,23 @@ export function TenseCard({
   );
 
   return (
-    <div className="group flex h-full flex-col rounded-xl border border-border bg-card transition-colors hover:border-primary/40">
-      <div className="border-b border-border px-4 py-3">
-        <div className="flex items-start justify-between gap-4">
-          <div>
-            <h3 className="font-serif text-lg leading-tight text-card-foreground">
-              {name}
-            </h3>
-            <p className="mt-0.5 text-xs text-primary">{english}</p>
-          </div>
-          <TenseIcon
-            aria-hidden="true"
-            className={`mt-0.5 size-8 shrink-0 ${tenseIcon.className}`}
-            strokeWidth={1.75}
-          />
-        </div>
-      </div>
-
+    <VerbFormCard
+      title={name}
+      subtitle={english}
+      icon={TenseIcon}
+      iconClassName={tenseIcon.className}
+      footer={
+        guideHref ? (
+          <Link
+            href={guideHref}
+            aria-label={`Learn how to use ${name}`}
+            className="inline-flex rounded-sm text-xs font-semibold text-accent-foreground hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+          >
+            Learn how to use this form →
+          </Link>
+        ) : null
+      }
+    >
       {hasPersonalForms ? (
         <dl className="flex-1 divide-y divide-border/60">
           {PERSON_ROWS.map((personRow) => {
@@ -118,7 +122,7 @@ export function TenseCard({
                   </span>
                 </dt>
                 <dd className="shrink-0 text-right font-medium tracking-tight text-card-foreground tabular-nums">
-                  <FormText form={conjugation?.form ?? "—"} stem={stem} />
+                  <VerbFormText form={conjugation?.form} stem={stem} />
                 </dd>
               </div>
             );
@@ -131,52 +135,14 @@ export function TenseCard({
               key={conjugation.id}
               className="px-4 py-3 text-right font-medium tracking-tight text-card-foreground"
             >
-              <FormText form={conjugation.form} stem={stem} />
+              <VerbFormText form={conjugation.form} stem={stem} />
             </li>
           ))}
         </ul>
       )}
 
-      {guideHref ? (
-        <div className="border-t border-border px-4 py-3">
-          <Link
-            href={guideHref}
-            aria-label={`Learn how to use ${name}`}
-            className="inline-flex rounded-sm text-xs font-semibold text-accent-foreground hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
-          >
-            Learn how to use this form →
-          </Link>
-        </div>
-      ) : null}
-    </div>
+    </VerbFormCard>
   );
-}
-
-function FormText({ form, stem }: { form: string; stem: string }) {
-  if (form === "—") {
-    return <span className="text-muted-foreground/50">—</span>;
-  }
-
-  const [particle, word] = form.includes(" ")
-    ? form.split(/ (.+)/)
-    : ["", form];
-
-  if (word.toLocaleLowerCase().startsWith(stem.toLocaleLowerCase())) {
-    const root = word.slice(0, stem.length);
-    const ending = word.slice(stem.length);
-
-    return (
-      <span>
-        {particle ? (
-          <span className="text-muted-foreground">{particle} </span>
-        ) : null}
-        <span>{root}</span>
-        <span className="text-primary">{ending}</span>
-      </span>
-    );
-  }
-
-  return <span>{form}</span>;
 }
 
 function getTenseLabel(tense: string) {
