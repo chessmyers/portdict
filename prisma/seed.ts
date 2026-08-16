@@ -41,6 +41,7 @@ type LemmaSeed = {
   language: Language;
   partOfSpeech: PartOfSpeech;
   gender?: string;
+  isIrregular?: boolean;
   notes?: string;
 };
 
@@ -52,6 +53,12 @@ type DefinitionSeed = {
   order: number;
 };
 
+type DefinitionExampleSeed = {
+  definitionKey: string;
+  portuguese: string;
+  english: string;
+};
+
 type TranslationSeed = {
   sourceLemmaKey: LemmaKey;
   definitionKey: string;
@@ -59,10 +66,7 @@ type TranslationSeed = {
   text: string;
   language: Language;
   context?: string;
-  example: {
-    portuguese: string;
-    english: string;
-  };
+  order?: number;
 };
 
 type AliasSeed = {
@@ -98,6 +102,7 @@ const lemmas: LemmaSeed[] = [
     text: "beber",
     language: Language.PT,
     partOfSpeech: PartOfSpeech.VERB,
+    isIrregular: false,
     notes: "Regular -er verb meaning to drink.",
   },
   {
@@ -105,6 +110,7 @@ const lemmas: LemmaSeed[] = [
     text: "comer",
     language: Language.PT,
     partOfSpeech: PartOfSpeech.VERB,
+    isIrregular: false,
     notes: "Regular -er verb meaning to eat.",
   },
   {
@@ -133,12 +139,14 @@ const lemmas: LemmaSeed[] = [
     text: "drink",
     language: Language.EN,
     partOfSpeech: PartOfSpeech.VERB,
+    isIrregular: true,
   },
   {
     key: "eat",
     text: "eat",
     language: Language.EN,
     partOfSpeech: PartOfSpeech.VERB,
+    isIrregular: true,
   },
   {
     key: "house",
@@ -362,10 +370,6 @@ const translations: TranslationSeed[] = [
     text: "drink",
     language: Language.EN,
     context: "for liquids",
-    example: {
-      portuguese: "Eu bebo água de manhã.",
-      english: "I drink water in the morning.",
-    },
   },
   {
     sourceLemmaKey: "beber",
@@ -374,10 +378,6 @@ const translations: TranslationSeed[] = [
     text: "drink",
     language: Language.EN,
     context: "alcohol; often without an object",
-    example: {
-      portuguese: "Ele parou de beber no ano passado.",
-      english: "He stopped drinking last year.",
-    },
   },
   {
     sourceLemmaKey: "comer",
@@ -385,10 +385,6 @@ const translations: TranslationSeed[] = [
     targetLemmaKey: "eat",
     text: "eat",
     language: Language.EN,
-    example: {
-      portuguese: "Nós comemos arroz no almoço.",
-      english: "We eat rice at lunch.",
-    },
   },
   {
     sourceLemmaKey: "casa",
@@ -396,11 +392,8 @@ const translations: TranslationSeed[] = [
     targetLemmaKey: "house",
     text: "house",
     language: Language.EN,
+    order: 1,
     context: "a physical building",
-    example: {
-      portuguese: "A casa tem duas janelas.",
-      english: "The house has two windows.",
-    },
   },
   {
     sourceLemmaKey: "casa",
@@ -408,11 +401,8 @@ const translations: TranslationSeed[] = [
     targetLemmaKey: "home",
     text: "home",
     language: Language.EN,
+    order: 2,
     context: "the place where someone lives or belongs",
-    example: {
-      portuguese: "Depois do trabalho, volto para casa.",
-      english: "After work, I return home.",
-    },
   },
   {
     sourceLemmaKey: "comoAdverb",
@@ -420,10 +410,6 @@ const translations: TranslationSeed[] = [
     targetLemmaKey: "how",
     text: "how",
     language: Language.EN,
-    example: {
-      portuguese: "Como você aprendeu português?",
-      english: "How did you learn Portuguese?",
-    },
   },
   {
     sourceLemmaKey: "comoConjunction",
@@ -431,10 +417,6 @@ const translations: TranslationSeed[] = [
     targetLemmaKey: "as",
     text: "as",
     language: Language.EN,
-    example: {
-      portuguese: "Ela trabalha como professora.",
-      english: "She works as a teacher.",
-    },
   },
   {
     sourceLemmaKey: "drink",
@@ -442,10 +424,6 @@ const translations: TranslationSeed[] = [
     targetLemmaKey: "beber",
     text: "beber",
     language: Language.PT,
-    example: {
-      portuguese: "Eles bebem café todos os dias.",
-      english: "They drink coffee every day.",
-    },
   },
   {
     sourceLemmaKey: "eat",
@@ -453,10 +431,6 @@ const translations: TranslationSeed[] = [
     targetLemmaKey: "comer",
     text: "comer",
     language: Language.PT,
-    example: {
-      portuguese: "Quero comer uma maçã.",
-      english: "I want to eat an apple.",
-    },
   },
   {
     sourceLemmaKey: "house",
@@ -464,10 +438,6 @@ const translations: TranslationSeed[] = [
     targetLemmaKey: "casa",
     text: "casa",
     language: Language.PT,
-    example: {
-      portuguese: "A casa fica perto da escola.",
-      english: "The house is near the school.",
-    },
   },
   {
     sourceLemmaKey: "home",
@@ -475,10 +445,6 @@ const translations: TranslationSeed[] = [
     targetLemmaKey: "casa",
     text: "casa",
     language: Language.PT,
-    example: {
-      portuguese: "Minha casa é tranquila.",
-      english: "My home is quiet.",
-    },
   },
   {
     sourceLemmaKey: "how",
@@ -486,10 +452,6 @@ const translations: TranslationSeed[] = [
     targetLemmaKey: "comoAdverb",
     text: "como",
     language: Language.PT,
-    example: {
-      portuguese: "Como funciona este aplicativo?",
-      english: "How does this app work?",
-    },
   },
   {
     sourceLemmaKey: "as",
@@ -497,10 +459,74 @@ const translations: TranslationSeed[] = [
     targetLemmaKey: "comoConjunction",
     text: "como",
     language: Language.PT,
-    example: {
-      portuguese: "Usei a mesa como escritório.",
-      english: "I used the table as a desk.",
-    },
+  },
+];
+
+const definitionExamples: DefinitionExampleSeed[] = [
+  {
+    definitionKey: "beber.consume-liquid",
+    portuguese: "Eu bebo água de manhã.",
+    english: "I drink water in the morning.",
+  },
+  {
+    definitionKey: "beber.consume-alcohol",
+    portuguese: "Ele parou de beber no ano passado.",
+    english: "He stopped drinking last year.",
+  },
+  {
+    definitionKey: "comer.consume-food",
+    portuguese: "Nós comemos arroz no almoço.",
+    english: "We eat rice at lunch.",
+  },
+  {
+    definitionKey: "casa.dwelling",
+    portuguese: "A casa tem duas janelas.",
+    english: "The house has two windows.",
+  },
+  {
+    definitionKey: "casa.dwelling",
+    portuguese: "Depois do trabalho, volto para casa.",
+    english: "After work, I return home.",
+  },
+  {
+    definitionKey: "comoAdverb.manner",
+    portuguese: "Como você aprendeu português?",
+    english: "How did you learn Portuguese?",
+  },
+  {
+    definitionKey: "comoConjunction.comparison",
+    portuguese: "Ela trabalha como professora.",
+    english: "She works as a teacher.",
+  },
+  {
+    definitionKey: "drink.consume-liquid",
+    portuguese: "Eles bebem café todos os dias.",
+    english: "They drink coffee every day.",
+  },
+  {
+    definitionKey: "eat.consume-food",
+    portuguese: "Quero comer uma maçã.",
+    english: "I want to eat an apple.",
+  },
+  {
+    definitionKey: "house.dwelling",
+    portuguese: "A casa fica perto da escola.",
+    english: "The house is near the school.",
+  },
+  {
+    definitionKey: "home.place",
+    portuguese: "Minha casa é tranquila.",
+    english: "My home is quiet.",
+  },
+  {
+    definitionKey: "how.manner",
+    portuguese: "Como funciona este aplicativo?",
+    english: "How does this app work?",
+  },
+  {
+    definitionKey: "as.role",
+    portuguese: "Usei a mesa como escritório.",
+    english: "I used the table as a desk.",
   },
 ];
 
@@ -1208,6 +1234,7 @@ async function createLemmas() {
         partOfSpeech: lemma.partOfSpeech,
         slug: slugify(lemma.text, lemma.partOfSpeech),
         gender: lemma.gender,
+        isIrregular: lemma.isIrregular,
         notes: lemma.notes,
         source: SEED_SOURCE,
         attribution: "Seed data for the first working version.",
@@ -1225,9 +1252,15 @@ async function createDefinitions(lemmaByKey: Map<LemmaKey, Lemma>) {
 
   for (const definition of definitions) {
     const lemma = lemmaByKey.get(definition.lemmaKey);
+    const examples = definitionExamples.filter(
+      (example) => example.definitionKey === definition.key,
+    );
 
     if (!lemma) {
       throw new Error(`Missing lemma for definition ${definition.key}.`);
+    }
+    if (examples.length === 0) {
+      throw new Error(`Missing example for definition ${definition.key}.`);
     }
 
     const createdDefinition = await prisma.definition.create({
@@ -1236,6 +1269,14 @@ async function createDefinitions(lemmaByKey: Map<LemmaKey, Lemma>) {
         textEn: definition.textEn,
         textPt: definition.textPt,
         order: definition.order,
+        examples: {
+          create: examples.map((example) => ({
+            portuguese: example.portuguese,
+            normalizedPortuguese: normalize(example.portuguese),
+            english: example.english,
+            normalizedEnglish: normalize(example.english),
+          })),
+        },
       },
     });
 
@@ -1303,15 +1344,7 @@ async function createTranslations(
         normalizedText: normalize(translation.text),
         language: translation.language,
         context: translation.context,
-        examples: {
-          create: {
-            portuguese: translation.example.portuguese,
-            normalizedPortuguese: normalize(translation.example.portuguese),
-            english: translation.example.english,
-            normalizedEnglish: normalize(translation.example.english),
-            definitionId: definition.id,
-          },
-        },
+        order: translation.order ?? 1,
       },
     });
 
