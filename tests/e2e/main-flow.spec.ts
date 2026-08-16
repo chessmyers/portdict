@@ -36,6 +36,26 @@ test("autocomplete opens a selected inflected form", async ({ page }) => {
   await expect(page.getByRole("heading", { name: "beber" })).toBeVisible();
 });
 
+test("English verbs show principal parts instead of Portuguese mood tabs", async ({
+  page,
+}) => {
+  await page.goto("/en/drink");
+
+  await expect(
+    page.getByRole("heading", { name: "Conjugations" }),
+  ).toBeVisible();
+  await expect(
+    page.getByRole("heading", { name: "Principal parts" }),
+  ).toBeVisible();
+  await expect(page.getByText("drinks", { exact: true })).toBeVisible();
+  await expect(page.getByText("drank", { exact: true })).toBeVisible();
+  await expect(page.getByText("drunk", { exact: true }).last()).toBeVisible();
+  await expect(page.getByRole("tab")).toHaveCount(0);
+  await expect(
+    page.getByRole("link", { name: "Learn about the Portuguese infinitive" }),
+  ).toHaveCount(0);
+});
+
 test("autocomplete keeps recovery guidance visible when suggestions fail", async ({
   page,
 }) => {

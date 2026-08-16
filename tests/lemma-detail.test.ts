@@ -1,6 +1,9 @@
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
-import { buildFormNotice } from "@/lib/lemma-detail";
+import {
+  buildFormNotice,
+  getEnglishPrincipalParts,
+} from "@/lib/lemma-detail";
 
 describe("buildFormNotice", () => {
   it("describes a searched conjugated verb form", () => {
@@ -76,5 +79,47 @@ describe("buildFormNotice", () => {
       }),
       null,
     );
+  });
+});
+
+describe("getEnglishPrincipalParts", () => {
+  it("maps English conjugation records to their five principal parts", () => {
+    const principalParts = getEnglishPrincipalParts([
+      {
+        form: "drink",
+        mood: "infinitive",
+        tense: "impersonal",
+      },
+      {
+        form: "drinks",
+        mood: "indicative",
+        tense: "present",
+        person: "third",
+        number: "singular",
+      },
+      {
+        form: "drank",
+        mood: "indicative",
+        tense: "past",
+      },
+      {
+        form: "drunk",
+        mood: "participle",
+        tense: "past",
+      },
+      {
+        form: "drinking",
+        mood: "gerund",
+        tense: "present",
+      },
+    ]);
+
+    assert.deepEqual(principalParts, {
+      base: "drink",
+      thirdPersonSingular: "drinks",
+      simplePast: "drank",
+      pastParticiple: "drunk",
+      presentParticiple: "drinking",
+    });
   });
 });
