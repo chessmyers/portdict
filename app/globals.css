@@ -139,7 +139,7 @@ body {
   min-height: 100vh;
 }
 
-[data-page="home"] + .site-footer {
+[data-page="home"] ~ .site-footer {
   display: none;
 }
 
