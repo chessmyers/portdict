@@ -18,7 +18,7 @@ const lemmaPageInclude = {
         orderBy: qualityOrderBy([{ portuguese: "asc" }]),
       },
       translations: {
-        orderBy: qualityOrderBy([{ text: "asc" }]),
+        orderBy: qualityOrderBy([{ order: "asc" }, { text: "asc" }]),
         include: {
           examples: {
             orderBy: qualityOrderBy([{ portuguese: "asc" }]),
