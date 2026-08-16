@@ -80,6 +80,7 @@ export async function importNormalizedLexicalDataset(
       partOfSpeech: lexeme.partOfSpeech,
       slug,
       gender: lexeme.gender,
+      isIrregular: lexeme.isIrregular,
       notes: lexeme.notes,
       ...sourceFields(dataset.source, lexeme),
     };
@@ -229,7 +230,9 @@ export async function importNormalizedLexicalDataset(
         counts.examples += 1;
       }
 
-      for (const translation of sense.translations ?? []) {
+      for (const [translationIndex, translation] of (
+        sense.translations ?? []
+      ).entries()) {
         const targetLemma = translation.targetLexemeKey
           ? lemmaByKey.get(translation.targetLexemeKey)
           : undefined;
@@ -247,6 +250,7 @@ export async function importNormalizedLexicalDataset(
           text: translation.text,
           language: translation.language,
           context: translation.context,
+          order: translation.order ?? translationIndex + 1,
           source: dataset.source,
           item: translation,
         });
@@ -356,6 +360,7 @@ async function upsertTranslation(
     text,
     language,
     context,
+    order,
     source,
     item,
   }: {
@@ -365,6 +370,7 @@ async function upsertTranslation(
     text: string;
     language: Language;
     context?: string;
+    order: number;
     source: SourceAttribution;
     item: AttributedImportItem;
   },
@@ -390,6 +396,7 @@ async function upsertTranslation(
           normalizedText: normalizeSearchTerm(text),
           language,
           context,
+          order,
           ...sourceFields(source, item),
         },
         select: { id: true },
@@ -403,6 +410,7 @@ async function upsertTranslation(
           normalizedText: normalizeSearchTerm(text),
           language,
           context,
+          order,
           ...sourceFields(source, item),
         },
         select: { id: true },
