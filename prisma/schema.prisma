@@ -31,6 +31,7 @@ model Lemma {
   partOfSpeech     PartOfSpeech
   slug             String
   gender           String?
+  isIrregular      Boolean?
   source           String?
   confidence       Int               @default(50)
   sourceQuality    Int               @default(50)
@@ -125,6 +126,7 @@ model Translation {
   normalizedText   String
   language         Language
   context          String?
+  order            Int               @default(0)
   source           String?
   confidence       Int               @default(50)
   sourceQuality    Int               @default(50)
