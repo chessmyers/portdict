@@ -3,6 +3,7 @@
 import { useEffect, useId, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import { Search, X } from "lucide-react";
+import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import type { SuggestionResponseItem } from "@/lib/search";
 import { MAX_SEARCH_QUERY_LENGTH } from "@/lib/search/validation";
@@ -234,13 +235,13 @@ export function SearchBox({ defaultQuery = "" }: SearchBoxProps) {
           suggestions={suggestions}
         />
       </div>
-      <button
+      <Button
         data-active=""
         type="submit"
-        className="conjugation-mood-tab min-h-14 w-full cursor-pointer rounded-lg bg-primary px-8 font-semibold text-primary-foreground shadow-sm transition-[box-shadow,filter,transform] duration-200 ease-out hover:-translate-y-0.5 hover:brightness-110 hover:shadow-md active:translate-y-0 active:brightness-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-card sm:w-auto"
+        className="conjugation-mood-tab min-h-14 w-full cursor-pointer rounded-lg bg-primary px-8 text-base font-semibold text-primary-foreground shadow-sm transition-[box-shadow,filter,transform] duration-200 ease-out hover:-translate-y-0.5 hover:bg-primary hover:brightness-110 hover:shadow-md active:translate-y-0 active:brightness-95 focus-visible:border-transparent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-card sm:w-auto"
       >
         Search
-      </button>
+      </Button>
     </form>
   );
 }
