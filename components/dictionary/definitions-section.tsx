@@ -101,31 +101,21 @@ const TranslationItem = ({ translation, index }: TranslationItemProps) => (
     >
       {String.fromCharCode(97 + index)}.
     </span>
-    <div className="min-w-0">
-      <div className="flex min-w-0 flex-wrap items-center gap-3">
-        <div className="flex min-w-0 flex-wrap items-baseline gap-x-2 gap-y-1">
-          <h4
-            lang={translation.language === "PT" ? "pt-BR" : "en"}
-            className="wrap-break-word min-w-0 font-serif text-2xl font-semibold leading-none text-primary"
-          >
-            {translation.text}
-          </h4>
-          {translation.context ? (
-            <span className="wrap-break-word text-sm leading-5 text-muted-foreground">
-              ({translation.context})
-            </span>
-          ) : null}
-        </div>
-        <LanguagePill language={translation.language} />
+    <div className="flex min-w-0 flex-wrap items-center gap-3">
+      <div className="flex min-w-0 flex-wrap items-baseline gap-x-2 gap-y-1">
+        <h4
+          lang={translation.language === "PT" ? "pt-BR" : "en"}
+          className="wrap-break-word min-w-0 font-serif text-2xl font-semibold leading-none text-primary"
+        >
+          {translation.text}
+        </h4>
+        {translation.context ? (
+          <span className="wrap-break-word text-sm leading-5 text-muted-foreground">
+            ({translation.context})
+          </span>
+        ) : null}
       </div>
-
-      {translation.examples.length > 0 ? (
-        <div className="mt-4 grid grid-cols-1 gap-4">
-          {translation.examples.map((example) => (
-            <ExampleBlock key={example.id} example={example} />
-          ))}
-        </div>
-      ) : null}
+      <LanguagePill language={translation.language} />
     </div>
   </div>
 );
@@ -157,13 +147,8 @@ const DefinitionsSection = ({ senses, image }: DefinitionsSectionProps) => {
                     {sense.order || index + 1}.
                   </h3>
                   <div className="min-w-0">
-                    <BilingualDefinition
-                      definitionEn={sense.textEn}
-                      definitionPt={sense.textPt}
-                    />
-
                     {sense.translations.length > 0 ? (
-                      <div className="mt-5 divide-y divide-border">
+                      <div className="divide-y divide-border">
                         {sense.translations.map(
                           (translation, translationIndex) => (
                             <TranslationItem
@@ -176,8 +161,26 @@ const DefinitionsSection = ({ senses, image }: DefinitionsSectionProps) => {
                       </div>
                     ) : null}
 
-                    {sense.examples.length > 0 ? (
+                    <div
+                      className={
+                        sense.translations.length > 0 ? "mt-5" : undefined
+                      }
+                    >
+                      <BilingualDefinition
+                        definitionEn={sense.textEn}
+                        definitionPt={sense.textPt}
+                      />
+                    </div>
+
+                    {sense.translations.some(
+                      (translation) => translation.examples.length > 0,
+                    ) || sense.examples.length > 0 ? (
                       <div className="mt-5 grid grid-cols-1 gap-4">
+                        {sense.translations.flatMap((translation) =>
+                          translation.examples.map((example) => (
+                            <ExampleBlock key={example.id} example={example} />
+                          )),
+                        )}
                         {sense.examples.map((example) => (
                           <ExampleBlock key={example.id} example={example} />
                         ))}
