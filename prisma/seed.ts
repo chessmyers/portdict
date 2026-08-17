@@ -28,6 +28,8 @@ type LemmaKey =
   | "beber"
   | "comer"
   | "casa"
+  | "onibus"
+  | "autocarro"
   | "comoAdverb"
   | "comoConjunction"
   | "drink"
@@ -123,6 +125,22 @@ const lemmas: LemmaSeed[] = [
     gender: Gender.FEMININE,
   },
   {
+    key: "onibus",
+    text: "ônibus",
+    language: Language.PT,
+    partOfSpeech: PartOfSpeech.NOUN,
+    gender: Gender.MASCULINE,
+    usageRegion: PortugueseUsageRegion.BRAZIL,
+  },
+  {
+    key: "autocarro",
+    text: "autocarro",
+    language: Language.PT,
+    partOfSpeech: PartOfSpeech.NOUN,
+    gender: Gender.MASCULINE,
+    usageRegion: PortugueseUsageRegion.PORTUGAL,
+  },
+  {
     key: "comoAdverb",
     text: "como",
     language: Language.PT,
@@ -202,6 +220,26 @@ const definitions: DefinitionSeed[] = [
     textEn: "A building or place where people live; a house or home.",
     textPt: "Edifício ou lugar onde as pessoas moram; uma residência ou lar.",
     order: 1,
+  },
+  {
+    key: "onibus.passenger-vehicle",
+    lemmaKey: "onibus",
+    textEn:
+      "A large road vehicle that carries passengers, usually along a regular route.",
+    textPt:
+      "Veículo rodoviário coletivo que transporta passageiros, geralmente seguindo uma rota regular.",
+    order: 1,
+    usageRegion: PortugueseUsageRegion.BRAZIL,
+  },
+  {
+    key: "autocarro.passenger-vehicle",
+    lemmaKey: "autocarro",
+    textEn:
+      "A large road vehicle that carries passengers, usually along a regular route.",
+    textPt:
+      "Veículo rodoviário coletivo que transporta passageiros, geralmente seguindo uma rota regular.",
+    order: 1,
+    usageRegion: PortugueseUsageRegion.PORTUGAL,
   },
   {
     key: "comoAdverb.manner",
@@ -313,6 +351,12 @@ const aliases: AliasSeed[] = [
     description: "Plural form of casa.",
   },
   {
+    lemmaKey: "autocarro",
+    term: "autocarros",
+    language: Language.PT,
+    description: "Plural form of autocarro.",
+  },
+  {
     lemmaKey: "comoAdverb",
     term: "como",
     language: Language.PT,
@@ -405,6 +449,18 @@ const translations: TranslationSeed[] = [
     context: "the place where someone lives or belongs",
   },
   {
+    sourceLemmaKey: "onibus",
+    definitionKey: "onibus.passenger-vehicle",
+    text: "bus",
+    language: Language.EN,
+  },
+  {
+    sourceLemmaKey: "autocarro",
+    definitionKey: "autocarro.passenger-vehicle",
+    text: "bus",
+    language: Language.EN,
+  },
+  {
     sourceLemmaKey: "comoAdverb",
     definitionKey: "comoAdverb.manner",
     targetLemmaKey: "how",
@@ -487,6 +543,16 @@ const definitionExamples: DefinitionExampleSeed[] = [
     definitionKey: "casa.dwelling",
     portuguese: "Depois do trabalho, volto para casa.",
     english: "After work, I return home.",
+  },
+  {
+    definitionKey: "onibus.passenger-vehicle",
+    portuguese: "Eu pego o ônibus para o trabalho todos os dias.",
+    english: "I take the bus to work every day.",
+  },
+  {
+    definitionKey: "autocarro.passenger-vehicle",
+    portuguese: "Apanho o autocarro para o trabalho todos os dias.",
+    english: "I take the bus to work every day.",
   },
   {
     definitionKey: "comoAdverb.manner",
