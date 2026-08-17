@@ -29,8 +29,13 @@ enum Gender {
   COMMON
 }
 
+enum PortugueseUsageRegion {
+  BRAZIL
+  PORTUGAL
+}
+
 model Lemma {
-  id               String            @id @default(cuid())
+  id               String                 @id @default(cuid())
   text             String
   normalizedText   String
   language         Language
@@ -38,18 +43,19 @@ model Lemma {
   slug             String
   gender           Gender?
   isIrregular      Boolean?
+  usageRegion      PortugueseUsageRegion?
   source           String?
-  confidence       Int               @default(50)
-  sourceQuality    Int               @default(50)
-  isManualOverride Boolean           @default(false)
+  confidence       Int                    @default(50)
+  sourceQuality    Int                    @default(50)
+  isManualOverride Boolean                @default(false)
   attribution      String?
   notes            String?
-  createdAt        DateTime          @default(now())
-  updatedAt        DateTime          @updatedAt
+  createdAt        DateTime               @default(now())
+  updatedAt        DateTime               @updatedAt
   definitions      Definition[]
   aliases          SearchAlias[]
-  translations     Translation[]     @relation("SourceTranslations")
-  translatedBy     Translation[]     @relation("TargetTranslations")
+  translations     Translation[]          @relation("SourceTranslations")
+  translatedBy     Translation[]          @relation("TargetTranslations")
   conjugations     ConjugationForm[]
   image            LemmaImage?
 
@@ -101,45 +107,47 @@ model SearchAlias {
 }
 
 model Definition {
-  id               String            @id @default(cuid())
+  id               String                 @id @default(cuid())
   lemmaId          String
-  lemma            Lemma             @relation(fields: [lemmaId], references: [id], onDelete: Cascade)
-  textEn           String            @map("text")
+  lemma            Lemma                  @relation(fields: [lemmaId], references: [id], onDelete: Cascade)
+  textEn           String                 @map("text")
   textPt           String?
-  order            Int               @default(0)
+  order            Int                    @default(0)
+  usageRegion      PortugueseUsageRegion?
   source           String?
-  confidence       Int               @default(50)
-  sourceQuality    Int               @default(50)
-  isManualOverride Boolean           @default(false)
+  confidence       Int                    @default(50)
+  sourceQuality    Int                    @default(50)
+  isManualOverride Boolean                @default(false)
   attribution      String?
   examples         ExampleSentence[]
   translations     Translation[]
-  createdAt        DateTime          @default(now())
+  createdAt        DateTime               @default(now())
 
   @@index([lemmaId])
   @@index([source])
 }
 
 model Translation {
-  id               String            @id @default(cuid())
+  id               String                 @id @default(cuid())
   sourceLemmaId    String
   definitionId     String?
   targetLemmaId    String?
-  sourceLemma      Lemma             @relation("SourceTranslations", fields: [sourceLemmaId], references: [id], onDelete: Cascade)
-  definition       Definition?       @relation(fields: [definitionId], references: [id], onDelete: Cascade)
-  targetLemma      Lemma?            @relation("TargetTranslations", fields: [targetLemmaId], references: [id], onDelete: SetNull)
+  sourceLemma      Lemma                  @relation("SourceTranslations", fields: [sourceLemmaId], references: [id], onDelete: Cascade)
+  definition       Definition?            @relation(fields: [definitionId], references: [id], onDelete: Cascade)
+  targetLemma      Lemma?                 @relation("TargetTranslations", fields: [targetLemmaId], references: [id], onDelete: SetNull)
   text             String
   normalizedText   String
   language         Language
   context          String?
-  order            Int               @default(0)
+  order            Int                    @default(0)
+  usageRegion      PortugueseUsageRegion?
   source           String?
-  confidence       Int               @default(50)
-  sourceQuality    Int               @default(50)
-  isManualOverride Boolean           @default(false)
+  confidence       Int                    @default(50)
+  sourceQuality    Int                    @default(50)
+  isManualOverride Boolean                @default(false)
   attribution      String?
   examples         ExampleSentence[]
-  createdAt        DateTime          @default(now())
+  createdAt        DateTime               @default(now())
 
   @@index([sourceLemmaId])
   @@index([definitionId])

@@ -4,6 +4,7 @@ import {
   Gender,
   Language,
   PartOfSpeech,
+  PortugueseUsageRegion,
   PrismaClient,
   type Definition,
   type Lemma,
@@ -43,6 +44,7 @@ type LemmaSeed = {
   partOfSpeech: PartOfSpeech;
   gender?: Gender;
   isIrregular?: boolean;
+  usageRegion?: PortugueseUsageRegion;
 };
 
 type DefinitionSeed = {
@@ -51,6 +53,7 @@ type DefinitionSeed = {
   textEn: string;
   textPt: string;
   order: number;
+  usageRegion?: PortugueseUsageRegion;
 };
 
 type DefinitionExampleSeed = {
@@ -67,6 +70,7 @@ type TranslationSeed = {
   language: Language;
   context?: string;
   order?: number;
+  usageRegion?: PortugueseUsageRegion;
 };
 
 type AliasSeed = {
@@ -1231,6 +1235,7 @@ async function createLemmas() {
         slug: slugify(lemma.text, lemma.partOfSpeech),
         gender: lemma.gender,
         isIrregular: lemma.isIrregular,
+        usageRegion: lemma.usageRegion,
         source: SEED_SOURCE,
         attribution: "Seed data for the first working version.",
       },
@@ -1264,6 +1269,7 @@ async function createDefinitions(lemmaByKey: Map<LemmaKey, Lemma>) {
         textEn: definition.textEn,
         textPt: definition.textPt,
         order: definition.order,
+        usageRegion: definition.usageRegion,
         examples: {
           create: examples.map((example) => ({
             portuguese: example.portuguese,
@@ -1340,6 +1346,7 @@ async function createTranslations(
         language: translation.language,
         context: translation.context,
         order: translation.order ?? 1,
+        usageRegion: translation.usageRegion,
       },
     });
 
