@@ -43,7 +43,6 @@ type LemmaSeed = {
   partOfSpeech: PartOfSpeech;
   gender?: Gender;
   isIrregular?: boolean;
-  notes?: string;
 };
 
 type DefinitionSeed = {
@@ -104,7 +103,6 @@ const lemmas: LemmaSeed[] = [
     language: Language.PT,
     partOfSpeech: PartOfSpeech.VERB,
     isIrregular: false,
-    notes: "Regular -er verb meaning to drink.",
   },
   {
     key: "comer",
@@ -112,7 +110,6 @@ const lemmas: LemmaSeed[] = [
     language: Language.PT,
     partOfSpeech: PartOfSpeech.VERB,
     isIrregular: false,
-    notes: "Regular -er verb meaning to eat.",
   },
   {
     key: "casa",
@@ -126,14 +123,12 @@ const lemmas: LemmaSeed[] = [
     text: "como",
     language: Language.PT,
     partOfSpeech: PartOfSpeech.ADVERB,
-    notes: "Interrogative and relative adverb meaning how.",
   },
   {
     key: "comoConjunction",
     text: "como",
     language: Language.PT,
     partOfSpeech: PartOfSpeech.CONJUNCTION,
-    notes: "Conjunction used for comparisons or roles, meaning as or like.",
   },
   {
     key: "drink",
@@ -1236,7 +1231,6 @@ async function createLemmas() {
         slug: slugify(lemma.text, lemma.partOfSpeech),
         gender: lemma.gender,
         isIrregular: lemma.isIrregular,
-        notes: lemma.notes,
         source: SEED_SOURCE,
         attribution: "Seed data for the first working version.",
       },
