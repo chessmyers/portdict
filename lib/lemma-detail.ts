@@ -36,6 +36,16 @@ type NominalFormSource = {
   tense: string;
 };
 
+type DefinitionTranslationSource = {
+  order: number;
+  text: string;
+};
+
+type DefinitionSource = {
+  order: number;
+  translations: readonly DefinitionTranslationSource[];
+};
+
 export type VerbNominalForms = {
   gerund: string | null;
   participle: string | null;
@@ -48,6 +58,20 @@ export type EnglishPrincipalParts = {
   simplePast: string | null;
   thirdPersonSingular: string | null;
 };
+
+export function getPrimaryTranslation(
+  definitions: readonly DefinitionSource[],
+): string | null {
+  return (
+    [...definitions]
+      .sort((left, right) => left.order - right.order)
+      .flatMap((definition) =>
+        [...definition.translations].sort(
+          (left, right) => left.order - right.order,
+        ),
+      )[0]?.text ?? null
+  );
+}
 
 export function buildFormNotice({
   aliases,
@@ -133,8 +157,7 @@ export function getVerbNominalForms(
   function findForm(mood: string, tense: string) {
     return (
       conjugations.find(
-        (candidate) =>
-          candidate.mood === mood && candidate.tense === tense,
+        (candidate) => candidate.mood === mood && candidate.tense === tense,
       )?.form ?? null
     );
   }

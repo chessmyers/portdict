@@ -6,7 +6,11 @@ import DefinitionsSection from "@/components/dictionary/definitions-section";
 import ConjugationTable from "@/components/dictionary/conjugation-table";
 import EnglishVerbForms from "@/components/dictionary/english-verb-forms";
 import { SearchBox } from "@/components/search/search-box";
-import { buildFormNotice, getVerbNominalForms } from "@/lib/lemma-detail";
+import {
+  buildFormNotice,
+  getPrimaryTranslation,
+  getVerbNominalForms,
+} from "@/lib/lemma-detail";
 import { validateSearchQuery } from "@/lib/search";
 import { buildLemmaSeo } from "@/lib/seo";
 import SearchContextBanner from "@/components/search/search-context-banner";
@@ -86,6 +90,7 @@ export default async function LemmaPage({
     searchedForm,
   });
   const nominalForms = getVerbNominalForms(lemma.conjugations);
+  const primaryTranslation = getPrimaryTranslation(lemma.definitions);
 
   return (
     <main className="min-h-screen px-4 py-5 sm:px-6 sm:py-8">
@@ -110,7 +115,8 @@ export default async function LemmaPage({
             verbGerundForm={nominalForms.gerund}
             verbParticipleForm={nominalForms.participle}
             gender={lemma.gender}
-            summary={lemma.notes}
+            isIrregular={lemma.isIrregular}
+            primaryTranslation={primaryTranslation}
           />
 
           <SectionHeading id="definitions-heading" title="Definitions" />
