@@ -3,7 +3,35 @@ import { describe, it } from "node:test";
 import {
   buildFormNotice,
   getEnglishPrincipalParts,
+  getPrimaryTranslation,
 } from "@/lib/lemma-detail";
+
+describe("getPrimaryTranslation", () => {
+  it("returns the first ordered translation from the first ordered definition", () => {
+    const translation = getPrimaryTranslation([
+      {
+        order: 2,
+        translations: [{ order: 1, text: "consume" }],
+      },
+      {
+        order: 1,
+        translations: [
+          { order: 2, text: "have a drink" },
+          { order: 1, text: "drink" },
+        ],
+      },
+    ]);
+
+    assert.equal(translation, "drink");
+  });
+
+  it("returns null when no definition has a translation", () => {
+    assert.equal(
+      getPrimaryTranslation([{ order: 1, translations: [] }]),
+      null,
+    );
+  });
+});
 
 describe("buildFormNotice", () => {
   it("describes a searched conjugated verb form", () => {

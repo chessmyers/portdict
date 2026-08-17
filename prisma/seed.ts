@@ -1,6 +1,7 @@
 import "dotenv/config";
 
 import {
+  Gender,
   Language,
   PartOfSpeech,
   PrismaClient,
@@ -40,7 +41,7 @@ type LemmaSeed = {
   text: string;
   language: Language;
   partOfSpeech: PartOfSpeech;
-  gender?: string;
+  gender?: Gender;
   isIrregular?: boolean;
   notes?: string;
 };
@@ -118,7 +119,7 @@ const lemmas: LemmaSeed[] = [
     text: "casa",
     language: Language.PT,
     partOfSpeech: PartOfSpeech.NOUN,
-    gender: "feminine",
+    gender: Gender.FEMININE,
   },
   {
     key: "comoAdverb",

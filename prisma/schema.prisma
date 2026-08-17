@@ -23,6 +23,12 @@ enum PartOfSpeech {
   PHRASE
 }
 
+enum Gender {
+  MASCULINE
+  FEMININE
+  COMMON
+}
+
 model Lemma {
   id               String            @id @default(cuid())
   text             String
@@ -30,7 +36,7 @@ model Lemma {
   language         Language
   partOfSpeech     PartOfSpeech
   slug             String
-  gender           String?
+  gender           Gender?
   isIrregular      Boolean?
   source           String?
   confidence       Int               @default(50)

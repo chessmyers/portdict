@@ -1,20 +1,18 @@
 import { Language, PartOfSpeech } from "@prisma/client";
 import Link from "next/link";
+import {
+  generateWordSummary,
+  type WordSummaryInput,
+} from "@/lib/dictionary/word-summary";
 import { NOMINAL_FORM_GUIDE_PATHS } from "@/lib/grammar/guides";
-import { toTitleCase } from "@/lib/utils";
-import { Pill } from "@/components/ui/pill";
 import PlayAloudButton from "@/components/ui/play-aloud-button";
+import GenderPill from "./gender-pill";
 import LanguagePill from "./language-pill";
 import PartOfSpeechPill from "./part-of-speech-pill";
 
-type WordHeaderCardProps = {
-  language: Language; // e.g. PT
-  partOfSpeech: PartOfSpeech; // e.g. Verb
-  lemma: string; // e.g. Comer
+type WordHeaderCardProps = WordSummaryInput & {
   verbGerundForm: string | null; // e.g. comendo
   verbParticipleForm: string | null; // e.g. comido
-  gender: string | null; // e.g. feminine
-  summary: string | null; // e.g. Regular -er verb meaning to eat.
 };
 
 const WordHeaderCard = ({
@@ -24,7 +22,8 @@ const WordHeaderCard = ({
   verbGerundForm,
   verbParticipleForm,
   gender,
-  summary,
+  isIrregular,
+  primaryTranslation,
 }: WordHeaderCardProps) => {
   const isPortuguese = language === Language.PT;
   const verbForms = [
@@ -59,13 +58,20 @@ const WordHeaderCard = ({
             <PlayAloudButton />
           </div>
           <p className="mt-3 text-lg text-muted-foreground text-pretty">
-            {summary}
+            {generateWordSummary({
+              gender,
+              isIrregular,
+              language,
+              lemma,
+              partOfSpeech,
+              primaryTranslation,
+            })}
           </p>
         </div>
         <div className="flex flex-wrap gap-2">
           <LanguagePill language={language} />
           <PartOfSpeechPill partOfSpeech={partOfSpeech} />
-          {gender && <Pill text={toTitleCase(gender)} />}
+          {gender && <GenderPill gender={gender} />}
         </div>
       </div>
 

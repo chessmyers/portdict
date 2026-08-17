@@ -1,4 +1,4 @@
-import type { Language, PartOfSpeech } from "@prisma/client";
+import type { Gender, Language, PartOfSpeech } from "@prisma/client";
 
 export type SearchLemma = {
   id: string;
@@ -7,7 +7,7 @@ export type SearchLemma = {
   language: Language;
   partOfSpeech: PartOfSpeech;
   slug: string;
-  gender: string | null;
+  gender: Gender | null;
   shortDefinition: string | null;
   confidence: number;
   sourceQuality: number;
