@@ -15,6 +15,7 @@ export type SuggestionResponseItem = {
   normalizedText: string;
   language: SearchSuggestion["lemma"]["language"];
   partOfSpeech: SearchSuggestion["lemma"]["partOfSpeech"];
+  gender: SearchSuggestion["lemma"]["gender"];
   kind: SearchSuggestion["source"];
   formSource: SearchSuggestion["formSource"];
   description: string | null;
@@ -75,6 +76,7 @@ export function toSuggestionResponseItem(
     normalizedText: suggestion.normalizedText,
     language: suggestion.lemma.language,
     partOfSpeech: suggestion.lemma.partOfSpeech,
+    gender: suggestion.lemma.gender,
     kind: suggestion.source,
     formSource: suggestion.formSource,
     description: suggestion.description,

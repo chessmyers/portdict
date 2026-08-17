@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
-import { Language, PartOfSpeech } from "@prisma/client";
+import { Gender, Language, PartOfSpeech } from "@prisma/client";
 import { buildLemmaHref } from "@/lib/routes";
 import { normalizeSearchTerm } from "@/lib/search/normalize";
 import { resolveSearchQuery } from "@/lib/search/resolver";
@@ -18,7 +18,10 @@ import type {
 
 const beber = lemma("lemma-beber", "beber", Language.PT, PartOfSpeech.VERB);
 const comer = lemma("lemma-comer", "comer", Language.PT, PartOfSpeech.VERB);
-const casa = lemma("lemma-casa", "casa", Language.PT, PartOfSpeech.NOUN);
+const casa = {
+  ...lemma("lemma-casa", "casa", Language.PT, PartOfSpeech.NOUN),
+  gender: Gender.FEMININE,
+};
 const trustedCasa = {
   ...casa,
   id: "lemma-casa-trusted",
@@ -215,6 +218,16 @@ describe("resolveSearchQuery", () => {
 });
 
 describe("rankSuggestions", () => {
+  it("includes lemma gender in suggestion response items", () => {
+    const [nounSuggestion] = rankSuggestions("cas", [suggestion(casa)], 10);
+
+    assert.ok(nounSuggestion);
+    assert.equal(
+      toSuggestionResponseItem(nounSuggestion).gender,
+      Gender.FEMININE,
+    );
+  });
+
   it("ranks prefix lemmas before forms and includes display metadata", () => {
     const suggestions = rankSuggestions(
       "com",
@@ -273,6 +286,7 @@ describe("rankSuggestions", () => {
       normalizedText: "como",
       language: Language.PT,
       partOfSpeech: PartOfSpeech.VERB,
+      gender: null,
       kind: "form",
       formSource: "conjugation",
       description: "eu como",

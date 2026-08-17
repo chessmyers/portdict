@@ -15,6 +15,7 @@ import type { SuggestionResponseItem } from "@/lib/search";
 import { MAX_SEARCH_QUERY_LENGTH } from "@/lib/search/validation";
 import LanguagePill from "../dictionary/language-pill";
 import PartOfSpeechPill from "../dictionary/part-of-speech-pill";
+import GenderPill from "../dictionary/gender-pill";
 
 type SearchBoxProps = {
   defaultQuery?: string;
@@ -359,6 +360,7 @@ function SuggestionList({
                 </span>
                 <LanguagePill language={suggestion.language} />
                 <PartOfSpeechPill partOfSpeech={suggestion.partOfSpeech} />
+                {suggestion.gender && <GenderPill gender={suggestion.gender} />}
               </span>
               <span className="mt-1 block text-sm text-muted-foreground">
                 {formatSuggestionDescription(suggestion)}
