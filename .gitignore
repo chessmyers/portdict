@@ -11,7 +11,6 @@ __pycache__/
 .env*.local
 *.tsbuildinfo
 .next-dev.*.log
-scripts/dictionary-generation/output/
 scripts/dictionary-generation/work/
 scripts/dictionary-generation/input/*.jsonl
 scripts/dictionary-generation/input/*.missing-definitions.txt
