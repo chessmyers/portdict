@@ -3,7 +3,7 @@ import { describe, it } from "node:test";
 import { parseNormalizedLexicalDataset } from "@/scripts/import/validation";
 
 const dataset = {
-  schemaVersion: 1,
+  schemaVersion: 2,
   source: {
     sourceId: "test-source",
     name: "Test source",
@@ -15,6 +15,7 @@ const dataset = {
       text: "casa",
       language: "PT",
       partOfSpeech: "NOUN",
+      gender: "FEMININE",
       senses: [
         {
           key: "dwelling",
@@ -24,12 +25,13 @@ const dataset = {
             {
               text: "house",
               language: "EN",
-              examples: [
-                {
-                  portuguese: "A casa e tranquila.",
-                  english: "The house is quiet.",
-                },
-              ],
+              order: 1,
+            },
+          ],
+          examples: [
+            {
+              portuguese: "A casa e tranquila.",
+              english: "The house is quiet.",
             },
           ],
         },
@@ -39,17 +41,39 @@ const dataset = {
 };
 
 describe("normalized import validation", () => {
-  it("accepts translations with a Portuguese-English example pair", () => {
+  it("accepts senses with a Portuguese-English example pair", () => {
     assert.doesNotThrow(() => parseNormalizedLexicalDataset(dataset));
   });
 
-  it("rejects translations without a bilingual example", () => {
+  it("rejects senses without a bilingual example", () => {
     const withoutExamples = structuredClone(dataset);
-    withoutExamples.lexemes[0].senses[0].translations[0].examples = [];
+    withoutExamples.lexemes[0].senses[0].examples = [];
 
     assert.throws(
       () => parseNormalizedLexicalDataset(withoutExamples),
       /must contain at least one Portuguese-English example pair/,
+    );
+  });
+
+  it("accepts optional translation-specific examples", () => {
+    const withTranslationExample = structuredClone(dataset) as unknown as {
+      lexemes: Array<{
+        senses: Array<{
+          translations: Array<{
+            examples?: Array<{ portuguese: string; english: string }>;
+          }>;
+        }>;
+      }>;
+    };
+    withTranslationExample.lexemes[0].senses[0].translations[0].examples = [
+      {
+        portuguese: "Esta casa parece um lar.",
+        english: "This house feels like a home.",
+      },
+    ];
+
+    assert.doesNotThrow(() =>
+      parseNormalizedLexicalDataset(withTranslationExample),
     );
   });
 
@@ -64,6 +88,137 @@ describe("normalized import validation", () => {
     assert.throws(
       () => parseNormalizedLexicalDataset(withoutPortugueseDefinition),
       /definitionPt must be a non-empty string/,
+    );
+  });
+
+  it("accepts verb irregularity and translation order", () => {
+    const verbDataset = structuredClone(dataset) as unknown as {
+      lexemes: Array<{
+        partOfSpeech: string;
+        isIrregular?: boolean;
+      }>;
+    };
+    verbDataset.lexemes[0].partOfSpeech = "VERB";
+    delete (verbDataset.lexemes[0] as { gender?: string }).gender;
+    verbDataset.lexemes[0].isIrregular = false;
+
+    assert.doesNotThrow(() => parseNormalizedLexicalDataset(verbDataset));
+  });
+
+  it("rejects irregularity on non-verbs", () => {
+    const nounDataset = structuredClone(dataset) as unknown as {
+      lexemes: Array<{ isIrregular?: boolean }>;
+    };
+    nounDataset.lexemes[0].isIrregular = false;
+
+    assert.throws(
+      () => parseNormalizedLexicalDataset(nounDataset),
+      /isIrregular is only valid for verbs/,
+    );
+  });
+
+  it("rejects unknown gender values and gender on non-nouns", () => {
+    const unknownGender = structuredClone(dataset);
+    unknownGender.lexemes[0].gender = "VARIABLE";
+
+    assert.throws(
+      () => parseNormalizedLexicalDataset(unknownGender),
+      /gender must be one of MASCULINE, FEMININE, COMMON/,
+    );
+
+    const adjectiveGender = structuredClone(dataset);
+    adjectiveGender.lexemes[0].partOfSpeech = "ADJECTIVE";
+
+    assert.throws(
+      () => parseNormalizedLexicalDataset(adjectiveGender),
+      /gender is only valid for nouns/,
+    );
+  });
+
+  it("rejects invalid translation order", () => {
+    const invalidOrder = structuredClone(dataset);
+    invalidOrder.lexemes[0].senses[0].translations[0].order = -1;
+
+    assert.throws(
+      () => parseNormalizedLexicalDataset(invalidOrder),
+      /order must be a positive integer/,
+    );
+  });
+
+  it("accepts regional usage on Portuguese lemmas and senses", () => {
+    const regionalDataset = structuredClone(dataset) as unknown as {
+      lexemes: Array<{
+        usageRegion?: string;
+        senses: Array<{ usageRegion?: string }>;
+      }>;
+    };
+    regionalDataset.lexemes[0].usageRegion = "BRAZIL";
+    regionalDataset.lexemes[0].senses[0].usageRegion = "PORTUGAL";
+
+    assert.doesNotThrow(() =>
+      parseNormalizedLexicalDataset(regionalDataset),
+    );
+  });
+
+  it("accepts regional usage on Portuguese translations", () => {
+    const regionalDataset = structuredClone(dataset) as unknown as {
+      lexemes: Array<{
+        senses: Array<{
+          translations: Array<{
+            language: string;
+            usageRegion?: string;
+          }>;
+        }>;
+      }>;
+    };
+    const translation =
+      regionalDataset.lexemes[0].senses[0].translations[0];
+    translation.language = "PT";
+    translation.usageRegion = "PORTUGAL";
+
+    assert.doesNotThrow(() =>
+      parseNormalizedLexicalDataset(regionalDataset),
+    );
+  });
+
+  it("rejects unknown usage regions and labels on English content", () => {
+    const unknownRegion = structuredClone(dataset) as unknown as {
+      lexemes: Array<{ usageRegion?: string }>;
+    };
+    unknownRegion.lexemes[0].usageRegion = "GLOBAL";
+
+    assert.throws(
+      () => parseNormalizedLexicalDataset(unknownRegion),
+      /usageRegion must be one of BRAZIL, PORTUGAL/,
+    );
+
+    const englishTranslation = structuredClone(dataset) as unknown as {
+      lexemes: Array<{
+        senses: Array<{
+          translations: Array<{ usageRegion?: string }>;
+        }>;
+      }>;
+    };
+    englishTranslation.lexemes[0].senses[0].translations[0].usageRegion =
+      "BRAZIL";
+
+    assert.throws(
+      () => parseNormalizedLexicalDataset(englishTranslation),
+      /usageRegion is only valid for Portuguese translations/,
+    );
+
+    const englishSense = structuredClone(dataset) as unknown as {
+      lexemes: Array<{
+        language: string;
+        senses: Array<{ usageRegion?: string }>;
+      }>;
+    };
+    englishSense.lexemes[0].language = "EN";
+    englishSense.lexemes[0].senses[0].usageRegion = "PORTUGAL";
+
+    assert.throws(
+      () => parseNormalizedLexicalDataset(englishSense),
+      /usageRegion is only valid for senses of Portuguese lemmas/,
     );
   });
 });

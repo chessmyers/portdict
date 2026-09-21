@@ -1,4 +1,9 @@
-import { Language, PartOfSpeech } from "@prisma/client";
+import {
+  Gender,
+  Language,
+  PartOfSpeech,
+  PortugueseUsageRegion,
+} from "@prisma/client";
 import {
   NORMALIZED_IMPORT_SCHEMA_VERSION,
   type NormalizedLexicalDataset,
@@ -6,6 +11,10 @@ import {
 
 const languages = new Set<string>(Object.values(Language));
 const partsOfSpeech = new Set<string>(Object.values(PartOfSpeech));
+const genders = new Set<string>(Object.values(Gender));
+const portugueseUsageRegions = new Set<string>(
+  Object.values(PortugueseUsageRegion),
+);
 
 export function parseNormalizedLexicalDataset(
   value: unknown,
@@ -54,11 +63,41 @@ export function parseNormalizedLexicalDataset(
         partsOfSpeech,
         errors,
       );
-      optionalString(lexeme, `${path}.gender`, errors);
+      optionalEnum(lexeme, `${path}.gender`, genders, errors);
+      if (
+        lexeme.gender !== undefined &&
+        lexeme.partOfSpeech !== PartOfSpeech.NOUN
+      ) {
+        errors.push(`${path}.gender is only valid for nouns.`);
+      }
+      optionalBoolean(lexeme, `${path}.isIrregular`, errors);
+      if (
+        lexeme.isIrregular !== undefined &&
+        lexeme.partOfSpeech !== PartOfSpeech.VERB
+      ) {
+        errors.push(`${path}.isIrregular is only valid for verbs.`);
+      }
+      optionalEnum(
+        lexeme,
+        `${path}.usageRegion`,
+        portugueseUsageRegions,
+        errors,
+      );
+      if (
+        lexeme.usageRegion !== undefined &&
+        lexeme.language !== Language.PT
+      ) {
+        errors.push(`${path}.usageRegion is only valid for Portuguese lemmas.`);
+      }
       optionalString(lexeme, `${path}.notes`, errors);
       optionalSourceFields(lexeme, path, errors);
       validateForms(lexeme.forms, `${path}.forms`, errors);
-      validateSenses(lexeme.senses, `${path}.senses`, errors);
+      validateSenses(
+        lexeme.senses,
+        `${path}.senses`,
+        lexeme.language,
+        errors,
+      );
       validateConjugations(
         lexeme.conjugations,
         `${path}.conjugations`,
@@ -98,7 +137,12 @@ function validateForms(value: unknown, path: string, errors: string[]) {
   });
 }
 
-function validateSenses(value: unknown, path: string, errors: string[]) {
+function validateSenses(
+  value: unknown,
+  path: string,
+  lemmaLanguage: unknown,
+  errors: string[],
+) {
   if (value === undefined) {
     return;
   }
@@ -119,9 +163,30 @@ function validateSenses(value: unknown, path: string, errors: string[]) {
     requireString(sense, `${sensePath}.key`, errors);
     requireString(sense, `${sensePath}.definitionEn`, errors);
     requireString(sense, `${sensePath}.definitionPt`, errors);
+    optionalEnum(
+      sense,
+      `${sensePath}.usageRegion`,
+      portugueseUsageRegions,
+      errors,
+    );
+    if (
+      sense.usageRegion !== undefined &&
+      lemmaLanguage !== Language.PT
+    ) {
+      errors.push(
+        `${sensePath}.usageRegion is only valid for senses of Portuguese lemmas.`,
+      );
+    }
     optionalNumber(sense, `${sensePath}.order`, errors);
     optionalSourceFields(sense, sensePath, errors);
-    validateExamples(sense.examples, `${sensePath}.examples`, errors);
+    const examplesPath = `${sensePath}.examples`;
+    if (!Array.isArray(sense.examples) || sense.examples.length === 0) {
+      errors.push(
+        `${examplesPath} must contain at least one Portuguese-English example pair.`,
+      );
+    } else {
+      validateExamples(sense.examples, examplesPath, errors);
+    }
     validateTranslations(
       sense.translations,
       `${sensePath}.translations`,
@@ -165,18 +230,38 @@ function validateTranslations(
       errors,
     );
     optionalString(translation, `${translationPath}.context`, errors);
-    optionalSourceFields(translation, translationPath, errors);
-    const examplesPath = `${translationPath}.examples`;
-
+    optionalEnum(
+      translation,
+      `${translationPath}.usageRegion`,
+      portugueseUsageRegions,
+      errors,
+    );
     if (
-      !Array.isArray(translation.examples) ||
-      translation.examples.length === 0
+      translation.usageRegion !== undefined &&
+      translation.language !== Language.PT
     ) {
       errors.push(
-        `${examplesPath} must contain at least one Portuguese-English example pair.`,
+        `${translationPath}.usageRegion is only valid for Portuguese translations.`,
       );
-    } else {
-      validateExamples(translation.examples, examplesPath, errors);
+    }
+    optionalPositiveInteger(
+      translation,
+      `${translationPath}.order`,
+      errors,
+    );
+    optionalSourceFields(translation, translationPath, errors);
+    if (translation.examples !== undefined) {
+      const examplesPath = `${translationPath}.examples`;
+      if (
+        !Array.isArray(translation.examples) ||
+        translation.examples.length === 0
+      ) {
+        errors.push(
+          `${examplesPath} must contain at least one Portuguese-English example pair when provided.`,
+        );
+      } else {
+        validateExamples(translation.examples, examplesPath, errors);
+      }
     }
   });
 }
@@ -293,6 +378,22 @@ function optionalNumber(
   }
 }
 
+function optionalPositiveInteger(
+  value: Record<string, unknown>,
+  path: string,
+  errors: string[],
+) {
+  const field = path.split(".").at(-1);
+  const fieldValue = field ? value[field] : undefined;
+
+  if (
+    fieldValue !== undefined &&
+    (!Number.isInteger(fieldValue) || (fieldValue as number) < 1)
+  ) {
+    errors.push(`${path} must be a positive integer when provided.`);
+  }
+}
+
 function optionalBoolean(
   value: Record<string, unknown>,
   path: string,
@@ -315,6 +416,20 @@ function requireEnum(
   const fieldValue = field ? value[field] : undefined;
 
   if (typeof fieldValue !== "string" || !allowed.has(fieldValue)) {
+    errors.push(`${path} must be one of ${[...allowed].join(", ")}.`);
+  }
+}
+
+function optionalEnum(
+  value: Record<string, unknown>,
+  path: string,
+  allowed: Set<string>,
+  errors: string[],
+) {
+  const field = path.split(".").at(-1);
+  const fieldValue = field ? value[field] : undefined;
+
+  if (fieldValue !== undefined && !allowed.has(String(fieldValue))) {
     errors.push(`${path} must be one of ${[...allowed].join(", ")}.`);
   }
 }

@@ -1,6 +1,11 @@
-import { Language, PartOfSpeech } from "@prisma/client";
+import {
+  Gender,
+  Language,
+  PartOfSpeech,
+  PortugueseUsageRegion,
+} from "@prisma/client";
 
-export const NORMALIZED_IMPORT_SCHEMA_VERSION = 1;
+export const NORMALIZED_IMPORT_SCHEMA_VERSION = 2;
 
 export type SourceAttribution = {
   sourceId: string;
@@ -30,17 +35,20 @@ export type NormalizedExample = AttributedImportItem & {
 export type NormalizedTranslation = AttributedImportItem & {
   text: string;
   language: Language;
+  usageRegion?: PortugueseUsageRegion;
   targetLexemeKey?: string;
   context?: string;
-  examples: NormalizedExample[];
+  order?: number;
+  examples?: NormalizedExample[];
 };
 
 export type NormalizedSense = AttributedImportItem & {
   key: string;
   definitionEn: string;
   definitionPt: string;
+  usageRegion?: PortugueseUsageRegion;
   order?: number;
-  examples?: NormalizedExample[];
+  examples: NormalizedExample[];
   translations?: NormalizedTranslation[];
 };
 
@@ -63,7 +71,9 @@ export type NormalizedLexeme = AttributedImportItem & {
   text: string;
   language: Language;
   partOfSpeech: PartOfSpeech;
-  gender?: string;
+  gender?: Gender;
+  isIrregular?: boolean;
+  usageRegion?: PortugueseUsageRegion;
   notes?: string;
   forms?: NormalizedForm[];
   senses?: NormalizedSense[];

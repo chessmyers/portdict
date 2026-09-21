@@ -139,6 +139,10 @@ Portuguese sentence and its English translation. Translation-specific examples
 remain optional. Invalid normalized datasets are rejected before any database
 writes begin.
 
+Portuguese lemmas, their senses, and Portuguese translations can optionally be
+labeled with `usageRegion: "BRAZIL"` or `usageRegion: "PORTUGAL"`. Neutral
+usage omits the field.
+
 To load a reviewed normalized dictionary dataset:
 
 ```bash

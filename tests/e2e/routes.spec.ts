@@ -64,6 +64,26 @@ test("suggest endpoint ranks bebo as an inflected beber suggestion", async ({
   );
 });
 
+test("suggest endpoint includes a lemma's gender", async ({ request }) => {
+  const response = await request.get("/api/suggest?q=cas&limit=5");
+
+  await expect(response).toBeOK();
+
+  const suggestions = (await response.json()) as Array<{
+    displayText: string;
+    gender: string | null;
+  }>;
+
+  expect(suggestions).toEqual(
+    expect.arrayContaining([
+      expect.objectContaining({
+        displayText: "casa",
+        gender: "FEMININE",
+      }),
+    ]),
+  );
+});
+
 test("search handles case and surrounding punctuation consistently", async ({
   request,
 }) => {
@@ -126,6 +146,20 @@ test("lemma pages render translations and bilingual examples", async ({
   expect(body).toContain("casa");
   expect(body).toContain("A casa fica perto da escola.");
   expect(body).toContain("The house is near the school.");
+});
+
+test("regional lemma pages render their usage badges", async ({ request }) => {
+  const [brazilianResponse, portugueseResponse] = await Promise.all([
+    request.get("/pt/onibus"),
+    request.get("/pt/autocarro"),
+  ]);
+
+  await expect(brazilianResponse).toBeOK();
+  await expect(portugueseResponse).toBeOK();
+  expect(await brazilianResponse.text()).toContain("More common in Brazil");
+  expect(await portugueseResponse.text()).toContain(
+    "More common in Portugal",
+  );
 });
 
 test("unknown searches render a useful no-results state", async ({

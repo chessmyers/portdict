@@ -1,4 +1,9 @@
-import { PrismaClient, type Language, type PartOfSpeech } from "@prisma/client";
+import {
+  PrismaClient,
+  type Language,
+  type PartOfSpeech,
+  type PortugueseUsageRegion,
+} from "@prisma/client";
 import { normalizeSearchTerm } from "../../lib/search/normalize";
 import {
   normalizeDedupeText,
@@ -81,6 +86,7 @@ export async function importNormalizedLexicalDataset(
       slug,
       gender: lexeme.gender,
       isIrregular: lexeme.isIrregular,
+      usageRegion: lexeme.usageRegion,
       notes: lexeme.notes,
       ...sourceFields(dataset.source, lexeme),
     };
@@ -213,6 +219,7 @@ export async function importNormalizedLexicalDataset(
         textEn: sense.definitionEn,
         textPt: sense.definitionPt,
         order: sense.order ?? 0,
+        usageRegion: sense.usageRegion,
         source: dataset.source,
         item: sense,
       });
@@ -251,6 +258,7 @@ export async function importNormalizedLexicalDataset(
           language: translation.language,
           context: translation.context,
           order: translation.order ?? translationIndex + 1,
+          usageRegion: translation.usageRegion,
           source: dataset.source,
           item: translation,
         });
@@ -288,6 +296,7 @@ async function upsertDefinition(
     textEn,
     textPt,
     order,
+    usageRegion,
     source,
     item,
   }: {
@@ -295,6 +304,7 @@ async function upsertDefinition(
     textEn: string;
     textPt: string;
     order: number;
+    usageRegion?: PortugueseUsageRegion;
     source: SourceAttribution;
     item: AttributedImportItem;
   },
@@ -322,6 +332,7 @@ async function upsertDefinition(
           textEn,
           textPt,
           order,
+          usageRegion,
           ...incoming,
         },
         select: { id: true },
@@ -345,6 +356,7 @@ async function upsertDefinition(
       textEn,
       textPt,
       order,
+      usageRegion,
       ...incoming,
     },
     select: { id: true },
@@ -361,6 +373,7 @@ async function upsertTranslation(
     language,
     context,
     order,
+    usageRegion,
     source,
     item,
   }: {
@@ -371,6 +384,7 @@ async function upsertTranslation(
     language: Language;
     context?: string;
     order: number;
+    usageRegion?: PortugueseUsageRegion;
     source: SourceAttribution;
     item: AttributedImportItem;
   },
@@ -397,6 +411,7 @@ async function upsertTranslation(
           language,
           context,
           order,
+          usageRegion,
           ...sourceFields(source, item),
         },
         select: { id: true },
@@ -411,6 +426,7 @@ async function upsertTranslation(
           language,
           context,
           order,
+          usageRegion,
           ...sourceFields(source, item),
         },
         select: { id: true },

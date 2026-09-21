@@ -23,19 +23,32 @@ before importing the file. Use it for repeatable local imports and fixtures.
 
 The root object is:
 
-- `schemaVersion`: currently `1`.
+- `schemaVersion`: currently `2`.
 - `source`: dataset-level source, license, and attribution metadata.
 - `lexemes`: normalized lemma records independent of any one external source.
 
 Each lexeme can contain:
 
+- `gender`: `MASCULINE`, `FEMININE`, or `COMMON` for nouns; omit it for unknown gender and all non-nouns.
+- `isIrregular`: `true` or `false` for verbs; omit it for non-verbs or when the source cannot determine regularity.
+- `usageRegion`: `BRAZIL` or `PORTUGAL` when a Portuguese headword is markedly more typical of that region; omit it for neutral usage.
 - `forms`: inflected search aliases such as `casas` or `bebo`.
-- `senses`: definitions, examples, and translations.
+- `senses`: English and Portuguese definitions, examples, and translations.
 - `conjugations`: verb forms with mood, tense, person, and number.
 
-Each translation must contain a non-empty `examples` array. Every example must
+Each sense must contain a non-empty `examples` array, and every example must
 provide both `portuguese` and `english`; the loader rejects the dataset before
-writing if either side is missing.
+writing if either side is missing. Every sense likewise requires non-empty
+`definitionEn` and `definitionPt` values. Translation-specific examples remain
+optional for exceptional usage distinctions. A translation may provide a
+positive integer `order`; when omitted, the loader preserves its position in
+the containing `translations` array using one-based ordering.
+
+`usageRegion` is also optional on senses of Portuguese lemmas and on
+Portuguese translations. This supports a neutral English entry such as `bus`
+with a `BRAZIL` translation (`ônibus`) and a `PORTUGAL` translation
+(`autocarro`). The importer rejects unknown regions and regional labels placed
+on English lemmas, English translations, or senses of English lemmas.
 
 The loader maps these into the existing Prisma models:
 

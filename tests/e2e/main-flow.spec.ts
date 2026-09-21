@@ -36,6 +36,16 @@ test("autocomplete opens a selected inflected form", async ({ page }) => {
   await expect(page.getByRole("heading", { name: "beber" })).toBeVisible();
 });
 
+test("autocomplete displays gender for noun suggestions", async ({ page }) => {
+  await page.goto("/");
+
+  await page.getByRole("combobox", { name: "Search a word" }).fill("cas");
+
+  const option = page.getByRole("option").filter({ hasText: "casa" }).first();
+  await expect(option).toBeVisible();
+  await expect(option.getByText("Feminine", { exact: true })).toBeVisible();
+});
+
 test("English verbs show principal parts instead of Portuguese mood tabs", async ({
   page,
 }) => {
