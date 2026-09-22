@@ -1,0 +1,2 @@
+-- AlterEnum
+ALTER TYPE "PartOfSpeech" RENAME VALUE 'PHRASE' TO 'CONTRACTION';

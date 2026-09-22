@@ -20,7 +20,7 @@ enum PartOfSpeech {
   PREPOSITION
   PRONOUN
   INTERJECTION
-  PHRASE
+  CONTRACTION
 }
 
 enum Gender {

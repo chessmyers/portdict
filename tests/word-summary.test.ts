@@ -74,7 +74,7 @@ describe("generateWordSummary", () => {
       PREPOSITION: "Preposition meaning translation.",
       PRONOUN: "Pronoun meaning translation.",
       INTERJECTION: "Interjection meaning translation.",
-      PHRASE: "Phrase meaning translation.",
+      CONTRACTION: "Contraction meaning translation.",
     };
 
     for (const partOfSpeech of Object.values(PartOfSpeech)) {

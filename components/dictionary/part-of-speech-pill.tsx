@@ -1,11 +1,11 @@
 import type { PartOfSpeech } from "@prisma/client";
 import {
+  Combine,
   Gauge,
   Box,
   Link2,
   MapPin,
   MessageCircleMore,
-  Quote,
   Sparkles,
   UserRound,
   Zap,
@@ -23,7 +23,7 @@ const PART_OF_SPEECH_ICONS: Record<PartOfSpeech, LucideIcon> = {
   PREPOSITION: MapPin,
   PRONOUN: UserRound,
   INTERJECTION: MessageCircleMore,
-  PHRASE: Quote,
+  CONTRACTION: Combine,
 };
 
 type PartOfSpeechPillProps = {
