@@ -34,6 +34,19 @@ enum PortugueseUsageRegion {
   PORTUGAL
 }
 
+enum UsageLabel {
+  RARE
+  ARCHAIC
+  OBSOLETE
+  INFORMAL
+  SLANG
+  FORMAL
+  LITERARY
+  FIGURATIVE
+  TECHNICAL
+  OFFENSIVE
+}
+
 model Lemma {
   id               String                 @id @default(cuid())
   text             String
@@ -114,6 +127,7 @@ model Definition {
   textPt           String?
   order            Int                    @default(0)
   usageRegion      PortugueseUsageRegion?
+  usageLabels      UsageLabel[]           @default([])
   source           String?
   confidence       Int                    @default(50)
   sourceQuality    Int                    @default(50)
