@@ -39,9 +39,8 @@ enum UsageLabel {
   SLANG
   FORMAL
   LITERARY
-  FIGURATIVE
   TECHNICAL
-  OFFENSIVE
+  VULGAR
 }
 
 model Lemma {
