@@ -4,7 +4,7 @@ import {
   Gender,
   Language,
   PartOfSpeech,
-  PortugueseUsageRegion,
+  UsageLabel,
   PrismaClient,
   type Definition,
   type Lemma,
@@ -46,7 +46,6 @@ type LemmaSeed = {
   partOfSpeech: PartOfSpeech;
   gender?: Gender;
   isIrregular?: boolean;
-  usageRegion?: PortugueseUsageRegion;
 };
 
 type DefinitionSeed = {
@@ -55,7 +54,7 @@ type DefinitionSeed = {
   textEn: string;
   textPt: string;
   order: number;
-  usageRegion?: PortugueseUsageRegion;
+  usageLabels?: UsageLabel[];
 };
 
 type DefinitionExampleSeed = {
@@ -72,7 +71,7 @@ type TranslationSeed = {
   language: Language;
   context?: string;
   order?: number;
-  usageRegion?: PortugueseUsageRegion;
+  usageLabels?: UsageLabel[];
 };
 
 type AliasSeed = {
@@ -130,7 +129,6 @@ const lemmas: LemmaSeed[] = [
     language: Language.PT,
     partOfSpeech: PartOfSpeech.NOUN,
     gender: Gender.MASCULINE,
-    usageRegion: PortugueseUsageRegion.BRAZIL,
   },
   {
     key: "autocarro",
@@ -138,7 +136,6 @@ const lemmas: LemmaSeed[] = [
     language: Language.PT,
     partOfSpeech: PartOfSpeech.NOUN,
     gender: Gender.MASCULINE,
-    usageRegion: PortugueseUsageRegion.PORTUGAL,
   },
   {
     key: "comoAdverb",
@@ -229,7 +226,7 @@ const definitions: DefinitionSeed[] = [
     textPt:
       "Veículo rodoviário coletivo que transporta passageiros, geralmente seguindo uma rota regular.",
     order: 1,
-    usageRegion: PortugueseUsageRegion.BRAZIL,
+    usageLabels: [UsageLabel.BRAZIL],
   },
   {
     key: "autocarro.passenger-vehicle",
@@ -239,7 +236,7 @@ const definitions: DefinitionSeed[] = [
     textPt:
       "Veículo rodoviário coletivo que transporta passageiros, geralmente seguindo uma rota regular.",
     order: 1,
-    usageRegion: PortugueseUsageRegion.PORTUGAL,
+    usageLabels: [UsageLabel.PORTUGAL],
   },
   {
     key: "comoAdverb.manner",
@@ -1301,7 +1298,6 @@ async function createLemmas() {
         slug: slugify(lemma.text, lemma.partOfSpeech),
         gender: lemma.gender,
         isIrregular: lemma.isIrregular,
-        usageRegion: lemma.usageRegion,
         source: SEED_SOURCE,
         attribution: "Seed data for the first working version.",
       },
@@ -1335,7 +1331,7 @@ async function createDefinitions(lemmaByKey: Map<LemmaKey, Lemma>) {
         textEn: definition.textEn,
         textPt: definition.textPt,
         order: definition.order,
-        usageRegion: definition.usageRegion,
+        usageLabels: definition.usageLabels ?? [],
         examples: {
           create: examples.map((example) => ({
             portuguese: example.portuguese,
@@ -1412,7 +1408,7 @@ async function createTranslations(
         language: translation.language,
         context: translation.context,
         order: translation.order ?? 1,
-        usageRegion: translation.usageRegion,
+        usageLabels: translation.usageLabels ?? [],
       },
     });
 

@@ -2,7 +2,7 @@ import {
   Gender,
   Language,
   PartOfSpeech,
-  PortugueseUsageRegion,
+  UsageLabel,
 } from "@prisma/client";
 import {
   NORMALIZED_IMPORT_SCHEMA_VERSION,
@@ -12,9 +12,8 @@ import {
 const languages = new Set<string>(Object.values(Language));
 const partsOfSpeech = new Set<string>(Object.values(PartOfSpeech));
 const genders = new Set<string>(Object.values(Gender));
-const portugueseUsageRegions = new Set<string>(
-  Object.values(PortugueseUsageRegion),
-);
+const usageLabels = new Set<string>(Object.values(UsageLabel));
+const portugueseUsageRegions = new Set<string>(["BRAZIL", "PORTUGAL"]);
 
 export function parseNormalizedLexicalDataset(
   value: unknown,
@@ -163,6 +162,7 @@ function validateSenses(
     requireString(sense, `${sensePath}.key`, errors);
     requireString(sense, `${sensePath}.definitionEn`, errors);
     requireString(sense, `${sensePath}.definitionPt`, errors);
+    optionalUsageLabels(sense, sensePath, lemmaLanguage, errors);
     optionalEnum(
       sense,
       `${sensePath}.usageRegion`,
@@ -230,6 +230,12 @@ function validateTranslations(
       errors,
     );
     optionalString(translation, `${translationPath}.context`, errors);
+    optionalUsageLabels(
+      translation,
+      translationPath,
+      translation.language,
+      errors,
+    );
     optionalEnum(
       translation,
       `${translationPath}.usageRegion`,
@@ -431,6 +437,39 @@ function optionalEnum(
 
   if (fieldValue !== undefined && !allowed.has(String(fieldValue))) {
     errors.push(`${path} must be one of ${[...allowed].join(", ")}.`);
+  }
+}
+
+function optionalUsageLabels(
+  value: Record<string, unknown>,
+  path: string,
+  language: unknown,
+  errors: string[],
+) {
+  if (value.usageLabels === undefined) {
+    return;
+  }
+
+  if (!Array.isArray(value.usageLabels)) {
+    errors.push(`${path}.usageLabels must be an array when provided.`);
+    return;
+  }
+
+  const seen = new Set<string>();
+  for (const [index, label] of value.usageLabels.entries()) {
+    if (typeof label !== "string" || !usageLabels.has(label)) {
+      errors.push(
+        `${path}.usageLabels[${index}] must be one of ${[...usageLabels].join(", ")}.`,
+      );
+      continue;
+    }
+    if (seen.has(label)) {
+      errors.push(`${path}.usageLabels contains duplicate ${label}.`);
+    }
+    if (language !== Language.PT && portugueseUsageRegions.has(label)) {
+      errors.push(`${path}.usageLabels[${index}] is only valid for Portuguese.`);
+    }
+    seen.add(label);
   }
 }
 

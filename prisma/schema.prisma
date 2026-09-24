@@ -29,12 +29,9 @@ enum Gender {
   COMMON
 }
 
-enum PortugueseUsageRegion {
+enum UsageLabel {
   BRAZIL
   PORTUGAL
-}
-
-enum UsageLabel {
   RARE
   ARCHAIC
   OBSOLETE
@@ -56,7 +53,6 @@ model Lemma {
   slug             String
   gender           Gender?
   isIrregular      Boolean?
-  usageRegion      PortugueseUsageRegion?
   source           String?
   confidence       Int                    @default(50)
   sourceQuality    Int                    @default(50)
@@ -126,7 +122,6 @@ model Definition {
   textEn           String                 @map("text")
   textPt           String?
   order            Int                    @default(0)
-  usageRegion      PortugueseUsageRegion?
   usageLabels      UsageLabel[]           @default([])
   source           String?
   confidence       Int                    @default(50)
@@ -154,7 +149,7 @@ model Translation {
   language         Language
   context          String?
   order            Int                    @default(0)
-  usageRegion      PortugueseUsageRegion?
+  usageLabels      UsageLabel[]           @default([])
   source           String?
   confidence       Int                    @default(50)
   sourceQuality    Int                    @default(50)

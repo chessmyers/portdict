@@ -181,6 +181,50 @@ describe("normalized import validation", () => {
     );
   });
 
+  it("accepts usage labels on senses and translations", () => {
+    const labeledDataset = structuredClone(dataset) as unknown as {
+      lexemes: Array<{
+        senses: Array<{
+          usageLabels?: string[];
+          translations: Array<{ language: string; usageLabels?: string[] }>;
+        }>;
+      }>;
+    };
+    const sense = labeledDataset.lexemes[0].senses[0];
+    sense.usageLabels = ["PORTUGAL", "INFORMAL"];
+    sense.translations[0].language = "PT";
+    sense.translations[0].usageLabels = ["BRAZIL"];
+
+    assert.doesNotThrow(() => parseNormalizedLexicalDataset(labeledDataset));
+  });
+
+  it("rejects unknown, duplicate, and misplaced usage labels", () => {
+    const invalidDataset = structuredClone(dataset) as unknown as {
+      lexemes: Array<{
+        language: string;
+        senses: Array<{ usageLabels?: string[] }>;
+      }>;
+    };
+    invalidDataset.lexemes[0].senses[0].usageLabels = ["REGIONAL"];
+    assert.throws(
+      () => parseNormalizedLexicalDataset(invalidDataset),
+      /usageLabels\[0\] must be one of/,
+    );
+
+    invalidDataset.lexemes[0].senses[0].usageLabels = ["RARE", "RARE"];
+    assert.throws(
+      () => parseNormalizedLexicalDataset(invalidDataset),
+      /usageLabels contains duplicate RARE/,
+    );
+
+    invalidDataset.lexemes[0].language = "EN";
+    invalidDataset.lexemes[0].senses[0].usageLabels = ["PORTUGAL"];
+    assert.throws(
+      () => parseNormalizedLexicalDataset(invalidDataset),
+      /usageLabels\[0\] is only valid for Portuguese/,
+    );
+  });
+
   it("rejects unknown usage regions and labels on English content", () => {
     const unknownRegion = structuredClone(dataset) as unknown as {
       lexemes: Array<{ usageRegion?: string }>;

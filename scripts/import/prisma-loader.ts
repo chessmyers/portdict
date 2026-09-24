@@ -2,7 +2,7 @@ import {
   PrismaClient,
   type Language,
   type PartOfSpeech,
-  type PortugueseUsageRegion,
+  type UsageLabel,
 } from "@prisma/client";
 import { normalizeSearchTerm } from "../../lib/search/normalize";
 import {
@@ -40,6 +40,15 @@ const emptyCounts = (): ImportCounts => ({
   examples: 0,
   conjugations: 0,
 });
+
+function mergeUsageLabels(
+  labels: UsageLabel[] | undefined,
+  legacyRegion: "BRAZIL" | "PORTUGAL" | undefined,
+): UsageLabel[] {
+  return [
+    ...new Set([...(labels ?? []), ...(legacyRegion ? [legacyRegion] : [])]),
+  ];
+}
 
 export async function importNormalizedLexicalDataset(
   prisma: PrismaClient,
@@ -86,7 +95,6 @@ export async function importNormalizedLexicalDataset(
       slug,
       gender: lexeme.gender,
       isIrregular: lexeme.isIrregular,
-      usageRegion: lexeme.usageRegion,
       notes: lexeme.notes,
       ...sourceFields(dataset.source, lexeme),
     };
@@ -219,7 +227,10 @@ export async function importNormalizedLexicalDataset(
         textEn: sense.definitionEn,
         textPt: sense.definitionPt,
         order: sense.order ?? 0,
-        usageRegion: sense.usageRegion,
+        usageLabels: mergeUsageLabels(
+          sense.usageLabels,
+          sense.usageRegion ?? lexeme.usageRegion,
+        ),
         source: dataset.source,
         item: sense,
       });
@@ -258,7 +269,10 @@ export async function importNormalizedLexicalDataset(
           language: translation.language,
           context: translation.context,
           order: translation.order ?? translationIndex + 1,
-          usageRegion: translation.usageRegion,
+          usageLabels: mergeUsageLabels(
+            translation.usageLabels,
+            translation.usageRegion,
+          ),
           source: dataset.source,
           item: translation,
         });
@@ -296,7 +310,7 @@ async function upsertDefinition(
     textEn,
     textPt,
     order,
-    usageRegion,
+    usageLabels,
     source,
     item,
   }: {
@@ -304,7 +318,7 @@ async function upsertDefinition(
     textEn: string;
     textPt: string;
     order: number;
-    usageRegion?: PortugueseUsageRegion;
+    usageLabels: UsageLabel[];
     source: SourceAttribution;
     item: AttributedImportItem;
   },
@@ -332,7 +346,7 @@ async function upsertDefinition(
           textEn,
           textPt,
           order,
-          usageRegion,
+          usageLabels,
           ...incoming,
         },
         select: { id: true },
@@ -356,7 +370,7 @@ async function upsertDefinition(
       textEn,
       textPt,
       order,
-      usageRegion,
+      usageLabels,
       ...incoming,
     },
     select: { id: true },
@@ -373,7 +387,7 @@ async function upsertTranslation(
     language,
     context,
     order,
-    usageRegion,
+    usageLabels,
     source,
     item,
   }: {
@@ -384,7 +398,7 @@ async function upsertTranslation(
     language: Language;
     context?: string;
     order: number;
-    usageRegion?: PortugueseUsageRegion;
+    usageLabels: UsageLabel[];
     source: SourceAttribution;
     item: AttributedImportItem;
   },
@@ -411,7 +425,7 @@ async function upsertTranslation(
           language,
           context,
           order,
-          usageRegion,
+          usageLabels,
           ...sourceFields(source, item),
         },
         select: { id: true },
@@ -426,7 +440,7 @@ async function upsertTranslation(
           language,
           context,
           order,
-          usageRegion,
+          usageLabels,
           ...sourceFields(source, item),
         },
         select: { id: true },

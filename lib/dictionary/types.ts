@@ -1,4 +1,4 @@
-import { Language, PortugueseUsageRegion } from "@prisma/client";
+import { Language, UsageLabel } from "@prisma/client";
 
 export type DefinitionExample = {
   id: string;
@@ -12,7 +12,7 @@ export type DefinitionTranslation = {
   language: Language;
   context: string | null;
   order: number;
-  usageRegion: PortugueseUsageRegion | null;
+  usageLabels: readonly UsageLabel[];
   examples: readonly DefinitionExample[];
 };
 
@@ -21,7 +21,7 @@ export type DefinitionSense = {
   order: number;
   textEn: string;
   textPt: string | null;
-  usageRegion: PortugueseUsageRegion | null;
+  usageLabels: readonly UsageLabel[];
   translations: readonly DefinitionTranslation[];
   examples: readonly DefinitionExample[];
 };
