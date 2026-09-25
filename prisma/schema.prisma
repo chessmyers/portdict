@@ -154,7 +154,6 @@ model Translation {
   sourceQuality    Int                    @default(50)
   isManualOverride Boolean                @default(false)
   attribution      String?
-  examples         ExampleSentence[]
   createdAt        DateTime               @default(now())
 
   @@index([sourceLemmaId])
@@ -175,12 +174,11 @@ model ExampleSentence {
   sourceQuality        Int          @default(50)
   isManualOverride     Boolean      @default(false)
   attribution          String?
-  definitionId         String?
-  definition           Definition?  @relation(fields: [definitionId], references: [id], onDelete: Cascade)
-  translationId        String?
-  translation          Translation? @relation(fields: [translationId], references: [id], onDelete: Cascade)
+  definitionId         String
+  definition           Definition   @relation(fields: [definitionId], references: [id], onDelete: Cascade)
   createdAt            DateTime     @default(now())
 
+  @@index([definitionId])
   @@index([source])
 }
 

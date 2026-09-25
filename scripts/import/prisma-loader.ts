@@ -239,7 +239,6 @@ export async function importNormalizedLexicalDataset(
       for (const example of sense.examples ?? []) {
         await upsertExample(prisma, {
           definitionId: definition.id,
-          translationId: null,
           portuguese: example.portuguese,
           english: example.english,
           source: dataset.source,
@@ -261,7 +260,7 @@ export async function importNormalizedLexicalDataset(
           );
         }
 
-        const createdTranslation = await upsertTranslation(prisma, {
+        await upsertTranslation(prisma, {
           sourceLemmaId: lemma.id,
           definitionId: definition.id,
           targetLemmaId: targetLemma?.id,
@@ -277,18 +276,6 @@ export async function importNormalizedLexicalDataset(
           item: translation,
         });
         counts.translations += 1;
-
-        for (const example of translation.examples ?? []) {
-          await upsertExample(prisma, {
-            definitionId: definition.id,
-            translationId: createdTranslation.id,
-            portuguese: example.portuguese,
-            english: example.english,
-            source: dataset.source,
-            item: example,
-          });
-          counts.examples += 1;
-        }
       }
     }
   }
@@ -453,14 +440,12 @@ async function upsertExample(
   prisma: PrismaClient,
   {
     definitionId,
-    translationId,
     portuguese,
     english,
     source,
     item,
   }: {
     definitionId: string;
-    translationId: string | null;
     portuguese: string;
     english: string;
     source: SourceAttribution;
@@ -475,7 +460,6 @@ async function upsertExample(
       prisma.exampleSentence.findFirst({
         where: {
           definitionId,
-          translationId,
           normalizedPortuguese,
           normalizedEnglish,
         },
@@ -489,7 +473,6 @@ async function upsertExample(
           english,
           normalizedEnglish,
           definitionId,
-          translationId,
           ...sourceFields(source, item),
         },
         select: { id: true },

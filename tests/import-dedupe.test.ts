@@ -71,13 +71,11 @@ describe("import dedupe utilities", () => {
     assert.equal(
       exampleDedupeKey({
         definitionId: "definition-1",
-        translationId: "translation-1",
         portuguese: "A casa é grande.",
         english: "The house is big.",
       }),
       exampleDedupeKey({
         definitionId: "definition-1",
-        translationId: "translation-1",
         portuguese: " A casa e grande. ",
         english: "the  house is big.",
       }),

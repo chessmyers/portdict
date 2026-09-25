@@ -257,17 +257,9 @@ function validateTranslations(
     );
     optionalSourceFields(translation, translationPath, errors);
     if (translation.examples !== undefined) {
-      const examplesPath = `${translationPath}.examples`;
-      if (
-        !Array.isArray(translation.examples) ||
-        translation.examples.length === 0
-      ) {
-        errors.push(
-          `${examplesPath} must contain at least one Portuguese-English example pair when provided.`,
-        );
-      } else {
-        validateExamples(translation.examples, examplesPath, errors);
-      }
+      errors.push(
+        `${translationPath}.examples must be placed on the containing sense.`,
+      );
     }
   });
 }

@@ -12,17 +12,11 @@ const lemmaPageInclude = {
     orderBy: qualityOrderBy([{ order: "asc" }]),
     include: {
       examples: {
-        where: {
-          translationId: null,
-        },
         orderBy: qualityOrderBy([{ portuguese: "asc" }]),
       },
       translations: {
         orderBy: qualityOrderBy([{ order: "asc" }, { text: "asc" }]),
         include: {
-          examples: {
-            orderBy: qualityOrderBy([{ portuguese: "asc" }]),
-          },
           targetLemma: {
             select: {
               text: true,

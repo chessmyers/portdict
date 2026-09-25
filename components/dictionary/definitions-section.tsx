@@ -172,15 +172,8 @@ const DefinitionsSection = ({ senses, image }: DefinitionsSectionProps) => {
                       />
                     </div>
 
-                    {sense.translations.some(
-                      (translation) => translation.examples.length > 0,
-                    ) || sense.examples.length > 0 ? (
+                    {sense.examples.length > 0 ? (
                       <div className="mt-5 grid grid-cols-1 gap-4">
-                        {sense.translations.flatMap((translation) =>
-                          translation.examples.map((example) => (
-                            <ExampleBlock key={example.id} example={example} />
-                          )),
-                        )}
                         {sense.examples.map((example) => (
                           <ExampleBlock key={example.id} example={example} />
                         ))}

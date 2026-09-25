@@ -13,7 +13,6 @@ export type DefinitionTranslation = {
   context: string | null;
   order: number;
   usageLabels: readonly UsageLabel[];
-  examples: readonly DefinitionExample[];
 };
 
 export type DefinitionSense = {

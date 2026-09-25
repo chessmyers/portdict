@@ -39,8 +39,8 @@ Each lexeme can contain:
 Each sense must contain a non-empty `examples` array, and every example must
 provide both `portuguese` and `english`; the loader rejects the dataset before
 writing if either side is missing. Every sense likewise requires non-empty
-`definitionEn` and `definitionPt` values. Translation-specific examples remain
-optional for exceptional usage distinctions. A translation may provide a
+`definitionEn` and `definitionPt` values. Examples belong to the containing
+sense, not to individual translations. A translation may provide a
 positive integer `order`; when omitted, the loader preserves its position in
 the containing `translations` array using one-based ordering.
 

@@ -40,7 +40,6 @@ export type NormalizedTranslation = AttributedImportItem & {
   targetLexemeKey?: string;
   context?: string;
   order?: number;
-  examples?: NormalizedExample[];
 };
 
 export type NormalizedSense = AttributedImportItem & {

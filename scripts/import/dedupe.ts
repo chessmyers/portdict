@@ -142,18 +142,15 @@ export function translationDedupeKey({
 
 export function exampleDedupeKey({
   definitionId,
-  translationId,
   portuguese,
   english,
 }: {
-  definitionId?: string | null;
-  translationId?: string | null;
+  definitionId: string;
   portuguese: string;
   english: string;
 }) {
   return [
-    definitionId ?? "",
-    translationId ?? "",
+    definitionId,
     normalizeDedupeText(portuguese),
     normalizeDedupeText(english),
   ].join(":");

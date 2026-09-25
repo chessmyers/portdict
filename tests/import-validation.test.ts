@@ -55,7 +55,7 @@ describe("normalized import validation", () => {
     );
   });
 
-  it("accepts optional translation-specific examples", () => {
+  it("requires translation examples to be placed on the sense", () => {
     const withTranslationExample = structuredClone(dataset) as unknown as {
       lexemes: Array<{
         senses: Array<{
@@ -72,8 +72,9 @@ describe("normalized import validation", () => {
       },
     ];
 
-    assert.doesNotThrow(() =>
-      parseNormalizedLexicalDataset(withTranslationExample),
+    assert.throws(
+      () => parseNormalizedLexicalDataset(withTranslationExample),
+      /translations\[0\]\.examples must be placed on the containing sense/,
     );
   });
 
