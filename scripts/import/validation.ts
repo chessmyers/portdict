@@ -5,6 +5,7 @@ import {
   UsageLabel,
 } from "@prisma/client";
 import {
+  FORM_KINDS,
   NORMALIZED_IMPORT_SCHEMA_VERSION,
   type NormalizedLexicalDataset,
 } from "./types";
@@ -14,6 +15,7 @@ const partsOfSpeech = new Set<string>(Object.values(PartOfSpeech));
 const genders = new Set<string>(Object.values(Gender));
 const usageLabels = new Set<string>(Object.values(UsageLabel));
 const portugueseUsageRegions = new Set<string>(["BRAZIL", "PORTUGAL"]);
+const formKinds = new Set<string>(FORM_KINDS);
 
 export function parseNormalizedLexicalDataset(
   value: unknown,
@@ -131,6 +133,9 @@ function validateForms(value: unknown, path: string, errors: string[]) {
     }
 
     requireString(form, `${formPath}.form`, errors);
+    if (form.formKind !== undefined) {
+      requireEnum(form, `${formPath}.formKind`, formKinds, errors);
+    }
     optionalString(form, `${formPath}.description`, errors);
     optionalSourceFields(form, formPath, errors);
   });

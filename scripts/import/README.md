@@ -32,9 +32,22 @@ Each lexeme can contain:
 - `gender`: `MASCULINE`, `FEMININE`, or `COMMON` for nouns; omit it for unknown gender and all non-nouns.
 - `isIrregular`: `true` or `false` for verbs; omit it for non-verbs or when the source cannot determine regularity.
 - `usageRegion`: `BRAZIL` or `PORTUGAL` when a Portuguese headword is markedly more typical of that region; omit it for neutral usage.
-- `forms`: inflected search aliases such as `casas` or `bebo`.
+- `forms`: search aliases such as inflected forms, spelling variants, or abbreviations.
 - `senses`: English and Portuguese definitions, examples, and translations.
 - `conjugations`: verb forms with mood, tense, person, and number.
+
+Each form can include an optional `formKind`: `INFLECTION`, `DIMINUTIVE`,
+`AUGMENTATIVE`, `SUPERLATIVE`, `SPELLING_VARIANT`, or `ABBREVIATION`.
+`ABBREVIATION` identifies a conventional shortened written representation of
+the lemma, such as `{ "form": "Sr.", "formKind": "ABBREVIATION" }` under
+`senhor`. Keep this kind for abbreviated plurals too; in the curated dictionary,
+include `gender` and `number` only when established. Independent shortened-word
+entries should remain separate lemmas, and symbols and acronyms should not be
+automatically classified as abbreviations.
+
+The loader validates `formKind` when provided. It currently stores forms as
+`SearchAlias` records with `description`; structured form metadata is not
+persisted to the database.
 
 Each sense must contain a non-empty `examples` array, and every example must
 provide both `portuguese` and `english`; the loader rejects the dataset before

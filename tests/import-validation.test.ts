@@ -41,6 +41,67 @@ const dataset = {
 };
 
 describe("normalized import validation", () => {
+  it("accepts abbreviation forms and preserves their kind", () => {
+    const abbreviationDataset = {
+      ...dataset,
+      lexemes: [
+        {
+          key: "pt-senhor-noun",
+          text: "senhor",
+          language: "PT",
+          partOfSpeech: "NOUN",
+          forms: [{ form: "Sr.", formKind: "ABBREVIATION" }],
+        },
+      ],
+    };
+
+    const parsed = parseNormalizedLexicalDataset(abbreviationDataset);
+    assert.equal(parsed.lexemes[0].forms?.[0].formKind, "ABBREVIATION");
+  });
+
+  it("accepts existing form kinds and forms without a kind", () => {
+    const formsDataset = {
+      ...dataset,
+      lexemes: [
+        {
+          ...dataset.lexemes[0],
+          forms: [
+            { form: "casas", formKind: "INFLECTION" },
+            { form: "casinha", formKind: "DIMINUTIVE" },
+            { form: "casão", formKind: "AUGMENTATIVE" },
+            { form: "casas" },
+          ],
+        },
+        {
+          key: "pt-afetivo-adjective",
+          text: "afetivo",
+          language: "PT",
+          partOfSpeech: "ADJECTIVE",
+          forms: [
+            { form: "afectivo", formKind: "SPELLING_VARIANT" },
+            { form: "afetivíssimo", formKind: "SUPERLATIVE" },
+          ],
+        },
+      ],
+    };
+
+    assert.doesNotThrow(() => parseNormalizedLexicalDataset(formsDataset));
+  });
+
+  it("rejects unknown and non-string form kinds", () => {
+    for (const formKind of ["UNKNOWN", "abbreviation", null, 1, ["ABBREVIATION"]]) {
+      const invalidDataset = {
+        ...dataset,
+        lexemes: [{ ...dataset.lexemes[0], forms: [{ form: "casas", formKind }] }],
+      };
+
+      assert.throws(
+        () => parseNormalizedLexicalDataset(invalidDataset),
+        /forms\[0\]\.formKind must be one of/,
+      );
+    }
+  });
+
   it("accepts senses with a Portuguese-English example pair", () => {
     assert.doesNotThrow(() => parseNormalizedLexicalDataset(dataset));
   });

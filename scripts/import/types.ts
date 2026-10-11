@@ -53,8 +53,20 @@ export type NormalizedSense = AttributedImportItem & {
   translations?: NormalizedTranslation[];
 };
 
+export const FORM_KINDS = [
+  "INFLECTION",
+  "DIMINUTIVE",
+  "AUGMENTATIVE",
+  "SUPERLATIVE",
+  "SPELLING_VARIANT",
+  "ABBREVIATION",
+] as const;
+
+export type FormKind = (typeof FORM_KINDS)[number];
+
 export type NormalizedForm = AttributedImportItem & {
   form: string;
+  formKind?: FormKind;
   description?: string;
 };
 
