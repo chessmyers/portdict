@@ -19,24 +19,44 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Any, Callable, Iterator
 
-
 API_KEY_PLACEHOLDER = "YOUR_OPENAI_API_KEY_HERE"
 MODEL = "gpt-6-luna"
 VERSION = 1  # Bump when prompt/schema/merge/journal semantics change.
-BASE_DIR = Path(__file__).resolve().parent / "output" / "sixth_pass_correct_data_with_llm"
+BASE_DIR = (
+    Path(__file__).resolve().parent / "output" / "sixth_pass_correct_data_with_llm"
+)
 INPUT_DIR = BASE_DIR / "PRE-llm-correction-adjs-nouns-adverbs-and-verbs"
 OUTPUT_DIR = BASE_DIR / "POST-llm-correction-adjs-nouns-adverbs-and-verbs"
 POS = {"NOUN", "ADJECTIVE", "ADVERB", "VERB"}
 GENDERS = ["MASCULINE", "FEMININE", "COMMON"]
 FORM_KINDS = [
-    "INFLECTION", "DIMINUTIVE", "AUGMENTATIVE", "SUPERLATIVE",
-    "ABBREVIATION", "SPELLING_VARIANT",
+    "INFLECTION",
+    "DIMINUTIVE",
+    "AUGMENTATIVE",
+    "SUPERLATIVE",
+    "ABBREVIATION",
+    "SPELLING_VARIANT",
 ]
 LABELS = [
-    "BRAZIL", "PORTUGAL", "RARE", "ARCHAIC", "OBSOLETE", "INFORMAL",
-    "SLANG", "FORMAL", "LITERARY", "TECHNICAL", "VULGAR",
+    "BRAZIL",
+    "PORTUGAL",
+    "RARE",
+    "ARCHAIC",
+    "OBSOLETE",
+    "INFORMAL",
+    "SLANG",
+    "FORMAL",
+    "LITERARY",
+    "TECHNICAL",
+    "VULGAR",
 ]
-SENSE_FIELDS = {"definitionPt", "definitionEn", "usageLabels", "translations", "examples"}
+SENSE_FIELDS = {
+    "definitionPt",
+    "definitionEn",
+    "usageLabels",
+    "translations",
+    "examples",
+}
 FORM_FIELDS = {"form", "formKind", "gender", "number"}
 CONSOLE_LOCK = threading.Lock()
 
@@ -89,8 +109,10 @@ def emit(value: dict[str, Any]) -> None:
 
 def obj(properties: dict[str, Any]) -> dict[str, Any]:
     return {
-        "type": "object", "properties": properties,
-        "required": list(properties), "additionalProperties": False,
+        "type": "object",
+        "properties": properties,
+        "required": list(properties),
+        "additionalProperties": False,
     }
 
 
@@ -109,34 +131,62 @@ def enum(values: list[str]) -> dict[str, Any]:
 def response_schema(entry: dict[str, Any]) -> dict[str, Any]:
     text = {"type": "string", "minLength": 1}
     labels = array(enum(LABELS))
-    translation = obj({
-        "text": text, "language": enum(["EN"]),
-        "order": {"type": "integer", "minimum": 1}, "usageLabels": labels,
-    })
-    sense = obj({
-        "senseKey": nullable(text),
-        "definitionPt": nullable(text), "definitionEn": nullable(text),
-        "usageLabels": nullable(labels), "translations": nullable(array(translation)),
-        "examples": nullable(array(obj({"portuguese": text, "english": text}))),
-    })
+    translation = obj(
+        {
+            "text": text,
+            "language": enum(["EN"]),
+            "order": {"type": "integer", "minimum": 1},
+            "usageLabels": labels,
+        }
+    )
+    sense = obj(
+        {
+            "senseKey": nullable(text),
+            "definitionPt": nullable(text),
+            "definitionEn": nullable(text),
+            "usageLabels": nullable(labels),
+            "translations": nullable(array(translation)),
+            "examples": nullable(array(obj({"portuguese": text, "english": text}))),
+        }
+    )
     flag = obj({"senseKey": nullable(text), "field": text, "reason": text})
     properties = {}
     if entry["partOfSpeech"] == "NOUN" and not entry.get("gender"):
         properties["gender"] = nullable(enum(GENDERS))
     if entry["partOfSpeech"] in {"NOUN", "ADJECTIVE"}:
-        properties["forms"] = nullable(array(obj({
-            "form": text, "formKind": nullable(enum(FORM_KINDS)),
-            "gender": nullable(enum(GENDERS)), "number": nullable(enum(["SINGULAR", "PLURAL"])),
-        })))
+        properties["forms"] = nullable(
+            array(
+                obj(
+                    {
+                        "form": text,
+                        "formKind": nullable(enum(FORM_KINDS)),
+                        "gender": nullable(enum(GENDERS)),
+                        "number": nullable(enum(["SINGULAR", "PLURAL"])),
+                    }
+                )
+            )
+        )
         properties["preserveFormIndices"] = array({"type": "integer", "minimum": 0})
     properties.update({"senses": array(sense), "flags": array(flag)})
     return obj(properties)
 
 
 def user_prompt(entry: dict[str, Any]) -> str:
-    context = {key: entry[key] for key in (
-        "key", "text", "language", "partOfSpeech", "gender", "forms", "senses", "notes", "source",
-    ) if key in entry}
+    context = {
+        key: entry[key]
+        for key in (
+            "key",
+            "text",
+            "language",
+            "partOfSpeech",
+            "gender",
+            "forms",
+            "senses",
+            "notes",
+            "source",
+        )
+        if key in entry
+    }
     return compact(context)
 
 
@@ -152,8 +202,10 @@ def validate_schema(value: Any, schema: dict[str, Any], path: str = "patch") -> 
         raise AuditError(f"{path}: invalid value or nullability")
     kind = schema["type"]
     valid = {
-        "null": value is None, "object": isinstance(value, dict),
-        "array": isinstance(value, list), "string": isinstance(value, str),
+        "null": value is None,
+        "object": isinstance(value, dict),
+        "array": isinstance(value, list),
+        "string": isinstance(value, str),
         "integer": type(value) is int,
     }[kind]
     if not valid:
@@ -174,13 +226,26 @@ def validate_schema(value: Any, schema: dict[str, Any], path: str = "patch") -> 
         raise AuditError(f"{path}: below minimum")
 
 
-def blocked(flags: list[dict[str, Any]], field: str, sense_key: str | None = None) -> bool:
-    return any(f["field"] == field and f["senseKey"] in (None, sense_key) for f in flags)
+def blocked(
+    flags: list[dict[str, Any]], field: str, sense_key: str | None = None
+) -> bool:
+    return any(
+        f["field"] == field and f["senseKey"] in (None, sense_key) for f in flags
+    )
 
 
-def review_flags(entry: dict[str, Any], flags: list[dict[str, Any]]) -> list[dict[str, Any]]:
-    return [{"entryKey": entry["key"], **({"senseKey": f["senseKey"]} if f["senseKey"] else {}),
-             "field": f["field"], "reason": f["reason"]} for f in flags]
+def review_flags(
+    entry: dict[str, Any], flags: list[dict[str, Any]]
+) -> list[dict[str, Any]]:
+    return [
+        {
+            "entryKey": entry["key"],
+            **({"senseKey": f["senseKey"]} if f["senseKey"] else {}),
+            "field": f["field"],
+            "reason": f["reason"],
+        }
+        for f in flags
+    ]
 
 
 def validate_patch(entry: dict[str, Any], patch: dict[str, Any]) -> None:
@@ -214,7 +279,9 @@ def validate_patch(entry: dict[str, Any], patch: dict[str, Any]) -> None:
     if "forms" in patch:
         retained = patch["preserveFormIndices"]
         if len(set(retained)) != len(retained) or set(retained) != form_flags:
-            raise AuditError("preserveFormIndices must match uncertain existing form flags")
+            raise AuditError(
+                "preserveFormIndices must match uncertain existing form flags"
+            )
         if patch["forms"] is None and not (blocked(flags, "forms") or pos_blocked):
             raise AuditError("null forms requires a flag")
         spellings = set()
@@ -229,23 +296,43 @@ def validate_patch(entry: dict[str, Any], patch: dict[str, Any]) -> None:
             raise AuditError("patch must cover each existing sense exactly once")
     elif any(key is not None for key in returned_keys):
         raise AuditError("new sense keys must be assigned locally")
-    if not existing and not patch["senses"] and not (blocked(flags, "senses") or pos_blocked):
+    if (
+        not existing
+        and not patch["senses"]
+        and not (blocked(flags, "senses") or pos_blocked)
+    ):
         raise AuditError("empty generated senses requires a flag")
     for sense in patch["senses"]:
         key = sense["senseKey"]
-        whole = pos_blocked or blocked(flags, "partOfSpeech", key) or blocked(flags, "senses", key)
-        meaning = whole or blocked(flags, "definitionPt", key) or blocked(flags, "definitionEn", key)
+        whole = (
+            pos_blocked
+            or blocked(flags, "partOfSpeech", key)
+            or blocked(flags, "senses", key)
+        )
+        meaning = (
+            whole
+            or blocked(flags, "definitionPt", key)
+            or blocked(flags, "definitionEn", key)
+        )
         for field in SENSE_FIELDS:
             if sense[field] is None and not (meaning or blocked(flags, field, key)):
                 raise AuditError(f"null {field} requires a preservation flag")
-        if not existing and not pos_blocked and any(sense[f] is None for f in SENSE_FIELDS):
-            raise AuditError("uncertain new senses must be omitted, not partially generated")
+        if (
+            not existing
+            and not pos_blocked
+            and any(sense[f] is None for f in SENSE_FIELDS)
+        ):
+            raise AuditError(
+                "uncertain new senses must be omitted, not partially generated"
+            )
         labels = sense["usageLabels"] or []
         if len(set(labels)) != len(labels):
             raise AuditError("duplicate sense labels")
         translations = sense["translations"]
         if translations is not None:
-            if not translations and not (meaning or blocked(flags, "translations", key)):
+            if not translations and not (
+                meaning or blocked(flags, "translations", key)
+            ):
                 raise AuditError("confident sense needs English translations")
             identities = set()
             for index, translation in enumerate(translations, 1):
@@ -263,7 +350,9 @@ def validate_patch(entry: dict[str, Any], patch: dict[str, Any]) -> None:
 
 
 def regenerate_children(
-    originals: list[dict[str, Any]], generated: list[dict[str, Any]], identity: Callable,
+    originals: list[dict[str, Any]],
+    generated: list[dict[str, Any]],
+    identity: Callable,
 ) -> list[dict[str, Any]]:
     """Preserve surviving child order/metadata, then append new generated children."""
     pending = {identity(item): item for item in generated}
@@ -277,8 +366,10 @@ def regenerate_children(
 
 
 def merge_forms(entry: dict[str, Any], patch: dict[str, Any]) -> list[dict[str, Any]]:
-    pending = {nfc(f["form"]): {k: v for k, v in f.items() if v is not None}
-               for f in patch["forms"]}
+    pending = {
+        nfc(f["form"]): {k: v for k, v in f.items() if v is not None}
+        for f in patch["forms"]
+    }
     retained = set(patch["preserveFormIndices"])
     originals = entry.get("forms") or []
     # Uncertainty wins even if a conflicting generated form has the same spelling.
@@ -291,17 +382,27 @@ def merge_forms(entry: dict[str, Any], patch: dict[str, Any]) -> list[dict[str, 
         else:
             replacement = pending.pop(nfc(old["form"]), None)
             if replacement is not None:
-                metadata = {k: copy.deepcopy(v) for k, v in old.items() if k not in FORM_FIELDS}
+                metadata = {
+                    k: copy.deepcopy(v) for k, v in old.items() if k not in FORM_FIELDS
+                }
                 result.append({**metadata, **replacement})
     result.extend(pending.values())
     return result
 
 
-def merge_sense(old: dict[str, Any], patch: dict[str, Any], flags: list[dict[str, Any]]) -> dict[str, Any]:
+def merge_sense(
+    old: dict[str, Any], patch: dict[str, Any], flags: list[dict[str, Any]]
+) -> dict[str, Any]:
     key = old["key"]
-    if any(blocked(flags, field, key) for field in (
-        "partOfSpeech", "senses", "definitionPt", "definitionEn",
-    )):
+    if any(
+        blocked(flags, field, key)
+        for field in (
+            "partOfSpeech",
+            "senses",
+            "definitionPt",
+            "definitionEn",
+        )
+    ):
         return copy.deepcopy(old)
     result = copy.deepcopy(old)
     for field in ("definitionPt", "definitionEn", "usageLabels"):
@@ -309,20 +410,24 @@ def merge_sense(old: dict[str, Any], patch: dict[str, Any], flags: list[dict[str
             result[field] = copy.deepcopy(patch[field])
     if not blocked(flags, "translations", key):
         result["translations"] = regenerate_children(
-            old.get("translations") or [], patch["translations"],
+            old.get("translations") or [],
+            patch["translations"],
             lambda t: (nfc(t["text"]), t.get("language") or "EN"),
         )
         for index, translation in enumerate(result["translations"], 1):
             translation["order"] = index
     if not blocked(flags, "examples", key):
         result["examples"] = regenerate_children(
-            old.get("examples") or [], patch["examples"],
+            old.get("examples") or [],
+            patch["examples"],
             lambda ex: (nfc(ex["portuguese"]), nfc(ex["english"])),
         )
     return result
 
 
-def merge_patch(entry: dict[str, Any], patch: dict[str, Any]) -> tuple[dict[str, Any], list[dict[str, Any]]]:
+def merge_patch(
+    entry: dict[str, Any], patch: dict[str, Any]
+) -> tuple[dict[str, Any], list[dict[str, Any]]]:
     validate_patch(entry, patch)
     flags = patch["flags"]
     result = copy.deepcopy(entry)
@@ -333,21 +438,38 @@ def merge_patch(entry: dict[str, Any], patch: dict[str, Any]) -> tuple[dict[str,
             result["forms"] = merge_forms(entry, patch)
         if entry.get("senses"):
             patches = {sense["senseKey"]: sense for sense in patch["senses"]}
-            result["senses"] = [merge_sense(old, patches[old["key"]], flags) for old in entry["senses"]]
-        elif patch["senses"] and not any(blocked(flags, field) for field in SENSE_FIELDS):
+            result["senses"] = [
+                merge_sense(old, patches[old["key"]], flags) for old in entry["senses"]
+            ]
+        elif patch["senses"] and not any(
+            blocked(flags, field) for field in SENSE_FIELDS
+        ):
             # A general senses flag may describe omitted uncertain additions; confident new senses remain.
-            result["senses"] = [{
-                "key": f"{entry['key']}-sense-{index:03d}",
-                **{field: copy.deepcopy(sense[field]) for field in (
-                    "definitionPt", "definitionEn", "usageLabels", "translations", "examples",
-                )}, "order": index,
-            } for index, sense in enumerate(patch["senses"], 1)]
+            result["senses"] = [
+                {
+                    "key": f"{entry['key']}-sense-{index:03d}",
+                    **{
+                        field: copy.deepcopy(sense[field])
+                        for field in (
+                            "definitionPt",
+                            "definitionEn",
+                            "usageLabels",
+                            "translations",
+                            "examples",
+                        )
+                    },
+                    "order": index,
+                }
+                for index, sense in enumerate(patch["senses"], 1)
+            ]
     return result, review_flags(entry, flags)
 
 
 def parse_selector(selector: str) -> list[int]:
     if not re.fullmatch(r"[1-9][0-9]*(?:-[1-9][0-9]*)?", selector):
-        raise AuditError("selector must be a positive number or ascending inclusive range, e.g. 4 or 10-100")
+        raise AuditError(
+            "selector must be a positive number or ascending inclusive range, e.g. 4 or 10-100"
+        )
     parts = [int(value) for value in selector.split("-")]
     start, end = parts[0], parts[-1]
     if start > end:
@@ -376,25 +498,44 @@ def validate_inputs(entries: Any, path: Path, identities: set[str]) -> None:
             if entry.get(field) is not None and not isinstance(entry[field], list):
                 raise AuditError(f"{location}: {field} must be an array or null")
         for form in entry.get("forms") or []:
-            if not isinstance(form, dict) or not isinstance(form.get("form"), str) or not form["form"].strip():
+            if (
+                not isinstance(form, dict)
+                or not isinstance(form.get("form"), str)
+                or not form["form"].strip()
+            ):
                 raise AuditError(f"{location}: invalid existing form")
         for sense in entry.get("senses") or []:
-            if not isinstance(sense, dict) or not isinstance(sense.get("key"), str) or not sense["key"].strip():
+            if (
+                not isinstance(sense, dict)
+                or not isinstance(sense.get("key"), str)
+                or not sense["key"].strip()
+            ):
                 raise AuditError(f"{location}: sense needs a key")
             if sense["key"] in identities:
                 raise AuditError(f"{location}: duplicate sense identity {sense['key']}")
             identities.add(sense["key"])
             for field, required in (
-                ("translations", ("text",)), ("examples", ("portuguese", "english")),
+                ("translations", ("text",)),
+                ("examples", ("portuguese", "english")),
             ):
                 children = sense.get(field)
                 if children is not None and not isinstance(children, list):
                     raise AuditError(f"{location}: {field} must be an array or null")
                 for child in children or []:
-                    if not isinstance(child, dict) or any(not isinstance(child.get(k), str) for k in required):
-                        raise AuditError(f"{location}: unsupported existing {field} shape")
-                    if field == "translations" and child.get("language") not in (None, "EN", "PT"):
-                        raise AuditError(f"{location}: unsupported existing translation language")
+                    if not isinstance(child, dict) or any(
+                        not isinstance(child.get(k), str) for k in required
+                    ):
+                        raise AuditError(
+                            f"{location}: unsupported existing {field} shape"
+                        )
+                    if field == "translations" and child.get("language") not in (
+                        None,
+                        "EN",
+                        "PT",
+                    ):
+                        raise AuditError(
+                            f"{location}: unsupported existing translation language"
+                        )
 
 
 @dataclass(frozen=True)
@@ -437,27 +578,45 @@ class Job:
 def request_record(job: Job, index: int, settings: Settings) -> dict[str, Any]:
     entry = job.entries[index]
     return {
-        "type": "request", "file": job.number, "index": index, "entryKey": entry["key"],
-        "system": SYSTEM_PROMPT, "user": user_prompt(entry),
-        "schema": response_schema(entry), "model": MODEL,
+        "type": "request",
+        "file": job.number,
+        "index": index,
+        "entryKey": entry["key"],
+        "system": SYSTEM_PROMPT,
+        "user": user_prompt(entry),
+        "schema": response_schema(entry),
+        "model": MODEL,
         "max_output_tokens": settings.max_output_tokens,
     }
 
 
-def failure_outcome(job: Job, index: int, reason: str, **details: Any) -> dict[str, Any]:
+def failure_outcome(
+    job: Job, index: int, reason: str, **details: Any
+) -> dict[str, Any]:
     return {
-        "type": "result", "file": job.number, "index": index,
-        "entryKey": job.entries[index]["key"], "status": "error", "error": reason, **details,
+        "type": "result",
+        "file": job.number,
+        "index": index,
+        "entryKey": job.entries[index]["key"],
+        "status": "error",
+        "error": reason,
+        **details,
     }
 
 
-def outcome_value(job: Job, index: int, outcome: dict[str, Any]) -> tuple[dict[str, Any], list[dict[str, Any]]]:
+def outcome_value(
+    job: Job, index: int, outcome: dict[str, Any]
+) -> tuple[dict[str, Any], list[dict[str, Any]]]:
     entry = job.entries[index]
     if outcome["status"] == "ok":
         return merge_patch(entry, outcome["patch"])
-    return copy.deepcopy(entry), [{
-        "entryKey": entry["key"], "field": "request", "reason": outcome["error"],
-    }]
+    return copy.deepcopy(entry), [
+        {
+            "entryKey": entry["key"],
+            "field": "request",
+            "reason": outcome["error"],
+        }
+    ]
 
 
 def read_journal(job: Job, settings: Settings) -> None:
@@ -471,7 +630,9 @@ def read_journal(job: Job, settings: Settings) -> None:
         return
     if not job.journal_path.exists():
         if job.output_path.exists() or job.flagged_path.exists():
-            raise AuditError(f"{job.number}: existing outputs have no journal; use --overwrite for a fresh run")
+            raise AuditError(
+                f"{job.number}: existing outputs have no journal; use --overwrite for a fresh run"
+            )
         return
     data = job.journal_path.read_bytes()
     if not data:
@@ -486,20 +647,28 @@ def read_journal(job: Job, settings: Settings) -> None:
         try:
             record = json.loads(line)
         except (ValueError, UnicodeError) as error:
-            raise AuditError(f"{job.number}: invalid journal at byte {offset}; use --overwrite") from error
+            raise AuditError(
+                f"{job.number}: invalid journal at byte {offset}; use --overwrite"
+            ) from error
         if not isinstance(record, dict):
             raise AuditError(f"{job.number}: invalid journal record")
         records.append(record)
         offset += len(line)
     if not records or records[0] != job.header:
-        raise AuditError(f"{job.number}: journal/input/model/prompt/schema mismatch; use --overwrite")
+        raise AuditError(
+            f"{job.number}: journal/input/model/prompt/schema mismatch; use --overwrite"
+        )
     pending = None
     for record in records[1:]:
         index = record.get("index")
         if type(index) is not int:
             raise AuditError(f"{job.number}: journal index must be an integer")
         if record.get("type") == "request":
-            if pending is not None or index != len(job.requests) or index >= len(job.entries):
+            if (
+                pending is not None
+                or index != len(job.requests)
+                or index >= len(job.entries)
+            ):
                 raise AuditError(f"{job.number}: journal requests are not sequential")
             if record != request_record(job, index, settings):
                 raise AuditError(f"{job.number}: journal request mismatch")
@@ -507,23 +676,32 @@ def read_journal(job: Job, settings: Settings) -> None:
             pending = index
         elif record.get("type") == "result":
             if pending is None or index != pending:
-                raise AuditError(f"{job.number}: journal result has no matching request")
-            if (record.get("file") != job.number or record.get("entryKey") != job.entries[index]["key"]
-                    or record.get("status") not in {"ok", "error"}):
+                raise AuditError(
+                    f"{job.number}: journal result has no matching request"
+                )
+            if (
+                record.get("file") != job.number
+                or record.get("entryKey") != job.entries[index]["key"]
+                or record.get("status") not in {"ok", "error"}
+            ):
                 raise AuditError(f"{job.number}: invalid journal result")
             if record["status"] == "error" and not isinstance(record.get("error"), str):
                 raise AuditError(f"{job.number}: invalid journal error")
             try:
                 outcome_value(job, index, record)
             except (AuditError, KeyError, TypeError) as error:
-                raise AuditError(f"{job.number}: invalid journal patch; use --overwrite") from error
+                raise AuditError(
+                    f"{job.number}: invalid journal patch; use --overwrite"
+                ) from error
             job.outcomes[index] = record
             pending = None
         else:
             raise AuditError(f"{job.number}: unknown journal record type")
 
 
-def prepare_jobs(numbers: list[int], input_dir: Path, output_dir: Path, settings: Settings) -> list[Job]:
+def prepare_jobs(
+    numbers: list[int], input_dir: Path, output_dir: Path, settings: Settings
+) -> list[Job]:
     identities: set[str] = set()
     jobs = []
     for number in numbers:
@@ -535,9 +713,15 @@ def prepare_jobs(numbers: list[int], input_dir: Path, output_dir: Path, settings
             raise AuditError(f"cannot read {path}: {error}") from error
         validate_inputs(entries, path, identities)
         header = {
-            "type": "header", "version": VERSION, "file": number, "input_hash": digest(data),
-            "model": MODEL, "prompt_hash": digest(SYSTEM_PROMPT.encode("utf-8")),
-            "schema_hash": digest(compact([response_schema(e) for e in entries]).encode("utf-8")),
+            "type": "header",
+            "version": VERSION,
+            "file": number,
+            "input_hash": digest(data),
+            "model": MODEL,
+            "prompt_hash": digest(SYSTEM_PROMPT.encode("utf-8")),
+            "schema_hash": digest(
+                compact([response_schema(e) for e in entries]).encode("utf-8")
+            ),
             "max_output_tokens": settings.max_output_tokens,
         }
         job = Job(number, path, output_dir, entries, digest(data), header, [], {})
@@ -548,10 +732,14 @@ def prepare_jobs(numbers: list[int], input_dir: Path, output_dir: Path, settings
 
 
 def atomic_json(path: Path, value: Any) -> None:
-    encoded = (json.dumps(value, ensure_ascii=False, indent=2, allow_nan=False) + "\n").encode("utf-8")
+    encoded = (
+        json.dumps(value, ensure_ascii=False, indent=2, allow_nan=False) + "\n"
+    ).encode("utf-8")
     temporary = None
     try:
-        with tempfile.NamedTemporaryFile(dir=path.parent, prefix=f".{path.name}.", suffix=".tmp", delete=False) as handle:
+        with tempfile.NamedTemporaryFile(
+            dir=path.parent, prefix=f".{path.name}.", suffix=".tmp", delete=False
+        ) as handle:
             temporary = Path(handle.name)
             handle.write(encoded)
             handle.flush()
@@ -582,9 +770,11 @@ def file_lock(path: Path) -> Iterator[None]:
         try:
             if os.name == "nt":
                 import msvcrt
+
                 msvcrt.locking(handle.fileno(), msvcrt.LK_NBLCK, 1)
             else:
                 import fcntl
+
                 fcntl.flock(handle.fileno(), fcntl.LOCK_EX | fcntl.LOCK_NB)
         except OSError as error:
             raise AuditError(f"another process is using {path.name}") from error
@@ -598,9 +788,13 @@ def file_lock(path: Path) -> Iterator[None]:
                 fcntl.flock(handle.fileno(), fcntl.LOCK_UN)
 
 
-def publish(job: Job, entries: list[dict[str, Any]], flags: list[dict[str, Any]]) -> None:
+def publish(
+    job: Job, entries: list[dict[str, Any]], flags: list[dict[str, Any]]
+) -> None:
     if digest(job.input_path.read_bytes()) != job.input_hash:
-        raise AuditError(f"{job.number}: input changed during the run; journal remains available")
+        raise AuditError(
+            f"{job.number}: input changed during the run; journal remains available"
+        )
     if len(entries) != len(job.entries):
         raise AuditError("entry count changed")
     for old, new in zip(job.entries, entries):
@@ -609,14 +803,17 @@ def publish(job: Job, entries: list[dict[str, Any]], flags: list[dict[str, Any]]
             mutable.add("forms")
         if old["partOfSpeech"] == "NOUN" and not old.get("gender"):
             mutable.add("gender")
-        if {k: v for k, v in old.items() if k not in mutable} != {k: v for k, v in new.items() if k not in mutable}:
+        if {k: v for k, v in old.items() if k not in mutable} != {
+            k: v for k, v in new.items() if k not in mutable
+        }:
             raise AuditError("protected entry fields changed")
         if old.get("senses"):
             if len(old["senses"]) != len(new["senses"]):
                 raise AuditError("existing sense count changed")
             for original, updated in zip(old["senses"], new["senses"]):
-                if ({k: v for k, v in original.items() if k not in SENSE_FIELDS}
-                        != {k: v for k, v in updated.items() if k not in SENSE_FIELDS}):
+                if {k: v for k, v in original.items() if k not in SENSE_FIELDS} != {
+                    k: v for k, v in updated.items() if k not in SENSE_FIELDS
+                }:
                     raise AuditError("sense identity/order/metadata changed")
     atomic_json(job.output_path, entries)
     atomic_json(job.flagged_path, flags)
@@ -628,11 +825,20 @@ def call_model(client: Any, record: dict[str, Any], api_key: str) -> dict[str, A
     try:
         response = client.responses.create(
             model=record["model"],
-            input=[{"role": "system", "content": record["system"]},
-                   {"role": "user", "content": record["user"]}],
-            text={"format": {"type": "json_schema", "name": "dictionary_patch",
-                             "strict": True, "schema": record["schema"]}},
-            max_output_tokens=record["max_output_tokens"], store=False,
+            input=[
+                {"role": "system", "content": record["system"]},
+                {"role": "user", "content": record["user"]},
+            ],
+            text={
+                "format": {
+                    "type": "json_schema",
+                    "name": "dictionary_patch",
+                    "strict": True,
+                    "schema": record["schema"],
+                }
+            },
+            max_output_tokens=record["max_output_tokens"],
+            store=False,
         )
         details["response_id"] = response.id
         details["raw_output"] = response.output_text
@@ -643,7 +849,9 @@ def call_model(client: Any, record: dict[str, Any], api_key: str) -> dict[str, A
                 if content.type == "refusal":
                     raise AuditError(f"model refusal: {content.refusal}")
         if response.status != "completed":
-            raise AuditError(f"response status {response.status}: {response.incomplete_details or response.error}")
+            raise AuditError(
+                f"response status {response.status}: {response.incomplete_details or response.error}"
+            )
         patch = json.loads(response.output_text)
         # Return raw JSON even if local patch validation later rejects it.
         return {"status": "ok", "patch": patch, **details}
@@ -656,11 +864,15 @@ def call_model(client: Any, record: dict[str, Any], api_key: str) -> dict[str, A
 
 def openai_client(api_key: str, settings: Settings) -> Any:
     from openai import OpenAI
+
     return OpenAI(api_key=api_key, max_retries=0, timeout=settings.timeout)
 
 
 def run_locked_job(
-    job: Job, settings: Settings, api_key: str, stop: threading.Event,
+    job: Job,
+    settings: Settings,
+    api_key: str,
+    stop: threading.Event,
     client_factory: Callable[[str, Settings], Any] = openai_client,
 ) -> dict[str, Any]:
     entries = copy.deepcopy(job.entries)
@@ -680,7 +892,11 @@ def run_locked_job(
         for record in job.requests:
             index = record["index"]
             if index not in job.outcomes:
-                recovered = failure_outcome(job, index, "Interrupted attempt has no recorded outcome; preserved without retry.")
+                recovered = failure_outcome(
+                    job,
+                    index,
+                    "Interrupted attempt has no recorded outcome; preserved without retry.",
+                )
                 append_record(journal, recovered)
                 job.outcomes[index] = recovered
                 emit(recovered)
@@ -702,18 +918,29 @@ def run_locked_job(
                 client = client_factory(api_key, settings)
                 stack.callback(client.close)
             record = request_record(job, index, settings)
-            append_record(journal, record)  # Durable intent before any network activity.
+            append_record(
+                journal, record
+            )  # Durable intent before any network activity.
             emit(record)
             new_calls += 1
             job.new_calls = new_calls
             response = call_model(client, record, api_key)
-            outcome = {"type": "result", "file": job.number, "index": index,
-                       "entryKey": job.entries[index]["key"], **response}
+            outcome = {
+                "type": "result",
+                "file": job.number,
+                "index": index,
+                "entryKey": job.entries[index]["key"],
+                **response,
+            }
             if outcome["status"] == "ok":
                 try:
                     updated, entry_flags = outcome_value(job, index, outcome)
                 except (AuditError, TypeError, KeyError) as error:
-                    outcome = {**outcome, "status": "error", "error": f"invalid patch: {error}"}
+                    outcome = {
+                        **outcome,
+                        "status": "error",
+                        "error": f"invalid patch: {error}",
+                    }
             if outcome["status"] == "error":
                 updated, entry_flags = outcome_value(job, index, outcome)
                 failures += 1
@@ -725,9 +952,13 @@ def run_locked_job(
             job.review_count = len(flags) - failures
             publish(job, entries, flags)
         summary = {
-            "type": "file_summary", "file": job.number, "entries": len(entries),
-            "completed": len(job.requests) + new_calls, "new_calls": new_calls,
-            "replayed": len(job.requests), "operational_failures": failures,
+            "type": "file_summary",
+            "file": job.number,
+            "entries": len(entries),
+            "completed": len(job.requests) + new_calls,
+            "new_calls": new_calls,
+            "replayed": len(job.requests),
+            "operational_failures": failures,
             "review_flags": len(flags) - failures,
         }
         emit(summary)
@@ -735,20 +966,29 @@ def run_locked_job(
 
 
 def run_job(
-    job: Job, settings: Settings, api_key: str, stop: threading.Event,
+    job: Job,
+    settings: Settings,
+    api_key: str,
+    stop: threading.Event,
     client_factory: Callable[[str, Settings], Any] = openai_client,
 ) -> dict[str, Any]:
     job.output_dir.mkdir(parents=True, exist_ok=True)
     with file_lock(job.output_dir / f".{job.number}-calls.lock"):
         # Lock only active files, so a large range does not exhaust Windows file handles.
         read_journal(job, settings)
-        if len(job.requests) < len(job.entries) and (not api_key or api_key == API_KEY_PLACEHOLDER):
-            raise AuditError("Set OPENAI_API_KEY or replace API_KEY_PLACEHOLDER before making calls.")
+        if len(job.requests) < len(job.entries) and (
+            not api_key or api_key == API_KEY_PLACEHOLDER
+        ):
+            raise AuditError(
+                "Set OPENAI_API_KEY or replace API_KEY_PLACEHOLDER before making calls."
+            )
         return run_locked_job(job, settings, api_key, stop, client_factory)
 
 
 def run_jobs(
-    jobs: list[Job], settings: Settings, api_key: str,
+    jobs: list[Job],
+    settings: Settings,
+    api_key: str,
     client_factory: Callable[[str, Settings], Any] = openai_client,
 ) -> list[dict[str, Any]]:
     stop = threading.Event()
@@ -757,16 +997,25 @@ def run_jobs(
     futures = {}
     try:
         for job in jobs:
-            futures[executor.submit(run_job, job, settings, api_key, stop, client_factory)] = job
+            futures[
+                executor.submit(run_job, job, settings, api_key, stop, client_factory)
+            ] = job
         for future in as_completed(futures):
             job = futures[future]
             try:
                 summaries.append(future.result())
             except Exception as error:
-                message = str(error).replace(api_key, "[REDACTED]") if api_key else str(error)
-                summary = {"type": "file_error", "file": job.number, "error": message,
-                           "operational_failures": job.operational_failures + 1,
-                           "review_flags": job.review_count, "new_calls": job.new_calls}
+                message = (
+                    str(error).replace(api_key, "[REDACTED]") if api_key else str(error)
+                )
+                summary = {
+                    "type": "file_error",
+                    "file": job.number,
+                    "error": message,
+                    "operational_failures": job.operational_failures + 1,
+                    "review_flags": job.review_count,
+                    "new_calls": job.new_calls,
+                }
                 emit(summary)
                 summaries.append(summary)
     except KeyboardInterrupt:
@@ -805,12 +1054,24 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--workers", type=positive_int, default=8)
     parser.add_argument("--timeout", type=positive_seconds, default=180)
     parser.add_argument("--max-output-tokens", type=positive_int, default=32768)
-    parser.add_argument("--overwrite", action="store_true", help="explicitly replace prior outputs and journal; makes fresh calls")
-    parser.add_argument("--dry-run", action="store_true", help="print all selected prompts/schemas; no calls or writes")
+    parser.add_argument(
+        "--overwrite",
+        action="store_true",
+        help="explicitly replace prior outputs and journal; makes fresh calls",
+    )
+    parser.add_argument(
+        "--dry-run",
+        action="store_true",
+        help="print all selected prompts/schemas; no calls or writes",
+    )
     args = parser.parse_args(argv)
-    settings = Settings(**{key: getattr(args, key) for key in Settings.__dataclass_fields__})
+    settings = Settings(
+        **{key: getattr(args, key) for key in Settings.__dataclass_fields__}
+    )
     try:
-        jobs = prepare_jobs(parse_selector(args.selector), INPUT_DIR, OUTPUT_DIR, settings)
+        jobs = prepare_jobs(
+            parse_selector(args.selector), INPUT_DIR, OUTPUT_DIR, settings
+        )
         if settings.dry_run:
             for job in jobs:
                 for index in range(len(job.entries)):
@@ -819,19 +1080,30 @@ def main(argv: list[str] | None = None) -> int:
         api_key = os.environ.get("OPENAI_API_KEY", API_KEY_PLACEHOLDER).strip()
         if any(len(job.requests) < len(job.entries) for job in jobs):
             if not api_key or api_key == API_KEY_PLACEHOLDER:
-                raise AuditError("Set OPENAI_API_KEY or replace API_KEY_PLACEHOLDER before making calls.")
+                raise AuditError(
+                    "Set OPENAI_API_KEY or replace API_KEY_PLACEHOLDER before making calls."
+                )
         summaries = run_jobs(jobs, settings, api_key)
         failed = sum(summary["operational_failures"] for summary in summaries)
-        emit({"type": "run_summary", "files": len(jobs),
-              "new_calls": sum(summary["new_calls"] for summary in summaries),
-              "operational_failures": failed,
-              "review_flags": sum(summary["review_flags"] for summary in summaries)})
+        emit(
+            {
+                "type": "run_summary",
+                "files": len(jobs),
+                "new_calls": sum(summary["new_calls"] for summary in summaries),
+                "operational_failures": failed,
+                "review_flags": sum(summary["review_flags"] for summary in summaries),
+            }
+        )
         return 1 if failed else 0
     except (AuditError, OSError) as error:
         print(f"Error: {error}", file=sys.stderr, flush=True)
         return 1
     except KeyboardInterrupt:
-        print("Interrupted. Durable journal outcomes will resume without repeated attempts.", file=sys.stderr, flush=True)
+        print(
+            "Interrupted. Durable journal outcomes will resume without repeated attempts.",
+            file=sys.stderr,
+            flush=True,
+        )
         return 130
 
 
