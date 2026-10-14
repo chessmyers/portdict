@@ -6,6 +6,9 @@ import contextlib
 import copy
 import io
 import json
+import os
+import subprocess
+import sys
 import tempfile
 import threading
 import time
@@ -323,6 +326,65 @@ class PatchTests(unittest.TestCase):
             with self.assertRaises(audit.AuditError):
                 audit.merge_patch(original, bad)
 
+    def test_schema_requires_one_example_and_existing_sense_count(self):
+        original = entry()
+        schema = audit.response_schema(original)
+        self.assertEqual(schema["properties"]["senses"]["minItems"], 1)
+        self.assertEqual(schema["properties"]["senses"]["maxItems"], 1)
+        complete = schema["properties"]["senses"]["items"]["anyOf"][0]
+        example_schema = complete["properties"]["examples"]
+        self.assertEqual((example_schema["minItems"], example_schema["maxItems"]), (1, 1))
+        self.assertEqual(complete["properties"]["senseKey"]["enum"], [original["senses"][0]["key"]])
+
+    def test_api_schema_rejects_populated_definition_with_null_examples(self):
+        original = entry()
+        generated = patch_for(original)
+        generated["senses"][0]["examples"] = None
+        with self.assertRaises(audit.AuditError):
+            audit.validate_schema(generated, audit.response_schema(original))
+        generated["senses"][0].update(dict.fromkeys(audit.SENSE_FIELDS))
+        generated["flags"] = [flag("senses", original["senses"][0]["key"])]
+        audit.validate_schema(generated, audit.response_schema(original))
+
+    def test_schema_fingerprint_stable_across_python_hash_seeds(self):
+        script = ("import correct_entries_with_openai as a; "
+                  "entry={'partOfSpeech':'VERB','senses':[{'key':'pt-test-sense-001'}]}; "
+                  "print(a.digest(a.compact(a.response_schema(entry)).encode('utf-8')))")
+        hashes = [subprocess.check_output([sys.executable, "-c", script], cwd=Path(audit.__file__).parent,
+                                         env=dict(os.environ, PYTHONHASHSEED=str(seed))) for seed in (1, 2)]
+        self.assertEqual(hashes[0], hashes[1])
+
+    def test_available_patch_keeps_definitions_when_examples_missing(self):
+        original = entry()
+        generated = patch_for(original)
+        generated["senses"][0]["examples"] = []
+        merged, flags = audit.merge_available_patch(original, generated)
+        self.assertEqual(merged["senses"][0]["definitionEn"], generated["senses"][0]["definitionEn"])
+        self.assertEqual(merged["senses"][0]["examples"], [])
+        self.assertTrue(any(f["field"] == "request" for f in flags))
+        self.assertEqual(generated["senses"][0]["examples"], [])
+
+    def test_available_patch_preserves_omitted_sense_and_original_pos_flag(self):
+        original = entry()
+        generated = patch_for(original)
+        generated.update(senses=[], forms=None, flags=[flag("partOfSpeech")])
+        merged, flags = audit.merge_available_patch(original, generated)
+        self.assertEqual(merged, original)
+        self.assertEqual([f["field"] for f in flags], ["partOfSpeech"])
+        generated = patch_for(original)
+        generated["senses"] = []
+        merged, flags = audit.merge_available_patch(original, generated)
+        self.assertEqual(merged["senses"], original["senses"])
+        self.assertTrue(any(f["field"] == "request" for f in flags))
+
+    def test_available_patch_removes_redundant_lemma_form(self):
+        original = entry()
+        generated = patch_for(original)
+        generated["forms"].insert(0, form(original["text"]))
+        merged, flags = audit.merge_available_patch(original, generated)
+        self.assertEqual([f["form"] for f in merged["forms"]], ["casas"])
+        self.assertEqual(flags, [])
+
 
 class RuntimeTests(unittest.TestCase):
     def setUp(self):
@@ -348,8 +410,13 @@ class RuntimeTests(unittest.TestCase):
 
     def run_mock(self, jobs, responder=None, settings=None):
         clients = []
+        def default_response(request):
+            value = json.loads(request["input"][1]["content"])
+            if set(request["text"]["format"]["schema"]["properties"]) == {"examples"}:
+                return {"examples": [{"senseKey": s["key"], **sense_patch(s["key"])["examples"][0]} for s in value["senses"]]}
+            return patch_for(value)
         def factory(key, config):
-            client = FakeClient(responder or (lambda req: patch_for(json.loads(req["input"][1]["content"]))))
+            client = FakeClient(responder or default_response)
             clients.append(client)
             return client
         results = audit.run_jobs(jobs, settings or self.settings, "fake-key", factory)
@@ -669,6 +736,206 @@ class RuntimeTests(unittest.TestCase):
         with patch.object(audit, "INPUT_DIR", self.input_dir), patch.object(audit, "OUTPUT_DIR", self.output_dir), \
                 patch.dict("os.environ", {"OPENAI_API_KEY": ""}):
             self.assertEqual(audit.main(["1"]), 1)
+
+    def test_repair_only_retries_request_errors_and_keeps_manual_edits(self):
+        values = [entry(), entry(key="pt-failed-noun"), entry(key="pt-review-noun")]
+        self.write_input(values=values)
+        outputs = copy.deepcopy(values)
+        outputs[0]["notes"] = "successful untouched entry"
+        outputs[1]["senses"][0]["definitionPt"] = "Manual definition."
+        self.output_dir.mkdir()
+        audit.atomic_json(self.output_dir / "1.json", outputs)
+        review_flag = {"entryKey": values[2]["key"], "field": "gender", "reason": "review"}
+        audit.atomic_json(self.output_dir / "1-flagged.json", [
+            {"entryKey": values[1]["key"], "field": "request", "reason": "failed"}, review_flag,
+        ])
+        settings = audit.Settings(repair=True)
+        results, clients = self.run_mock(self.jobs(settings=settings), settings=settings)
+        self.assertEqual(len(clients[0].calls), 1)
+        merged = self.read_output()
+        self.assertEqual(merged[0], outputs[0])
+        self.assertEqual(merged[2], outputs[2])
+        self.assertEqual(merged[1]["senses"][0]["definitionPt"], "Manual definition.")
+        self.assertTrue(merged[1]["senses"][0]["examples"])
+        self.assertEqual(self.read_output(suffix="-flagged"), [review_flag])
+        self.assertEqual(results[0]["operational_failures"], 0)
+        self.assertTrue((self.output_dir / "1-repair-calls.jsonl").exists())
+
+    def test_repair_recovers_saved_valid_json_without_api_calls(self):
+        original = entry()
+        self.write_input(values=[original])
+        job = self.jobs()[0]
+        generated = patch_for(original)
+        generated["forms"].insert(0, form(original["text"]))
+        self.output_dir.mkdir()
+        audit.atomic_json(job.output_path, [original])
+        audit.atomic_json(job.flagged_path, [{"entryKey": original["key"], "field": "request", "reason": "lemma form"}])
+        with job.journal_path.open("wb") as journal:
+            audit.append_record(journal, {**job.header, "version": 1})
+            audit.append_record(journal, audit.request_record(job, 0, self.settings))
+            audit.append_record(journal, audit.failure_outcome(job, 0, "lemma form", patch=generated))
+        settings = audit.Settings(repair=True)
+        results, clients = self.run_mock(self.jobs(settings=settings), settings=settings)
+        self.assertEqual(clients, [])
+        self.assertEqual(results[0]["operational_failures"], 0)
+        self.assertTrue(self.read_output()[0]["senses"][0]["examples"])
+        self.assertEqual(self.read_output(suffix="-flagged"), [])
+
+    def test_repair_uses_saved_definitions_as_context_for_missing_examples(self):
+        original = entry()
+        self.write_input(values=[original])
+        job = self.jobs()[0]
+        generated = patch_for(original)
+        generated["senses"][0]["examples"] = []
+        self.output_dir.mkdir()
+        audit.atomic_json(job.output_path, [original])
+        audit.atomic_json(job.flagged_path, [{"entryKey": original["key"], "field": "request", "reason": "missing example"}])
+        with job.journal_path.open("wb") as journal:
+            audit.append_record(journal, job.header)
+            audit.append_record(journal, audit.request_record(job, 0, self.settings))
+            audit.append_record(journal, audit.failure_outcome(job, 0, "missing example", patch=generated))
+        settings = audit.Settings(repair=True)
+        results, clients = self.run_mock(self.jobs(settings=settings), settings=settings)
+        context = json.loads(clients[0].calls[0]["input"][1]["content"])
+        self.assertEqual(context["senses"][0]["definitionEn"], generated["senses"][0]["definitionEn"])
+        self.assertEqual(results[0]["operational_failures"], 0)
+        self.assertTrue(self.read_output()[0]["senses"][0]["examples"])
+
+    def test_repair_dry_run_has_no_writes_or_calls(self):
+        self.write_input()
+        self.run_mock(self.jobs(), lambda request: RuntimeError("failed"))
+        before = {p.name: p.read_bytes() for p in self.output_dir.iterdir()}
+        with patch.object(audit, "INPUT_DIR", self.input_dir), patch.object(audit, "OUTPUT_DIR", self.output_dir), \
+                patch.dict("os.environ", {"OPENAI_API_KEY": ""}):
+            self.assertEqual(audit.main(["1", "--repair", "--dry-run"]), 0)
+        self.assertEqual(before, {p.name: p.read_bytes() for p in self.output_dir.iterdir()})
+
+    def test_normal_partial_outcome_reports_failure_and_resumes_without_call(self):
+        self.write_input()
+        def respond(request):
+            generated = patch_for(json.loads(request["input"][1]["content"]))
+            generated["senses"][0]["examples"] = []
+            return generated
+        results, clients = self.run_mock(self.jobs(), respond)
+        self.assertEqual(results[0]["operational_failures"], 1)
+        self.assertNotEqual(self.read_output()[0]["senses"][0]["definitionEn"], "old English")
+        results, clients = self.run_mock(self.jobs())
+        self.assertEqual(clients, [])
+        self.assertEqual(results[0]["operational_failures"], 1)
+
+    def test_repair_recovers_result_after_publication_failure(self):
+        self.write_input()
+        self.run_mock(self.jobs(), lambda request: RuntimeError("failed"))
+        real_atomic = audit.atomic_json
+        count = 0
+        def fail_after_result(path, value):
+            nonlocal count
+            count += 1
+            if count == 3:
+                raise OSError("simulated publication failure")
+            real_atomic(path, value)
+        settings = audit.Settings(repair=True)
+        with patch.object(audit, "atomic_json", side_effect=fail_after_result):
+            results, clients = self.run_mock(self.jobs(settings=settings), settings=settings)
+        self.assertEqual(len(clients[0].calls), 1)
+        self.assertEqual(results[0]["type"], "file_error")
+        results, clients = self.run_mock(self.jobs(settings=settings), settings=settings)
+        self.assertEqual(clients, [])
+        self.assertEqual(results[0]["operational_failures"], 0)
+        self.assertTrue(self.read_output()[0]["senses"][0]["examples"])
+
+    def test_example_only_repair_requires_sentence_or_explicit_reason(self):
+        original = entry()
+        original["gender"] = "FEMININE"
+        original["forms"] = []
+        original["senses"][0]["translations"] = [{"text": "house", "language": "EN", "order": 1}]
+        self.write_input(values=[original])
+        self.output_dir.mkdir()
+        audit.atomic_json(self.output_dir / "1.json", [original])
+        unrelated = {"entryKey": original["key"], "field": "forms", "reason": "Uncertain new candidate omitted."}
+        audit.atomic_json(self.output_dir / "1-flagged.json", [unrelated,
+            {"entryKey": original["key"], "field": "request", "reason": "missing examples"}])
+        settings = audit.Settings(repair=True)
+        job = self.jobs(settings=settings)[0]
+        record = audit.repair_request_record(job, 0, settings, [])
+        self.assertEqual(record["repair_kind"], "examples")
+        for bad in ({"examples": None}, {"examples": []},
+                    {"examples": [{"senseKey": original["senses"][0]["key"], "portuguese": None, "english": None}]}):
+            with self.assertRaises(audit.AuditError):
+                audit.validate_schema(bad, record["schema"])
+        results, clients = self.run_mock([job], settings=settings)
+        self.assertEqual(len(clients[0].calls), 1)
+        result = self.read_output()[0]
+        expected = copy.deepcopy(original)
+        expected["senses"][0]["examples"] = result["senses"][0]["examples"]
+        self.assertEqual(result, expected)
+        self.assertEqual(self.read_output(suffix="-flagged"), [unrelated])
+
+    def test_example_only_uncertainty_preserves_empty_examples_and_flags_reason(self):
+        original = entry()
+        original["gender"] = "FEMININE"
+        original["forms"] = []
+        original["senses"][0]["translations"] = [{"text": "house", "language": "EN", "order": 1}]
+        self.write_input(values=[original])
+        self.output_dir.mkdir()
+        audit.atomic_json(self.output_dir / "1.json", [original])
+        audit.atomic_json(self.output_dir / "1-flagged.json", [{"entryKey": original["key"], "field": "request", "reason": "missing examples"}])
+        settings = audit.Settings(repair=True)
+        results, clients = self.run_mock(self.jobs(settings=settings), lambda request: {
+            "examples": [{"senseKey": original["senses"][0]["key"], "reason": "The supplied meaning is unclear."}]
+        }, settings)
+        self.assertEqual(self.read_output(), [original])
+        self.assertEqual(results[0]["operational_failures"], 0)
+        self.assertEqual(self.read_output(suffix="-flagged")[0]["reason"], "The supplied meaning is unclear.")
+
+    def test_example_only_cached_result_recovers_without_repeating_call(self):
+        original = entry()
+        original["gender"] = "FEMININE"
+        original["forms"] = []
+        original["senses"][0]["translations"] = [{"text": "house", "language": "EN", "order": 1}]
+        self.write_input(values=[original])
+        self.output_dir.mkdir()
+        audit.atomic_json(self.output_dir / "1.json", [original])
+        audit.atomic_json(self.output_dir / "1-flagged.json", [{"entryKey": original["key"], "field": "request", "reason": "missing examples"}])
+        settings = audit.Settings(repair=True)
+        job = self.jobs(settings=settings)[0]
+        record = audit.repair_request_record(job, 0, settings, [])
+        with (self.output_dir / "1-repair-calls.jsonl").open("wb") as journal:
+            audit.append_record(journal, record)
+            audit.append_record(journal, {"type": "result", "entryKey": original["key"], "status": "ok", "patch": {
+                "examples": [{"senseKey": original["senses"][0]["key"], **sense_patch(None)["examples"][0]}]
+            }})
+        results, clients = self.run_mock(self.jobs(settings=settings), settings=settings)
+        self.assertEqual(clients, [])
+        self.assertEqual(self.read_output(suffix="-flagged"), [])
+        self.assertTrue(self.read_output()[0]["senses"][0]["examples"])
+
+    def test_example_only_published_result_recovers_flags_without_repeating_call(self):
+        original = entry()
+        original["gender"] = "FEMININE"
+        original["forms"] = []
+        original["senses"][0]["translations"] = [{"text": "house", "language": "EN", "order": 1}]
+        self.write_input(values=[original])
+        self.output_dir.mkdir()
+        audit.atomic_json(self.output_dir / "1.json", [original])
+        audit.atomic_json(self.output_dir / "1-flagged.json", [{"entryKey": original["key"], "field": "request", "reason": "missing examples"}])
+        settings = audit.Settings(repair=True)
+        real_atomic = audit.atomic_json
+        count = 0
+        def fail_flags(path, value):
+            nonlocal count
+            count += 1
+            if count == 4:
+                raise OSError("simulated flags publication failure")
+            real_atomic(path, value)
+        with patch.object(audit, "atomic_json", side_effect=fail_flags):
+            results, clients = self.run_mock(self.jobs(settings=settings), settings=settings)
+        self.assertEqual(len(clients[0].calls), 1)
+        self.assertEqual(results[0]["type"], "file_error")
+        self.assertTrue(self.read_output()[0]["senses"][0]["examples"])
+        results, clients = self.run_mock(self.jobs(settings=settings), settings=settings)
+        self.assertEqual(clients, [])
+        self.assertEqual(self.read_output(suffix="-flagged"), [])
 
 
 if __name__ == "__main__":
