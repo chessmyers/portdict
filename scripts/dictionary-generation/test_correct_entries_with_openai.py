@@ -385,6 +385,42 @@ class PatchTests(unittest.TestCase):
         self.assertEqual([f["form"] for f in merged["forms"]], ["casas"])
         self.assertEqual(flags, [])
 
+    def test_available_patch_normalizes_scoped_entry_flags_and_preserves_values(self):
+        for field in ("gender", "forms"):
+            with self.subTest(field=field):
+                original = entry()
+                original.update(gender="COMMON", forms=[{"form": "casinha", "source": "old"}])
+                generated = patch_for(original)
+                key = original["senses"][0]["key"]
+                generated["flags"] = [flag(field, key)]
+                before = copy.deepcopy(generated)
+                merged, flags = audit.merge_available_patch(original, generated)
+                self.assertEqual(merged[field], original[field])
+                self.assertEqual(merged["senses"][0]["definitionEn"], generated["senses"][0]["definitionEn"])
+                self.assertEqual(flags, [{
+                    "entryKey": original["key"], "field": field,
+                    "reason": f"Regarding sense {key}: uncertain",
+                }])
+                self.assertEqual(generated, before)
+
+    def test_scoped_gender_flag_preserves_missing_gender(self):
+        original = entry()
+        generated = patch_for(original)
+        generated["gender"] = None
+        generated["flags"] = [flag("gender", original["senses"][0]["key"])]
+        merged, flags = audit.merge_available_patch(original, generated)
+        self.assertNotIn("gender", merged)
+        self.assertEqual([f["field"] for f in flags], ["gender"])
+
+    def test_scoped_entry_flags_with_unknown_sense_still_fail(self):
+        for field in ("gender", "forms"):
+            with self.subTest(field=field):
+                original = entry()
+                generated = patch_for(original)
+                generated["flags"] = [flag(field, "unknown-sense")]
+                with self.assertRaisesRegex(audit.AuditError, "unknown sense"):
+                    audit.merge_available_patch(original, generated)
+
 
 class RuntimeTests(unittest.TestCase):
     def setUp(self):
@@ -780,6 +816,40 @@ class RuntimeTests(unittest.TestCase):
         self.assertEqual(results[0]["operational_failures"], 0)
         self.assertTrue(self.read_output()[0]["senses"][0]["examples"])
         self.assertEqual(self.read_output(suffix="-flagged"), [])
+
+    def test_repair_recovers_scoped_entry_flag_without_api_calls(self):
+        original = entry()
+        original["gender"] = "COMMON"
+        self.write_input(values=[original])
+        job = self.jobs()[0]
+        generated = patch_for(original)
+        key = original["senses"][0]["key"]
+        generated["flags"] = [flag("gender", key)]
+        error = "invalid patch: entry-level flag has a senseKey"
+        self.output_dir.mkdir()
+        audit.atomic_json(job.output_path, [original])
+        audit.atomic_json(job.flagged_path, [{"entryKey": original["key"], "field": "request", "reason": error}])
+        with job.journal_path.open("wb") as journal:
+            audit.append_record(journal, {**job.header, "version": 3})
+            audit.append_record(journal, audit.request_record(job, 0, self.settings))
+            audit.append_record(journal, audit.failure_outcome(job, 0, error, patch=generated))
+        journal_bytes = job.journal_path.read_bytes()
+        settings = audit.Settings(repair=True)
+        results, clients = self.run_mock(self.jobs(settings=settings), settings=settings)
+        self.assertEqual(clients, [])
+        self.assertEqual(results[0]["operational_failures"], 0)
+        self.assertEqual(self.read_output()[0]["gender"], "COMMON")
+        self.assertTrue(self.read_output()[0]["senses"][0]["examples"])
+        self.assertEqual(self.read_output(suffix="-flagged"), [{
+            "entryKey": original["key"], "field": "gender",
+            "reason": f"Regarding sense {key}: uncertain",
+        }])
+        output_bytes = job.output_path.read_bytes()
+        _, clients = self.run_mock(self.jobs(settings=settings), settings=settings)
+        self.assertEqual(clients, [])
+        self.assertEqual(job.output_path.read_bytes(), output_bytes)
+        self.assertEqual(job.journal_path.read_bytes(), journal_bytes)
+        self.assertFalse((self.output_dir / "1-repair-calls.jsonl").exists())
 
     def test_repair_uses_saved_definitions_as_context_for_missing_examples(self):
         original = entry()

@@ -21,7 +21,7 @@ from typing import Any, Callable, Iterator
 
 API_KEY_PLACEHOLDER = "YOUR_OPENAI_API_KEY_HERE"
 MODEL = "gpt-6-luna"
-VERSION = 3  # Bump when prompt/schema/merge/journal semantics change.
+VERSION = 4  # Bump when prompt/schema/merge/journal semantics change.
 BASE_DIR = (
     Path(__file__).resolve().parent / "output" / "sixth_pass_correct_data_with_llm"
 )
@@ -81,6 +81,8 @@ object will be retained exactly. Exclude uncertain new forms and flag forms with
 If no safe forms replacement is possible return forms=null and flag forms.
 Flags use senseKey (existing key or null), field and a brief concrete reason. Fields: gender,
 partOfSpeech, forms, forms[index], senses, definitionPt, definitionEn, usageLabels, translations, examples.
+Gender and forms flags are entry-level: use senseKey=null, naming any relevant sense in the reason.
+Forms[index] flags also require senseKey=null.
 Flag uncertainty, unsupported meanings and suspected POS errors; never guess a replacement.
 Flags mean the replacement is uncertain. Correct confidently identified old errors without flagging them.
 Uncertain definitions or sense-specific POS preserve that whole sense; return null for unsafe fields.
@@ -511,6 +513,14 @@ def merge_available_patch(
     patch = copy.deepcopy(patch)
     problems = []
     flags = patch["flags"]
+    sense_keys = {sense["key"] for sense in entry.get("senses") or []}
+    for flag in flags:
+        if flag["field"] in {"gender", "forms"} and flag["senseKey"] in sense_keys:
+            # Widen the preservation flag without losing its original sense context.
+            flag["reason"] = f"Regarding sense {flag['senseKey']}: {flag['reason']}"
+            flag["senseKey"] = None
+            if flag["field"] == "forms" and "forms" in patch:
+                patch["forms"] = None
     pos_blocked = blocked(flags, "partOfSpeech")
     if patch.get("forms") is not None:
         # The lemma is already searchable; retaining it as an alias adds no information.

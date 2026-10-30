@@ -106,7 +106,12 @@ Saved repair outcomes can also be recovered if publication was interrupted. Repe
 `--repair --dry-run` previews which entries need new calls without modifying files or using a key.
 `--repair` and `--overwrite` cannot be combined.
 
-Versions 2 and 3 change the schema/prompt, so an older normal journal cannot be resumed using the
+Version 4 recovers gender/forms flags incorrectly attached to an existing sense by making them
+entry-level and retaining the sense key in the reason. The flagged gender/forms values are preserved.
+Matching saved responses can be recovered by `--repair` without another API call; other unresolved
+request errors may still require calls.
+
+Versions 2 through 4 change the prompt/merge contract, so an older normal journal cannot be resumed using the
 plain command. Use `--repair` to retain its successful output, or `--overwrite` for a fresh audit.
 
 Repeat the same command to resume automatically. The journal must match the input bytes,
