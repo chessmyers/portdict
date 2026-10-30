@@ -61,6 +61,12 @@ def flag(field, key=None, reason="uncertain"):
     return {"senseKey": key, "field": field, "reason": reason}
 
 
+def incomplete_flags(value, fields):
+    details = "; ".join(field + (f" ({key})" if key else "") for field, key in fields)
+    return [{"entryKey": value["key"], "field": "request",
+             "reason": "Incomplete patch; retained valid fields. Missing: " + details}]
+
+
 class FakeClient:
     def __init__(self, responder):
         self.responder = responder
@@ -420,6 +426,139 @@ class PatchTests(unittest.TestCase):
                 generated["flags"] = [flag(field, "unknown-sense")]
                 with self.assertRaisesRegex(audit.AuditError, "unknown sense"):
                     audit.merge_available_patch(original, generated)
+
+
+class FieldRepairTests(unittest.TestCase):
+    def setUp(self):
+        self.original = entry()
+        self.key = self.original["senses"][0]["key"]
+
+    def record(self, fields, review=None):
+        flags = incomplete_flags(self.original, fields) + (review or [])
+        return audit.repair_request_record(
+            SimpleNamespace(number=1, entries=[self.original]), 0, audit.Settings(), flags
+        )
+
+    def test_translation_only_repair_accepts_unchanged_proper_name(self):
+        self.original["text"] = "Ariana"
+        record = self.record([("translations", self.key)])
+        self.assertEqual(record["repair_kind"], "fields")
+        self.assertEqual(record["repair_targets"], [{"field": "translations", "senseKey": self.key}])
+        self.assertIn("original spelling", record["system"])
+        value = [{"text": "Ariana", "language": "EN", "order": 1, "usageLabels": []}]
+        result, flags = audit.merge_field_patch(self.original, {"repairs": [
+            {"field": "translations", "senseKey": self.key, "value": value}
+        ]}, record)
+        expected = copy.deepcopy(self.original)
+        expected["senses"][0]["translations"] = value
+        self.assertEqual(result, expected)
+        self.assertEqual(flags, [])
+        self.assertEqual(self.original["senses"][0]["translations"], [])
+
+    def test_multiple_missing_fields_accept_empty_forms_and_labels(self):
+        self.original["senses"][0]["usageLabels"] = None
+        record = self.record([("gender", None), ("forms", None), ("usageLabels", self.key)])
+        result, flags = audit.merge_field_patch(self.original, {"repairs": [
+            {"field": "gender", "senseKey": None, "value": "FEMININE"},
+            {"field": "forms", "senseKey": None, "value": []},
+            {"field": "usageLabels", "senseKey": self.key, "value": []},
+        ]}, record)
+        expected = copy.deepcopy(self.original)
+        expected.update(gender="FEMININE", forms=[])
+        expected["senses"][0]["usageLabels"] = []
+        self.assertEqual(result, expected)
+        self.assertEqual(flags, [])
+
+    def test_explicit_uncertainty_preserves_values(self):
+        record = self.record([("translations", self.key)])
+        result, flags = audit.merge_field_patch(self.original, {"repairs": [
+            {"field": "translations", "senseKey": self.key, "reason": "Meaning is unresolved."}
+        ]}, record)
+        self.assertEqual(result, self.original)
+        self.assertEqual(flags, [{"entryKey": self.original["key"], "senseKey": self.key,
+                                  "field": "translations", "reason": "Meaning is unresolved."}])
+
+    def test_meaning_and_pos_concerns_prevent_grammar_guesses(self):
+        for field in ("forms", "gender"):
+            with self.subTest(field=field):
+                concern = {"entryKey": self.original["key"], "senseKey": self.key,
+                           "field": "partOfSpeech", "reason": "POS is unresolved."}
+                record = self.record([(field, None)], [concern])
+                value = [] if field == "forms" else "FEMININE"
+                with self.assertRaises(audit.AuditError):
+                    audit.merge_field_patch(self.original, {"repairs": [
+                        {"field": field, "senseKey": None, "value": value}
+                    ]}, record)
+                result, flags = audit.merge_field_patch(self.original, {"repairs": [
+                    {"field": field, "senseKey": None, "reason": "Resolve the POS first."}
+                ]}, record)
+                self.assertEqual(result, self.original)
+                self.assertEqual(flags[0]["field"], field)
+
+    def test_field_repair_rejects_missing_null_duplicate_and_unrequested_rows(self):
+        record = self.record([("translations", self.key), ("gender", None)])
+        row = {"field": "translations", "senseKey": self.key, "reason": "Uncertain."}
+        for rows in ([], [row, row], [row, {"field": "gender", "senseKey": None, "value": None}],
+                     [row, {"field": "gender", "senseKey": "unknown", "reason": "Unknown."}],
+                     [row, {"field": "forms", "senseKey": None, "value": []}]):
+            with self.subTest(rows=rows), self.assertRaises(audit.AuditError):
+                audit.merge_field_patch(self.original, {"repairs": rows}, record)
+
+    def test_field_repair_validates_translation_order_and_uniqueness(self):
+        record = self.record([("translations", self.key)])
+        good = {"text": "house", "language": "EN", "order": 1, "usageLabels": []}
+        for value in ([], [{**good, "order": 2}], [good, {**good, "order": 2}],
+                      [{**good, "usageLabels": ["RARE", "RARE"]}]):
+            with self.subTest(value=value), self.assertRaises(audit.AuditError):
+                audit.merge_field_patch(self.original, {"repairs": [
+                    {"field": "translations", "senseKey": self.key, "value": value}
+                ]}, record)
+
+    def test_field_repair_rejects_duplicate_forms_lemma_and_labels(self):
+        for value in ([form("casas"), form("casas")], [form("casa")]):
+            with self.subTest(value=value), self.assertRaises(audit.AuditError):
+                audit.merge_field_patch(self.original, {"repairs": [
+                    {"field": "forms", "senseKey": None, "value": value}
+                ]}, self.record([("forms", None)]))
+        self.original["senses"][0]["usageLabels"] = None
+        with self.assertRaises(audit.AuditError):
+            audit.merge_field_patch(self.original, {"repairs": [
+                {"field": "usageLabels", "senseKey": self.key, "value": ["RARE", "RARE"]}
+            ]}, self.record([("usageLabels", self.key)]))
+
+    def test_existing_values_cannot_be_overwritten(self):
+        record = self.record([("gender", None)])
+        self.original["gender"] = "COMMON"
+        with self.assertRaisesRegex(audit.AuditError, "existing value"):
+            audit.merge_field_patch(self.original, {"repairs": [
+                {"field": "gender", "senseKey": None, "value": "FEMININE"}
+            ]}, record)
+
+    def test_definitions_and_examples_can_be_repaired_together(self):
+        self.original["senses"][0].update(definitionPt=None, definitionEn=None)
+        fields = [(field, self.key) for field in ("definitionPt", "definitionEn", "examples")]
+        record = self.record(fields)
+        values = {"definitionPt": "Uma moradia.", "definitionEn": "A dwelling.",
+                  "examples": [{"portuguese": "Esta casa é grande.", "english": "This house is large."}]}
+        result, flags = audit.merge_field_patch(self.original, {"repairs": [
+            {"field": field, "senseKey": self.key, "value": value}
+            for field, value in values.items()
+        ]}, record)
+        expected = copy.deepcopy(self.original)
+        expected["senses"][0].update(values)
+        self.assertEqual(result, expected)
+        self.assertEqual(flags, [])
+
+    def test_uncertain_example_target_does_not_fall_back_to_full_audit(self):
+        concern = {"entryKey": self.original["key"], "senseKey": self.key,
+                   "field": "definitionPt", "reason": "Meaning is unresolved."}
+        record = self.record([("examples", self.key)], [concern])
+        self.assertEqual(record["repair_kind"], "fields")
+        result, flags = audit.merge_field_patch(self.original, {"repairs": [
+            {"field": "examples", "senseKey": self.key, "reason": "Resolve the meaning first."}
+        ]}, record)
+        self.assertEqual(result, self.original)
+        self.assertEqual(flags[0]["field"], "examples")
 
 
 class RuntimeTests(unittest.TestCase):
@@ -1006,6 +1145,150 @@ class RuntimeTests(unittest.TestCase):
         results, clients = self.run_mock(self.jobs(settings=settings), settings=settings)
         self.assertEqual(clients, [])
         self.assertEqual(self.read_output(suffix="-flagged"), [])
+
+    def prepare_missing_translation(self):
+        original = entry()
+        original["gender"] = "FEMININE"
+        original["forms"] = []
+        self.write_input(values=[original])
+        self.output_dir.mkdir()
+        key = original["senses"][0]["key"]
+        flags = incomplete_flags(original, [("translations", key)]) + [
+            {"entryKey": original["key"], "senseKey": key, "field": "translations",
+             "reason": "No replacement returned; existing value retained."},
+            {"entryKey": original["key"], "field": "forms", "reason": "Uncertain candidate omitted."},
+        ]
+        audit.atomic_json(self.output_dir / "1.json", [original])
+        audit.atomic_json(self.output_dir / "1-flagged.json", flags)
+        return original, key, flags
+
+    def test_missing_field_repair_changes_only_target_and_does_not_repeat(self):
+        original, key, flags = self.prepare_missing_translation()
+        value = [{"text": "house", "language": "EN", "order": 1, "usageLabels": []}]
+        settings = audit.Settings(repair=True)
+        def respond(request):
+            context = json.loads(request["input"][1]["content"])
+            self.assertEqual(context["targets"], [{"field": "translations", "senseKey": key}])
+            return {"repairs": [{"field": "translations", "senseKey": key, "value": value}]}
+        results, clients = self.run_mock(self.jobs(settings=settings), respond, settings)
+        self.assertEqual(len(clients[0].calls), 1)
+        self.assertEqual(results[0]["operational_failures"], 0)
+        expected = copy.deepcopy(original)
+        expected["senses"][0]["translations"] = value
+        self.assertEqual(self.read_output(), [expected])
+        self.assertEqual(self.read_output(suffix="-flagged"), [flags[-1]])
+        _, clients = self.run_mock(self.jobs(settings=settings), settings=settings)
+        self.assertEqual(clients, [])
+
+    def test_missing_field_uncertainty_becomes_review_only(self):
+        original, key, flags = self.prepare_missing_translation()
+        settings = audit.Settings(repair=True)
+        results, _ = self.run_mock(self.jobs(settings=settings), lambda request: {"repairs": [
+            {"field": "translations", "senseKey": key, "reason": "Meaning remains uncertain."}
+        ]}, settings)
+        self.assertEqual(results[0]["operational_failures"], 0)
+        self.assertEqual(self.read_output(), [original])
+        remaining = self.read_output(suffix="-flagged")
+        self.assertIn(flags[-1], remaining)
+        self.assertEqual([f["field"] for f in remaining], ["forms", "translations"])
+        self.assertEqual(remaining[-1]["reason"], "Meaning remains uncertain.")
+        _, clients = self.run_mock(self.jobs(settings=settings), settings=settings)
+        self.assertEqual(clients, [])
+
+    def test_failed_field_repair_preserves_flags_and_retries_only_target(self):
+        original, key, flags = self.prepare_missing_translation()
+        settings = audit.Settings(repair=True)
+        results, _ = self.run_mock(self.jobs(settings=settings), lambda request: RuntimeError("timed out"), settings)
+        self.assertEqual(results[0]["operational_failures"], 1)
+        self.assertEqual(self.read_output(), [original])
+        remaining = self.read_output(suffix="-flagged")
+        self.assertIn(flags[1], remaining)
+        self.assertIn(flags[2], remaining)
+        job = self.jobs(settings=settings)[0]
+        request = audit.repair_request_record(job, 0, settings, remaining)
+        self.assertEqual(request["repair_kind"], "fields")
+        self.assertEqual(request["repair_targets"], [{"field": "translations", "senseKey": key}])
+        self.assertTrue(any("timed out" in f["reason"] for f in remaining))
+
+    def test_cached_field_repair_recovers_without_calls(self):
+        original, key, flags = self.prepare_missing_translation()
+        settings = audit.Settings(repair=True)
+        job = self.jobs(settings=settings)[0]
+        request = audit.repair_request_record(job, 0, settings, flags)
+        with (self.output_dir / "1-repair-calls.jsonl").open("wb") as journal:
+            audit.append_record(journal, request)
+            audit.append_record(journal, {"type": "result", "entryKey": original["key"],
+                "status": "ok", "patch": {"repairs": [
+                    {"field": "translations", "senseKey": key,
+                     "value": [{"text": "house", "language": "EN", "order": 1, "usageLabels": []}]}
+                ]}})
+        results, clients = self.run_mock(self.jobs(settings=settings), settings=settings)
+        self.assertEqual(clients, [])
+        self.assertEqual(results[0]["operational_failures"], 0)
+        self.assertTrue(self.read_output()[0]["senses"][0]["translations"])
+        self.assertEqual(self.read_output(suffix="-flagged"), [flags[-1]])
+
+    def test_field_result_recovers_after_flags_publication_failure(self):
+        original, key, flags = self.prepare_missing_translation()
+        settings = audit.Settings(repair=True)
+        real_atomic = audit.atomic_json
+        count = 0
+        def fail_flags(path, value):
+            nonlocal count
+            count += 1
+            if count == 4:
+                raise OSError("simulated flags publication failure")
+            real_atomic(path, value)
+        def respond(request):
+            return {"repairs": [{"field": "translations", "senseKey": key,
+                "value": [{"text": "house", "language": "EN", "order": 1, "usageLabels": []}]}]}
+        with patch.object(audit, "atomic_json", side_effect=fail_flags):
+            results, clients = self.run_mock(self.jobs(settings=settings), respond, settings)
+        self.assertEqual(results[0]["type"], "file_error")
+        self.assertEqual(len(clients[0].calls), 1)
+        results, clients = self.run_mock(self.jobs(settings=settings), settings=settings)
+        self.assertEqual(clients, [])
+        self.assertEqual(results[0]["operational_failures"], 0)
+        self.assertEqual(self.read_output(suffix="-flagged"), [flags[-1]])
+
+    def test_already_filled_fields_clear_stale_request_without_overwriting_manual_edits(self):
+        original, key, flags = self.prepare_missing_translation()
+        manual = [{"text": "home", "language": "EN", "order": 1}]
+        original["senses"][0]["translations"] = manual
+        original["notes"] = "Manual changes."
+        audit.atomic_json(self.output_dir / "1.json", [original])
+        settings = audit.Settings(repair=True)
+        results, clients = self.run_mock(self.jobs(settings=settings), settings=settings)
+        self.assertEqual(clients, [])
+        self.assertEqual(results[0]["operational_failures"], 0)
+        self.assertEqual(self.read_output(), [original])
+        self.assertEqual(self.read_output(suffix="-flagged"), [flags[-1]])
+
+    def test_field_repair_dry_run_does_not_write_or_call(self):
+        self.prepare_missing_translation()
+        before = {p.name: p.read_bytes() for p in self.output_dir.iterdir()}
+        with patch.object(audit, "INPUT_DIR", self.input_dir), patch.object(audit, "OUTPUT_DIR", self.output_dir), \
+                patch.dict("os.environ", {"OPENAI_API_KEY": ""}):
+            self.assertEqual(audit.main(["1", "--repair", "--dry-run"]), 0)
+        self.assertEqual(before, {p.name: p.read_bytes() for p in self.output_dir.iterdir()})
+        self.assertIn('"repair_kind":"fields"', self.console.getvalue())
+
+    def test_empty_forms_labels_and_manual_values_leave_only_missing_targets(self):
+        original, key, flags = self.prepare_missing_translation()
+        original["senses"][0]["usageLabels"] = []
+        audit.atomic_json(self.output_dir / "1.json", [original])
+        audit.atomic_json(self.output_dir / "1-flagged.json", incomplete_flags(original, [
+            ("forms", None), ("usageLabels", key), ("gender", None), ("translations", key)
+        ]) + flags[1:])
+        settings = audit.Settings(repair=True)
+        job = self.jobs(settings=settings)[0]
+        entries, review, pending = audit.repair_candidates(job)
+        self.assertEqual(pending, [0])
+        job.entries = entries
+        record = audit.repair_request_record(job, 0, settings, review)
+        self.assertEqual(record["repair_targets"], [{"field": "translations", "senseKey": key}])
+        self.assertIn(flags[-1], review)
+        self.assertEqual(entries, [original])
 
 
 if __name__ == "__main__":

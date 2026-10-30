@@ -98,6 +98,16 @@ data is filled. When all other required data is present, the repair request cont
 missing examples and asks only for bilingual sentences. Every requested sense must return a sentence
 pair or an explicit uncertainty reason; empty/null examples cannot satisfy that schema. Definitions,
 forms and other existing fields remain unchanged during these example-only repairs.
+Version 5 also targets the named missing fields in `Incomplete patch` request errors. It asks only
+for those fields, returning one `{field, senseKey, value}` or `{field, senseKey, reason}` row per target.
+This covers gender, forms, definitions, translations, labels and examples. Proper names may retain
+their original spelling as English translations. Empty forms/labels arrays are valid; translations
+and examples must be nonempty. Existing meaning/POS concerns require an uncertainty reason instead
+of a guessed replacement. Explicit uncertainty preserves the old value and becomes a review-only
+flag, so it is not automatically requested again. Other fields and unrelated flags are retained.
+Fields already filled manually, including valid empty forms/labels arrays, clear stale incomplete
+request flags without a new API call. Failed targeted calls remain retryable with the same narrow
+scope; other request failures retain the existing full-audit fallback.
 Successful entries and review-only flags are untouched. Fields changed from PRE
 are retained, so manual edits are preserved. PRE inputs must still match the original audit.
 Repair calls are appended to `<n>-repair-calls.jsonl`; the original audit journal is retained.
@@ -111,7 +121,7 @@ entry-level and retaining the sense key in the reason. The flagged gender/forms 
 Matching saved responses can be recovered by `--repair` without another API call; other unresolved
 request errors may still require calls.
 
-Versions 2 through 4 change the prompt/merge contract, so an older normal journal cannot be resumed using the
+Versions 2 through 5 change the prompt/merge contract, so an older normal journal cannot be resumed using the
 plain command. Use `--repair` to retain its successful output, or `--overwrite` for a fresh audit.
 
 Repeat the same command to resume automatically. The journal must match the input bytes,
