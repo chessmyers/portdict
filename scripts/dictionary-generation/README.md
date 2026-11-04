@@ -143,3 +143,79 @@ Durable outcomes remain recoverable even if only one of the two JSON outputs was
 
 Official API references: [GPT-6 Luna](https://developers.openai.com/api/docs/models/gpt-6-luna)
 and [Structured Outputs](https://developers.openai.com/api/docs/guides/structured-outputs?api-mode=responses).
+
+## Interactive research and approval
+
+`review_flagged_entries.py` reviews the remaining lexical flags directly from POST files, one
+entry at a time. It uses `gpt-6.1-terra` and required web search to research a proposal. It does
+not run the original audit again. Set `OPENAI_API_KEY` using the existing environment setup.
+
+```powershell
+# Preview one eligible entry and its API request; no key, API calls or file writes.
+.\.venv-dictionary\Scripts\python.exe -X utf8 scripts\dictionary-generation\review_flagged_entries.py 1-1000 --dry-run --limit 1
+
+# Review up to 20 flagged entries interactively. No dictionary change without acceptance.
+.\.venv-dictionary\Scripts\python.exe -X utf8 scripts\dictionary-generation\review_flagged_entries.py 1-1000 --limit 20
+
+# Resume with the same command, or return to skipped/unresolved entries explicitly.
+.\.venv-dictionary\Scripts\python.exe -X utf8 scripts\dictionary-generation\review_flagged_entries.py 1-1000 --revisit-skipped --limit 20
+```
+
+The selector accepts a single number or inclusive range. `--limit` counts entries presented,
+not requests; **Research again** explicitly incurs another research request for that entry.
+The default timeout is 600 seconds, maximum output is 32,768 tokens, and each request permits
+up to eight web-search tool calls. SDK retries are disabled. Research may have search/tool
+charges as well as model-token charges. The reviewer never researches later entries in advance.
+
+For each entry, the terminal displays current data, existing same-lemma destination entries,
+flags, evidence links and explanations, and the complete proposed diff. Choose:
+
+- **Accept**: approve the complete displayed proposal, including destination changes and any
+  explicitly displayed last-sense entry removal. Only resolved flags are cleared.
+- **Skip**: retain data/flags and defer the entry until `--revisit-skipped` is used.
+- **Research again**: explicitly request a fresh proposal.
+- **Quit**: stop; the saved proposal is reused on resume if its context is unchanged.
+
+Supported proposals include field corrections, POS changes, sense moves, confirmed duplicate
+merges, and erroneous-sense removals. A move can affect a file outside the selected range; all
+affected entries/files appear in the approval diff. Existing IDs remain stable for updates.
+Moves receive locally allocated destination IDs, with old-to-new mappings recorded. Removed
+IDs are not reused. Existing metadata and surviving order are preserved. Missing or unconfirmed
+grammar after a POS change remains flagged. Conjugations are protected, not generated here.
+When the last sense leaves an entry, its deletion is explicitly displayed and the full original
+entry is archived. Unsupported, conflicting or unavailable evidence stays unresolved; an
+unfamiliar meaning or absence from one dictionary is not deletion evidence.
+
+Stale flags referring to an already removed entry/sense receive a separate confirmation to
+clear only those obsolete flags, with no API call. Other flags remain. If a flag is merely in
+the wrong file, the reviewer defers it for manual relocation. Duplicate entry/sense IDs are
+reported; ambiguous lemmas are skipped until the IDs are resolved manually. Other lemmas can
+still be reviewed. No automatic duplicate-ID renaming or deletion takes place.
+
+`flagged-review.jsonl` contains durable requests, research responses/usage, proposals, skips,
+approved before/after records, ID mappings, and commit markers. These logs may contain the
+dictionary and retrieved evidence, but not the API key. Research citations must match URLs
+reported by the search tool; that check does not independently prove lexical correctness.
+Unchanged saved proposals require no new API call. Interrupted or failed research is never
+automatically repeated: choose **Research again** explicitly. Partial approvals defer the
+remaining source-entry flags rather than immediately requesting them again.
+
+Approvals are journalled before publishing dictionary changes. Re-running the reviewer finishes
+an interrupted approved transaction without another API call or approval. All affected files
+are locked and checked before publication. Conflicting manual edits stop recovery without
+overwriting them; keep the journal and inspect the reported conflict before proceeding. Do not
+delete the journal while an approval is pending. `--dry-run` never performs recovery writes and
+reports when a pending approval must first be completed by a normal run. PRE inputs and original
+audit/repair journals are untouched. Use this reviewer for reviewed POS changes: the original
+four-POS audit/repair command does not accept entries reclassified to other Prisma POS values.
+
+The API uses a fixed output schema, shared instructions and tool definitions with an explicit
+cache breakpoint before entry-specific context (`prompt_cache_options`, explicit mode, 30-minute
+lifetime). Actual cached-input/cache-write token usage is logged. Cache hits depend on prefix
+length, matching and availability; prompt caching does not cache the research result. The local
+proposal journal is what avoids repeat calls after quitting. No dependencies are added; the
+existing OpenAI SDK supports these request parameters.
+
+Official references: [GPT-6.1 Terra](https://developers.openai.com/api/docs/models/gpt-6.1-terra),
+[web search](https://developers.openai.com/api/docs/guides/tools-web-search), and
+[prompt caching](https://developers.openai.com/api/docs/guides/prompt-caching).
