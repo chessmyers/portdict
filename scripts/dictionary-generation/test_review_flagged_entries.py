@@ -368,7 +368,7 @@ class ReviewTests(unittest.TestCase):
         self.assertEqual(first["input"][0], second["input"][0])
         self.assertNotEqual(first["input"][1], second["input"][1])
         self.assertEqual(first["text"], second["text"])
-        self.assertEqual(first["model"], "gpt-6.1-terra")
+        self.assertEqual(first["model"], review.MODEL)
         self.assertEqual(first["prompt_cache_options"], {"mode": "explicit", "ttl": "30m"})
         self.assertEqual(first["input"][0]["content"][0]["prompt_cache_breakpoint"], {"mode": "explicit"})
         self.assertEqual(first["tool_choice"], "required")
@@ -593,6 +593,120 @@ class ReviewTests(unittest.TestCase):
         after = self.read(2)[0]["senses"]
         self.assertEqual(after[:2], target["senses"])
         self.assertEqual(after[2]["order"], 3)
+
+    def no_keyboard(self, prompt):
+        self.fail("Auto-accept must never read keyboard input: " + prompt)
+
+    def test_auto_accept_applies_valid_proposal_and_marks_journal(self):
+        code, client, _ = self.run_review([], args=["1", "--auto-accept"], input_fn=self.no_keyboard)
+        self.assertEqual(code, 0)
+        self.assertEqual(len(client.calls), 1)
+        self.assertEqual(self.read()[0]["gender"], "FEMININE")
+        self.assertEqual(self.read(suffix="-flagged"), [])
+        intent = next(r for r in review.Journal(self.root / review.JOURNAL_NAME).records if r["type"] == "approved")
+        self.assertEqual(intent["approval_mode"], "auto")
+
+    def test_auto_accept_keep_clears_flag_without_changing_entry(self):
+        before = (self.root / "1.json").read_bytes()
+        code, _, _ = self.run_review([], proposal(), args=["1", "--auto-accept"], input_fn=self.no_keyboard)
+        self.assertEqual(code, 0)
+        self.assertEqual((self.root / "1.json").read_bytes(), before)
+        self.assertEqual(self.read(suffix="-flagged"), [])
+
+    def test_auto_accept_skips_all_unresolved_and_does_not_repeat(self):
+        before = {p.name: p.read_bytes() for p in self.root.glob("*.json")}
+        code, _, _ = self.run_review([], proposal(verdicts=["UNRESOLVED"]),
+            args=["1", "--auto-accept"], input_fn=self.no_keyboard)
+        self.assertEqual(code, 0)
+        self.assertEqual(before, {p.name: p.read_bytes() for p in self.root.glob("*.json")})
+        journal = review.Journal(self.root / review.JOURNAL_NAME)
+        self.assertFalse(any(r["type"] == "approved" for r in journal.records))
+        self.assertEqual(next(r for r in journal.records if r["type"] == "skip")["approval_mode"], "auto")
+        code, client, factories = self.run_review([], args=["1", "--auto-accept"], input_fn=self.no_keyboard)
+        self.assertEqual((code, client.calls, factories), (0, [], []))
+
+    def test_auto_accept_skips_invalid_proposals_without_editing_or_retrying(self):
+        value = self.fixed_gender()
+        value["sources"][0]["url"] = "https://example.com/unverified"
+        code, client, _ = self.run_review([], value, args=["1", "--auto-accept"], input_fn=self.no_keyboard)
+        self.assertEqual(code, 0)
+        self.assertEqual(len(client.calls), 1)
+        self.assertEqual(self.read(), [self.original])
+        self.assertEqual(self.read(suffix="-flagged"), [flag(self.original)])
+        self.assertFalse(any(r["type"] == "approved" for r in review.Journal(self.root / review.JOURNAL_NAME).records))
+
+    def test_auto_accept_skips_research_errors_without_retrying(self):
+        code, client, _ = self.run_review([], RuntimeError("timed out"),
+            args=["1", "--auto-accept"], input_fn=self.no_keyboard)
+        self.assertEqual(code, 0)
+        self.assertEqual(len(client.calls), 1)
+        self.assertEqual(self.read(), [self.original])
+        self.assertEqual(self.read(suffix="-flagged"), [flag(self.original)])
+
+    def test_auto_accept_includes_cross_file_move_and_empty_entry_removal(self):
+        target, value = self.prepare_move()
+        code, _, _ = self.run_review([], value, args=["1", "--auto-accept"], input_fn=self.no_keyboard)
+        self.assertEqual(code, 0)
+        self.assertEqual(self.read(), [])
+        self.assertEqual(self.read(2)[0]["senses"][0], target["senses"][0])
+        self.assertEqual(len(self.read(2)[0]["senses"]), 2)
+        intent = next(r for r in review.Journal(self.root / review.JOURNAL_NAME).records if r["type"] == "approved")
+        self.assertEqual(intent["approval_mode"], "auto")
+        self.assertEqual(intent["files"][0]["updates"][0]["before"], self.original)
+
+    def test_auto_accept_reuses_saved_proposal_without_new_call(self):
+        self.assertEqual(self.run_review(["q"])[0], 0)
+        code, client, factories = self.run_review([], args=["1", "--auto-accept"], input_fn=self.no_keyboard)
+        self.assertEqual((code, client.calls, factories), (0, [], []))
+        self.assertEqual(self.read()[0]["gender"], "FEMININE")
+
+    def test_auto_accept_obsolete_flag_cleanup_and_wrong_file_skip(self):
+        removed = entry("pt-removed-noun")
+        self.write(1, [self.original], [flag(removed)])
+        code, client, factories = self.run_review([], args=["1", "--auto-accept"], input_fn=self.no_keyboard)
+        self.assertEqual((code, client.calls, factories), (0, [], []))
+        self.assertEqual(self.read(suffix="-flagged"), [])
+        self.assertEqual(self.read(), [self.original])
+        self.write(1, [], [flag(self.original)])
+        self.write(2, [self.original], [])
+        code, client, factories = self.run_review([], args=["1", "--auto-accept"], input_fn=self.no_keyboard)
+        self.assertEqual((code, client.calls, factories), (0, [], []))
+        self.assertEqual(self.read(suffix="-flagged"), [flag(self.original)])
+
+    def test_auto_accept_dry_run_is_still_read_only(self):
+        before = {p.name: p.read_bytes() for p in self.root.iterdir()}
+        code, client, factories = self.run_review([], args=["1", "--auto-accept", "--dry-run"], input_fn=self.no_keyboard)
+        self.assertEqual((code, client.calls, factories), (0, [], []))
+        self.assertEqual(before, {p.name: p.read_bytes() for p in self.root.iterdir()})
+
+    def test_auto_accept_advances_after_skip_and_respects_limit(self):
+        other = entry("pt-outro-noun")
+        other["text"] = "outro"
+        self.write(1, [self.original, other], [flag(self.original), flag(other)])
+        def respond(params):
+            current = json.loads(params["input"][1]["content"])["entry"]
+            if current["key"] == self.original["key"]:
+                return proposal(verdicts=["UNRESOLVED"])
+            return proposal([action(other, field="gender", value="FEMININE")])
+        code, client, _ = self.run_review([], respond, args=["1", "--auto-accept", "--limit", "1"], input_fn=self.no_keyboard)
+        self.assertEqual(code, 0)
+        self.assertEqual(len(client.calls), 1)
+        self.assertEqual(self.read()[1]["gender"], "MASCULINE")
+        code, client, _ = self.run_review([], respond, args=["1", "--auto-accept"], input_fn=self.no_keyboard)
+        self.assertEqual(code, 0)
+        self.assertEqual(len(client.calls), 1)
+        self.assertEqual(self.read()[1]["gender"], "FEMININE")
+        self.assertEqual(self.read(suffix="-flagged"), [flag(self.original)])
+
+    def test_auto_accept_partial_proposal_keeps_unresolved_fields_and_flags(self):
+        records = [flag(self.original), flag(self.original, "forms")]
+        self.write(1, [self.original], records)
+        value = proposal(self.fixed_gender()["actions"], ["FIX", "UNRESOLVED"])
+        code, _, _ = self.run_review([], value, args=["1", "--auto-accept"], input_fn=self.no_keyboard)
+        self.assertEqual(code, 0)
+        self.assertEqual(self.read()[0]["gender"], "FEMININE")
+        self.assertEqual(self.read()[0]["forms"], self.original["forms"])
+        self.assertEqual(self.read(suffix="-flagged"), [records[1]])
 
 
 if __name__ == "__main__":

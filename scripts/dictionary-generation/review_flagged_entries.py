@@ -1191,6 +1191,24 @@ def show(
     )
 
 
+def review_choice(
+    args: argparse.Namespace,
+    can_accept: bool,
+    prompt: str,
+    input_fn: Callable[[str], str],
+    write: Callable[[str], None],
+) -> str:
+    if args.auto_accept:
+        choice = "a" if can_accept else "s"
+        write(
+            "Auto-accept: accepting the validated proposal."
+            if can_accept
+            else "Auto-accept: no acceptable proposal; skipping this entry."
+        )
+        return choice
+    return input_fn(prompt).strip().lower()
+
+
 def stale_flag_review(
     corpus: Corpus,
     journal: Journal,
@@ -1231,20 +1249,23 @@ def stale_flag_review(
             "The entry exists in another file: move its flag manually rather than clearing it as obsolete."
         )
     while True:
-        choice = (
-            input_fn(
-                "[S]kip / [Q]uit: "
-                if wrong_file
-                else "[A]ccept obsolete flag removal / [S]kip / [Q]uit: "
-            )
-            .strip()
-            .lower()
+        choice = review_choice(
+            args,
+            not wrong_file,
+            "[S]kip / [Q]uit: "
+            if wrong_file
+            else "[A]ccept obsolete flag removal / [S]kip / [Q]uit: ",
+            input_fn,
+            write,
         )
         if choice in {"q", "quit"}:
             return "quit"
         if choice in {"s", "skip"}:
             journal.append(
-                {"type": "skip", "fingerprint": token, "entryKey": key, "file": number}
+                {
+                    "type": "skip", "fingerprint": token, "entryKey": key, "file": number,
+                    "approval_mode": "auto" if args.auto_accept else "interactive",
+                }
             )
             return "presented"
         if choice not in {"a", "accept"} or wrong_file:
@@ -1267,6 +1288,7 @@ def stale_flag_review(
             "fingerprint": token,
             "max_output_tokens": args.max_output_tokens,
             "defer_unresolved": False,
+            "approval_mode": "auto" if args.auto_accept else "interactive",
             "proposal": {"kind": "remove_obsolete_flags", "flags": stale},
             "mapping": [],
             "warnings": [],
@@ -1300,6 +1322,10 @@ def review(
 ) -> int:
     journal = Journal(root / JOURNAL_NAME, repair_tail=not args.dry_run)
     recover(root, journal, dry_run=args.dry_run)
+    if args.auto_accept and not args.dry_run:
+        write(
+            "Auto-accept enabled: valid proposals will be applied; unavailable or invalid proposals will be skipped."
+        )
     corpus = Corpus(root)
     if corpus.conflicts:
         write(
@@ -1456,7 +1482,7 @@ def review(
                     if can_accept
                     else "[S]kip / [R]esearch again / [Q]uit: "
                 )
-                choice = input_fn(prompt).strip().lower()
+                choice = review_choice(args, can_accept, prompt, input_fn, write)
                 if choice in {"q", "quit"}:
                     return 0
                 if choice in {"s", "skip"}:
@@ -1466,6 +1492,7 @@ def review(
                             "fingerprint": token,
                             "entryKey": key,
                             "file": number,
+                            "approval_mode": "auto" if args.auto_accept else "interactive",
                         }
                     )
                     break
@@ -1503,6 +1530,7 @@ def review(
                     "entryKey": key,
                     "max_output_tokens": args.max_output_tokens,
                     "proposal": result["proposal"],
+                    "approval_mode": "auto" if args.auto_accept else "interactive",
                     **checked,
                 }
                 journal.append(intent)
@@ -1537,6 +1565,11 @@ def main(
     parser.add_argument("--timeout", type=audit.positive_seconds, default=600)
     parser.add_argument("--max-output-tokens", type=audit.positive_int, default=32768)
     parser.add_argument("--revisit-skipped", action="store_true")
+    parser.add_argument(
+        "--auto-accept",
+        action="store_true",
+        help="apply every validated proposal without keyboard input; skip when none is available",
+    )
     parser.add_argument(
         "--dry-run",
         action="store_true",

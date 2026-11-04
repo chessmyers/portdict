@@ -159,6 +159,9 @@ not run the original audit again. Set `OPENAI_API_KEY` using the existing enviro
 
 # Resume with the same command, or return to skipped/unresolved entries explicitly.
 .\.venv-dictionary\Scripts\python.exe -X utf8 scripts\dictionary-generation\review_flagged_entries.py 1-1000 --revisit-skipped --limit 20
+
+# Apply validated proposals automatically; skip entries without an acceptable proposal.
+.\.venv-dictionary\Scripts\python.exe -X utf8 scripts\dictionary-generation\review_flagged_entries.py 1-1000 --auto-accept --limit 20
 ```
 
 The selector accepts a single number or inclusive range. `--limit` counts entries presented,
@@ -175,6 +178,16 @@ flags, evidence links and explanations, and the complete proposed diff. Choose:
 - **Skip**: retain data/flags and defer the entry until `--revisit-skipped` is used.
 - **Research again**: explicitly request a fresh proposal.
 - **Quit**: stop; the saved proposal is reused on resume if its context is unchanged.
+
+Interactive confirmation is the default. Add `--auto-accept` for unattended processing with
+no keyboard prompts. It accepts every locally validated proposal that resolves at least one
+flag, including KEEP decisions, POS changes, moves/merges, sense/empty-entry removals, and
+obsolete-flag cleanup. Invalid proposals, research failures and all-unresolved suggestions are
+skipped and deferred; auto mode never retries or researches again automatically. Unresolved
+flags remain. Existing skip/resume behavior and `--limit` still apply; use `--revisit-skipped`
+to include deferred entries. `--dry-run` stays read-only even with `--auto-accept`.
+Automatic approvals/skips are marked `approval_mode: "auto"` in the journal; validation,
+source checks, collision protection, file locks and crash recovery still apply.
 
 Supported proposals include field corrections, POS changes, sense moves, confirmed duplicate
 merges, and erroneous-sense removals. A move can affect a file outside the selected range; all
@@ -219,3 +232,75 @@ existing OpenAI SDK supports these request parameters.
 Official references: [GPT-6.1 Terra](https://developers.openai.com/api/docs/models/gpt-6.1-terra),
 [web search](https://developers.openai.com/api/docs/guides/tools-web-search), and
 [prompt caching](https://developers.openai.com/api/docs/guides/prompt-caching).
+
+## Complete missing sense data in POST
+
+`complete_missing_sense_data.py` processes a numbered file or inclusive range directly in
+`POST-llm-correction-adjs-nouns-adverbs-and-verbs`. It reads only numbered data files, including
+entries listed in companion flagged reports. Existing flagged reports and audit/review journals
+are preserved. Paths are relative to the script, regardless of the working directory.
+
+```powershell
+# Preview files 1 through 1000. No key, network, locks or output writes.
+.\.venv-dictionary\Scripts\python.exe -X utf8 scripts\dictionary-generation\complete_missing_sense_data.py 1-1000 --dry-run
+
+# Set OPENAI_API_KEY in your environment, then update file 4 in place.
+.\.venv-dictionary\Scripts\python.exe -X utf8 scripts\dictionary-generation\complete_missing_sense_data.py 4
+
+# Process up to ten eligible entries from files 10 through 100.
+.\.venv-dictionary\Scripts\python.exe -X utf8 scripts\dictionary-generation\complete_missing_sense_data.py 10-100 --limit 10
+
+# Resume saved work without repeating completed requests.
+.\.venv-dictionary\Scripts\python.exe -X utf8 scripts\dictionary-generation\complete_missing_sense_data.py 10-100
+
+# Explicitly make another attempt for failed/interrupted requests or invalid responses.
+.\.venv-dictionary\Scripts\python.exe -X utf8 scripts\dictionary-generation\complete_missing_sense_data.py 10-100 --retry-errors
+
+# Explicitly reconsider previously unresolved senses.
+.\.venv-dictionary\Scripts\python.exe -X utf8 scripts\dictionary-generation\complete_missing_sense_data.py 10-100 --revisit-unresolved
+```
+
+A sense qualifies when any of `definitionEn`, `translations` or `examples` is absent/null,
+the English definition is blank, or either array is empty. Nonempty fields are preserved
+exactly; this command does not audit partial objects inside populated arrays. Malformed field
+types are reported and that entry is skipped. Entries with no senses are left unchanged.
+The entire selected range is checked for missing files, invalid structure and duplicate keys
+before calls or writes. Reclassified entries using any existing Prisma POS are supported.
+
+One sequential `gpt-6-luna` Responses API request handles all eligible senses in an entry,
+using its other senses as context. The model first chooses KEEP, DELETE or REVIEW for each:
+
+- KEEP fills only requested fields: an English definition, 1–3 ordered English translations,
+  and/or one natural bilingual example. Populated fields and all unrelated metadata are retained.
+- DELETE requires a concrete reason for a confidently invalid meaning, a non-meaning grammatical
+  heading, or a duplicate of a surviving sibling. Rare, historical, regional and technical meanings
+  remain valid; unfamiliarity or missing enrichment alone never justifies deletion.
+- REVIEW preserves the whole sense when its validity or any requested enrichment is uncertain.
+
+Validated decisions are applied automatically. Removing the last sense removes the entry;
+its complete original record and all removed senses/reasons are archived in
+`<n>-missing-data.jsonl`. Surviving keys and order values remain unchanged. No replacement
+senses, POS changes, Portuguese-definition rewrites or conjugation changes are generated.
+The model uses its lexical knowledge and supplied context, without web research; local
+validation enforces structure and allowed changes, but does not independently verify meaning.
+Existing flags are not cleared or updated, including flags referring to a removed sense;
+the separate flagged-entry reviewer can handle those stale flags.
+
+The dedicated journal stores requests, raw responses, usage, errors, before/after entry records,
+and publication markers, without the API key. Keep it alongside its numbered file. It uses the
+existing per-file lock and atomic UTF-8/LF output writer. Changes are journalled before publication;
+rerunning finishes interrupted publication or applies an unchanged saved response without another
+call. A torn final journal append is ignored and repaired on the next append. Conflicting external
+edits stop publication without overwriting them. Inspect the reported conflict before continuing;
+do not delete a journal containing pending publication. A dry run reports pending publication but
+never performs recovery writes.
+
+SDK retries are disabled. A failed/interrupted request or invalid result is preserved and skipped
+until `--retry-errors`; REVIEW outcomes wait for `--revisit-unresolved`. Manual changes to an entry
+make it new context and may cause a new request. The timeout defaults to 600 seconds and
+`--max-output-tokens` defaults to 16384; changing the token limit also changes request context.
+`--limit` counts entries processed this run, including recovered responses and failed calls,
+but excluding deferred saved failures/reviews. Progress and the final JSON summary report candidate,
+filled, deleted, unresolved and failed counts, plus planned/actual calls. Processing errors return
+exit code 1; unresolved lexical decisions alone do not. Run the mocked Python tests using the
+`unittest discover` command above; they never call the live API.
