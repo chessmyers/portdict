@@ -100,11 +100,28 @@ class MergeTests(unittest.TestCase):
                     self.assertEqual(original, before)
                     self.assertEqual(counts["filled_fields"], sum(flags))
 
-    def test_review_preserves_entire_sense(self):
+    def test_uninterpretable_sense_is_removed_and_counted(self):
         original = entry()
-        result, counts = complete.merge(original, response(original, "REVIEW"))
-        self.assertEqual(result, original)
-        self.assertEqual(counts["unresolved_senses"], 1)
+        original["senses"][0]["definitionPt"] = "o mesmo que rojo"
+        result, counts = complete.merge(original, {"decisions": [
+            decision(original["senses"][0], "DELETE", kind="UNINTERPRETABLE"),
+        ]})
+        self.assertIsNone(result)
+        self.assertEqual(counts["deleted_senses"], 1)
+        self.assertEqual(counts["deleted_entries"], 1)
+
+    def test_review_is_not_a_new_policy_decision(self):
+        original = entry()
+        with self.assertRaises(complete.audit.AuditError):
+            complete.merge(original, response(original, "REVIEW"))
+
+    def test_missing_keep_examples_is_an_error_not_a_deletion(self):
+        original = entry()
+        patch_value = response(original)
+        patch_value["decisions"][0]["examples"] = None
+        with self.assertRaisesRegex(complete.audit.AuditError, "KEEP must fill examples"):
+            complete.merge(original, patch_value)
+        self.assertEqual(original, entry())
 
     def test_delete_last_sense_removes_entry(self):
         original = entry()
@@ -141,11 +158,11 @@ class MergeTests(unittest.TestCase):
             original["senses"].append(sense)
         senses = original["senses"]
         result, counts = complete.merge(original, {"decisions": [
-            decision(senses[2], "REVIEW"), decision(senses[1], "DELETE", kind="HEADING"), decision(senses[0]),
+            decision(senses[2]), decision(senses[1], "DELETE", kind="UNINTERPRETABLE"), decision(senses[0]),
         ]})
         self.assertEqual([s["key"] for s in result["senses"]], [senses[0]["key"], senses[2]["key"]])
-        self.assertEqual(result["senses"][1], senses[2])
-        self.assertEqual(counts["filled_senses"], 1)
+        self.assertEqual(result["senses"][1]["order"], senses[2]["order"])
+        self.assertEqual(counts["filled_senses"], 2)
 
     def test_invalid_model_outputs_rejected_atomically(self):
         original = entry()
@@ -219,6 +236,51 @@ class WorkflowTests(unittest.TestCase):
     def run_script(self, *args):
         return complete.main(list(args), root=self.root, write=self.logs.append,
                              client_factory=lambda key, settings: self.fake)
+
+    def seed_legacy(self, *, patch_value=None, stage="applied", error=None):
+        """Build an actual version-1 token and event sequence without running old code."""
+        raw = (self.root / "1.json").read_bytes()
+        before = self.read()[0]
+        legacy_schema = copy.deepcopy(complete.SCHEMA)
+        properties = legacy_schema["properties"]["decisions"]["items"]["properties"]
+        properties["decision"]["enum"].append("REVIEW")
+        properties["deleteKind"]["anyOf"][0]["enum"].remove("UNINTERPRETABLE")
+        request = {
+            "type": "request", "id": "legacy-request", "version": 1,
+            **complete.request_record(before, 16384),
+            "system": "Version-1 instructions: preserve unclear meanings with REVIEW.",
+            "schema": legacy_schema,
+        }
+        request["token"] = complete.context_token(before, 16384, version=1, template=request)
+        records = [request]
+        if stage != "request":
+            patch_value = patch_value if patch_value is not None else response(before, "REVIEW")
+            records.append({"type": "outcome", "id": request["id"], "version": 1,
+                            "status": "ok", "patch": patch_value})
+            if error is not None:
+                records.append({"type": "failure", "id": request["id"], "version": 1,
+                                "status": "error", "error": error})
+            elif stage != "outcome":
+                after = copy.deepcopy(before)
+                for sense, d in zip(after["senses"], patch_value["decisions"]):
+                    if d["decision"] == "KEEP":
+                        for field in complete.missing_fields(sense):
+                            sense[field] = copy.deepcopy(d[field])
+                after_raw = raw if after == before else complete.encoded([after])
+                records.append({
+                    "type": "prepared", "id": request["id"], "version": 1,
+                    "token": request["token"],
+                    "afterToken": complete.context_token(after, 16384, version=1, template=request),
+                    "beforeHash": complete.audit.digest(raw), "afterHash": complete.audit.digest(after_raw),
+                    "index": 0, "beforeEntry": before, "afterEntry": after,
+                    "counts": {}, "removals": [],
+                })
+                if stage == "applied":
+                    (self.root / "1.json").write_bytes(after_raw)
+                    records.append({"type": "applied", "id": request["id"], "version": 1})
+        path = self.root / "1-missing-data.jsonl"
+        path.write_bytes(b"".join((complete.audit.compact(r) + "\n").encode("utf-8") for r in records))
+        return records
 
     def test_normal_run_keeps_flags_and_original_journals_unchanged(self):
         reports = {"1-flagged.json": b'[{"entryKey":"pt-casa-noun"}]',
@@ -308,33 +370,107 @@ class WorkflowTests(unittest.TestCase):
         self.assertEqual(self.read(), [])
         self.assertEqual(len(self.fake.calls), 2)
 
-    def test_review_preserves_bytes_and_requires_explicit_revisit(self):
+    def test_legacy_review_is_reconsidered_automatically_without_changing_old_journal(self):
         original = json.dumps([entry()], ensure_ascii=False).encode("utf-8")
         (self.root / "1.json").write_bytes(original)
-        self.fake.responder = lambda params, value: response(value, "REVIEW")
-        self.assertEqual(self.run_script("1"), 0)
+        self.seed_legacy()
+        old_journal = self.journal().path.read_bytes()
+        self.assertEqual(self.run_script("1", "--dry-run"), 0)
         self.assertEqual((self.root / "1.json").read_bytes(), original)
+        self.assertEqual(self.journal().path.read_bytes(), old_journal)
+        self.assertEqual(self.fake.calls, [])
+        self.assertIn('"policy_rechecks":1', self.logs[-1])
+        self.fake.responder = lambda params, value: {"decisions": [
+            decision(value["senses"][0], "DELETE", kind="UNINTERPRETABLE"),
+        ]}
         self.assertEqual(self.run_script("1"), 0)
         self.assertEqual(len(self.fake.calls), 1)
-        self.fake.responder = lambda params, value: response(value)
-        self.assertEqual(self.run_script("1", "--revisit-unresolved"), 0)
-        self.assertEqual(len(self.fake.calls), 2)
+        self.assertEqual(self.read(), [])
+        self.assertTrue(self.journal().path.read_bytes().startswith(old_journal))
+        archived = next(r for r in self.journal().records if r["type"] == "prepared" and r["version"] == 2)
+        self.assertEqual(archived["beforeEntry"], entry())
+        self.assertEqual(archived["removals"][0]["decision"]["deleteKind"], "UNINTERPRETABLE")
+        self.assertEqual(self.run_script("1"), 0)
+        self.assertEqual(len(self.fake.calls), 1)
 
-    def test_mixed_review_does_not_repeat_after_other_senses_filled(self):
+    def test_legacy_mixed_review_rechecks_only_remaining_missing_senses(self):
         value = entry()
         sibling = copy.deepcopy(value["senses"][0])
         sibling["key"] += "2"
         value["senses"].append(sibling)
         self.write(1, [value])
-        self.fake.responder = lambda params, current: {"decisions": [
-            decision(current["senses"][0]), decision(current["senses"][1], "REVIEW"),
-        ]}
-        self.assertEqual(self.run_script("1"), 0)
+        self.seed_legacy(patch_value={"decisions": [
+            decision(value["senses"][0]), decision(value["senses"][1], "REVIEW"),
+        ]})
+        populated = copy.deepcopy(self.read()[0]["senses"][0])
         self.assertEqual(self.run_script("1"), 0)
         self.assertEqual(len(self.fake.calls), 1)
-        self.fake.responder = lambda params, current: response(current)
+        self.assertEqual(self.read()[0]["senses"][0], populated)
+        context = json.loads(self.fake.calls[0]["input"][1]["content"])
+        self.assertEqual(set(context["targets"]), {sibling["key"]})
         self.assertEqual(self.run_script("1", "--revisit-unresolved"), 0)
-        self.assertEqual(len(self.fake.calls), 2)
+        self.assertEqual(len(self.fake.calls), 1)
+
+    def test_unapplied_legacy_review_gets_fresh_decision_instead_of_automatic_deletion(self):
+        self.seed_legacy(stage="outcome")
+        self.assertEqual(self.run_script("1"), 0)
+        self.assertEqual(len(self.fake.calls), 1)
+        self.assertEqual(len(self.read()), 1)
+        self.assertEqual(self.read()[0]["senses"][0]["definitionEn"], generated("definitionEn"))
+
+    def test_unapplied_legacy_keep_can_recover_without_another_call(self):
+        self.seed_legacy(stage="outcome", patch_value=response(self.read()[0]))
+        with patch.dict(os.environ, {"OPENAI_API_KEY": ""}):
+            self.assertEqual(self.run_script("1"), 0)
+        self.assertEqual(len(self.fake.calls), 0)
+        self.assertEqual(self.read()[0]["senses"][0]["definitionEn"], generated("definitionEn"))
+
+    def test_legacy_failure_still_requires_retry_errors(self):
+        value = response(self.read()[0])
+        value["decisions"][0]["examples"] = None
+        self.seed_legacy(stage="outcome", patch_value=value, error="KEEP must fill examples")
+        before = (self.root / "1.json").read_bytes()
+        self.assertEqual(self.run_script("1"), 1)
+        self.assertEqual(self.fake.calls, [])
+        self.assertEqual((self.root / "1.json").read_bytes(), before)
+        self.assertEqual(self.run_script("1", "--retry-errors"), 0)
+        self.assertEqual(len(self.fake.calls), 1)
+        self.assertEqual(self.fake.calls[0]["text"]["format"]["schema"], complete.SCHEMA)
+
+    def test_legacy_interrupted_request_is_not_deletion_or_automatic_retry(self):
+        self.seed_legacy(stage="request")
+        self.assertEqual(self.run_script("1"), 1)
+        self.assertEqual(self.fake.calls, [])
+        self.assertEqual(self.read(), [entry()])
+        self.assertEqual(self.run_script("1", "--retry-errors"), 0)
+        self.assertEqual(len(self.fake.calls), 1)
+
+    def test_malformed_legacy_outcome_becomes_retryable_failure(self):
+        self.seed_legacy(stage="outcome", patch_value={"unexpected": "response"})
+        before = (self.root / "1.json").read_bytes()
+        self.assertEqual(self.run_script("1"), 1)
+        self.assertEqual((self.root / "1.json").read_bytes(), before)
+        self.assertEqual(self.fake.calls, [])
+        self.assertEqual(self.journal().records[-1]["type"], "failure")
+        self.assertEqual(self.run_script("1", "--retry-errors"), 0)
+        self.assertEqual(len(self.fake.calls), 1)
+
+    def test_legacy_pending_publication_recovers_before_reconsidering_review(self):
+        self.seed_legacy(stage="prepared")
+        self.assertEqual(self.run_script("1"), 0)
+        records = self.journal().records
+        recovered_index = next(i for i, r in enumerate(records) if r["id"] == "legacy-request" and r["type"] == "applied")
+        new_index = next(i for i, r in enumerate(records) if r["type"] == "request" and r["version"] == 2)
+        self.assertLess(recovered_index, new_index)
+        self.assertEqual(len(self.fake.calls), 1)
+
+    def test_new_review_response_is_a_retryable_error_and_not_a_deletion(self):
+        self.fake.responder = lambda params, value: response(value, "REVIEW")
+        before = (self.root / "1.json").read_bytes()
+        self.assertEqual(self.run_script("1"), 1)
+        self.assertEqual((self.root / "1.json").read_bytes(), before)
+        self.assertEqual(self.run_script("1"), 1)
+        self.assertEqual(len(self.fake.calls), 1)
 
     def test_api_failure_redacted_and_only_retried_explicitly(self):
         def fail(params, value):
@@ -433,15 +569,14 @@ class WorkflowTests(unittest.TestCase):
         self.assertEqual(len(self.fake.calls), 1)
 
     def test_torn_journal_tail_is_read_only_in_preview_and_repaired_on_append(self):
-        self.fake.responder = lambda params, value: response(value, "REVIEW")
-        self.assertEqual(self.run_script("1"), 0)
+        self.seed_legacy()
         path = self.journal().path
         with path.open("ab") as handle:
             handle.write(b'{"type":"broken')
         raw = path.read_bytes()
         self.assertEqual(self.run_script("1", "--dry-run"), 0)
         self.assertEqual(path.read_bytes(), raw)
-        self.assertEqual(self.run_script("1", "--revisit-unresolved"), 0)
+        self.assertEqual(self.run_script("1"), 0)
         self.assertNotIn(b'"broken', path.read_bytes())
         self.journal()
 

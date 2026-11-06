@@ -256,8 +256,8 @@ are preserved. Paths are relative to the script, regardless of the working direc
 # Explicitly make another attempt for failed/interrupted requests or invalid responses.
 .\.venv-dictionary\Scripts\python.exe -X utf8 scripts\dictionary-generation\complete_missing_sense_data.py 10-100 --retry-errors
 
-# Explicitly reconsider previously unresolved senses.
-.\.venv-dictionary\Scripts\python.exe -X utf8 scripts\dictionary-generation\complete_missing_sense_data.py 10-100 --revisit-unresolved
+# Reconsider file 755 under the new policy and retry its previously failed requests.
+.\.venv-dictionary\Scripts\python.exe -X utf8 scripts\dictionary-generation\complete_missing_sense_data.py 755 --retry-errors
 ```
 
 A sense qualifies when any of `definitionEn`, `translations` or `examples` is absent/null,
@@ -268,14 +268,16 @@ The entire selected range is checked for missing files, invalid structure and du
 before calls or writes. Reclassified entries using any existing Prisma POS are supported.
 
 One sequential `gpt-6-luna` Responses API request handles all eligible senses in an entry,
-using its other senses as context. The model first chooses KEEP, DELETE or REVIEW for each:
+using its other senses as context. Version 2 asks the model to choose KEEP or DELETE for each:
 
 - KEEP fills only requested fields: an English definition, 1–3 ordered English translations,
   and/or one natural bilingual example. Populated fields and all unrelated metadata are retained.
-- DELETE requires a concrete reason for a confidently invalid meaning, a non-meaning grammatical
-  heading, or a duplicate of a surviving sibling. Rare, historical, regional and technical meanings
-  remain valid; unfamiliarity or missing enrichment alone never justifies deletion.
-- REVIEW preserves the whole sense when its validity or any requested enrichment is uncertain.
+- DELETE requires a concrete reason for an invalid meaning, a non-meaning grammatical heading,
+  a duplicate of a surviving sibling, or a meaning the model cannot confidently interpret for the
+  given spelling/POS (`deleteKind=UNINTERPRETABLE`). An unclear cross-reference is removed if the
+  model cannot resolve it. Interpretable rare, historical, regional and technical senses are retained.
+  A missing generated example, incomplete model response or request failure remains a retryable
+  error; it does not trigger deletion. New REVIEW responses fail validation.
 
 Validated decisions are applied automatically. Removing the last sense removes the entry;
 its complete original record and all removed senses/reasons are archived in
@@ -296,11 +298,16 @@ do not delete a journal containing pending publication. A dry run reports pendin
 never performs recovery writes.
 
 SDK retries are disabled. A failed/interrupted request or invalid result is preserved and skipped
-until `--retry-errors`; REVIEW outcomes wait for `--revisit-unresolved`. Manual changes to an entry
-make it new context and may cause a new request. The timeout defaults to 600 seconds and
+until `--retry-errors`. Existing version-1 journals remain readable and pending publications still
+recover normally. Old REVIEW outcomes automatically receive a fresh model request under version 2
+on the next normal run, using only the senses still missing data. They are not blindly converted
+into deletions: the new request can KEEP an interpretable sense or DELETE an uninterpretable one.
+Old failures still require `--retry-errors`; completed enrichment remains intact. The
+`--revisit-unresolved` flag is accepted for compatibility but is no longer needed. Manual changes
+to an entry make it new context and may cause a new request. The timeout defaults to 600 seconds and
 `--max-output-tokens` defaults to 16384; changing the token limit also changes request context.
 `--limit` counts entries processed this run, including recovered responses and failed calls,
-but excluding deferred saved failures/reviews. Progress and the final JSON summary report candidate,
-filled, deleted, unresolved and failed counts, plus planned/actual calls. Processing errors return
-exit code 1; unresolved lexical decisions alone do not. Run the mocked Python tests using the
+but excluding deferred saved failures. Progress and the final JSON summary report candidate,
+filled, deleted and failed counts, policy rechecks, and planned/actual calls. Processing errors return
+exit code 1. Run the mocked Python tests using the
 `unittest discover` command above; they never call the live API.

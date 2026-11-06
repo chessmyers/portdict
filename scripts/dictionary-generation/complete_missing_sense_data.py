@@ -16,7 +16,7 @@ from typing import Any, Callable
 import correct_entries_with_openai as audit
 
 MODEL = "gpt-6-luna"
-VERSION = 1
+VERSION = 2
 FIELDS = ("definitionEn", "translations", "examples")
 PARTS_OF_SPEECH = {
     "NOUN", "VERB", "ADJECTIVE", "ADVERB", "CONJUNCTION", "PREPOSITION",
@@ -33,17 +33,21 @@ Generate exactly one natural Portuguese example with its faithful English transl
 contemporary Brazilian Portuguese while respecting the sense's regional, historical and usage labels.
 Return null for fields not requested. Never rewrite populated fields, definitions in Portuguese,
 labels on the sense, identity, POS, forms, metadata or conjugations. Never introduce new meanings.
-DELETE: only for a confidently erroneous meaning for this spelling/POS (deleteKind=INVALID), a
-grammatical heading that describes no meaning (HEADING), or a confirmed redundant duplicate of a
-surviving sibling (DUPLICATE). Give a concrete reason. For DUPLICATE set duplicateOf to the surviving
-sibling's sense key; otherwise duplicateOf=null. Never delete merely because data is missing, a
-meaning is unfamiliar, obscure, rare, regional, historical, technical, offensive or a cross-reference.
-Preserve legitimate rare meanings. A suspected POS error or unclear cross-reference is REVIEW unless
-you can confidently establish that the sense is erroneous. Do not guess or claim external research.
-REVIEW: preserve the entire sense when validity or any requested enrichment is uncertain, with a
-specific reason. For DELETE/REVIEW all three enrichment fields must be null. For KEEP/REVIEW,
-deleteKind and duplicateOf must be null. Every decision needs a short reason. Use lexical knowledge
-and supplied context only; prior missing fields are not evidence of an error. The program archives
+DELETE: remove a confidently erroneous meaning for this spelling/POS (deleteKind=INVALID), a
+grammatical heading that describes no meaning (HEADING), a confirmed redundant duplicate of a
+surviving sibling (DUPLICATE), or a sense whose intended meaning you cannot confidently interpret
+for this exact spelling/POS from your lexical knowledge and the supplied context (UNINTERPRETABLE).
+An unclear cross-reference such as "o mesmo que rojo" must be DELETE/UNINTERPRETABLE if you cannot
+resolve its intended meaning. Uncertainty about the meaning or its applicability to this spelling/POS
+is sufficient for this policy; do not invent an interpretation or preserve it for later review.
+Give a concrete reason explaining what is erroneous or cannot be interpreted; do not claim an
+uninterpretable sense is proven invalid. For DUPLICATE set duplicateOf to the surviving sibling's
+sense key; otherwise duplicateOf=null. Retain rare, regional, historical, technical and offensive
+meanings when you can confidently interpret them. Missing enrichment alone does not justify deletion.
+If you understand the meaning, generate its requested data; a missing generated example or a request
+failure is not evidence that the meaning is uninterpretable. Return only KEEP or DELETE, never REVIEW.
+For DELETE all three enrichment fields must be null. For KEEP, deleteKind and duplicateOf must be null.
+Every decision needs a short reason. Do not guess or claim external research. The program archives
 deleted senses and removes/archives the entry if its last sense is deleted. No replacement senses.
 """
 
@@ -57,9 +61,9 @@ def response_schema() -> dict[str, Any]:
     })
     return audit.obj({"decisions": audit.array(audit.obj({
         "senseKey": text,
-        "decision": audit.enum(["KEEP", "DELETE", "REVIEW"]),
+        "decision": audit.enum(["KEEP", "DELETE"]),
         "reason": text,
-        "deleteKind": audit.nullable(audit.enum(["INVALID", "HEADING", "DUPLICATE"])),
+        "deleteKind": audit.nullable(audit.enum(["INVALID", "HEADING", "DUPLICATE", "UNINTERPRETABLE"])),
         "duplicateOf": audit.nullable(text),
         "definitionEn": audit.nullable(text),
         "translations": audit.nullable(audit.array(translation, 1, 3)),
@@ -136,8 +140,17 @@ def request_record(entry: dict[str, Any], max_output_tokens: int) -> dict[str, A
     }
 
 
-def context_token(entry: dict[str, Any], max_output_tokens: int) -> str:
-    return fingerprint({"version": VERSION, "entry": entry, "request": request_record(entry, max_output_tokens)})
+def context_token(
+    entry: dict[str, Any], max_output_tokens: int, *,
+    version: int = VERSION, template: dict[str, Any] | None = None,
+) -> str:
+    request = request_record(entry, max_output_tokens)
+    if template is not None:
+        # Reconstruct a previous policy's context, including its exact prompt/schema,
+        # without interpreting its decisions using the new deletion policy.
+        for field in ("model", "system", "schema"):
+            request[field] = template[field]
+    return fingerprint({"version": version, "entry": entry, "request": request})
 
 
 def merge(entry: dict[str, Any], patch: Any) -> tuple[dict[str, Any] | None, Counter]:
@@ -163,7 +176,7 @@ def merge(entry: dict[str, Any], patch: Any) -> tuple[dict[str, Any] | None, Cou
         if action != "DELETE" and any(decision[f] is not None for f in ("deleteKind", "duplicateOf")):
             raise audit.AuditError("Only DELETE can contain removal details")
         if action != "KEEP" and any(decision[f] is not None for f in FIELDS):
-            raise audit.AuditError("DELETE/REVIEW cannot contain enrichment")
+            raise audit.AuditError("DELETE cannot contain enrichment")
         if action == "DELETE":
             if decision["deleteKind"] is None:
                 raise audit.AuditError("DELETE requires a concrete deletion kind")
@@ -175,28 +188,25 @@ def merge(entry: dict[str, Any], patch: Any) -> tuple[dict[str, Any] | None, Cou
             counts["deleted_senses"] += 1
             continue
         updated = copy.deepcopy(sense)
-        if action == "REVIEW":
-            counts["unresolved_senses"] += 1
-        else:
-            for field in FIELDS:
-                value = decision[field]
-                if field not in wanted[sense["key"]]:
-                    if value is not None:
-                        raise audit.AuditError(f"{sense['key']}: cannot replace populated {field}")
-                    continue
-                if value is None:
-                    raise audit.AuditError(f"{sense['key']}: KEEP must fill {field}")
-                if field == "translations":
-                    if [t["order"] for t in value] != list(range(1, len(value) + 1)):
-                        raise audit.AuditError("Translation order must be consecutive from 1")
-                    texts = [audit.nfc(t["text"].strip()).casefold() for t in value]
-                    if len(texts) != len(set(texts)):
-                        raise audit.AuditError("Duplicate generated translations")
-                    if any(len(t["usageLabels"]) != len(set(t["usageLabels"])) for t in value):
-                        raise audit.AuditError("Duplicate translation usage labels")
-                updated[field] = copy.deepcopy(value)
-                counts["filled_fields"] += 1
-            counts["filled_senses"] += 1
+        for field in FIELDS:
+            value = decision[field]
+            if field not in wanted[sense["key"]]:
+                if value is not None:
+                    raise audit.AuditError(f"{sense['key']}: cannot replace populated {field}")
+                continue
+            if value is None:
+                raise audit.AuditError(f"{sense['key']}: KEEP must fill {field}")
+            if field == "translations":
+                if [t["order"] for t in value] != list(range(1, len(value) + 1)):
+                    raise audit.AuditError("Translation order must be consecutive from 1")
+                texts = [audit.nfc(t["text"].strip()).casefold() for t in value]
+                if len(texts) != len(set(texts)):
+                    raise audit.AuditError("Duplicate generated translations")
+                if any(len(t["usageLabels"]) != len(set(t["usageLabels"])) for t in value):
+                    raise audit.AuditError("Duplicate translation usage labels")
+            updated[field] = copy.deepcopy(value)
+            counts["filled_fields"] += 1
+        counts["filled_senses"] += 1
         result["senses"].append(updated)
     if not result["senses"]:
         counts["deleted_entries"] += 1
@@ -216,7 +226,7 @@ class Journal:
             if not line.endswith(b"\n"):
                 break
             record = json.loads(line)
-            if not isinstance(record, dict) or record.get("version") != VERSION or record.get("type") not in {
+            if not isinstance(record, dict) or type(record.get("version")) is not int or record["version"] not in {1, VERSION} or record.get("type") not in {
                 "request", "outcome", "failure", "prepared", "applied",
             } or not isinstance(record.get("id"), str):
                 raise audit.AuditError(f"Invalid journal record in {path.name}")
@@ -244,6 +254,20 @@ class Journal:
             outcome = next((r for r in reversed(self.records) if r["id"] == record["id"]
                             and r["type"] in {"outcome", "failure"}), None)
             return request, outcome, record["id"] in applied
+        return None
+
+    def saved_for_entry(
+        self, entry: dict[str, Any], max_output_tokens: int,
+    ) -> tuple[dict[str, Any], dict[str, Any] | None, bool] | None:
+        saved = self.saved(context_token(entry, max_output_tokens))
+        if saved is not None:
+            return saved
+        for record in reversed(self.records):
+            if record["type"] == "request" and record["version"] == 1 and record["max_output_tokens"] == max_output_tokens:
+                old_token = context_token(entry, max_output_tokens, version=1, template=record)
+                saved = self.saved(old_token)
+                if saved is not None:
+                    return saved
         return None
 
 
@@ -290,7 +314,7 @@ def apply_result(
         updated.pop(index)
     else:
         updated[index] = after
-    # REVIEW-only outcomes preserve even the original file's whitespace.
+    # Preserve original whitespace for any unchanged saved result.
     after_hash = audit.digest(raw if after == before else encoded(updated))
     transaction = {
         "type": "prepared", "id": request["id"], "token": request["token"],
@@ -336,18 +360,24 @@ def process_file(
         for missing in wanted.values():
             totals["missing:" + ",".join(missing)] += 1
         token = context_token(entry, args.max_output_tokens)
-        saved = journal.saved(token)
+        saved = journal.saved_for_entry(entry, args.max_output_tokens)
         request, outcome, applied = saved if saved else (None, None, False)
         failed = saved is not None and (outcome is None or outcome.get("status") != "ok")
         if failed and not args.retry_errors:
             totals["failed_entries"] += 1
             write(f"{path.name} {key}: saved failed/interrupted attempt; use --retry-errors")
             continue
-        if applied and not failed and not args.revisit_unresolved:
-            totals["unresolved_senses"] += len(wanted)
-            totals["skipped_entries"] += 1
-            write(f"{path.name} {key}: saved unresolved decision; use --revisit-unresolved")
-            continue
+        old_patch = outcome.get("patch") if outcome is not None else None
+        old_decisions = old_patch.get("decisions") if isinstance(old_patch, dict) else None
+        old_review = isinstance(old_decisions, list) and any(
+            isinstance(d, dict) and d.get("decision") == "REVIEW" for d in old_decisions
+        )
+        if saved is not None and not failed and request["version"] == 1 and (applied or old_review):
+            # Obtain a fresh decision under the new policy rather than blindly converting
+            # old REVIEW outcomes (which could concern enrichment alone) into deletions.
+            totals["policy_rechecks"] += 1
+            write(f"{path.name} {key}: reconsidering saved unresolved senses under policy version {VERSION}")
+            saved, request, outcome, applied = None, None, None, False
         if args.limit is not None and totals["processed_entries"] >= args.limit:
             return
         totals["processed_entries"] += 1
@@ -401,7 +431,7 @@ def main(
     parser.add_argument("--timeout", type=audit.positive_seconds, default=600)
     parser.add_argument("--max-output-tokens", type=audit.positive_int, default=16384)
     parser.add_argument("--retry-errors", action="store_true", help="make a new attempt for saved failures")
-    parser.add_argument("--revisit-unresolved", action="store_true", help="reconsider saved REVIEW decisions")
+    parser.add_argument("--revisit-unresolved", action="store_true", help="legacy option; version-1 REVIEW decisions are now reconsidered automatically")
     args = parser.parse_args(argv)
     root = root if root is not None else audit.OUTPUT_DIR
     totals: Counter = Counter()
