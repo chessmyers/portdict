@@ -16,7 +16,7 @@ from typing import Any, Callable
 import correct_entries_with_openai as audit
 
 MODEL = "gpt-6-luna"
-VERSION = 2
+VERSION = 3
 FIELDS = ("definitionEn", "translations", "examples")
 PARTS_OF_SPEECH = {
     "NOUN", "VERB", "ADJECTIVE", "ADVERB", "CONJUNCTION", "PREPOSITION",
@@ -52,28 +52,45 @@ deleted senses and removes/archives the entry if its last sense is deleted. No r
 """
 
 
-def response_schema() -> dict[str, Any]:
+def response_schema(entry: dict[str, Any]) -> dict[str, Any]:
+    """Make KEEP completeness part of the API contract, scoped to each missing-field set."""
     text = {"type": "string", "minLength": 1}
+    null = {"type": "null"}
     translation = audit.obj({
         "text": text, "language": audit.enum(["EN"]),
         "order": {"type": "integer", "minimum": 1},
         "usageLabels": audit.array(audit.enum(audit.LABELS)),
     })
-    return audit.obj({"decisions": audit.array(audit.obj({
-        "senseKey": text,
-        "decision": audit.enum(["KEEP", "DELETE"]),
-        "reason": text,
-        "deleteKind": audit.nullable(audit.enum(["INVALID", "HEADING", "DUPLICATE", "UNINTERPRETABLE"])),
-        "duplicateOf": audit.nullable(text),
-        "definitionEn": audit.nullable(text),
-        "translations": audit.nullable(audit.array(translation, 1, 3)),
-        "examples": audit.nullable(audit.array(
-            audit.obj({"portuguese": text, "english": text}), 1, 1,
-        )),
-    }), 1)})
-
-
-SCHEMA = response_schema()
+    values = {
+        "definitionEn": text,
+        "translations": audit.array(translation, 1, 3),
+        "examples": audit.array(audit.obj({"portuguese": text, "english": text}), 1, 1),
+    }
+    wanted = targets(entry)
+    groups: dict[tuple[str, ...], list[str]] = {}
+    for key, missing in wanted.items():
+        groups.setdefault(tuple(missing), []).append(key)
+    choices = [
+        audit.obj({
+            "senseKey": audit.enum(keys), "decision": audit.enum(["KEEP"]),
+            "reason": text, "deleteKind": null, "duplicateOf": null,
+            **{field: values[field] if field in missing else null for field in FIELDS},
+        })
+        for missing, keys in groups.items()
+    ]
+    if wanted:
+        for kinds, duplicate in (
+            (["INVALID", "HEADING", "UNINTERPRETABLE"], null),
+            (["DUPLICATE"], text),
+        ):
+            choices.append(audit.obj({
+                "senseKey": audit.enum(list(wanted)), "decision": audit.enum(["DELETE"]),
+                "reason": text, "deleteKind": audit.enum(kinds), "duplicateOf": duplicate,
+                **{field: null for field in FIELDS},
+            }))
+    # Empty targets occur only when fingerprinting a fully completed entry after publication.
+    item = {"anyOf": choices} if choices else null
+    return audit.obj({"decisions": audit.array(item, len(wanted), len(wanted))})
 
 
 def encoded(value: Any) -> bytes:
@@ -136,7 +153,7 @@ def request_record(entry: dict[str, Any], max_output_tokens: int) -> dict[str, A
     return {
         "model": MODEL, "system": SYSTEM_PROMPT,
         "user": audit.compact({"entry": context, "targets": targets(entry)}),
-        "schema": SCHEMA, "max_output_tokens": max_output_tokens,
+        "schema": response_schema(entry), "max_output_tokens": max_output_tokens,
     }
 
 
@@ -155,7 +172,7 @@ def context_token(
 
 def merge(entry: dict[str, Any], patch: Any) -> tuple[dict[str, Any] | None, Counter]:
     """Validate the entire response before constructing any change."""
-    audit.validate_schema(patch, SCHEMA)
+    audit.validate_schema(patch, response_schema(entry))
     wanted = targets(entry)
     decisions = patch["decisions"]
     by_key = {d["senseKey"]: d for d in decisions}
@@ -226,7 +243,7 @@ class Journal:
             if not line.endswith(b"\n"):
                 break
             record = json.loads(line)
-            if not isinstance(record, dict) or type(record.get("version")) is not int or record["version"] not in {1, VERSION} or record.get("type") not in {
+            if not isinstance(record, dict) or type(record.get("version")) is not int or record["version"] not in {1, 2, VERSION} or record.get("type") not in {
                 "request", "outcome", "failure", "prepared", "applied",
             } or not isinstance(record.get("id"), str):
                 raise audit.AuditError(f"Invalid journal record in {path.name}")
@@ -263,8 +280,8 @@ class Journal:
         if saved is not None:
             return saved
         for record in reversed(self.records):
-            if record["type"] == "request" and record["version"] == 1 and record["max_output_tokens"] == max_output_tokens:
-                old_token = context_token(entry, max_output_tokens, version=1, template=record)
+            if record["type"] == "request" and record["version"] in {1, 2} and record["max_output_tokens"] == max_output_tokens:
+                old_token = context_token(entry, max_output_tokens, version=record["version"], template=record)
                 saved = self.saved(old_token)
                 if saved is not None:
                     return saved

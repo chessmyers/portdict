@@ -258,6 +258,9 @@ are preserved. Paths are relative to the script, regardless of the working direc
 
 # Reconsider file 755 under the new policy and retry its previously failed requests.
 .\.venv-dictionary\Scripts\python.exe -X utf8 scripts\dictionary-generation\complete_missing_sense_data.py 755 --retry-errors
+
+# Retry file 106's saved missing-example failures using the corrected version-3 schema.
+.\.venv-dictionary\Scripts\python.exe -X utf8 scripts\dictionary-generation\complete_missing_sense_data.py 106 --retry-errors
 ```
 
 A sense qualifies when any of `definitionEn`, `translations` or `examples` is absent/null,
@@ -268,7 +271,7 @@ The entire selected range is checked for missing files, invalid structure and du
 before calls or writes. Reclassified entries using any existing Prisma POS are supported.
 
 One sequential `gpt-6-luna` Responses API request handles all eligible senses in an entry,
-using its other senses as context. Version 2 asks the model to choose KEEP or DELETE for each:
+using its other senses as context. The model chooses KEEP or DELETE for each:
 
 - KEEP fills only requested fields: an English definition, 1–3 ordered English translations,
   and/or one natural bilingual example. Populated fields and all unrelated metadata are retained.
@@ -278,6 +281,14 @@ using its other senses as context. Version 2 asks the model to choose KEEP or DE
   model cannot resolve it. Interpretable rare, historical, regional and technical senses are retained.
   A missing generated example, incomplete model response or request failure remains a retryable
   error; it does not trigger deletion. New REVIEW responses fail validation.
+
+Version 3 sends a strict schema tailored to the entry's exact missing fields. A KEEP decision
+must contain every requested field: nonblank English definition text, 1–3 translations, and/or
+exactly one bilingual example, as applicable. Requested fields cannot be null, omitted or empty;
+already populated fields must be null in the patch. DELETE has a separate schema branch requiring
+null enrichment fields. This fixes the earlier nullable schema that permitted KEEP responses with
+`examples: null` and caused the whole entry's patch to fail local validation. Responses are still
+validated locally before publication. Refused, truncated or otherwise failed requests remain errors.
 
 Validated decisions are applied automatically. Removing the last sense removes the entry;
 its complete original record and all removed senses/reasons are archived in
@@ -298,11 +309,12 @@ do not delete a journal containing pending publication. A dry run reports pendin
 never performs recovery writes.
 
 SDK retries are disabled. A failed/interrupted request or invalid result is preserved and skipped
-until `--retry-errors`. Existing version-1 journals remain readable and pending publications still
-recover normally. Old REVIEW outcomes automatically receive a fresh model request under version 2
+until `--retry-errors`. Existing version-1 and version-2 journals remain readable and pending
+publications still recover normally. Old REVIEW outcomes automatically receive a fresh model request
 on the next normal run, using only the senses still missing data. They are not blindly converted
 into deletions: the new request can KEEP an interpretable sense or DELETE an uninterpretable one.
-Old failures still require `--retry-errors`; completed enrichment remains intact. The
+Old failures still require `--retry-errors`, which creates a fresh request using the corrected
+schema; completed enrichment remains intact. Keep the existing journals when retrying. The
 `--revisit-unresolved` flag is accepted for compatibility but is no longer needed. Manual changes
 to an entry make it new context and may cause a new request. The timeout defaults to 600 seconds and
 `--max-output-tokens` defaults to 16384; changing the token limit also changes request context.
