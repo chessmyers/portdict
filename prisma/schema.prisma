@@ -29,6 +29,11 @@ enum Gender {
   COMMON
 }
 
+enum PortugueseUsageRegion {
+  BRAZIL
+  PORTUGAL
+}
+
 enum UsageLabel {
   BRAZIL
   PORTUGAL
@@ -183,22 +188,23 @@ model ExampleSentence {
 }
 
 model ConjugationForm {
-  id               String   @id @default(cuid())
+  id               String                 @id @default(cuid())
   lemmaId          String
-  lemma            Lemma    @relation(fields: [lemmaId], references: [id], onDelete: Cascade)
+  lemma            Lemma                  @relation(fields: [lemmaId], references: [id], onDelete: Cascade)
   form             String
   normalizedForm   String
   tense            String
   mood             String
   person           String?
   number           String?
+  usageRegion      PortugueseUsageRegion?
   description      String?
   source           String?
-  confidence       Int      @default(50)
-  sourceQuality    Int      @default(50)
-  isManualOverride Boolean  @default(false)
+  confidence       Int                    @default(50)
+  sourceQuality    Int                    @default(50)
+  isManualOverride Boolean                @default(false)
   attribution      String?
-  createdAt        DateTime @default(now())
+  createdAt        DateTime               @default(now())
 
   @@index([form])
   @@index([normalizedForm])
