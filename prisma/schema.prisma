@@ -57,6 +57,7 @@ model Lemma {
   slug             String
   gender           Gender?
   isIrregular      Boolean?
+  usageLabels      UsageLabel[]           @default([])
   source           String?
   confidence       Int                    @default(50)
   sourceQuality    Int                    @default(50)
