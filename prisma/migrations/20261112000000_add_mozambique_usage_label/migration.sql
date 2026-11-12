@@ -1,0 +1,2 @@
+-- AlterEnum
+ALTER TYPE "UsageLabel" ADD VALUE 'MOZAMBIQUE';

@@ -37,6 +37,7 @@ enum PortugueseUsageRegion {
 enum UsageLabel {
   BRAZIL
   PORTUGAL
+  MOZAMBIQUE
   RARE
   ARCHAIC
   OBSOLETE
