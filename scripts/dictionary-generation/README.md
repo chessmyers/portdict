@@ -1,5 +1,17 @@
 # Sixth-pass LLM correction
 
+Form metadata supports the following explicit values in both the correction and review schemas:
+
+- `gender`: `MASCULINE`, `FEMININE`, `COMMON` (masculine/feminine), or `NEUTRAL` (explicit neutral-gender evidence).
+- `number`: `SINGULAR`, `PLURAL`, or `BOTH` (one written form supports either number).
+- `formKind`: the existing six kinds plus `NAME_VARIANT`, for a documented
+  alternative personal name rather than a mere orthographic variant.
+
+These additional gender values apply to form objects. Lemma-level gender remains
+restricted to `MASCULINE`, `FEMININE`, and `COMMON`; no database schema change is involved.
+Null still represents uncertainty in model proposals. Correction version 6 changes the prompt/schema fingerprint, so
+older correction journals retain their existing compatibility checks.
+
 `correct_entries_with_openai.py` audits the bare entry arrays in
 `output/sixth_pass_correct_data_with_llm/PRE-llm-correction-adjs-nouns-adverbs-and-verbs`.
 It writes to the adjacent `POST-llm-correction-adjs-nouns-adverbs-and-verbs` directory.

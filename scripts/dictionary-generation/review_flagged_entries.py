@@ -18,7 +18,7 @@ from urllib.parse import urlsplit
 import correct_entries_with_openai as audit
 
 MODEL = "gpt-6-luna"
-VERSION = 1
+VERSION = 2
 PARTS_OF_SPEECH = [
     "NOUN",
     "VERB",
@@ -71,6 +71,9 @@ field. Use only supported usage labels, genders, numbers and form kinds from the
 only valid inflections and established variants, diminutives, augmentatives or other established forms.
 Never include the lemma itself or duplicate spellings. Do not infer singular just because plural is
 absent. An empty forms array can be correct. Do not fabricate a diminutive or augmentative to fill space.
+For forms, NOT_APPLICABLE means the grammatical category does not apply; BOTH means the spelling
+supports singular and plural. NEUTRAL requires explicit neutral-gender evidence, not COMMON (M/F).
+NAME_VARIANT identifies a documented alternative personal name, not just a spelling variant.
 
 POS is an entry-level property. A sense-specific POS problem does not justify reclassifying every sense.
 set_entry(partOfSpeech) applies only to the reviewed entry and only when its remaining senses all fit
@@ -104,8 +107,8 @@ def proposal_schema() -> dict[str, Any]:
             {
                 "form": text,
                 "formKind": audit.nullable(audit.enum(audit.FORM_KINDS)),
-                "gender": audit.nullable(audit.enum(audit.GENDERS)),
-                "number": audit.nullable(audit.enum(["SINGULAR", "PLURAL"])),
+                "gender": audit.nullable(audit.enum(audit.FORM_GENDERS)),
+                "number": audit.nullable(audit.enum(audit.FORM_NUMBERS)),
             }
         ),
         maximum=256,

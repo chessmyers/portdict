@@ -21,7 +21,7 @@ from typing import Any, Callable, Iterator
 
 API_KEY_PLACEHOLDER = "YOUR_OPENAI_API_KEY_HERE"
 MODEL = "gpt-6-luna"
-VERSION = 5  # Bump when prompt/schema/merge/journal semantics change.
+VERSION = 6  # Bump when prompt/schema/merge/journal semantics change.
 BASE_DIR = (
     Path(__file__).resolve().parent / "output" / "sixth_pass_correct_data_with_llm"
 )
@@ -29,6 +29,8 @@ INPUT_DIR = BASE_DIR / "PRE-llm-correction-adjs-nouns-adverbs-and-verbs"
 OUTPUT_DIR = BASE_DIR / "POST-llm-correction-adjs-nouns-adverbs-and-verbs"
 POS = {"NOUN", "ADJECTIVE", "ADVERB", "VERB"}
 GENDERS = ["MASCULINE", "FEMININE", "COMMON"]
+FORM_GENDERS = [*GENDERS, "NEUTRAL", "NOT_APPLICABLE"]
+FORM_NUMBERS = ["SINGULAR", "PLURAL", "BOTH", "NOT_APPLICABLE"]
 FORM_KINDS = [
     "INFLECTION",
     "DIMINUTIVE",
@@ -36,6 +38,7 @@ FORM_KINDS = [
     "SUPERLATIVE",
     "ABBREVIATION",
     "SPELLING_VARIANT",
+    "NAME_VARIANT",
 ]
 LABELS = [
     "BRAZIL",
@@ -75,6 +78,9 @@ For nouns/adjectives regenerate complete forms: valid inflections and establishe
 augmentatives, superlatives, abbreviations and spelling variants. No invented/unrelated derivatives
 or lemma itself. One object per exact spelling; use COMMON when appropriate. Only state known
 formKind/gender/number; otherwise null. Do not infer singular from lack of a plural. [] may be correct.
+For forms, NOT_APPLICABLE means the grammatical category does not apply; BOTH means the spelling
+supports singular and plural. NEUTRAL is an explicitly evidenced neutral gender, not COMMON (M/F).
+NAME_VARIANT identifies a documented alternative personal name, not a mere orthographic variant.
 forms contains confident forms only. Confidently omitted old forms will be removed. For each uncertain
 old form, put its zero-based input index in preserveFormIndices and flag field=forms[index]. Its old
 object will be retained exactly. Exclude uncertain new forms and flag forms with candidate and reason.
@@ -188,8 +194,8 @@ def response_schema(
                     {
                         "form": text,
                         "formKind": nullable(enum(FORM_KINDS)),
-                        "gender": nullable(enum(GENDERS)),
-                        "number": nullable(enum(["SINGULAR", "PLURAL"])),
+                        "gender": nullable(enum(FORM_GENDERS)),
+                        "number": nullable(enum(FORM_NUMBERS)),
                     }
                 ),
                 maximum=max(64, len(entry.get("forms") or [])),

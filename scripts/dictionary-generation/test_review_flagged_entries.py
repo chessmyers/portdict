@@ -106,6 +106,23 @@ class ReviewTests(unittest.TestCase):
     def plan(self, value):
         return review.build_plan(review.Corpus(self.root), self.original["key"], value, [URL], set())
 
+    def test_extended_form_metadata_is_accepted_and_lemma_gender_stays_restricted(self):
+        self.write(1, [self.original], [flag(self.original, "forms")])
+        forms = [
+            {"form": "alunes", "formKind": "INFLECTION", "gender": "NEUTRAL", "number": "PLURAL"},
+            {"form": "braile", "formKind": "SPELLING_VARIANT", "gender": "COMMON", "number": "BOTH"},
+            {"form": "Benta", "formKind": "NAME_VARIANT", "gender": "FEMININE", "number": "SINGULAR"},
+            {"form": "variant", "formKind": "SPELLING_VARIANT", "gender": "NOT_APPLICABLE", "number": "NOT_APPLICABLE"},
+        ]
+        response = proposal([action(self.original, field="forms", value=forms)])
+        code, _, _ = self.run_review(["a"], response=response)
+        self.assertEqual(code, 0)
+        self.assertEqual(self.read()[0]["forms"], forms)
+        for value in ("NEUTRAL", "NOT_APPLICABLE"):
+            bad = proposal([action(self.original, field="gender", value=value)])
+            with self.subTest(lemma_gender=value), self.assertRaises(audit.AuditError):
+                audit.validate_schema(bad, review.proposal_schema())
+
     def test_accept_updates_only_approved_value_and_archives_original(self):
         code, client, _ = self.run_review(["a"])
         self.assertEqual(code, 0)

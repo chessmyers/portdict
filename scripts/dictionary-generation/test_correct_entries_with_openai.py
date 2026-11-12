@@ -332,6 +332,24 @@ class PatchTests(unittest.TestCase):
             with self.assertRaises(audit.AuditError):
                 audit.merge_patch(original, bad)
 
+    def test_extended_form_metadata_survives_merge_without_expanding_lemma_gender(self):
+        original = entry()
+        generated = patch_for(original)
+        generated["forms"] = [
+            form("alunes", gender="NEUTRAL", number="PLURAL"),
+            form("braile", kind="SPELLING_VARIANT", gender="COMMON", number="BOTH"),
+            form("Benta", kind="NAME_VARIANT", gender="FEMININE", number="SINGULAR"),
+            form("variant", kind="SPELLING_VARIANT", gender="NOT_APPLICABLE", number="NOT_APPLICABLE"),
+        ]
+        merged, flags = audit.merge_patch(original, generated)
+        self.assertEqual(flags, [])
+        self.assertEqual(merged["forms"], generated["forms"])
+        for value in ("NEUTRAL", "NOT_APPLICABLE"):
+            with self.subTest(lemma_gender=value):
+                generated["gender"] = value
+                with self.assertRaises(audit.AuditError):
+                    audit.merge_patch(original, generated)
+
     def test_schema_requires_one_example_and_existing_sense_count(self):
         original = entry()
         schema = audit.response_schema(original)
