@@ -1691,12 +1691,12 @@
         ],
         "examples": [
           {
-            "text": "A minha casa fica após o cemitério.",
-            "translation": "My house is past the cemetery."
+            "portuguese": "A minha casa fica após o cemitério.",
+            "english": "My house is past the cemetery."
           },
           {
-            "text": "Os corredores chegaram um após o outro.",
-            "translation": "The runners arrived one after another."
+            "portuguese": "Os corredores chegaram um após o outro.",
+            "english": "The runners arrived one after another."
           }
         ]
       },
@@ -1714,8 +1714,8 @@
         ],
         "examples": [
           {
-            "text": "Voltamos para casa após o almoço.",
-            "translation": "We returned home after lunch."
+            "portuguese": "Voltamos para casa após o almoço.",
+            "english": "We returned home after lunch."
           }
         ]
       }

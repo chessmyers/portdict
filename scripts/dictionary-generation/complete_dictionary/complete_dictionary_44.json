@@ -139,8 +139,7 @@
         "examples": [
           {
             "portuguese": "Que sei eu do que serei, eu que não sei o que sou?",
-            "english": "What do I know of what I will be, I who do not know what I am?",
-            "attribution": "Álvaro de Campos (Fernando Pessoa), Tabacaria"
+            "english": "What do I know of what I will be, I who do not know what I am?"
           }
         ]
       }
@@ -20049,8 +20048,8 @@
         ],
         "examples": [
           {
-            "text": "Todos chegaram, exceto Marina.",
-            "translation": "Everyone arrived except Marina."
+            "portuguese": "Todos chegaram, exceto Marina.",
+            "english": "Everyone arrived except Marina."
           }
         ]
       }

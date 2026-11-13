@@ -149,12 +149,12 @@
         ],
         "examples": [
           {
-            "text": "Fui ao centro da cidade.",
-            "translation": "I went to the city center."
+            "portuguese": "Fui ao centro da cidade.",
+            "english": "I went to the city center."
           },
           {
-            "text": "Ela voltou à escola.",
-            "translation": "She went back to school."
+            "portuguese": "Ela voltou à escola.",
+            "english": "She went back to school."
           }
         ]
       },
@@ -172,12 +172,12 @@
         ],
         "examples": [
           {
-            "text": "Dei o livro ao Pedro.",
-            "translation": "I gave the book to Pedro."
+            "portuguese": "Dei o livro ao Pedro.",
+            "english": "I gave the book to Pedro."
           },
           {
-            "text": "Ela explicou o problema à professora.",
-            "translation": "She explained the problem to the teacher."
+            "portuguese": "Ela explicou o problema à professora.",
+            "english": "She explained the problem to the teacher."
           }
         ]
       },
@@ -200,12 +200,12 @@
         ],
         "examples": [
           {
-            "text": "A reunião começa às três.",
-            "translation": "The meeting starts at three."
+            "portuguese": "A reunião começa às três.",
+            "english": "The meeting starts at three."
           },
           {
-            "text": "Chegaremos ao meio-dia.",
-            "translation": "We will arrive at noon."
+            "portuguese": "Chegaremos ao meio-dia.",
+            "english": "We will arrive at noon."
           }
         ]
       },
@@ -228,12 +228,12 @@
         ],
         "examples": [
           {
-            "text": "A casa fica a dois quilômetros daqui.",
-            "translation": "The house is two kilometers from here."
+            "portuguese": "A casa fica a dois quilômetros daqui.",
+            "english": "The house is two kilometers from here."
           },
           {
-            "text": "Ele ficou a poucos metros da porta.",
-            "translation": "He stayed a few meters from the door."
+            "portuguese": "Ele ficou a poucos metros da porta.",
+            "english": "He stayed a few meters from the door."
           }
         ]
       },
@@ -266,12 +266,12 @@
         ],
         "examples": [
           {
-            "text": "Fomos a pé.",
-            "translation": "We went on foot."
+            "portuguese": "Fomos a pé.",
+            "english": "We went on foot."
           },
           {
-            "text": "O desenho foi feito à mão.",
-            "translation": "The drawing was made by hand."
+            "portuguese": "O desenho foi feito à mão.",
+            "english": "The drawing was made by hand."
           }
         ]
       },
@@ -289,12 +289,12 @@
         ],
         "examples": [
           {
-            "text": "Começou a chover.",
-            "translation": "It started to rain."
+            "portuguese": "Começou a chover.",
+            "english": "It started to rain."
           },
           {
-            "text": "Aprendi a cozinhar.",
-            "translation": "I learned to cook."
+            "portuguese": "Aprendi a cozinhar.",
+            "english": "I learned to cook."
           }
         ]
       },
@@ -317,12 +317,12 @@
         ],
         "examples": [
           {
-            "text": "Tenho muito trabalho a fazer.",
-            "translation": "I have a lot of work to do."
+            "portuguese": "Tenho muito trabalho a fazer.",
+            "english": "I have a lot of work to do."
           },
           {
-            "text": "Há vários problemas a resolver.",
-            "translation": "There are several problems to solve."
+            "portuguese": "Há vários problemas a resolver.",
+            "english": "There are several problems to solve."
           }
         ]
       },
@@ -340,12 +340,12 @@
         ],
         "examples": [
           {
-            "text": "Estou a estudar.",
-            "translation": "I am studying."
+            "portuguese": "Estou a estudar.",
+            "english": "I am studying."
           },
           {
-            "text": "Eles estavam a falar.",
-            "translation": "They were talking."
+            "portuguese": "Eles estavam a falar.",
+            "english": "They were talking."
           }
         ]
       }

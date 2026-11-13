@@ -41776,16 +41776,16 @@
         ],
         "examples": [
           {
-            "text": "A final será Brasil versus Argentina.",
-            "translation": "The final will be Brazil versus Argentina."
+            "portuguese": "A final será Brasil versus Argentina.",
+            "english": "The final will be Brazil versus Argentina."
           },
           {
-            "text": "O processo Silva versus Estado foi julgado ontem.",
-            "translation": "The Silva versus State case was adjudicated yesterday."
+            "portuguese": "O processo Silva versus Estado foi julgado ontem.",
+            "english": "The Silva versus State case was adjudicated yesterday."
           },
           {
-            "text": "O estudo compara energia solar versus energia eólica.",
-            "translation": "The study compares solar power versus wind power."
+            "portuguese": "O estudo compara energia solar versus energia eólica.",
+            "english": "The study compares solar power versus wind power."
           }
         ],
         "usageLabels": []
@@ -50083,8 +50083,8 @@
         ],
         "examples": [
           {
-            "text": "O voo vai a Lisboa via Madrid.",
-            "translation": "The flight goes to Lisbon via Madrid."
+            "portuguese": "O voo vai a Lisboa via Madrid.",
+            "english": "The flight goes to Lisbon via Madrid."
           }
         ]
       },
@@ -50112,8 +50112,8 @@
         ],
         "examples": [
           {
-            "text": "Enviei a inscrição via internet.",
-            "translation": "I submitted the application via the internet."
+            "portuguese": "Enviei a inscrição via internet.",
+            "english": "I submitted the application via the internet."
           }
         ]
       }

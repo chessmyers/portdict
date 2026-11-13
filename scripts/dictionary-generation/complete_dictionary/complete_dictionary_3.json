@@ -64948,8 +64948,8 @@
         ],
         "examples": [
           {
-            "text": "Todos vieram, afora João.",
-            "translation": "Everyone came except João."
+            "portuguese": "Todos vieram, afora João.",
+            "english": "Everyone came except João."
           }
         ]
       },
@@ -64981,8 +64981,8 @@
         ],
         "examples": [
           {
-            "text": "Afora esse problema, o projeto correu bem.",
-            "translation": "Apart from that problem, the project went well."
+            "portuguese": "Afora esse problema, o projeto correu bem.",
+            "english": "Apart from that problem, the project went well."
           }
         ]
       }
