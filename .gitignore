@@ -15,7 +15,7 @@ scripts/dictionary-generation/input/*.jsonl
 scripts/dictionary-generation/input/*.missing-definitions.txt
 scripts/dictionary-generation/input/*.missing-kaikki-definitions
 scripts/dictionary-generation/input/*.with-kaikki-definitions
-scripts/dictionary-generation/work/
+/scripts/dictionary-generation/work/
 /scripts/dictionary-generation/output/
 /scripts/dictionary-generation/input/
 notes/
