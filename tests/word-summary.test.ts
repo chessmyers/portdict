@@ -8,7 +8,7 @@ const baseInput = {
   lemma: "casa",
   gender: null,
   isIrregular: null,
-  primaryTranslation: null,
+  translations: [],
 };
 
 describe("generateWordSummary", () => {
@@ -19,7 +19,7 @@ describe("generateWordSummary", () => {
         lemma: "comer",
         partOfSpeech: PartOfSpeech.VERB,
         isIrregular: false,
-        primaryTranslation: "eat",
+        translations: ["eat"],
       }),
       "Regular -er verb meaning to eat.",
     );
@@ -33,7 +33,7 @@ describe("generateWordSummary", () => {
         lemma: "eat",
         partOfSpeech: PartOfSpeech.VERB,
         isIrregular: true,
-        primaryTranslation: "comer",
+        translations: ["comer"],
       }),
       "Irregular verb meaning comer.",
     );
@@ -45,7 +45,7 @@ describe("generateWordSummary", () => {
         ...baseInput,
         partOfSpeech: PartOfSpeech.NOUN,
         gender: Gender.FEMININE,
-        primaryTranslation: "house",
+        translations: ["house"],
       }),
       "Feminine noun meaning house.",
     );
@@ -58,9 +58,9 @@ describe("generateWordSummary", () => {
         lemma: "estudante",
         partOfSpeech: PartOfSpeech.NOUN,
         gender: Gender.COMMON,
-        primaryTranslation: "student",
+        translations: ["student"],
       }),
-      "Common gender noun meaning student.",
+      "Masculine or Feminine noun meaning student.",
     );
   });
 
@@ -82,7 +82,7 @@ describe("generateWordSummary", () => {
         generateWordSummary({
           ...baseInput,
           partOfSpeech,
-          primaryTranslation: "translation",
+          translations: ["translation"],
         }),
         expectedLabels[partOfSpeech],
       );
@@ -96,6 +96,42 @@ describe("generateWordSummary", () => {
         partOfSpeech: PartOfSpeech.ADVERB,
       }),
       "Adverb.",
+    );
+  });
+
+  it("lists three or more meanings with commas and a final or", () => {
+    assert.equal(
+      generateWordSummary({
+        ...baseInput,
+        partOfSpeech: PartOfSpeech.NOUN,
+        gender: Gender.MASCULINE,
+        translations: ["heart", "color", "character"],
+      }),
+      "Masculine noun meaning heart, color, or character.",
+    );
+  });
+
+  it("joins two meanings with or", () => {
+    assert.equal(
+      generateWordSummary({
+        ...baseInput,
+        partOfSpeech: PartOfSpeech.NOUN,
+        translations: ["house", "home"],
+      }),
+      "Noun meaning house or home.",
+    );
+  });
+
+  it("formats every Portuguese verb meaning without repeating to", () => {
+    assert.equal(
+      generateWordSummary({
+        ...baseInput,
+        lemma: "comer",
+        partOfSpeech: PartOfSpeech.VERB,
+        isIrregular: false,
+        translations: ["eat", "to consume", "have a meal"],
+      }),
+      "Regular -er verb meaning to eat, to consume, or to have a meal.",
     );
   });
 });

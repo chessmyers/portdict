@@ -8,7 +8,7 @@ import EnglishVerbForms from "@/components/dictionary/english-verb-forms";
 import { SearchBox } from "@/components/search/search-box";
 import {
   buildFormNotice,
-  getPrimaryTranslation,
+  getSummaryTranslations,
   getVerbNominalForms,
 } from "@/lib/lemma-detail";
 import { validateSearchQuery } from "@/lib/search";
@@ -90,7 +90,7 @@ export default async function LemmaPage({
     searchedForm,
   });
   const nominalForms = getVerbNominalForms(lemma.conjugations);
-  const primaryTranslation = getPrimaryTranslation(lemma.definitions);
+  const translations = getSummaryTranslations(lemma.definitions);
 
   return (
     <main className="min-h-screen px-4 py-5 sm:px-6 sm:py-8">
@@ -116,7 +116,7 @@ export default async function LemmaPage({
             verbParticipleForm={nominalForms.participle}
             gender={lemma.gender}
             isIrregular={lemma.isIrregular}
-            primaryTranslation={primaryTranslation}
+            translations={translations}
           />
 
           <SectionHeading id="definitions-heading" title="Definitions" />

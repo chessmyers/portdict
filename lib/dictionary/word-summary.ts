@@ -8,7 +8,7 @@ export type WordSummaryInput = {
   lemma: string;
   gender: Gender | null;
   isIrregular: boolean | null;
-  primaryTranslation: string | null;
+  translations: readonly string[];
 };
 
 export function generateWordSummary({
@@ -17,17 +17,20 @@ export function generateWordSummary({
   language,
   lemma,
   partOfSpeech,
-  primaryTranslation,
+  translations,
 }: WordSummaryInput) {
-  const translation = primaryTranslation?.trim();
-  const meaning = translation
-    ? ` meaning ${
-        partOfSpeech === PartOfSpeech.VERB && language === Language.PT
-          ? /^to\b/i.test(translation)
-            ? translation
-            : `to ${translation}`
-          : translation
-      }`
+  const meanings = translations
+    .map((translation) => translation.trim())
+    .filter(Boolean)
+    .map((translation) =>
+      partOfSpeech === PartOfSpeech.VERB && language === Language.PT
+        ? /^to\b/i.test(translation)
+          ? translation
+          : `to ${translation}`
+        : translation,
+    );
+  const meaning = meanings.length
+    ? ` meaning ${new Intl.ListFormat("en", { type: "disjunction" }).format(meanings)}`
     : "";
 
   if (partOfSpeech === PartOfSpeech.VERB) {

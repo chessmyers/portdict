@@ -3,12 +3,12 @@ import { describe, it } from "node:test";
 import {
   buildFormNotice,
   getEnglishPrincipalParts,
-  getPrimaryTranslation,
+  getSummaryTranslations,
 } from "@/lib/lemma-detail";
 
-describe("getPrimaryTranslation", () => {
-  it("returns the first ordered translation from the first ordered definition", () => {
-    const translation = getPrimaryTranslation([
+describe("getSummaryTranslations", () => {
+  it("returns only the first ordered translation from each ordered definition", () => {
+    const definitions = [
       {
         order: 2,
         translations: [{ order: 1, text: "consume" }],
@@ -20,15 +20,44 @@ describe("getPrimaryTranslation", () => {
           { order: 1, text: "drink" },
         ],
       },
-    ]);
+    ];
+    const before = structuredClone(definitions);
 
-    assert.equal(translation, "drink");
+    assert.deepEqual(getSummaryTranslations(definitions), ["drink", "consume"]);
+    assert.deepEqual(definitions, before);
   });
 
-  it("returns null when no definition has a translation", () => {
-    assert.equal(
-      getPrimaryTranslation([{ order: 1, translations: [] }]),
-      null,
+  it("returns an empty list when no definition has a translation", () => {
+    assert.deepEqual(
+      getSummaryTranslations([{ order: 1, translations: [] }]),
+      [],
+    );
+    assert.deepEqual(getSummaryTranslations([]), []);
+  });
+
+  it("removes exact duplicates while preserving sense order and distinct case or accents", () => {
+    assert.deepEqual(
+      getSummaryTranslations([
+        { order: 1, translations: [{ order: 1, text: "heart" }] },
+        { order: 2, translations: [{ order: 1, text: "color" }] },
+        { order: 3, translations: [{ order: 1, text: "heart" }] },
+        { order: 4, translations: [{ order: 1, text: "character" }] },
+        { order: 5, translations: [{ order: 1, text: "Heart" }] },
+        { order: 6, translations: [{ order: 1, text: "avó" }] },
+        { order: 7, translations: [{ order: 1, text: "avô" }] },
+      ]),
+      ["heart", "color", "character", "Heart", "avó", "avô"],
+    );
+  });
+
+  it("skips senses with missing or blank first translations", () => {
+    assert.deepEqual(
+      getSummaryTranslations([
+        { order: 1, translations: [] },
+        { order: 2, translations: [{ order: 1, text: " " }] },
+        { order: 3, translations: [{ order: 1, text: " heart " }] },
+      ]),
+      ["heart"],
     );
   });
 });

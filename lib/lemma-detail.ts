@@ -59,18 +59,19 @@ export type EnglishPrincipalParts = {
   thirdPersonSingular: string | null;
 };
 
-export function getPrimaryTranslation(
+export function getSummaryTranslations(
   definitions: readonly DefinitionSource[],
-): string | null {
-  return (
-    [...definitions]
-      .sort((left, right) => left.order - right.order)
-      .flatMap((definition) =>
-        [...definition.translations].sort(
-          (left, right) => left.order - right.order,
-        ),
-      )[0]?.text ?? null
-  );
+): string[] {
+  const translations = [...definitions]
+    .sort((left, right) => left.order - right.order)
+    .map((definition) =>
+      [...definition.translations].sort(
+        (left, right) => left.order - right.order,
+      )[0]?.text.trim(),
+    )
+    .filter((translation): translation is string => Boolean(translation));
+
+  return [...new Set(translations)];
 }
 
 export function buildFormNotice({

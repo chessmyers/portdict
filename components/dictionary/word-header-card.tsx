@@ -23,7 +23,7 @@ const WordHeaderCard = ({
   verbParticipleForm,
   gender,
   isIrregular,
-  primaryTranslation,
+  translations,
 }: WordHeaderCardProps) => {
   const isPortuguese = language === Language.PT;
   const verbForms = [
@@ -64,7 +64,7 @@ const WordHeaderCard = ({
               language,
               lemma,
               partOfSpeech,
-              primaryTranslation,
+              translations,
             })}
           </p>
         </div>
