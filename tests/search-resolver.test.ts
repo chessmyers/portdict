@@ -283,13 +283,13 @@ describe("rankSuggestions", () => {
       kind: "form",
       formSource: "conjugation",
       description: "eu como",
-      href: "/pt/comer?form=como",
+      href: "/pt/comer-verb?form=como",
       rootLemma: {
         text: "comer",
         normalizedText: "comer",
         language: Language.PT,
         partOfSpeech: PartOfSpeech.VERB,
-        href: "/pt/comer",
+        href: "/pt/comer-verb",
       },
     });
   });
@@ -383,22 +383,62 @@ describe("rankSuggestions", () => {
 });
 
 describe("buildLemmaHref", () => {
-  it("uses clean lemma URLs and preserves searched forms", () => {
-    assert.equal(buildLemmaHref(beber), "/pt/beber");
+  it("uses stored slugs and preserves searched forms", () => {
+    assert.equal(buildLemmaHref(beber), "/pt/beber-verb");
     assert.equal(
       buildLemmaHref(beber, { form: "bebo" }),
-      "/pt/beber?form=bebo",
+      "/pt/beber-verb?form=bebo",
     );
     assert.equal(
       buildLemmaHref(casa, { form: "casas" }),
-      "/pt/casa?form=casas",
+      "/pt/casa-noun?form=casas",
     );
   });
 
-  it("can use unique seeded slugs for ambiguous result links", () => {
+  it("uses stored slugs for ambiguous result links", () => {
+    assert.equal(buildLemmaHref(comoAdverb), "/pt/como-adverb");
+  });
+
+  it("keeps homograph suggestions distinct regardless of source identity", () => {
+    const lama = lemma("lemma-lama", "lama", Language.PT, PartOfSpeech.NOUN);
+    const commonLama: SearchLemma = {
+      ...lama,
+      id: "lemma-lama-common",
+      sourceKey: "pt-lama-noun-common",
+      slug: "lama-noun-common",
+    };
+
+    for (const sourceKey of [
+      undefined,
+      null,
+      "initial-dictionary-seed:lama",
+      "pt-lama-noun",
+    ]) {
+      const firstLama: SearchLemma = { ...lama, sourceKey };
+      const suggestions = rankSuggestions(
+        "lama",
+        [suggestion(commonLama), suggestion(firstLama)],
+        10,
+      ).map(toSuggestionResponseItem);
+
+      assert.deepEqual(
+        suggestions.map((candidate) => candidate.href).sort(),
+        ["/pt/lama-noun", "/pt/lama-noun-common"],
+      );
+      assert.equal(
+        buildLemmaHref(firstLama, { form: "lamas" }),
+        "/pt/lama-noun?form=lamas",
+      );
+    }
+  });
+
+  it("encodes stored slugs and searched forms", () => {
     assert.equal(
-      buildLemmaHref(comoAdverb, { unique: true }),
-      "/pt/como-adverb",
+      buildLemmaHref(
+        { language: Language.PT, slug: "avó-noun" },
+        { form: "avós" },
+      ),
+      "/pt/av%C3%B3-noun?form=av%C3%B3s",
     );
   });
 });

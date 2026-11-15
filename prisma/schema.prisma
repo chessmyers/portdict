@@ -66,6 +66,8 @@ enum UsageLabel {
 
 model Lemma {
   id               String                 @id @default(cuid())
+  // Nullable until existing records have verified source keys.
+  sourceKey        String?                @unique
   text             String
   normalizedText   String
   language         Language
@@ -83,7 +85,7 @@ model Lemma {
   conjugations     ConjugationForm[]
   image            LemmaImage?
 
-  @@unique([text, language, partOfSpeech])
+  @@index([text, language, partOfSpeech])
   @@unique([language, slug])
   @@index([normalizedText])
   @@index([language])
@@ -129,6 +131,8 @@ model SearchAlias {
 
 model Definition {
   id               String                 @id @default(cuid())
+  // JSON sense identity; order is independent of this key.
+  sourceKey        String?                @unique
   lemmaId          String
   lemma            Lemma                  @relation(fields: [lemmaId], references: [id], onDelete: Cascade)
   textEn           String                 @map("text")

@@ -8,7 +8,7 @@ test("searching bebo lands on beber with form notice and conjugations", async ({
   await page.getByRole("combobox", { name: "Search a word" }).fill("bebo");
   await page.getByRole("button", { name: "Search" }).click();
 
-  await expect(page).toHaveURL(/\/pt\/beber\?form=bebo$/);
+  await expect(page).toHaveURL(/\/pt\/beber-verb\?form=bebo$/);
   await expect(
     page.getByText(
       /You searched for .bebo., first-person singular present indicative of .beber./,
@@ -32,7 +32,7 @@ test("autocomplete opens a selected inflected form", async ({ page }) => {
   await expect(option).toHaveCount(1);
   await option.getByRole("button").click();
 
-  await expect(page).toHaveURL(/\/pt\/beber\?form=bebo$/);
+  await expect(page).toHaveURL(/\/pt\/beber-verb\?form=bebo$/);
   await expect(page.getByRole("heading", { name: "beber" })).toBeVisible();
 });
 
@@ -49,7 +49,7 @@ test("autocomplete displays gender for noun suggestions", async ({ page }) => {
 test("English verbs show principal parts instead of Portuguese mood tabs", async ({
   page,
 }) => {
-  await page.goto("/en/drink");
+  await page.goto("/en/drink-verb");
 
   await expect(
     page.getByRole("heading", { name: "Conjugations" }),
@@ -90,10 +90,10 @@ test("an ambiguity result can be opened as its intended lemma", async ({
     page.getByRole("heading", { name: "Choose the meaning for “como”." }),
   ).toBeVisible();
 
-  const comerMatch = page.locator('a[href="/pt/comer?form=como"]');
+  const comerMatch = page.locator('a[href="/pt/comer-verb?form=como"]');
   await expect(comerMatch).toHaveCount(1);
   await comerMatch.click();
 
-  await expect(page).toHaveURL(/\/pt\/comer\?form=como$/);
+  await expect(page).toHaveURL(/\/pt\/comer-verb\?form=como$/);
   await expect(page.getByRole("heading", { name: "comer" })).toBeVisible();
 });

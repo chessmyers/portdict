@@ -246,7 +246,7 @@ test("grouped imperative links retain their section anchors", async ({ page }) =
 test("dictionary verb forms link to their matching grammar guides", async ({
   page,
 }) => {
-  await page.goto("/pt/beber");
+  await page.goto("/pt/beber-verb");
 
   await expect(
     page.getByRole("link", { name: "Learn how to use Pretérito perfeito" }),

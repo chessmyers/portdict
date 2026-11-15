@@ -2,7 +2,6 @@ import type { SearchLemma } from "@/lib/search";
 
 type LemmaHrefOptions = {
   form?: string;
-  unique?: boolean;
 };
 
 type DictionaryLanguage = SearchLemma["language"];
@@ -23,15 +22,11 @@ export function parseLanguageSegment(
 }
 
 export function buildLemmaHref(
-  lemma: Pick<
-    SearchLemma,
-    "language" | "slug" | "normalizedText" | "partOfSpeech"
-  >,
+  lemma: Pick<SearchLemma, "language" | "slug">,
   options: LemmaHrefOptions = {},
 ) {
   const language = LANGUAGE_SEGMENTS[lemma.language];
-  const segment = options.unique ? lemma.slug : cleanLemmaSegment(lemma);
-  const path = `/${language}/${encodeURIComponent(segment)}`;
+  const path = `/${language}/${encodeURIComponent(lemma.slug)}`;
   const params = new URLSearchParams();
 
   if (options.form) {
@@ -41,21 +36,4 @@ export function buildLemmaHref(
   const queryString = params.toString();
 
   return queryString ? `${path}?${queryString}` : path;
-}
-
-function cleanLemmaSegment(
-  lemma: Pick<SearchLemma, "slug" | "normalizedText" | "partOfSpeech">,
-) {
-  const normalizedSegment = lemma.normalizedText
-    .trim()
-    .replace(/\s+/g, "-");
-  const suffix = `-${lemma.partOfSpeech.toLocaleLowerCase()}`;
-
-  if (lemma.slug === normalizedSegment || !lemma.slug.endsWith(suffix)) {
-    return lemma.slug;
-  }
-
-  const slugWithoutSuffix = lemma.slug.slice(0, -suffix.length);
-
-  return slugWithoutSuffix === normalizedSegment ? normalizedSegment : lemma.slug;
 }

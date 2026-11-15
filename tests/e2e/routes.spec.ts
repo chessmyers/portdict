@@ -5,7 +5,7 @@ test("search route redirects inflected forms to root lemma pages", async ({
 }) => {
   const response = await request.get("/search?q=bebo");
 
-  expect(response.url()).toMatch(/\/pt\/beber\?form=bebo$/);
+  expect(response.url()).toMatch(/\/pt\/beber-verb\?form=bebo$/);
   await expect(response).toBeOK();
 
   const body = await response.text();
@@ -19,7 +19,7 @@ test("plural aliases resolve to their singular root lemma", async ({
   const response = await request.get("/search?q=casas");
 
   await expect(response).toBeOK();
-  expect(response.url()).toMatch(/\/pt\/casa\?form=casas$/);
+  expect(response.url()).toMatch(/\/pt\/casa-noun\?form=casas$/);
   expect(await response.text()).toContain("plural form");
 });
 
@@ -56,7 +56,7 @@ test("suggest endpoint ranks bebo as an inflected beber suggestion", async ({
     expect.arrayContaining([
       expect.objectContaining({
         displayText: "bebo",
-        href: "/pt/beber?form=bebo",
+        href: "/pt/beber-verb?form=bebo",
         kind: "form",
         rootLemma: expect.objectContaining({ text: "beber" }),
       }),
@@ -90,7 +90,7 @@ test("search handles case and surrounding punctuation consistently", async ({
   const response = await request.get("/search?q=%E2%80%9CBEBER!%E2%80%9D");
 
   await expect(response).toBeOK();
-  expect(response.url()).toMatch(/\/pt\/beber$/);
+  expect(response.url()).toMatch(/\/pt\/beber-verb$/);
 });
 
 test("very long searches are rejected with a friendly page", async ({
@@ -137,7 +137,7 @@ test("unknown entries render the friendly not-found page", async ({ request }) =
 test("lemma pages render translations and bilingual examples", async ({
   request,
 }) => {
-  const response = await request.get("/en/house");
+  const response = await request.get("/en/house-noun");
 
   await expect(response).toBeOK();
 
@@ -150,8 +150,8 @@ test("lemma pages render translations and bilingual examples", async ({
 
 test("regional lemma pages render their usage badges", async ({ request }) => {
   const [brazilianResponse, portugueseResponse] = await Promise.all([
-    request.get("/pt/onibus"),
-    request.get("/pt/autocarro"),
+    request.get("/pt/onibus-noun"),
+    request.get("/pt/autocarro-noun"),
   ]);
 
   await expect(brazilianResponse).toBeOK();

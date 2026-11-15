@@ -155,7 +155,6 @@ function MatchCard({
 }>) {
   const href = buildLemmaHref(match.lemma, {
     form: match.matchKind === "lemma" ? undefined : query,
-    unique: match.matchKind === "lemma",
   });
   const isInflectedMatch = match.matchKind !== "lemma";
 

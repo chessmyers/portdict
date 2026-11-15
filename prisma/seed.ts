@@ -1311,6 +1311,7 @@ async function createLemmas() {
     const createdLemma = await prisma.lemma.create({
       data: {
         id: seedLemmaId(lemma.key),
+        sourceKey: seedLemmaId(lemma.key),
         text: lemma.text,
         normalizedText: normalize(lemma.text),
         language: lemma.language,
@@ -1346,6 +1347,7 @@ async function createDefinitions(lemmaByKey: Map<LemmaKey, Lemma>) {
     const createdDefinition = await prisma.definition.create({
       data: {
         lemmaId: lemma.id,
+        sourceKey: `initial-dictionary-seed:${definition.key}`,
         textEn: definition.textEn,
         textPt: definition.textPt,
         order: definition.order,

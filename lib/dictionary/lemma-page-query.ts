@@ -1,6 +1,6 @@
 import { prisma } from "@/lib/prisma";
 import { Language, type Prisma } from "@prisma/client";
-import { normalizeSearchTerm, validateLemmaSlug } from "@/lib/search";
+import { validateLemmaSlug } from "@/lib/search/validation";
 
 type LemmaPageData = Prisma.LemmaGetPayload<{
   include: typeof lemmaPageInclude;
@@ -50,7 +50,7 @@ export async function findLemmaForPage(
     return null;
   }
 
-  const directSlugMatch = await prisma.lemma.findUnique({
+  return prisma.lemma.findUnique({
     where: {
       language_slug: {
         language,
@@ -59,20 +59,4 @@ export async function findLemmaForPage(
     },
     include: lemmaPageInclude,
   });
-
-  if (directSlugMatch) {
-    return directSlugMatch;
-  }
-
-  const cleanMatches = await prisma.lemma.findMany({
-    where: {
-      language,
-      normalizedText: normalizeSearchTerm(slug.replace(/-/g, " ")),
-    },
-    include: lemmaPageInclude,
-    take: 2,
-    orderBy: [{ partOfSpeech: "asc" }, { text: "asc" }],
-  });
-
-  return cleanMatches.length === 1 ? cleanMatches[0] : null;
 }

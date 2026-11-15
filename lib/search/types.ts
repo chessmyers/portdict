@@ -2,6 +2,7 @@ import type { Gender, Language, PartOfSpeech } from "@prisma/client";
 
 export type SearchLemma = {
   id: string;
+  sourceKey?: string | null;
   text: string;
   normalizedText: string;
   language: Language;

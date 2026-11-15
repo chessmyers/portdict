@@ -4,6 +4,7 @@ import type { SearchDataSource, SearchLemma } from "./types";
 
 const lemmaSelect = {
   id: true,
+  sourceKey: true,
   text: true,
   normalizedText: true,
   language: true,
@@ -194,6 +195,7 @@ function toSearchLemma(lemma: SelectedLemma): SearchLemma {
 
   return {
     id: lemma.id,
+    sourceKey: lemma.sourceKey,
     text: lemma.text,
     normalizedText: lemma.normalizedText,
     language: lemma.language,
