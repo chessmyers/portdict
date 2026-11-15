@@ -5,7 +5,6 @@ import type {
 } from "@/lib/dictionary/types";
 import { Badge } from "@/components/ui/badge";
 import LanguagePill from "./language-pill";
-import GenderPill from "./gender-pill";
 
 type ExampleBlockProps = {
   example: DefinitionExample;
@@ -148,11 +147,6 @@ const DefinitionsSection = ({ senses, image }: DefinitionsSectionProps) => {
                     {sense.order || index + 1}.
                   </h3>
                   <div className="min-w-0">
-                    {sense.genderOverride ? (
-                      <div className="mb-4">
-                        <GenderPill gender={sense.genderOverride} />
-                      </div>
-                    ) : null}
                     {sense.translations.length > 0 ? (
                       <div className="divide-y divide-border">
                         {sense.translations.map(

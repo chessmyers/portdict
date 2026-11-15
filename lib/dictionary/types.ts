@@ -1,4 +1,4 @@
-import { Gender, Language, UsageLabel } from "@prisma/client";
+import { Language, UsageLabel } from "@prisma/client";
 
 export type DefinitionExample = {
   id: string;
@@ -20,7 +20,6 @@ export type DefinitionSense = {
   order: number;
   textEn: string;
   textPt: string;
-  genderOverride: Gender | null;
   usageLabels: readonly UsageLabel[];
   translations: readonly DefinitionTranslation[];
   examples: readonly DefinitionExample[];

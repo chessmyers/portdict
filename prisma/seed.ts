@@ -51,7 +51,6 @@ type DefinitionSeed = {
   lemmaKey: LemmaKey;
   textEn: string;
   textPt: string;
-  genderOverride?: Gender;
   order: number;
   usageLabels?: UsageLabel[];
 };
@@ -1349,7 +1348,6 @@ async function createDefinitions(lemmaByKey: Map<LemmaKey, Lemma>) {
         lemmaId: lemma.id,
         textEn: definition.textEn,
         textPt: definition.textPt,
-        genderOverride: definition.genderOverride ?? null,
         order: definition.order,
         usageLabels: definition.usageLabels ?? [],
         examples: {

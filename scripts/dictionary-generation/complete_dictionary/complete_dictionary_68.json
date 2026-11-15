@@ -10269,37 +10269,6 @@
           }
         ],
         "usageLabels": []
-      },
-      {
-        "key": "pt-navalha-noun-sense-004",
-        "definitionEn": "A bad or careless driver.",
-        "definitionPt": "Pessoa que dirige mal ou sem o devido cuidado.",
-        "order": 4,
-        "translations": [
-          {
-            "text": "bad driver",
-            "language": "EN",
-            "order": 1,
-            "usageLabels": []
-          },
-          {
-            "text": "careless driver",
-            "language": "EN",
-            "order": 2,
-            "usageLabels": []
-          }
-        ],
-        "examples": [
-          {
-            "portuguese": "Aquele navalha quase bateu no meu carro.",
-            "english": "That bad driver almost hit my car."
-          }
-        ],
-        "usageLabels": [
-          "INFORMAL",
-          "BRAZIL"
-        ],
-        "genderOverride": "COMMON"
       }
     ],
     "forms": [
@@ -10320,7 +10289,49 @@
         "formKind": "DIMINUTIVE",
         "gender": "FEMININE",
         "number": "PLURAL"
-      },
+      }
+    ]
+  },
+  {
+    "key": "pt-navalha-noun-common",
+    "text": "navalha",
+    "language": "PT",
+    "partOfSpeech": "NOUN",
+    "gender": "COMMON",
+    "usageLabels": [
+      "INFORMAL",
+      "BRAZIL"
+    ],
+    "senses": [
+      {
+        "key": "pt-navalha-noun-common-sense-001",
+        "definitionEn": "A bad or careless driver.",
+        "definitionPt": "Pessoa que dirige mal ou sem o devido cuidado.",
+        "order": 1,
+        "translations": [
+          {
+            "text": "bad driver",
+            "language": "EN",
+            "order": 1,
+            "usageLabels": []
+          },
+          {
+            "text": "careless driver",
+            "language": "EN",
+            "order": 2,
+            "usageLabels": []
+          }
+        ],
+        "examples": [
+          {
+            "portuguese": "Aquele navalha quase bateu no meu carro.",
+            "english": "That bad driver almost hit my car."
+          }
+        ],
+        "usageLabels": []
+      }
+    ],
+    "forms": [
       {
         "form": "navalhas",
         "formKind": "INFLECTION",

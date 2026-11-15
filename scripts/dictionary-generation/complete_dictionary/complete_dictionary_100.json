@@ -14248,12 +14248,32 @@
           }
         ],
         "usageLabels": []
-      },
+      }
+    ]
+  },
+  {
+    "key": "pt-zelote-noun-common",
+    "text": "zelote",
+    "language": "PT",
+    "partOfSpeech": "NOUN",
+    "gender": "COMMON",
+    "forms": [
       {
-        "key": "pt-zelote-noun-sense-003",
+        "form": "zelotes",
+        "formKind": "INFLECTION",
+        "gender": "COMMON",
+        "number": "PLURAL"
+      }
+    ],
+    "usageLabels": [
+      "INFORMAL"
+    ],
+    "senses": [
+      {
+        "key": "pt-zelote-noun-common-sense-001",
         "definitionEn": "A person who pretends to be zealous or devoted.",
         "definitionPt": "Pessoa que finge ter zelo ou dedicação.",
-        "order": 3,
+        "order": 1,
         "translations": [
           {
             "text": "person who feigns zeal",
@@ -14268,16 +14288,13 @@
             "english": "He only pretended to care about the rules, putting on a show whenever his boss was around."
           }
         ],
-        "usageLabels": [
-          "INFORMAL"
-        ],
-        "genderOverride": "COMMON"
+        "usageLabels": []
       },
       {
-        "key": "pt-zelote-noun-sense-004",
+        "key": "pt-zelote-noun-common-sense-002",
         "definitionEn": "A person who pretends to be religious or devout.",
         "definitionPt": "Pessoa que finge ser religiosa ou devota.",
-        "order": 4,
+        "order": 2,
         "translations": [
           {
             "text": "religious hypocrite",
@@ -14292,10 +14309,7 @@
             "english": "In the satire, the religious hypocrite flaunted her devotion in public but didn't believe what she preached."
           }
         ],
-        "usageLabels": [
-          "INFORMAL"
-        ],
-        "genderOverride": "COMMON"
+        "usageLabels": []
       }
     ]
   },

@@ -133,8 +133,6 @@ model Definition {
   lemma            Lemma                  @relation(fields: [lemmaId], references: [id], onDelete: Cascade)
   textEn           String                 @map("text")
   textPt           String
-  // Null inherits Lemma.gender; an explicit value applies to this sense only.
-  genderOverride   Gender?
   notes            String?
   order            Int
   usageLabels      UsageLabel[]           @default([])

@@ -44795,14 +44795,14 @@
     ]
   },
   {
-    "key": "pt-editorial-noun",
+    "key": "pt-editorial-noun-feminine",
     "text": "editorial",
     "language": "PT",
     "partOfSpeech": "NOUN",
     "gender": "FEMININE",
     "senses": [
       {
-        "key": "pt-editorial-noun-sense-001",
+        "key": "pt-editorial-noun-feminine-sense-001",
         "definitionEn": "A company that publishes books or other works.",
         "definitionPt": "Empresa que publica livros ou outras obras; editora.",
         "order": 1,
@@ -44827,12 +44827,29 @@
           }
         ],
         "usageLabels": []
-      },
+      }
+    ],
+    "forms": [
       {
-        "key": "pt-editorial-noun-sense-002",
+        "form": "editoriais",
+        "formKind": "INFLECTION",
+        "gender": "FEMININE",
+        "number": "PLURAL"
+      }
+    ]
+  },
+  {
+    "key": "pt-editorial-noun-masculine",
+    "text": "editorial",
+    "language": "PT",
+    "partOfSpeech": "NOUN",
+    "gender": "MASCULINE",
+    "senses": [
+      {
+        "key": "pt-editorial-noun-masculine-sense-001",
         "definitionEn": "An article expressing the official opinion of a publication.",
         "definitionPt": "Artigo que expressa a opinião da direção de uma publicação.",
-        "order": 2,
+        "order": 1,
         "translations": [
           {
             "text": "editorial",
@@ -44847,15 +44864,14 @@
             "english": "The newspaper’s editorial supported the reform."
           }
         ],
-        "usageLabels": [],
-        "genderOverride": "MASCULINE"
+        "usageLabels": []
       }
     ],
     "forms": [
       {
         "form": "editoriais",
         "formKind": "INFLECTION",
-        "gender": "FEMININE",
+        "gender": "MASCULINE",
         "number": "PLURAL"
       }
     ]
