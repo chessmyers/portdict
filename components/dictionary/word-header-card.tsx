@@ -1,4 +1,4 @@
-import { Language, PartOfSpeech } from "@prisma/client";
+import { Language, PartOfSpeech, type UsageLabel } from "@prisma/client";
 import Link from "next/link";
 import {
   generateWordSummary,
@@ -9,8 +9,10 @@ import PlayAloudButton from "@/components/ui/play-aloud-button";
 import GenderPill from "./gender-pill";
 import LanguagePill from "./language-pill";
 import PartOfSpeechPill from "./part-of-speech-pill";
+import UsageLabels from "./usage-labels";
 
 type WordHeaderCardProps = WordSummaryInput & {
+  usageLabels: readonly UsageLabel[];
   verbGerundForm: string | null; // e.g. comendo
   verbParticipleForm: string | null; // e.g. comido
 };
@@ -24,6 +26,7 @@ const WordHeaderCard = ({
   gender,
   isIrregular,
   translations,
+  usageLabels,
 }: WordHeaderCardProps) => {
   const isPortuguese = language === Language.PT;
   const verbForms = [
@@ -67,6 +70,11 @@ const WordHeaderCard = ({
               translations,
             })}
           </p>
+          <UsageLabels
+            labels={usageLabels}
+            separator=" · "
+            className="mt-2 block text-xl"
+          />
         </div>
         <div className="flex flex-wrap gap-2">
           <LanguagePill language={language} />

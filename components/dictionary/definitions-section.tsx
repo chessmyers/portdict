@@ -4,6 +4,7 @@ import type {
   DefinitionTranslation,
 } from "@/lib/dictionary/types";
 import LanguagePill from "./language-pill";
+import UsageLabels from "./usage-labels";
 
 type ExampleBlockProps = {
   example: DefinitionExample;
@@ -108,7 +109,7 @@ const TranslationsList = ({
   }
 
   return (
-    <div className="space-y-3">
+    <div className="min-w-0 flex-1 basis-48 space-y-3">
       {Array.from(groups, ([language, group]) => (
         <div
           key={language}
@@ -125,6 +126,16 @@ const TranslationsList = ({
                   <span aria-hidden="true"> · </span>
                 ) : null}
                 {translation.text}
+                {translation.usageLabels.length > 0 ? (
+                  <>
+                    {" "}
+                    <UsageLabels
+                      labels={translation.usageLabels}
+                      parenthesized
+                      className="text-xl sm:text-2xl"
+                    />
+                  </>
+                ) : null}
                 {translation.context ? (
                   <span className="font-sans text-sm font-normal text-muted-foreground">
                     {" "}({translation.context})
@@ -166,13 +177,27 @@ const DefinitionsSection = ({ senses, image }: DefinitionsSectionProps) => {
                     {sense.order || index + 1}.
                   </h3>
                   <div className="min-w-0">
-                    {sense.translations.length > 0 ? (
-                      <TranslationsList translations={sense.translations} />
+                    {sense.usageLabels.length > 0 || sense.translations.length > 0 ? (
+                      <div className="flex min-w-0 flex-wrap items-baseline gap-x-4 gap-y-2">
+                        <UsageLabels
+                          labels={sense.usageLabels}
+                          className={
+                            sense.translations.length > 0
+                              ? "text-xl sm:border-r sm:border-border sm:pr-4 sm:text-2xl"
+                              : "text-xl sm:text-2xl"
+                          }
+                        />
+                        {sense.translations.length > 0 ? (
+                          <TranslationsList translations={sense.translations} />
+                        ) : null}
+                      </div>
                     ) : null}
 
                     <div
                       className={
-                        sense.translations.length > 0 ? "mt-5" : undefined
+                        sense.usageLabels.length > 0 || sense.translations.length > 0
+                          ? "mt-5"
+                          : undefined
                       }
                     >
                       <BilingualDefinition

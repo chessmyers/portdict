@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { describe, it } from "node:test";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
-import { Language } from "@prisma/client";
+import { Language, UsageLabel } from "@prisma/client";
 import DefinitionsSection from "@/components/dictionary/definitions-section";
 import type {
   DefinitionSense,
@@ -33,6 +33,40 @@ function sense(
 }
 
 describe("DefinitionsSection translations", () => {
+  it("keeps definition and translation labels at their own scope", () => {
+    const first = sense("first", [
+      { ...translation("heart", Language.EN, "anatomy"), usageLabels: [UsageLabel.FORMAL] },
+      translation("core", Language.EN),
+      { ...translation("coração", Language.PT), usageLabels: [UsageLabel.RARE] },
+    ]);
+    first.usageLabels = [UsageLabel.LITERARY, UsageLabel.ARCHAIC];
+    const html = renderToStaticMarkup(
+      createElement(DefinitionsSection, {
+        senses: [first, sense("second", [translation("color", Language.EN)])],
+      }),
+    );
+    const articles = [...html.matchAll(/<article\b[^>]*>(.*?)<\/article>/g)];
+    const headings = [...articles[0][1].matchAll(/<h4\b[^>]*>(.*?)<\/h4>/g)];
+
+    assert.match(articles[0][1], /literary, archaic<\/span>.*<h4/);
+    assert.match(articles[0][1], /border-r/);
+    assert.match(headings[0][1], /heart <span[^>]*italic[^>]*>\(formal\)<\/span>.*\(anatomy\).* · .*core/);
+    assert.doesNotMatch(headings[0][1], /\(rare\)/);
+    assert.match(headings[1][1], /coração <span[^>]*>\(rare\)<\/span>/);
+    assert.doesNotMatch(articles[1][1], /literary|archaic|formal|rare|\bborder-r\s|\(\)/);
+  });
+
+  it("shows sense labels without a divider when there are no translations", () => {
+    const labeledSense = sense("first", []);
+    labeledSense.usageLabels = [UsageLabel.TECHNICAL];
+    const html = renderToStaticMarkup(
+      createElement(DefinitionsSection, { senses: [labeledSense] }),
+    );
+
+    assert.match(html, /technical<\/span>.*An organized body\./);
+    assert.doesNotMatch(html, /border-r|<h4/);
+  });
+
   it("groups interleaved languages with one badge per group and preserves term order and context", () => {
     const html = renderToStaticMarkup(
       createElement(DefinitionsSection, {
@@ -56,7 +90,7 @@ describe("DefinitionsSection translations", () => {
     assert.match(headings[1][1], /empresa.* · .*companhia/);
     const images = html.match(/<img\b[^>]*>/g) ?? [];
     assert.equal(images.filter((image) => image.includes("usaiconsmall.png")).length, 1);
-    assert.equal(images.filter((image) => image.includes("pticonsmall.png")).length, 1);
+    assert.equal(images.filter((image) => image.includes("pt-br-iconsmall.png")).length, 1);
   });
 
   it("keeps language groups within their own sense without separators for single terms", () => {
