@@ -22,8 +22,6 @@ if (!connectionString) {
 const adapter = new PrismaPg({ connectionString });
 const prisma = new PrismaClient({ adapter });
 
-const SEED_SOURCE = "initial-dictionary-seed";
-
 type LemmaKey =
   | "beber"
   | "comer"
@@ -1278,11 +1276,35 @@ const drinkConjugations: ConjugationSeed[] = [
 ];
 
 async function resetSeedData() {
+  const conflicts = await prisma.lemma.findMany({
+    where: {
+      OR: lemmas.map((lemma) => ({
+        text: lemma.text,
+        language: lemma.language,
+        partOfSpeech: lemma.partOfSpeech,
+        id: { not: seedLemmaId(lemma.key) },
+      })),
+    },
+    select: { text: true, language: true, partOfSpeech: true },
+  });
+
+  if (conflicts.length > 0) {
+    throw new Error(
+      `Cannot seed over existing dictionary entries: ${conflicts
+        .map((lemma) => `${lemma.language}:${lemma.text}:${lemma.partOfSpeech}`)
+        .join(", ")}. Use a separate empty database for seed fixtures.`,
+    );
+  }
+
   await prisma.lemma.deleteMany({
     where: {
-      source: SEED_SOURCE,
+      id: { in: lemmas.map((lemma) => seedLemmaId(lemma.key)) },
     },
   });
+}
+
+function seedLemmaId(key: LemmaKey) {
+  return `initial-dictionary-seed:${key}`;
 }
 
 async function createLemmas() {
@@ -1291,6 +1313,7 @@ async function createLemmas() {
   for (const lemma of lemmas) {
     const createdLemma = await prisma.lemma.create({
       data: {
+        id: seedLemmaId(lemma.key),
         text: lemma.text,
         normalizedText: normalize(lemma.text),
         language: lemma.language,
@@ -1298,8 +1321,6 @@ async function createLemmas() {
         slug: slugify(lemma.text, lemma.partOfSpeech),
         gender: lemma.gender,
         isIrregular: lemma.isIrregular,
-        source: SEED_SOURCE,
-        attribution: "Seed data for the first working version.",
       },
     });
 

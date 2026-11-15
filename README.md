@@ -129,8 +129,10 @@ Run the starter seed after migrations when creating a new environment:
 npm run db:seed
 ```
 
-The seed is repeatable: it replaces rows owned by the
-`initial-dictionary-seed` source and leaves separately imported sources alone.
+The seed is repeatable: it replaces its fixture rows using fixed IDs with the
+`initial-dictionary-seed:` prefix. It stops before deleting anything if matching
+dictionary entries already exist under different IDs, including fixtures created
+by older seed versions. Use a separate empty database in that case.
 It is not run automatically during builds or migrations, so production data is
 never rewritten just because the app redeploys.
 

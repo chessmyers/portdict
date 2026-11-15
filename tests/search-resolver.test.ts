@@ -22,11 +22,9 @@ const casa = {
   ...lemma("lemma-casa", "casa", Language.PT, PartOfSpeech.NOUN),
   gender: Gender.FEMININE,
 };
-const trustedCasa = {
+const alternateCasa = {
   ...casa,
-  id: "lemma-casa-trusted",
-  confidence: 95,
-  sourceQuality: 90,
+  id: "lemma-casa-alternate",
 };
 const comoAdverb = lemma(
   "lemma-como-adverb",
@@ -178,28 +176,23 @@ describe("resolveSearchQuery", () => {
     assert.equal(result.suggestions[0]?.lemma.text, "beber");
   });
 
-  it("orders ambiguous results by manual and confidence priority", async () => {
-    const imported = lemma(
-      "lemma-bank-imported",
+  it("orders equivalent ambiguous results by stable lemma IDs", async () => {
+    const first = lemma(
+      "lemma-bank-a",
       "banco",
       Language.PT,
       PartOfSpeech.NOUN,
     );
-    const manual = {
-      ...lemma(
-        "lemma-bank-manual",
-        "banco",
-        Language.PT,
-        PartOfSpeech.NOUN,
-      ),
-      confidence: 65,
-      sourceQuality: 65,
-      isManualOverride: true,
-    };
+    const second = lemma(
+      "lemma-bank-b",
+      "banco",
+      Language.PT,
+      PartOfSpeech.NOUN,
+    );
     const result = await resolveSearchQuery("banco", {
       ...testSource,
       async findLemmasByNormalizedText() {
-        return [imported, manual];
+        return [second, first];
       },
       async findConjugationsByNormalizedForm() {
         return [];
@@ -212,7 +205,7 @@ describe("resolveSearchQuery", () => {
     assert.equal(result.kind, "ambiguous");
     assert.deepEqual(
       result.matches.map((match) => match.lemma.id),
-      ["lemma-bank-manual", "lemma-bank-imported"],
+      ["lemma-bank-a", "lemma-bank-b"],
     );
   });
 });
@@ -323,33 +316,52 @@ describe("rankSuggestions", () => {
     );
   });
 
-  it("uses confidence to break equivalent suggestion ties", () => {
+  it("uses lemma IDs to break otherwise equivalent suggestion ties", () => {
     const suggestions = rankSuggestions(
       "casa",
-      [suggestion(casa), suggestion(trustedCasa)],
+      [suggestion(alternateCasa), suggestion(casa)],
       10,
     );
 
     assert.deepEqual(
       suggestions.map((candidate) => candidate.lemma.id),
-      ["lemma-casa-trusted", "lemma-casa"],
+      ["lemma-casa", "lemma-casa-alternate"],
     );
   });
 
-  it("keeps the best duplicate candidate for a lemma and display form", () => {
-    const importedBebo = formSuggestion("bebo", beber, "Imported form.", "alias");
-    const curatedBebo = {
-      ...formSuggestion("bebo", beber, "Curated form.", "conjugation"),
-      confidence: 95,
-      sourceQuality: 95,
-      isManualOverride: true,
-    };
+  it("prefers conjugation metadata for duplicate forms in either input order", () => {
+    const aliasBebo = formSuggestion("bebo", beber, "Alias form.", "alias");
+    const conjugationBebo = formSuggestion(
+      "bebo",
+      beber,
+      "First-person singular present indicative.",
+      "conjugation",
+    );
 
-    const suggestions = rankSuggestions("bebo", [importedBebo, curatedBebo], 10);
+    for (const candidates of [
+      [aliasBebo, conjugationBebo],
+      [conjugationBebo, aliasBebo],
+    ]) {
+      const suggestions = rankSuggestions("bebo", candidates, 10);
+
+      assert.equal(suggestions.length, 1);
+      assert.equal(suggestions[0]?.description, conjugationBebo.description);
+      assert.equal(suggestions[0]?.formSource, "conjugation");
+    }
+  });
+
+  it("keeps a direct lemma over an alias when their suggestion scores tie", () => {
+    const suggestions = rankSuggestions(
+      "eber",
+      [
+        formSuggestion("beber", beber, "Alias form.", "alias"),
+        suggestion(beber),
+      ],
+      10,
+    );
 
     assert.equal(suggestions.length, 1);
-    assert.equal(suggestions[0]?.description, "Curated form.");
-    assert.equal(suggestions[0]?.formSource, "conjugation");
+    assert.equal(suggestions[0]?.source, "lemma");
   });
 
   it("includes close fuzzy matches and filters distant candidates", () => {
@@ -443,9 +455,6 @@ const conjugations: SearchConjugationMatch[] = [
     person: "first",
     number: "singular",
     description: "eu bebo",
-    confidence: 50,
-    sourceQuality: 50,
-    isManualOverride: false,
   },
   {
     id: "conjugation-como",
@@ -457,9 +466,6 @@ const conjugations: SearchConjugationMatch[] = [
     person: "first",
     number: "singular",
     description: "eu como",
-    confidence: 50,
-    sourceQuality: 50,
-    isManualOverride: false,
   },
 ];
 
@@ -498,9 +504,6 @@ const suggestionCandidates: SearchSuggestionCandidate[] = [
     source: "form",
     formSource: "alias",
     description: "First-person singular present indicative of beber.",
-    confidence: 50,
-    sourceQuality: 50,
-    isManualOverride: false,
     lemma: beber,
   },
 ];
@@ -523,9 +526,6 @@ function lemma(
     slug: `${normalizedText}-${partOfSpeech.toLocaleLowerCase()}`,
     gender: null,
     shortDefinition,
-    confidence: 50,
-    sourceQuality: 50,
-    isManualOverride: false,
   };
 }
 
@@ -541,9 +541,6 @@ function alias(
     normalizedTerm: normalizeSearchTerm(term),
     language: lemmaValue.language,
     description,
-    confidence: 50,
-    sourceQuality: 50,
-    isManualOverride: false,
     lemma: lemmaValue,
   };
 }
@@ -555,9 +552,6 @@ function suggestion(lemmaValue: SearchLemma): SearchSuggestionCandidate {
     source: "lemma",
     formSource: null,
     description: null,
-    confidence: lemmaValue.confidence,
-    sourceQuality: lemmaValue.sourceQuality,
-    isManualOverride: lemmaValue.isManualOverride,
     lemma: lemmaValue,
   };
 }
@@ -574,9 +568,6 @@ function formSuggestion(
     source: "form",
     formSource,
     description,
-    confidence: 50,
-    sourceQuality: 50,
-    isManualOverride: false,
     lemma: lemmaValue,
   };
 }

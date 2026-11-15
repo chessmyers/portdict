@@ -9,9 +9,6 @@ export type SearchLemma = {
   slug: string;
   gender: Gender | null;
   shortDefinition: string | null;
-  confidence: number;
-  sourceQuality: number;
-  isManualOverride: boolean;
 };
 
 export type SearchMorphology = {
@@ -26,9 +23,6 @@ export type SearchMorphology = {
 
 export type SearchConjugationMatch = SearchMorphology & {
   id: string;
-  confidence: number;
-  sourceQuality: number;
-  isManualOverride: boolean;
   lemma: SearchLemma;
 };
 
@@ -38,9 +32,6 @@ export type SearchAliasMatch = {
   normalizedTerm: string;
   language: Language;
   description: string | null;
-  confidence: number;
-  sourceQuality: number;
-  isManualOverride: boolean;
   lemma: SearchLemma;
 };
 
@@ -50,9 +41,6 @@ export type SearchSuggestionCandidate = {
   source: "lemma" | "form";
   formSource: "alias" | "conjugation" | null;
   description: string | null;
-  confidence: number;
-  sourceQuality: number;
-  isManualOverride: boolean;
   lemma: SearchLemma;
 };
 
@@ -79,9 +67,6 @@ export type SearchMatch = {
   normalizedMatchedText: string;
   description: string | null;
   morphology: SearchMorphology | null;
-  confidence: number;
-  sourceQuality: number;
-  isManualOverride: boolean;
 };
 
 export type SearchSuggestion = {
@@ -92,9 +77,6 @@ export type SearchSuggestion = {
   description: string | null;
   lemma: SearchLemma;
   score: number;
-  confidence: number;
-  sourceQuality: number;
-  isManualOverride: boolean;
 };
 
 export type SearchResolutionResult =

@@ -29,6 +29,21 @@ enum Gender {
   COMMON
 }
 
+enum FormKind {
+  INFLECTION
+  DIMINUTIVE
+  AUGMENTATIVE
+  SUPERLATIVE
+  SPELLING_VARIANT
+  ABBREVIATION
+}
+
+enum GrammaticalNumber {
+  SINGULAR
+  PLURAL
+  BOTH
+}
+
 enum PortugueseUsageRegion {
   BRAZIL
   PORTUGAL
@@ -59,11 +74,6 @@ model Lemma {
   gender           Gender?
   isIrregular      Boolean?
   usageLabels      UsageLabel[]           @default([])
-  source           String?
-  confidence       Int                    @default(50)
-  sourceQuality    Int                    @default(50)
-  isManualOverride Boolean                @default(false)
-  attribution      String?
   notes            String?
   createdAt        DateTime               @default(now())
   updatedAt        DateTime               @updatedAt
@@ -80,7 +90,6 @@ model Lemma {
   @@index([language])
   @@index([language, normalizedText])
   @@index([slug])
-  @@index([source])
 }
 
 model LemmaImage {
@@ -101,24 +110,22 @@ model LemmaImage {
 }
 
 model SearchAlias {
-  id               String   @id @default(cuid())
+  id               String             @id @default(cuid())
   term             String
   normalizedTerm   String
   language         Language
   description      String?
-  source           String?
-  confidence       Int      @default(50)
-  sourceQuality    Int      @default(50)
-  isManualOverride Boolean  @default(false)
-  attribution      String?
+  // Forms use aliases; other search aliases can omit grammatical metadata.
+  formKind         FormKind?
+  gender           Gender?
+  number           GrammaticalNumber?
   lemmaId          String
-  lemma            Lemma    @relation(fields: [lemmaId], references: [id], onDelete: Cascade)
-  createdAt        DateTime @default(now())
+  lemma            Lemma              @relation(fields: [lemmaId], references: [id], onDelete: Cascade)
+  createdAt        DateTime           @default(now())
 
   @@index([term, language])
   @@index([normalizedTerm, language])
   @@index([lemmaId])
-  @@index([source])
 }
 
 model Definition {
@@ -127,19 +134,14 @@ model Definition {
   lemma            Lemma                  @relation(fields: [lemmaId], references: [id], onDelete: Cascade)
   textEn           String                 @map("text")
   textPt           String?
+  notes            String?
   order            Int                    @default(0)
   usageLabels      UsageLabel[]           @default([])
-  source           String?
-  confidence       Int                    @default(50)
-  sourceQuality    Int                    @default(50)
-  isManualOverride Boolean                @default(false)
-  attribution      String?
   examples         ExampleSentence[]
   translations     Translation[]
   createdAt        DateTime               @default(now())
 
   @@index([lemmaId])
-  @@index([source])
 }
 
 model Translation {
@@ -156,18 +158,12 @@ model Translation {
   context          String?
   order            Int                    @default(0)
   usageLabels      UsageLabel[]           @default([])
-  source           String?
-  confidence       Int                    @default(50)
-  sourceQuality    Int                    @default(50)
-  isManualOverride Boolean                @default(false)
-  attribution      String?
   createdAt        DateTime               @default(now())
 
   @@index([sourceLemmaId])
   @@index([definitionId])
   @@index([targetLemmaId])
   @@index([language, normalizedText])
-  @@index([source])
 }
 
 model ExampleSentence {
@@ -176,17 +172,11 @@ model ExampleSentence {
   normalizedPortuguese String       @default("")
   english              String
   normalizedEnglish    String       @default("")
-  source               String?
-  confidence           Int          @default(50)
-  sourceQuality        Int          @default(50)
-  isManualOverride     Boolean      @default(false)
-  attribution          String?
   definitionId         String
   definition           Definition   @relation(fields: [definitionId], references: [id], onDelete: Cascade)
   createdAt            DateTime     @default(now())
 
   @@index([definitionId])
-  @@index([source])
 }
 
 model ConjugationForm {
@@ -201,11 +191,6 @@ model ConjugationForm {
   number           String?
   usageRegion      PortugueseUsageRegion?
   description      String?
-  source           String?
-  confidence       Int                    @default(50)
-  sourceQuality    Int                    @default(50)
-  isManualOverride Boolean                @default(false)
-  attribution      String?
   createdAt        DateTime               @default(now())
 
   @@index([form])
@@ -213,5 +198,4 @@ model ConjugationForm {
   @@index([lemmaId])
   @@index([lemmaId, mood, tense])
   @@index([normalizedForm, mood, tense])
-  @@index([source])
 }

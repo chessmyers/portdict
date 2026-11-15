@@ -10,19 +10,11 @@ const lemmaSelect = {
   partOfSpeech: true,
   slug: true,
   gender: true,
-  confidence: true,
-  sourceQuality: true,
-  isManualOverride: true,
   definitions: {
     select: {
       textEn: true,
     },
-    orderBy: [
-      { isManualOverride: "desc" },
-      { confidence: "desc" },
-      { sourceQuality: "desc" },
-      { order: "asc" },
-    ],
+    orderBy: [{ order: "asc" }],
     take: 1,
   },
 } satisfies Prisma.LemmaSelect;
@@ -34,7 +26,7 @@ export const prismaSearchDataSource: SearchDataSource = {
     const lemmas = await prisma.lemma.findMany({
       where: { normalizedText },
       select: lemmaSelect,
-      orderBy: qualityOrderBy([{ language: "asc" }, { text: "asc" }]),
+      orderBy: [{ language: "asc" }, { text: "asc" }],
     });
 
     return lemmas.map(toSearchLemma);
@@ -52,14 +44,11 @@ export const prismaSearchDataSource: SearchDataSource = {
         person: true,
         number: true,
         description: true,
-        confidence: true,
-        sourceQuality: true,
-        isManualOverride: true,
         lemma: {
           select: lemmaSelect,
         },
       },
-      orderBy: qualityOrderBy([{ mood: "asc" }, { tense: "asc" }]),
+      orderBy: [{ mood: "asc" }, { tense: "asc" }],
     });
 
     return conjugations.map((conjugation) => ({
@@ -77,14 +66,11 @@ export const prismaSearchDataSource: SearchDataSource = {
         normalizedTerm: true,
         language: true,
         description: true,
-        confidence: true,
-        sourceQuality: true,
-        isManualOverride: true,
         lemma: {
           select: lemmaSelect,
         },
       },
-      orderBy: qualityOrderBy([{ language: "asc" }, { term: "asc" }]),
+      orderBy: [{ language: "asc" }, { term: "asc" }],
     });
 
     return aliases.map((alias) => ({
@@ -116,7 +102,7 @@ export const prismaSearchDataSource: SearchDataSource = {
         },
         select: lemmaSelect,
         take: candidateLimit,
-        orderBy: qualityOrderBy([{ normalizedText: "asc" }, { text: "asc" }]),
+        orderBy: [{ normalizedText: "asc" }, { text: "asc" }],
       }),
       prisma.searchAlias.findMany({
         where: {
@@ -126,7 +112,7 @@ export const prismaSearchDataSource: SearchDataSource = {
         },
         select: suggestionAliasSelect,
         take: candidateLimit,
-        orderBy: qualityOrderBy([{ normalizedTerm: "asc" }, { term: "asc" }]),
+        orderBy: [{ normalizedTerm: "asc" }, { term: "asc" }],
       }),
       prisma.conjugationForm.findMany({
         where: {
@@ -136,7 +122,7 @@ export const prismaSearchDataSource: SearchDataSource = {
         },
         select: suggestionConjugationSelect,
         take: candidateLimit,
-        orderBy: qualityOrderBy([{ normalizedForm: "asc" }, { form: "asc" }]),
+        orderBy: [{ normalizedForm: "asc" }, { form: "asc" }],
       }),
       prisma.lemma.findMany({
         where: {
@@ -146,7 +132,7 @@ export const prismaSearchDataSource: SearchDataSource = {
         },
         select: lemmaSelect,
         take: candidateLimit,
-        orderBy: qualityOrderBy([{ normalizedText: "asc" }, { text: "asc" }]),
+        orderBy: [{ normalizedText: "asc" }, { text: "asc" }],
       }),
       prisma.searchAlias.findMany({
         where: {
@@ -156,7 +142,7 @@ export const prismaSearchDataSource: SearchDataSource = {
         },
         select: suggestionAliasSelect,
         take: candidateLimit,
-        orderBy: qualityOrderBy([{ normalizedTerm: "asc" }, { term: "asc" }]),
+        orderBy: [{ normalizedTerm: "asc" }, { term: "asc" }],
       }),
       prisma.conjugationForm.findMany({
         where: {
@@ -166,22 +152,22 @@ export const prismaSearchDataSource: SearchDataSource = {
         },
         select: suggestionConjugationSelect,
         take: candidateLimit,
-        orderBy: qualityOrderBy([{ normalizedForm: "asc" }, { form: "asc" }]),
+        orderBy: [{ normalizedForm: "asc" }, { form: "asc" }],
       }),
       prisma.lemma.findMany({
         select: lemmaSelect,
         take: fallbackLimit,
-        orderBy: qualityOrderBy([{ normalizedText: "asc" }, { text: "asc" }]),
+        orderBy: [{ normalizedText: "asc" }, { text: "asc" }],
       }),
       prisma.searchAlias.findMany({
         select: suggestionAliasSelect,
         take: fallbackLimit,
-        orderBy: qualityOrderBy([{ normalizedTerm: "asc" }, { term: "asc" }]),
+        orderBy: [{ normalizedTerm: "asc" }, { term: "asc" }],
       }),
       prisma.conjugationForm.findMany({
         select: suggestionConjugationSelect,
         take: fallbackLimit,
-        orderBy: qualityOrderBy([{ normalizedForm: "asc" }, { form: "asc" }]),
+        orderBy: [{ normalizedForm: "asc" }, { form: "asc" }],
       }),
     ]);
 
@@ -215,9 +201,6 @@ function toSearchLemma(lemma: SelectedLemma): SearchLemma {
     slug: lemma.slug,
     gender: lemma.gender,
     shortDefinition: definition?.textEn ?? null,
-    confidence: lemma.confidence,
-    sourceQuality: lemma.sourceQuality,
-    isManualOverride: lemma.isManualOverride,
   };
 }
 
@@ -230,9 +213,6 @@ function toLemmaSuggestionCandidate(lemma: SelectedLemma) {
     source: "lemma" as const,
     formSource: null,
     description: null,
-    confidence: searchLemma.confidence,
-    sourceQuality: searchLemma.sourceQuality,
-    isManualOverride: searchLemma.isManualOverride,
     lemma: searchLemma,
   };
 }
@@ -241,9 +221,6 @@ const suggestionAliasSelect = {
   term: true,
   normalizedTerm: true,
   description: true,
-  confidence: true,
-  sourceQuality: true,
-  isManualOverride: true,
   lemma: {
     select: lemmaSelect,
   },
@@ -253,9 +230,6 @@ const suggestionConjugationSelect = {
   form: true,
   normalizedForm: true,
   description: true,
-  confidence: true,
-  sourceQuality: true,
-  isManualOverride: true,
   lemma: {
     select: lemmaSelect,
   },
@@ -266,9 +240,6 @@ function aliasToSuggestionCandidate(
     term: string;
     normalizedTerm: string;
     description: string | null;
-    confidence: number;
-    sourceQuality: number;
-    isManualOverride: boolean;
     lemma: SelectedLemma;
   },
 ) {
@@ -278,9 +249,6 @@ function aliasToSuggestionCandidate(
     source: "form" as const,
     formSource: "alias" as const,
     description: alias.description,
-    confidence: alias.confidence,
-    sourceQuality: alias.sourceQuality,
-    isManualOverride: alias.isManualOverride,
     lemma: toSearchLemma(alias.lemma),
   };
 }
@@ -290,9 +258,6 @@ function conjugationToSuggestionCandidate(
     form: string;
     normalizedForm: string;
     description: string | null;
-    confidence: number;
-    sourceQuality: number;
-    isManualOverride: boolean;
     lemma: SelectedLemma;
   },
 ) {
@@ -302,18 +267,6 @@ function conjugationToSuggestionCandidate(
     source: "form" as const,
     formSource: "conjugation" as const,
     description: conjugation.description,
-    confidence: conjugation.confidence,
-    sourceQuality: conjugation.sourceQuality,
-    isManualOverride: conjugation.isManualOverride,
     lemma: toSearchLemma(conjugation.lemma),
   };
-}
-
-function qualityOrderBy<T extends object>(orderBy: T[]) {
-  return [
-    { isManualOverride: "desc" as const },
-    { confidence: "desc" as const },
-    { sourceQuality: "desc" as const },
-    ...orderBy,
-  ];
 }

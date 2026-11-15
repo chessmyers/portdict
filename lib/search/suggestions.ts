@@ -1,6 +1,5 @@
 import { buildLemmaHref } from "@/lib/routes";
 import { normalizeSearchTerm } from "./normalize";
-import { compareSearchQuality } from "./quality";
 import { isSearchQueryTooLong } from "./validation";
 import type {
   SearchDataSource,
@@ -115,12 +114,7 @@ export function rankSuggestions(
     };
     const existing = suggestionsByKey.get(key);
 
-    if (
-      !existing ||
-      suggestion.score < existing.score ||
-      (suggestion.score === existing.score &&
-        compareSearchQuality(suggestion, existing) < 0)
-    ) {
+    if (!existing || compareSuggestions(suggestion, existing) < 0) {
       suggestionsByKey.set(key, suggestion);
     }
   }
@@ -174,12 +168,6 @@ function compareSuggestions(a: SearchSuggestion, b: SearchSuggestion) {
     return scoreDifference;
   }
 
-  const qualityDifference = compareSearchQuality(a, b);
-
-  if (qualityDifference !== 0) {
-    return qualityDifference;
-  }
-
   const languageDifference = a.lemma.language.localeCompare(b.lemma.language);
 
   if (languageDifference !== 0) {
@@ -192,7 +180,19 @@ function compareSuggestions(a: SearchSuggestion, b: SearchSuggestion) {
     return textDifference;
   }
 
-  return a.lemma.partOfSpeech.localeCompare(b.lemma.partOfSpeech);
+  return (
+    a.lemma.partOfSpeech.localeCompare(b.lemma.partOfSpeech) ||
+    a.lemma.id.localeCompare(b.lemma.id) ||
+    suggestionPriority(b) - suggestionPriority(a)
+  );
+}
+
+function suggestionPriority(suggestion: SearchSuggestion) {
+  if (suggestion.source === "lemma") {
+    return 2;
+  }
+
+  return suggestion.formSource === "conjugation" ? 1 : 0;
 }
 
 function levenshteinDistance(a: string, b: string) {

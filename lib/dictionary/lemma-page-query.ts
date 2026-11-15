@@ -9,13 +9,13 @@ type LemmaPageData = Prisma.LemmaGetPayload<{
 const lemmaPageInclude = {
   image: true,
   definitions: {
-    orderBy: qualityOrderBy([{ order: "asc" }]),
+    orderBy: [{ order: "asc" }],
     include: {
       examples: {
-        orderBy: qualityOrderBy([{ portuguese: "asc" }]),
+        orderBy: [{ portuguese: "asc" }],
       },
       translations: {
-        orderBy: qualityOrderBy([{ order: "asc" }, { text: "asc" }]),
+        orderBy: [{ order: "asc" }, { text: "asc" }],
         include: {
           targetLemma: {
             select: {
@@ -29,25 +29,16 @@ const lemmaPageInclude = {
     },
   },
   aliases: {
-    orderBy: qualityOrderBy([{ term: "asc" }]),
+    orderBy: [{ term: "asc" }],
   },
   conjugations: {
-    orderBy: qualityOrderBy([
+    orderBy: [
       { mood: "asc" },
       { tense: "asc" },
       { form: "asc" },
-    ]),
+    ],
   },
 } satisfies Prisma.LemmaInclude;
-
-function qualityOrderBy<T extends object>(orderBy: T[]) {
-  return [
-    { isManualOverride: "desc" as const },
-    { confidence: "desc" as const },
-    { sourceQuality: "desc" as const },
-    ...orderBy,
-  ];
-}
 
 export async function findLemmaForPage(
   language: Language,
@@ -80,7 +71,7 @@ export async function findLemmaForPage(
     },
     include: lemmaPageInclude,
     take: 2,
-    orderBy: qualityOrderBy([{ partOfSpeech: "asc" }, { text: "asc" }]),
+    orderBy: [{ partOfSpeech: "asc" }, { text: "asc" }],
   });
 
   return cleanMatches.length === 1 ? cleanMatches[0] : null;
