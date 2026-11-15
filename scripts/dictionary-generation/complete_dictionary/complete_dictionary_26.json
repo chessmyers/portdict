@@ -51993,6 +51993,14 @@
     "language": "PT",
     "partOfSpeech": "NOUN",
     "gender": "FEMININE",
+    "forms": [
+      {
+        "form": "copras",
+        "formKind": "INFLECTION",
+        "gender": "FEMININE",
+        "number": "PLURAL"
+      }
+    ],
     "senses": [
       {
         "key": "pt-copra-noun-sense-001",
@@ -52014,32 +52022,12 @@
           }
         ],
         "usageLabels": []
-      }
-    ],
-    "forms": [
+      },
       {
-        "form": "copras",
-        "formKind": "INFLECTION",
-        "gender": "FEMININE",
-        "number": "PLURAL"
-      }
-    ]
-  },
-  {
-    "key": "pt-copra-noun-literary",
-    "text": "copra",
-    "language": "PT",
-    "partOfSpeech": "NOUN",
-    "gender": "FEMININE",
-    "usageLabels": [
-      "TECHNICAL"
-    ],
-    "senses": [
-      {
-        "key": "pt-copra-noun-literary-sense-001",
-        "definitionEn": "A stanza, usually of four or six lines, in troubadour poetry meant to be sung.",
-        "definitionPt": "Estrofe de poesia trovadoresca destinada ao canto, geralmente de quatro ou seis versos.",
-        "order": 1,
+        "key": "pt-copra-noun-sense-002",
+        "definitionEn": "A stanza, usually of four or six lines, used in troubadour poetry intended for singing.",
+        "definitionPt": "Estrofe, geralmente de quatro ou seis versos, usada em poesia trovadoresca destinada ao canto; copla.",
+        "order": 2,
         "translations": [
           {
             "text": "stanza",
@@ -52054,13 +52042,15 @@
             "english": "The first stanza of the song has four lines."
           }
         ],
-        "usageLabels": []
+        "usageLabels": [
+          "TECHNICAL"
+        ]
       },
       {
-        "key": "pt-copra-noun-literary-sense-002",
-        "definitionEn": "A short poem using this type of stanza, usually meant to be sung.",
-        "definitionPt": "Composição poética breve que usa esse tipo de estrofe, geralmente destinada ao canto.",
-        "order": 2,
+        "key": "pt-copra-noun-sense-003",
+        "definitionEn": "A short poem composed using this type of stanza.",
+        "definitionPt": "Composição poética breve formada por esse tipo de estrofe; copla.",
+        "order": 3,
         "translations": [
           {
             "text": "short lyric poem",
@@ -52072,20 +52062,15 @@
         "examples": [
           {
             "portuguese": "O manuscrito reúne várias copras de trovadores medievais.",
-            "english": "The manuscript brings together several short lyric poems by medieval troubadours."
+            "english": "The manuscript contains several short lyric poems by medieval troubadours."
           }
         ],
-        "usageLabels": []
+        "usageLabels": [
+          "TECHNICAL"
+        ]
       }
     ],
-    "forms": [
-      {
-        "form": "copras",
-        "formKind": "INFLECTION",
-        "gender": "FEMININE",
-        "number": "PLURAL"
-      }
-    ]
+    "notes": "In the sense of a short poem, copra is more often used in the plural."
   },
   {
     "key": "pt-coprofilia-noun",

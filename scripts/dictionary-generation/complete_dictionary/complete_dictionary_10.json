@@ -45317,15 +45317,15 @@
     ]
   },
   {
-    "key": "pt-as-adjective",
+    "key": "pt-as-pronoun",
     "text": "as",
     "language": "PT",
     "partOfSpeech": "PRONOUN",
     "senses": [
       {
-        "key": "pt-as-adjective-sense-001",
-        "definitionEn": "feminine plural form of the personal pronoun o, used as a direct object",
-        "definitionPt": "forma feminina plural do pronome pessoal o, usada como complemento direto",
+        "key": "pt-as-pronoun-sense-001",
+        "definitionEn": "Feminine plural direct-object pronoun referring to people or things previously mentioned or understood.",
+        "definitionPt": "Forma feminina plural do pronome pessoal o, usada como complemento direto para retomar pessoas ou coisas mencionadas ou subentendidas.",
         "order": 1,
         "translations": [
           {
@@ -45340,34 +45340,8 @@
             "portuguese": "Eu as encontrei ontem.",
             "english": "I found them yesterday."
           }
-        ]
-      }
-    ]
-  },
-  {
-    "key": "pt-as-pronoun",
-    "text": "as",
-    "language": "PT",
-    "partOfSpeech": "PRONOUN",
-    "senses": [
-      {
-        "key": "pt-as-pronoun-sense-001",
-        "definitionEn": "Feminine plural direct-object pronoun referring to previously mentioned people or things.",
-        "definitionPt": "feminino plural de o (pronome), para a terceira pessoa do plural, feminino",
-        "order": 1,
-        "translations": [
-          {
-            "text": "them",
-            "language": "EN",
-            "order": 1
-          }
         ],
-        "examples": [
-          {
-            "portuguese": "As cartas chegaram, e eu li-as imediatamente.",
-            "english": "The letters arrived, and I read them immediately."
-          }
-        ]
+        "usageLabels": []
       }
     ]
   },

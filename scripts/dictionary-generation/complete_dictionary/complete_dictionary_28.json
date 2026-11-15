@@ -34208,14 +34208,12 @@
             "english": "This short film won an award at a festival."
           }
         ],
-        "usageLabels": [
-          "PORTUGAL"
-        ]
+        "usageLabels": ["PORTUGAL"]
       },
       {
         "key": "pt-curta-noun-feminine-sense-002",
-        "definitionEn": "A prostitute.",
-        "definitionPt": "Mulher que exerce a prostituição.",
+        "definitionEn": "A euphemistic term for a prostitute.",
+        "definitionPt": "Designação eufemística de uma mulher que exerce a prostituição.",
         "order": 2,
         "translations": [
           {
@@ -34227,12 +34225,13 @@
         ],
         "examples": [
           {
-            "portuguese": "Ele chamou a mulher de curta durante a discussão.",
-            "english": "He called the woman a whore during the argument."
+            "portuguese": "No relato, a mulher é identificada como uma curta.",
+            "english": "In the account, the woman is identified as a prostitute."
           }
         ],
         "usageLabels": [
-          "VULGAR"
+          "PORTUGAL",
+          "SLANG"
         ]
       }
     ],
@@ -34243,7 +34242,8 @@
         "gender": "FEMININE",
         "number": "PLURAL"
       }
-    ]
+    ],
+    "notes": "The prostitution sense is regional, recorded in Beira Alta, Portugal."
   },
   {
     "key": "pt-curta-noun-masculine",
@@ -34251,9 +34251,6 @@
     "language": "PT",
     "partOfSpeech": "NOUN",
     "gender": "MASCULINE",
-    "usageLabels": [
-      "BRAZIL"
-    ],
     "senses": [
       {
         "key": "pt-curta-noun-masculine-sense-001",
@@ -34274,7 +34271,7 @@
             "english": "This short film won an award at a festival."
           }
         ],
-        "usageLabels": []
+        "usageLabels": ["BRAZIL"]
       }
     ],
     "forms": [
