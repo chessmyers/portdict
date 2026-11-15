@@ -36,11 +36,6 @@ type DefinitionsSectionProps = {
   image?: DefinitionImage | null;
 };
 
-type TranslationItemProps = {
-  translation: DefinitionTranslation;
-  index: number;
-};
-
 const DefinitionIllustration = ({ image }: { image: DefinitionImage }) => (
   <figure className="mx-auto flex w-full max-w-40 flex-col items-center gap-3 text-center">
     {/* Database image URLs may point to multiple approved providers. */}
@@ -93,32 +88,57 @@ const BilingualDefinition = ({
   </div>
 );
 
-const TranslationItem = ({ translation, index }: TranslationItemProps) => (
-  <div className="grid grid-cols-[1.25rem_minmax(0,1fr)] gap-2 py-4 first:pt-0 last:pb-0">
-    <span
-      aria-hidden="true"
-      className="pt-1 font-serif text-lg font-semibold text-muted-foreground"
-    >
-      {String.fromCharCode(97 + index)}.
-    </span>
-    <div className="flex min-w-0 flex-wrap items-center gap-3">
-      <div className="flex min-w-0 flex-wrap items-baseline gap-x-2 gap-y-1">
-        <h4
-          lang={translation.language === "PT" ? "pt-BR" : "en"}
-          className="wrap-break-word min-w-0 font-serif text-2xl font-semibold leading-none text-primary"
+const TranslationsList = ({
+  translations,
+}: {
+  translations: readonly DefinitionTranslation[];
+}) => {
+  const groups = new Map<
+    DefinitionTranslation["language"],
+    DefinitionTranslation[]
+  >();
+
+  for (const translation of translations) {
+    const group = groups.get(translation.language);
+
+    if (group) {
+      group.push(translation);
+    } else {
+      groups.set(translation.language, [translation]);
+    }
+  }
+
+  return (
+    <div className="space-y-3">
+      {Array.from(groups, ([language, group]) => (
+        <div
+          key={language}
+          className="grid min-w-0 grid-cols-[auto_minmax(0,1fr)] items-start gap-3 sm:gap-4"
         >
-          {translation.text}
-        </h4>
-        {translation.context ? (
-          <span className="wrap-break-word text-sm leading-5 text-muted-foreground">
-            ({translation.context})
-          </span>
-        ) : null}
-      </div>
-      <LanguagePill language={translation.language} />
+          <LanguagePill language={language} />
+          <h4
+            lang={language === "PT" ? "pt-BR" : "en"}
+            className="wrap-break-word min-w-0 font-serif text-2xl font-semibold leading-snug text-primary sm:text-3xl"
+          >
+            {group.map((translation, index) => (
+              <span key={translation.id}>
+                {index > 0 ? (
+                  <span aria-hidden="true"> · </span>
+                ) : null}
+                {translation.text}
+                {translation.context ? (
+                  <span className="font-sans text-sm font-normal text-muted-foreground">
+                    {" "}({translation.context})
+                  </span>
+                ) : null}
+              </span>
+            ))}
+          </h4>
+        </div>
+      ))}
     </div>
-  </div>
-);
+  );
+};
 
 const DefinitionsSection = ({ senses, image }: DefinitionsSectionProps) => {
   return (
@@ -148,17 +168,7 @@ const DefinitionsSection = ({ senses, image }: DefinitionsSectionProps) => {
                   </h3>
                   <div className="min-w-0">
                     {sense.translations.length > 0 ? (
-                      <div className="divide-y divide-border">
-                        {sense.translations.map(
-                          (translation, translationIndex) => (
-                            <TranslationItem
-                              key={translation.id}
-                              translation={translation}
-                              index={translationIndex}
-                            />
-                          ),
-                        )}
-                      </div>
+                      <TranslationsList translations={sense.translations} />
                     ) : null}
 
                     <div
