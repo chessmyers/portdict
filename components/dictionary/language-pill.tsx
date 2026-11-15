@@ -4,7 +4,7 @@ import { Language } from "@prisma/client";
 
 const LANGUAGE_ICON_PATHS: Record<Language, string> = {
   EN: "/images/usaiconsmall.png",
-  PT: "/images/pticonsmall.png",
+  PT: "/images/pt-br-iconsmall.png",
 };
 
 type LanguagePillProps = {
