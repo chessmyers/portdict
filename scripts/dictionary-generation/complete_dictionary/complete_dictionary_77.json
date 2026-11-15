@@ -37420,6 +37420,7 @@
     "text": "pregação",
     "language": "PT",
     "partOfSpeech": "NOUN",
+    "gender": "FEMININE",
     "senses": [
       {
         "key": "pt-pregação-noun-sense-001",
@@ -37449,10 +37450,9 @@
         "usageLabels": []
       }
     ],
-    "gender": "FEMININE",
     "forms": [
       {
-        "form": "prega\u000065\u000065s",
+        "form": "pregações",
         "formKind": "INFLECTION",
         "gender": "FEMININE",
         "number": "PLURAL"
