@@ -66,7 +66,7 @@ const BilingualDefinition = ({
   definitionPt,
 }: {
   definitionEn: string;
-  definitionPt: string | null;
+  definitionPt: string;
 }) => (
   <div className="space-y-3">
     <div className="grid grid-cols-[auto_minmax(0,1fr)] items-start gap-3">

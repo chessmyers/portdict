@@ -62,13 +62,12 @@ type DefinitionExampleSeed = {
 };
 
 type TranslationSeed = {
-  sourceLemmaKey: LemmaKey;
   definitionKey: string;
   targetLemmaKey?: LemmaKey;
   text: string;
   language: Language;
   context?: string;
-  order?: number;
+  order: number;
   usageLabels?: UsageLabel[];
 };
 
@@ -403,30 +402,29 @@ const aliases: AliasSeed[] = [
 
 const translations: TranslationSeed[] = [
   {
-    sourceLemmaKey: "beber",
     definitionKey: "beber.consume-liquid",
     targetLemmaKey: "drink",
     text: "drink",
     language: Language.EN,
+    order: 1,
     context: "for liquids",
   },
   {
-    sourceLemmaKey: "beber",
     definitionKey: "beber.consume-alcohol",
     targetLemmaKey: "drink",
     text: "drink",
     language: Language.EN,
+    order: 1,
     context: "alcohol; often without an object",
   },
   {
-    sourceLemmaKey: "comer",
     definitionKey: "comer.consume-food",
     targetLemmaKey: "eat",
     text: "eat",
     language: Language.EN,
+    order: 1,
   },
   {
-    sourceLemmaKey: "casa",
     definitionKey: "casa.dwelling",
     targetLemmaKey: "house",
     text: "house",
@@ -435,7 +433,6 @@ const translations: TranslationSeed[] = [
     context: "a physical building",
   },
   {
-    sourceLemmaKey: "casa",
     definitionKey: "casa.dwelling",
     targetLemmaKey: "home",
     text: "home",
@@ -444,72 +441,72 @@ const translations: TranslationSeed[] = [
     context: "the place where someone lives or belongs",
   },
   {
-    sourceLemmaKey: "onibus",
     definitionKey: "onibus.passenger-vehicle",
     text: "bus",
     language: Language.EN,
+    order: 1,
   },
   {
-    sourceLemmaKey: "autocarro",
     definitionKey: "autocarro.passenger-vehicle",
     text: "bus",
     language: Language.EN,
+    order: 1,
   },
   {
-    sourceLemmaKey: "comoAdverb",
     definitionKey: "comoAdverb.manner",
     targetLemmaKey: "how",
     text: "how",
     language: Language.EN,
+    order: 1,
   },
   {
-    sourceLemmaKey: "comoConjunction",
     definitionKey: "comoConjunction.comparison",
     targetLemmaKey: "as",
     text: "as",
     language: Language.EN,
+    order: 1,
   },
   {
-    sourceLemmaKey: "drink",
     definitionKey: "drink.consume-liquid",
     targetLemmaKey: "beber",
     text: "beber",
     language: Language.PT,
+    order: 1,
   },
   {
-    sourceLemmaKey: "eat",
     definitionKey: "eat.consume-food",
     targetLemmaKey: "comer",
     text: "comer",
     language: Language.PT,
+    order: 1,
   },
   {
-    sourceLemmaKey: "house",
     definitionKey: "house.dwelling",
     targetLemmaKey: "casa",
     text: "casa",
     language: Language.PT,
+    order: 1,
   },
   {
-    sourceLemmaKey: "home",
     definitionKey: "home.place",
     targetLemmaKey: "casa",
     text: "casa",
     language: Language.PT,
+    order: 1,
   },
   {
-    sourceLemmaKey: "how",
     definitionKey: "how.manner",
     targetLemmaKey: "comoAdverb",
     text: "como",
     language: Language.PT,
+    order: 1,
   },
   {
-    sourceLemmaKey: "as",
     definitionKey: "as.role",
     targetLemmaKey: "comoConjunction",
     text: "como",
     language: Language.PT,
+    order: 1,
   },
 ];
 
@@ -1356,9 +1353,7 @@ async function createDefinitions(lemmaByKey: Map<LemmaKey, Lemma>) {
         examples: {
           create: examples.map((example) => ({
             portuguese: example.portuguese,
-            normalizedPortuguese: normalize(example.portuguese),
             english: example.english,
-            normalizedEnglish: normalize(example.english),
           })),
         },
       },
@@ -1397,17 +1392,10 @@ async function createTranslations(
   const created: Translation[] = [];
 
   for (const translation of translations) {
-    const sourceLemma = lemmaByKey.get(translation.sourceLemmaKey);
     const definition = definitionByKey.get(translation.definitionKey);
     const targetLemma = translation.targetLemmaKey
       ? lemmaByKey.get(translation.targetLemmaKey)
       : undefined;
-
-    if (!sourceLemma) {
-      throw new Error(
-        `Missing source lemma for translation ${translation.text}.`,
-      );
-    }
 
     if (!definition) {
       throw new Error(
@@ -1421,14 +1409,13 @@ async function createTranslations(
 
     const createdTranslation = await prisma.translation.create({
       data: {
-        sourceLemmaId: sourceLemma.id,
         definitionId: definition.id,
         targetLemmaId: targetLemma?.id,
         text: translation.text,
         normalizedText: normalize(translation.text),
         language: translation.language,
         context: translation.context,
-        order: translation.order ?? 1,
+        order: translation.order,
         usageLabels: translation.usageLabels ?? [],
       },
     });

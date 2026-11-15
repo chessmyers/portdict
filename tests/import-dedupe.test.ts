@@ -56,13 +56,11 @@ describe("import dedupe utilities", () => {
     );
     assert.equal(
       translationDedupeKey({
-        sourceLemmaId: "lemma-1",
         definitionId: "definition-1",
         text: "House",
         language: Language.EN,
       }),
       translationDedupeKey({
-        sourceLemmaId: "lemma-1",
         definitionId: "definition-1",
         text: " house ",
         language: Language.EN,

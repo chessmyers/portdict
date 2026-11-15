@@ -19,7 +19,7 @@ export type DefinitionSense = {
   id: string;
   order: number;
   textEn: string;
-  textPt: string | null;
+  textPt: string;
   usageLabels: readonly UsageLabel[];
   translations: readonly DefinitionTranslation[];
   examples: readonly DefinitionExample[];

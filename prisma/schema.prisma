@@ -79,7 +79,6 @@ model Lemma {
   updatedAt        DateTime               @updatedAt
   definitions      Definition[]
   aliases          SearchAlias[]
-  translations     Translation[]          @relation("SourceTranslations")
   translatedBy     Translation[]          @relation("TargetTranslations")
   conjugations     ConjugationForm[]
   image            LemmaImage?
@@ -133,9 +132,9 @@ model Definition {
   lemmaId          String
   lemma            Lemma                  @relation(fields: [lemmaId], references: [id], onDelete: Cascade)
   textEn           String                 @map("text")
-  textPt           String?
+  textPt           String
   notes            String?
-  order            Int                    @default(0)
+  order            Int
   usageLabels      UsageLabel[]           @default([])
   examples         ExampleSentence[]
   translations     Translation[]
@@ -146,21 +145,18 @@ model Definition {
 
 model Translation {
   id               String                 @id @default(cuid())
-  sourceLemmaId    String
-  definitionId     String?
+  definitionId     String
   targetLemmaId    String?
-  sourceLemma      Lemma                  @relation("SourceTranslations", fields: [sourceLemmaId], references: [id], onDelete: Cascade)
-  definition       Definition?            @relation(fields: [definitionId], references: [id], onDelete: Cascade)
+  definition       Definition             @relation(fields: [definitionId], references: [id], onDelete: Cascade)
   targetLemma      Lemma?                 @relation("TargetTranslations", fields: [targetLemmaId], references: [id], onDelete: SetNull)
   text             String
   normalizedText   String
   language         Language
   context          String?
-  order            Int                    @default(0)
+  order            Int
   usageLabels      UsageLabel[]           @default([])
   createdAt        DateTime               @default(now())
 
-  @@index([sourceLemmaId])
   @@index([definitionId])
   @@index([targetLemmaId])
   @@index([language, normalizedText])
@@ -169,9 +165,7 @@ model Translation {
 model ExampleSentence {
   id                   String       @id @default(cuid())
   portuguese           String
-  normalizedPortuguese String       @default("")
   english              String
-  normalizedEnglish    String       @default("")
   definitionId         String
   definition           Definition   @relation(fields: [definitionId], references: [id], onDelete: Cascade)
   createdAt            DateTime     @default(now())
