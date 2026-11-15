@@ -52,8 +52,8 @@ const WordHeaderCard = ({
 
   return (
     <header className="mb-8 rounded-xl border border-border bg-card p-6 sm:p-8">
-      <div className="flex flex-wrap items-start justify-between gap-4">
-        <div>
+      <div className="flex flex-col items-start justify-between gap-4 sm:flex-row">
+        <div className="min-w-0 flex-1">
           <div className="flex items-center gap-3 sm:gap-4">
             <h1 className="mt-1 font-serif text-5xl leading-none text-card-foreground sm:text-6xl">
               {lemma}
@@ -76,7 +76,7 @@ const WordHeaderCard = ({
             className="mt-2 block text-xl"
           />
         </div>
-        <div className="flex flex-wrap gap-2">
+        <div className="flex shrink-0 flex-wrap gap-2">
           <LanguagePill language={language} />
           <PartOfSpeechPill partOfSpeech={partOfSpeech} />
           {gender && <GenderPill gender={gender} />}
