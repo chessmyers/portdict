@@ -10269,45 +10269,12 @@
           }
         ],
         "usageLabels": []
-      }
-    ],
-    "forms": [
-      {
-        "form": "navalhas",
-        "formKind": "INFLECTION",
-        "gender": "FEMININE",
-        "number": "PLURAL"
       },
       {
-        "form": "navalhinha",
-        "formKind": "DIMINUTIVE",
-        "gender": "FEMININE",
-        "number": "SINGULAR"
-      },
-      {
-        "form": "navalhinhas",
-        "formKind": "DIMINUTIVE",
-        "gender": "FEMININE",
-        "number": "PLURAL"
-      }
-    ]
-  },
-  {
-    "key": "pt-navalha-noun-common",
-    "text": "navalha",
-    "language": "PT",
-    "partOfSpeech": "NOUN",
-    "gender": "COMMON",
-    "usageLabels": [
-      "INFORMAL",
-      "BRAZIL"
-    ],
-    "senses": [
-      {
-        "key": "pt-navalha-noun-common-sense-001",
+        "key": "pt-navalha-noun-sense-004",
         "definitionEn": "A bad or careless driver.",
         "definitionPt": "Pessoa que dirige mal ou sem o devido cuidado.",
-        "order": 1,
+        "order": 4,
         "translations": [
           {
             "text": "bad driver",
@@ -10328,10 +10295,32 @@
             "english": "That bad driver almost hit my car."
           }
         ],
-        "usageLabels": []
+        "usageLabels": [
+          "INFORMAL",
+          "BRAZIL"
+        ],
+        "genderOverride": "COMMON"
       }
     ],
     "forms": [
+      {
+        "form": "navalhas",
+        "formKind": "INFLECTION",
+        "gender": "FEMININE",
+        "number": "PLURAL"
+      },
+      {
+        "form": "navalhinha",
+        "formKind": "DIMINUTIVE",
+        "gender": "FEMININE",
+        "number": "SINGULAR"
+      },
+      {
+        "form": "navalhinhas",
+        "formKind": "DIMINUTIVE",
+        "gender": "FEMININE",
+        "number": "PLURAL"
+      },
       {
         "form": "navalhas",
         "formKind": "INFLECTION",

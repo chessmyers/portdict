@@ -13540,17 +13540,15 @@
     ]
   },
   {
-    "key": "pt-flete-noun-feminine",
+    "key": "pt-flete-noun",
     "text": "flete",
     "language": "PT",
     "partOfSpeech": "NOUN",
     "gender": "FEMININE",
-    "usageLabels": [
-      "MOZAMBIQUE"
-    ],
+    "usageLabels": [],
     "senses": [
       {
-        "key": "pt-flete-noun-feminine-sense-001",
+        "key": "pt-flete-noun-sense-001",
         "definitionEn": "An apartment.",
         "definitionPt": "Apartamento.",
         "order": 1,
@@ -13568,33 +13566,15 @@
             "english": "She lives in an apartment."
           }
         ],
-        "usageLabels": []
-      }
-    ],
-    "forms": [
+        "usageLabels": [
+          "MOZAMBIQUE"
+        ]
+      },
       {
-        "form": "fletes",
-        "formKind": "INFLECTION",
-        "gender": "FEMININE",
-        "number": "PLURAL"
-      }
-    ]
-  },
-  {
-    "key": "pt-flete-noun-masculine",
-    "text": "flete",
-    "language": "PT",
-    "partOfSpeech": "NOUN",
-    "gender": "MASCULINE",
-    "usageLabels": [
-      "BRAZIL"
-    ],
-    "senses": [
-      {
-        "key": "pt-flete-noun-masculine-sense-001",
+        "key": "pt-flete-noun-sense-002",
         "definitionEn": "A fine riding horse with elegant tack.",
         "definitionPt": "Cavalo de montaria de boa qualidade, equipado com arreios elegantes.",
-        "order": 1,
+        "order": 2,
         "translations": [
           {
             "text": "steed",
@@ -13609,15 +13589,18 @@
             "english": "The rider mounted a handsome steed."
           }
         ],
-        "usageLabels": ["BRAZIL"],
-        "notes": "Regional to Brazilian state of Rio Grande do Sul."
+        "usageLabels": [
+          "BRAZIL"
+        ],
+        "notes": "Regional to Brazilian state of Rio Grande do Sul.",
+        "genderOverride": "MASCULINE"
       }
     ],
     "forms": [
       {
         "form": "fletes",
         "formKind": "INFLECTION",
-        "gender": "MASCULINE",
+        "gender": "FEMININE",
         "number": "PLURAL"
       }
     ]
@@ -39618,6 +39601,12 @@
         "formKind": "DIMINUTIVE",
         "gender": "FEMININE",
         "number": "PLURAL"
+      },
+      {
+        "form": "fontes",
+        "formKind": "INFLECTION",
+        "gender": "MASCULINE",
+        "number": "PLURAL"
       }
     ],
     "senses": [
@@ -39838,32 +39827,12 @@
         "usageLabels": [
           "TECHNICAL"
         ]
-      }
-    ]
-  },
-  {
-    "key": "pt-fonte-noun-masculine",
-    "text": "fonte",
-    "language": "PT",
-    "partOfSpeech": "NOUN",
-    "gender": "MASCULINE",
-    "forms": [
+      },
       {
-        "form": "fontes",
-        "formKind": "INFLECTION",
-        "gender": "MASCULINE",
-        "number": "PLURAL"
-      }
-    ],
-    "usageLabels": [
-      "TECHNICAL"
-    ],
-    "senses": [
-      {
-        "key": "pt-fonte-noun-masculine-sense-001",
+        "key": "pt-fonte-noun-sense-009",
         "definitionEn": "Source code; especially used in the plural.",
         "definitionPt": "Código-fonte; usado sobretudo no plural.",
-        "order": 1,
+        "order": 9,
         "translations": [
           {
             "text": "source code",
@@ -39878,7 +39847,10 @@
             "english": "The program's source code was updated."
           }
         ],
-        "usageLabels": []
+        "usageLabels": [
+          "TECHNICAL"
+        ],
+        "genderOverride": "MASCULINE"
       }
     ]
   },

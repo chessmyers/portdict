@@ -25287,6 +25287,18 @@
         "formKind": "DIMINUTIVE",
         "gender": "FEMININE",
         "number": "PLURAL"
+      },
+      {
+        "form": "lamas",
+        "formKind": "INFLECTION",
+        "gender": "COMMON",
+        "number": "PLURAL"
+      },
+      {
+        "form": "lamas",
+        "formKind": "INFLECTION",
+        "gender": "MASCULINE",
+        "number": "PLURAL"
       }
     ],
     "senses": [
@@ -25367,32 +25379,12 @@
           "PORTUGAL"
         ],
         "notes": "Regional to Portuguese region of Trás-os-Montes."
-      }
-    ]
-  },
-  {
-    "key": "pt-lama-noun-common",
-    "text": "lama",
-    "language": "PT",
-    "partOfSpeech": "NOUN",
-    "gender": "COMMON",
-    "forms": [
+      },
       {
-        "form": "lamas",
-        "formKind": "INFLECTION",
-        "gender": "COMMON",
-        "number": "PLURAL"
-      }
-    ],
-    "usageLabels": [
-      "PORTUGAL"
-    ],
-    "senses": [
-      {
-        "key": "pt-lama-noun-common-sense-001",
+        "key": "pt-lama-noun-sense-004",
         "definitionEn": "A llama, a South American camelid with a long neck and woolly coat.",
         "definitionPt": "Lhama, mamífero camélido sul-americano de pescoço comprido e pelagem lanosa.",
-        "order": 1,
+        "order": 4,
         "translations": [
           {
             "text": "llama",
@@ -25407,30 +25399,16 @@
             "english": "The llama carried a load through the mountains."
           }
         ],
-        "usageLabels": []
-      }
-    ]
-  },
-  {
-    "key": "pt-lama-noun-masculine",
-    "text": "lama",
-    "language": "PT",
-    "partOfSpeech": "NOUN",
-    "gender": "MASCULINE",
-    "forms": [
+        "usageLabels": [
+          "PORTUGAL"
+        ],
+        "genderOverride": "COMMON"
+      },
       {
-        "form": "lamas",
-        "formKind": "INFLECTION",
-        "gender": "MASCULINE",
-        "number": "PLURAL"
-      }
-    ],
-    "senses": [
-      {
-        "key": "pt-lama-noun-masculine-sense-001",
+        "key": "pt-lama-noun-sense-005",
         "definitionEn": "A spiritual teacher in Tibetan Buddhism.",
         "definitionPt": "Mestre espiritual do budismo tibetano.",
-        "order": 1,
+        "order": 5,
         "translations": [
           {
             "text": "lama",
@@ -25445,7 +25423,8 @@
             "english": "The lama taught the principles of meditation."
           }
         ],
-        "usageLabels": []
+        "usageLabels": [],
+        "genderOverride": "MASCULINE"
       }
     ]
   },

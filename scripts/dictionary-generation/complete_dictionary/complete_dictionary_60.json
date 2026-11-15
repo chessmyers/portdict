@@ -43411,32 +43411,12 @@
           }
         ],
         "usageLabels": []
-      }
-    ],
-    "forms": [
+      },
       {
-        "form": "lides",
-        "formKind": "INFLECTION",
-        "gender": "FEMININE",
-        "number": "PLURAL"
-      }
-    ]
-  },
-  {
-    "key": "pt-lide-noun-masculine",
-    "text": "lide",
-    "language": "PT",
-    "partOfSpeech": "NOUN",
-    "gender": "MASCULINE",
-    "usageLabels": [
-      "TECHNICAL"
-    ],
-    "senses": [
-      {
-        "key": "pt-lide-noun-masculine-sense-001",
+        "key": "pt-lide-noun-sense-005",
         "definitionEn": "The opening section of a news article, usually the first paragraph, summarizing its main facts.",
         "definitionPt": "Parte inicial de uma notícia, geralmente o primeiro parágrafo, que resume os principais fatos.",
-        "order": 1,
+        "order": 5,
         "translations": [
           {
             "text": "lead",
@@ -43463,10 +43443,19 @@
             "english": "The lead summarizes the main facts of the report."
           }
         ],
-        "usageLabels": []
+        "usageLabels": [
+          "TECHNICAL"
+        ],
+        "genderOverride": "MASCULINE"
       }
     ],
     "forms": [
+      {
+        "form": "lides",
+        "formKind": "INFLECTION",
+        "gender": "FEMININE",
+        "number": "PLURAL"
+      },
       {
         "form": "lides",
         "formKind": "INFLECTION",

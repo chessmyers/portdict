@@ -34183,14 +34183,14 @@
     ]
   },
   {
-    "key": "pt-curta-noun-feminine",
+    "key": "pt-curta-noun",
     "text": "curta",
     "language": "PT",
     "partOfSpeech": "NOUN",
     "gender": "FEMININE",
     "senses": [
       {
-        "key": "pt-curta-noun-feminine-sense-001",
+        "key": "pt-curta-noun-sense-001",
         "definitionEn": "A short film.",
         "definitionPt": "Filme de curta-metragem.",
         "order": 1,
@@ -34208,10 +34208,12 @@
             "english": "This short film won an award at a festival."
           }
         ],
-        "usageLabels": ["PORTUGAL"]
+        "usageLabels": [
+          "PORTUGAL"
+        ]
       },
       {
-        "key": "pt-curta-noun-feminine-sense-002",
+        "key": "pt-curta-noun-sense-002",
         "definitionEn": "A euphemistic term for a prostitute.",
         "definitionPt": "Designação eufemística de uma mulher que exerce a prostituição.",
         "order": 2,
@@ -34233,30 +34235,12 @@
           "PORTUGAL",
           "SLANG"
         ]
-      }
-    ],
-    "forms": [
+      },
       {
-        "form": "curtas",
-        "formKind": "INFLECTION",
-        "gender": "FEMININE",
-        "number": "PLURAL"
-      }
-    ],
-    "notes": "The prostitution sense is regional, recorded in Beira Alta, Portugal."
-  },
-  {
-    "key": "pt-curta-noun-masculine",
-    "text": "curta",
-    "language": "PT",
-    "partOfSpeech": "NOUN",
-    "gender": "MASCULINE",
-    "senses": [
-      {
-        "key": "pt-curta-noun-masculine-sense-001",
+        "key": "pt-curta-noun-sense-003",
         "definitionEn": "A short film.",
         "definitionPt": "Filme de curta-metragem.",
-        "order": 1,
+        "order": 3,
         "translations": [
           {
             "text": "short film",
@@ -34271,17 +34255,21 @@
             "english": "This short film won an award at a festival."
           }
         ],
-        "usageLabels": ["BRAZIL"]
+        "usageLabels": [
+          "BRAZIL"
+        ],
+        "genderOverride": "MASCULINE"
       }
     ],
     "forms": [
       {
         "form": "curtas",
         "formKind": "INFLECTION",
-        "gender": "MASCULINE",
+        "gender": "FEMININE",
         "number": "PLURAL"
       }
-    ]
+    ],
+    "notes": "The prostitution sense is regional, recorded in Beira Alta, Portugal."
   },
   {
     "key": "pt-curte-noun",
