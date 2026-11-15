@@ -221,7 +221,7 @@ export function SearchBox({ defaultQuery = "" }: SearchBoxProps) {
               }
             }}
             onKeyDown={handleKeyDown}
-            placeholder="Try beber, casas, or como"
+            placeholder="Search in Portuguese or English"
             ref={inputRef}
             role="combobox"
             type="search"
