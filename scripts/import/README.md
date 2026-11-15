@@ -21,6 +21,11 @@ and field path. Resolve reported source errors separately; the importer never
 guesses a correction. Optional conjugation person, number, and description fields
 can contain explicit `null` values.
 
+Database-connected modes also check that PostgreSQL supports every enum value
+in the Prisma client before importing or verifying entries. If this check fails,
+apply the committed migrations with `npm.cmd run db:migrate:deploy`. A successful
+file-only dry run does not check the database schema.
+
 The final JSON summary includes SHA-256 hashes and source counts. Failed content
 validation also reports counts and hashes of the readable shards. If a file is
 unreadable or invalid JSON, its totals cannot be included. Save the output with

@@ -1,15 +1,44 @@
 import { randomUUID } from "node:crypto";
 import { Prisma, type PrismaClient } from "@prisma/client";
 import {
-  conjugationFields, entryMatches, formFields, graphInclude, lemmaFields,
+  conjugationFields, entryMatches, formFields, lemmaFields,
   senseFields, translationFields, type StoredEntry,
 } from "./content";
 import type { ImportEntry } from "./types";
 import { entrySlug } from "./validation";
 
 type Database = PrismaClient | Prisma.TransactionClient;
-export async function readGraphs(db: Database, entries: ImportEntry[]) {
-  return db.lemma.findMany({ where: { sourceKey: { in: entries.map((e) => e.key) } }, include: graphInclude });
+function groupBy<T>(rows: T[], key: (row: T) => string): Map<string, T[]> {
+  const groups = new Map<string, T[]>();
+  for (const row of rows) {
+    const group = groups.get(key(row)) ?? [];
+    group.push(row); groups.set(key(row), group);
+  }
+  return groups;
+}
+export async function readGraphs(db: Database, entries: ImportEntry[]): Promise<StoredEntry[]> {
+  // Prisma's nested includes can dispatch concurrent queries on a transaction's
+  // single pg connection. Read each collection sequentially instead.
+  const lemmas = await db.lemma.findMany({ where: { sourceKey: { in: entries.map((e) => e.key) } } });
+  if (!lemmas.length) return [];
+  const lemmaIds = lemmas.map((row) => row.id);
+  const definitions = await db.definition.findMany({ where: { lemmaId: { in: lemmaIds } } });
+  const definitionIds = definitions.map((row) => row.id);
+  const translations = await db.translation.findMany({ where: { definitionId: { in: definitionIds } } });
+  const examples = await db.exampleSentence.findMany({ where: { definitionId: { in: definitionIds } } });
+  const aliases = await db.searchAlias.findMany({ where: { lemmaId: { in: lemmaIds } } });
+  const conjugations = await db.conjugationForm.findMany({ where: { lemmaId: { in: lemmaIds } } });
+  const translationsBySense = groupBy(translations, (row) => row.definitionId);
+  const examplesBySense = groupBy(examples, (row) => row.definitionId);
+  const definitionsByLemma = groupBy(definitions.map((row) => ({
+    ...row, translations: translationsBySense.get(row.id) ?? [], examples: examplesBySense.get(row.id) ?? [],
+  })), (row) => row.lemmaId);
+  const aliasesByLemma = groupBy(aliases, (row) => row.lemmaId);
+  const conjugationsByLemma = groupBy(conjugations, (row) => row.lemmaId);
+  return lemmas.map((row) => ({
+    ...row, definitions: definitionsByLemma.get(row.id) ?? [],
+    aliases: aliasesByLemma.get(row.id) ?? [], conjugations: conjugationsByLemma.get(row.id) ?? [],
+  }));
 }
 export async function checkOwnership(db: Database, entries: ImportEntry[], existing: StoredEntry[]) {
   const byKey = new Map(existing.map((r) => [r.sourceKey, r]));
@@ -27,10 +56,15 @@ export async function checkOwnership(db: Database, entries: ImportEntry[], exist
   const senseOwners = new Map(entries.flatMap((entry) => entry.senses.map((sense) => [sense.key, entry.key] as const)));
   const definitions = await db.definition.findMany({
     where: { sourceKey: { in: [...senseOwners.keys()] } },
-    select: { sourceKey: true, lemma: { select: { sourceKey: true } } },
+    select: { sourceKey: true, lemmaId: true },
   });
+  const definitionLemmas = definitions.length ? await db.lemma.findMany({
+    where: { id: { in: [...new Set(definitions.map((row) => row.lemmaId))] } },
+    select: { id: true, sourceKey: true },
+  }) : [];
+  const definitionLemmaKeys = new Map(definitionLemmas.map((row) => [row.id, row.sourceKey]));
   for (const row of definitions) {
-    if (row.lemma.sourceKey !== senseOwners.get(row.sourceKey!)) {
+    if (definitionLemmaKeys.get(row.lemmaId) !== senseOwners.get(row.sourceKey!)) {
       throw new Error(`${row.sourceKey}: sense key belongs to another database lemma`);
     }
   }

@@ -2,6 +2,7 @@ import { PrismaClient } from "@prisma/client";
 import { PrismaPg } from "@prisma/adapter-pg";
 import { Client } from "pg";
 import { differencePaths, entryMatches, expectedContent, storedContent } from "./content";
+import { assertDatabaseEnums } from "./database-validation";
 import { DirectoryValidationError, entryBatches, validateDirectory } from "./files";
 import { checkOwnership, readGraphs, writeBatch, type BatchResult } from "./store";
 import type { ImportOptions, Manifest } from "./types";
@@ -56,6 +57,8 @@ export async function runImport(
     lock.on("error", () => { lockLost = true; });
     lock.on("end", () => { lockLost = true; });
     const checkLock = () => { if (lockLost) throw new Error("Importer lock connection was lost; stop and rerun"); };
+    await assertDatabaseEnums(lock);
+    progress("Database enum compatibility checked");
     const recordMismatch = (key: string, detail: string) => {
       summary.mismatches++;
       if (summary.details.length < 20) summary.details.push(`${key}: ${detail}`);

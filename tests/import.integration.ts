@@ -33,11 +33,24 @@ test("PostgreSQL importer integration", async (t) => {
     house.senses.push({ ...structuredClone(house.senses[0]), key: `${house.key}-sense-002`, order: 2 });
     const verb = fixtureEntry("pt-beber-verb", "beber");
     verb.partOfSpeech = "VERB"; delete verb.gender; verb.isIrregular = false;
+    verb.usageLabels = ["VULGAR"];
+    verb.senses[0].usageLabels = ["VULGAR"];
+    verb.senses[0].translations[0].usageLabels = ["VULGAR"];
     verb.conjugations = [{ form: "bebo", mood: "indicative", tense: "present", person: "first", number: "singular", usageRegion: "BRAZIL", description: null }];
     const entries = [house, fixtureEntry("pt-avó-noun", "avó"), fixtureEntry("pt-avô-noun", "avô"),
       fixtureEntry("pt-lama-noun", "lama"), fixtureEntry("pt-lama-noun-common", "lama"), verb];
     const directory = await fixture(entries);
     const run = (mode: "import" | "verify" | "update" = "import") => runImport({ directory, mode }, connectionString);
+    await t.test("enum drift is rejected before writes with an actionable migration error", async () => {
+      await sql.query(`ALTER TYPE "UsageLabel" RENAME VALUE 'VULGAR' TO 'IMPORT_TEST_MISSING_VULGAR'`);
+      try {
+        await assert.rejects(run(), (e: unknown) => e instanceof ImportFailure
+          && e.summary?.inserted === 0 && /UsageLabel.VULGAR.*db:migrate:deploy/.test(e.message));
+        assert.equal(await prisma.lemma.count(), 0);
+      } finally {
+        await sql.query(`ALTER TYPE "UsageLabel" RENAME VALUE 'IMPORT_TEST_MISSING_VULGAR' TO 'VULGAR'`);
+      }
+    });
     await t.test("invalid source data fails before any database writes and all shards are checked", async () => {
       const invalid = structuredClone(entries); invalid[0].forms![0].form = "bad\0form";
       await writeFixture(directory, invalid);
@@ -57,6 +70,10 @@ test("PostgreSQL importer integration", async (t) => {
       const sense = await prisma.definition.findUniqueOrThrow({ where: { sourceKey: house.senses[0].key }, include: { translations: true } });
       assert.equal(sense.textPt, "Uma habitação."); assert.deepEqual(sense.usageLabels, ["INFORMAL"]);
       assert.equal(sense.translations[0].context, "dwelling"); assert.equal(sense.translations[0].targetLemmaId, null);
+      const vulgar = await prisma.lemma.findUniqueOrThrow({ where: { sourceKey: verb.key }, include: graphInclude });
+      assert.deepEqual(vulgar.usageLabels, ["VULGAR"]);
+      assert.deepEqual(vulgar.definitions[0].usageLabels, ["VULGAR"]);
+      assert.deepEqual(vulgar.definitions[0].translations[0].usageLabels, ["VULGAR"]);
     });
     const original = await prisma.lemma.findUniqueOrThrow({ where: { sourceKey: house.key }, include: graphInclude });
     await prisma.lemma.update({ where: { id: original.id }, data: { slug: "existing-house-url" } });
