@@ -3,7 +3,6 @@ import type {
   DefinitionSense,
   DefinitionTranslation,
 } from "@/lib/dictionary/types";
-import { Badge } from "@/components/ui/badge";
 import LanguagePill from "./language-pill";
 
 type ExampleBlockProps = {
@@ -65,9 +64,9 @@ const BilingualDefinition = ({
 }) => (
   <div className="space-y-3">
     <div className="grid grid-cols-[auto_minmax(0,1fr)] items-start gap-3">
-      <Badge variant="outline" className="mt-0.5 min-w-9 px-2">
-        EN
-      </Badge>
+      <span className="text-sm font-medium leading-7 text-muted-foreground">
+        English
+      </span>
       <p className="wrap-break-word text-pretty text-base leading-relaxed text-card-foreground">
         {definitionEn}
       </p>
@@ -77,9 +76,9 @@ const BilingualDefinition = ({
         lang="pt-BR"
         className="grid grid-cols-[auto_minmax(0,1fr)] items-start gap-3"
       >
-        <Badge variant="outline" className="mt-0.5 min-w-9 px-2">
-          PT
-        </Badge>
+        <span className="text-sm font-medium leading-7 text-muted-foreground">
+          Português
+        </span>
         <p className="wrap-break-word text-pretty text-base leading-relaxed text-card-foreground">
           {definitionPt}
         </p>
