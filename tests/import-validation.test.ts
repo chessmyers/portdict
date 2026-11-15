@@ -1,330 +1,105 @@
 import assert from "node:assert/strict";
+import { rm, unlink, writeFile } from "node:fs/promises";
+import path from "node:path";
 import { describe, it } from "node:test";
-import { parseNormalizedLexicalDataset } from "@/scripts/import/validation";
+import { parseArguments, redactError } from "../scripts/import/cli";
+import { entryBatches, validateDirectory } from "../scripts/import/files";
+import { entrySlug, parseEntries } from "../scripts/import/validation";
+import { runImport } from "../scripts/import/runner";
+import { fixtureDirectory, fixtureEntry, writeFixture } from "./helpers/import-fixtures";
 
-const dataset = {
-  schemaVersion: 2,
-  source: {
-    sourceId: "test-source",
-    name: "Test source",
-    attribution: "Test data.",
-  },
-  lexemes: [
-    {
-      key: "pt-casa-noun",
-      text: "casa",
-      language: "PT",
-      partOfSpeech: "NOUN",
-      gender: "FEMININE",
-      senses: [
-        {
-          key: "dwelling",
-          definitionEn: "A place where someone lives.",
-          definitionPt: "Um lugar onde alguém mora.",
-          translations: [
-            {
-              text: "house",
-              language: "EN",
-              order: 1,
-            },
-          ],
-          examples: [
-            {
-              portuguese: "A casa e tranquila.",
-              english: "The house is quiet.",
-            },
-          ],
-        },
-      ],
-    },
-  ],
-};
-
-describe("normalized import validation", () => {
-  it("accepts abbreviation forms and preserves their kind", () => {
-    const abbreviationDataset = {
-      ...dataset,
-      lexemes: [
-        {
-          key: "pt-senhor-noun",
-          text: "senhor",
-          language: "PT",
-          partOfSpeech: "NOUN",
-          forms: [{ form: "Sr.", formKind: "ABBREVIATION" }],
-        },
-      ],
-    };
-
-    const parsed = parseNormalizedLexicalDataset(abbreviationDataset);
-    assert.equal(parsed.lexemes[0].forms?.[0].formKind, "ABBREVIATION");
+describe("finished dictionary validation", () => {
+  it("preserves source strings, metadata, and nullable conjugation coordinates", () => {
+    const entry = fixtureEntry("pt-águar-verb", " águar ");
+    entry.partOfSpeech = "VERB"; delete entry.gender; entry.isIrregular = true;
+    entry.conjugations = [{ form: "águo", mood: "indicative", tense: "present", person: null, number: null, description: null, usageRegion: "BRAZIL" }];
+    const result = parseEntries([entry], "test.json")[0];
+    assert.equal(result.text, " águar ");
+    assert.equal(result.conjugations![0].description, null);
+    assert.equal(entrySlug(result), "águar-verb");
+    assert.deepEqual(result.senses[0], { ...entry.senses[0] });
   });
-
-  it("accepts existing form kinds and forms without a kind", () => {
-    const formsDataset = {
-      ...dataset,
-      lexemes: [
-        {
-          ...dataset.lexemes[0],
-          forms: [
-            { form: "casas", formKind: "INFLECTION" },
-            { form: "casinha", formKind: "DIMINUTIVE" },
-            { form: "casão", formKind: "AUGMENTATIVE" },
-            { form: "casas" },
-          ],
-        },
-        {
-          key: "pt-afetivo-adjective",
-          text: "afetivo",
-          language: "PT",
-          partOfSpeech: "ADJECTIVE",
-          forms: [
-            { form: "afectivo", formKind: "SPELLING_VARIANT" },
-            { form: "afetivíssimo", formKind: "SUPERLATIVE" },
-          ],
-        },
-      ],
-    };
-
-    assert.doesNotThrow(() => parseNormalizedLexicalDataset(formsDataset));
+  it("reports precise locations for invalid and unknown fields", () => {
+    const changes: Array<[(e: Record<string, unknown>) => void, RegExp]> = [
+      [(e) => { e.source = "old-source"; }, /test.json\[0\]\.source: unknown field/],
+      [(e) => { e.gender = "VARIABLE"; }, /pt-casa-noun.*gender/],
+      [(e) => { e.text = " "; }, /\.text: must be a nonempty string/],
+      [(e) => { e.isIrregular = false; }, /isIrregular/],
+      [(e) => { e.senses = []; }, /senses: must be a nonempty array/],
+      [(e) => { e.text = "bad\0text"; }, /must not contain NUL/],
+    ];
+    for (const [change, expected] of changes) {
+      const entry = structuredClone(fixtureEntry()) as unknown as Record<string, unknown>;
+      change(entry); assert.throws(() => parseEntries([entry], "test.json"), expected);
+    }
+    const entry = fixtureEntry();
+    entry.senses[0].translations.push({ ...entry.senses[0].translations[0] });
+    assert.throws(() => parseEntries([entry], "test.json"), /duplicate order/);
+    entry.senses[0].translations.pop(); entry.senses[0].examples[0].english = "";
+    assert.throws(() => parseEntries([entry], "test.json"), /examples\[0\]\.english/);
+    entry.senses[0].examples = []; assert.throws(() => parseEntries([entry], "test.json"), /examples/);
   });
-
-  it("rejects unknown and non-string form kinds", () => {
-    for (const formKind of ["UNKNOWN", "abbreviation", null, 1, ["ABBREVIATION"]]) {
-      const invalidDataset = {
-        ...dataset,
-        lexemes: [{ ...dataset.lexemes[0], forms: [{ form: "casas", formKind }] }],
-      };
-
-      assert.throws(
-        () => parseNormalizedLexicalDataset(invalidDataset),
-        /forms\[0\]\.formKind must be one of/,
-      );
+  it("preserves accented and homograph slugs and rejects unsafe keys", () => {
+    assert.notEqual(entrySlug(fixtureEntry("pt-avó-noun")), entrySlug(fixtureEntry("pt-avô-noun")));
+    assert.notEqual(entrySlug(fixtureEntry("pt-lama-noun")), entrySlug(fixtureEntry("pt-lama-noun-common")));
+    for (const key of ["en-casa-noun", "pt-bad/slug", "pt-bad%2fslug", `pt-${"x".repeat(161)}`]) {
+      assert.throws(() => parseEntries([fixtureEntry(key)], "test.json"), /key/);
     }
   });
-
-  it("accepts senses with a Portuguese-English example pair", () => {
-    assert.doesNotThrow(() => parseNormalizedLexicalDataset(dataset));
+  it("requires exactly 100 shards, detects global duplicates and changed files", async () => {
+    const directory = await fixtureDirectory([fixtureEntry()]);
+    try {
+      const manifest = await validateDirectory(directory);
+      assert.equal(manifest.files.length, 100);
+      assert.deepEqual(manifest.counts, { lemmas: 1, senses: 1, translations: 1, examples: 1, forms: 1, conjugations: 0 });
+      await writeFixture(directory, [fixtureEntry()], 2);
+      await assert.rejects(validateDirectory(directory), /duplicate entry key/);
+      const other = fixtureEntry("pt-outra-noun"); other.senses[0].key = fixtureEntry().senses[0].key;
+      await writeFixture(directory, [other], 2);
+      await assert.rejects(validateDirectory(directory), /duplicate sense key/);
+      await writeFixture(directory, [], 2);
+      await writeFixture(directory, [fixtureEntry("pt-outra-noun")]);
+      await assert.rejects(async () => { for await (const batch of entryBatches(manifest)) void batch; }, /changed after validation/);
+      await writeFile(path.join(directory, "extra.json"), "[]");
+      await assert.rejects(validateDirectory(directory), /Unexpected JSON files: extra.json/);
+      await unlink(path.join(directory, "complete_dictionary_100.json"));
+      await assert.rejects(validateDirectory(directory), /Missing: complete_dictionary_100.json/);
+    } finally { await rm(directory, { recursive: true, force: true }); }
   });
-
-  it("rejects senses without a bilingual example", () => {
-    const withoutExamples = structuredClone(dataset);
-    withoutExamples.lexemes[0].senses[0].examples = [];
-
-    assert.throws(
-      () => parseNormalizedLexicalDataset(withoutExamples),
-      /must contain at least one Portuguese-English example pair/,
-    );
+  it("dry-run requires no database connection", async () => {
+    const directory = await fixtureDirectory([fixtureEntry()]);
+    try {
+      const summary = await runImport({ directory, mode: "dry-run" }, undefined);
+      assert.equal(summary.status, "success"); assert.equal(summary.inserted, 0);
+      assert.equal(summary.counts.lemmas, 1); assert.equal(summary.files[0].sha256.length, 64);
+    } finally { await rm(directory, { recursive: true, force: true }); }
   });
-
-  it("requires translation examples to be placed on the sense", () => {
-    const withTranslationExample = structuredClone(dataset) as unknown as {
-      lexemes: Array<{
-        senses: Array<{
-          translations: Array<{
-            examples?: Array<{ portuguese: string; english: string }>;
-          }>;
-        }>;
-      }>;
-    };
-    withTranslationExample.lexemes[0].senses[0].translations[0].examples = [
-      {
-        portuguese: "Esta casa parece um lar.",
-        english: "This house feels like a home.",
-      },
-    ];
-
-    assert.throws(
-      () => parseNormalizedLexicalDataset(withTranslationExample),
-      /translations\[0\]\.examples must be placed on the containing sense/,
-    );
+  it("reports errors across all shards with source counts and zero writes", async () => {
+    const bad = fixtureEntry(); bad.forms![0].form = "bad\0form";
+    const directory = await fixtureDirectory([bad]);
+    try {
+      const other = fixtureEntry("pt-other-noun"); other.senses[0].examples[0].english = "";
+      await writeFixture(directory, [other], 100);
+      await assert.rejects(runImport({ directory, mode: "dry-run" }, undefined), (e: unknown) => {
+        const error = e as { summary?: { files: unknown[]; counts: { lemmas: number }; inserted: number; mismatches: number; status: string } };
+        assert.equal(error.summary?.status, "failed"); assert.equal(error.summary?.files.length, 100);
+        assert.equal(error.summary?.counts.lemmas, 2); assert.equal(error.summary?.inserted, 0);
+        assert.equal(error.summary?.mismatches, 2); return true;
+      });
+    } finally { await rm(directory, { recursive: true, force: true }); }
   });
-
-  it("requires both English and Portuguese definitions", () => {
-    const withoutPortugueseDefinition = structuredClone(dataset);
-    delete (
-      withoutPortugueseDefinition.lexemes[0].senses[0] as {
-        definitionPt?: string;
-      }
-    ).definitionPt;
-
-    assert.throws(
-      () => parseNormalizedLexicalDataset(withoutPortugueseDefinition),
-      /definitionPt must be a non-empty string/,
-    );
+});
+describe("importer CLI", () => {
+  it("accepts four modes and rejects ambiguous arguments", () => {
+    assert.deepEqual(parseArguments(["data"]), { directory: "data", mode: "import" });
+    for (const mode of ["dry-run", "verify", "update"]) assert.equal(parseArguments([`--${mode}`, "data"]).mode, mode);
+    for (const args of [[], ["--verify"], ["a", "b"], ["a", "--replace-source"], ["a", "--update", "--verify"], ["a", "--verify", "--verify"]]) {
+      assert.throws(() => parseArguments(args));
+    }
   });
-
-  it("accepts verb irregularity and translation order", () => {
-    const verbDataset = structuredClone(dataset) as unknown as {
-      lexemes: Array<{
-        partOfSpeech: string;
-        isIrregular?: boolean;
-      }>;
-    };
-    verbDataset.lexemes[0].partOfSpeech = "VERB";
-    delete (verbDataset.lexemes[0] as { gender?: string }).gender;
-    verbDataset.lexemes[0].isIrregular = false;
-
-    assert.doesNotThrow(() => parseNormalizedLexicalDataset(verbDataset));
-  });
-
-  it("rejects irregularity on non-verbs", () => {
-    const nounDataset = structuredClone(dataset) as unknown as {
-      lexemes: Array<{ isIrregular?: boolean }>;
-    };
-    nounDataset.lexemes[0].isIrregular = false;
-
-    assert.throws(
-      () => parseNormalizedLexicalDataset(nounDataset),
-      /isIrregular is only valid for verbs/,
-    );
-  });
-
-  it("rejects unknown gender values and gender on non-nouns", () => {
-    const unknownGender = structuredClone(dataset);
-    unknownGender.lexemes[0].gender = "VARIABLE";
-
-    assert.throws(
-      () => parseNormalizedLexicalDataset(unknownGender),
-      /gender must be one of MASCULINE, FEMININE, COMMON/,
-    );
-
-    const adjectiveGender = structuredClone(dataset);
-    adjectiveGender.lexemes[0].partOfSpeech = "ADJECTIVE";
-
-    assert.throws(
-      () => parseNormalizedLexicalDataset(adjectiveGender),
-      /gender is only valid for nouns/,
-    );
-  });
-
-  it("rejects invalid translation order", () => {
-    const invalidOrder = structuredClone(dataset);
-    invalidOrder.lexemes[0].senses[0].translations[0].order = -1;
-
-    assert.throws(
-      () => parseNormalizedLexicalDataset(invalidOrder),
-      /order must be a positive integer/,
-    );
-  });
-
-  it("accepts regional usage on Portuguese lemmas and senses", () => {
-    const regionalDataset = structuredClone(dataset) as unknown as {
-      lexemes: Array<{
-        usageRegion?: string;
-        senses: Array<{ usageRegion?: string }>;
-      }>;
-    };
-    regionalDataset.lexemes[0].usageRegion = "BRAZIL";
-    regionalDataset.lexemes[0].senses[0].usageRegion = "PORTUGAL";
-
-    assert.doesNotThrow(() =>
-      parseNormalizedLexicalDataset(regionalDataset),
-    );
-  });
-
-  it("accepts regional usage on Portuguese translations", () => {
-    const regionalDataset = structuredClone(dataset) as unknown as {
-      lexemes: Array<{
-        senses: Array<{
-          translations: Array<{
-            language: string;
-            usageRegion?: string;
-          }>;
-        }>;
-      }>;
-    };
-    const translation =
-      regionalDataset.lexemes[0].senses[0].translations[0];
-    translation.language = "PT";
-    translation.usageRegion = "PORTUGAL";
-
-    assert.doesNotThrow(() =>
-      parseNormalizedLexicalDataset(regionalDataset),
-    );
-  });
-
-  it("accepts usage labels on senses and translations", () => {
-    const labeledDataset = structuredClone(dataset) as unknown as {
-      lexemes: Array<{
-        senses: Array<{
-          usageLabels?: string[];
-          translations: Array<{ language: string; usageLabels?: string[] }>;
-        }>;
-      }>;
-    };
-    const sense = labeledDataset.lexemes[0].senses[0];
-    sense.usageLabels = ["PORTUGAL", "INFORMAL"];
-    sense.translations[0].language = "PT";
-    sense.translations[0].usageLabels = ["BRAZIL"];
-
-    assert.doesNotThrow(() => parseNormalizedLexicalDataset(labeledDataset));
-  });
-
-  it("rejects unknown, duplicate, and misplaced usage labels", () => {
-    const invalidDataset = structuredClone(dataset) as unknown as {
-      lexemes: Array<{
-        language: string;
-        senses: Array<{ usageLabels?: string[] }>;
-      }>;
-    };
-    invalidDataset.lexemes[0].senses[0].usageLabels = ["REGIONAL"];
-    assert.throws(
-      () => parseNormalizedLexicalDataset(invalidDataset),
-      /usageLabels\[0\] must be one of/,
-    );
-
-    invalidDataset.lexemes[0].senses[0].usageLabels = ["RARE", "RARE"];
-    assert.throws(
-      () => parseNormalizedLexicalDataset(invalidDataset),
-      /usageLabels contains duplicate RARE/,
-    );
-
-    invalidDataset.lexemes[0].language = "EN";
-    invalidDataset.lexemes[0].senses[0].usageLabels = ["PORTUGAL"];
-    assert.throws(
-      () => parseNormalizedLexicalDataset(invalidDataset),
-      /usageLabels\[0\] is only valid for Portuguese/,
-    );
-  });
-
-  it("rejects unknown usage regions and labels on English content", () => {
-    const unknownRegion = structuredClone(dataset) as unknown as {
-      lexemes: Array<{ usageRegion?: string }>;
-    };
-    unknownRegion.lexemes[0].usageRegion = "GLOBAL";
-
-    assert.throws(
-      () => parseNormalizedLexicalDataset(unknownRegion),
-      /usageRegion must be one of BRAZIL, PORTUGAL/,
-    );
-
-    const englishTranslation = structuredClone(dataset) as unknown as {
-      lexemes: Array<{
-        senses: Array<{
-          translations: Array<{ usageRegion?: string }>;
-        }>;
-      }>;
-    };
-    englishTranslation.lexemes[0].senses[0].translations[0].usageRegion =
-      "BRAZIL";
-
-    assert.throws(
-      () => parseNormalizedLexicalDataset(englishTranslation),
-      /usageRegion is only valid for Portuguese translations/,
-    );
-
-    const englishSense = structuredClone(dataset) as unknown as {
-      lexemes: Array<{
-        language: string;
-        senses: Array<{ usageRegion?: string }>;
-      }>;
-    };
-    englishSense.lexemes[0].language = "EN";
-    englishSense.lexemes[0].senses[0].usageRegion = "PORTUGAL";
-
-    assert.throws(
-      () => parseNormalizedLexicalDataset(englishSense),
-      /usageRegion is only valid for senses of Portuguese lemmas/,
-    );
+  it("redacts URLs and encoded or decoded passwords", () => {
+    const url = "postgresql://user:private%21@localhost/db";
+    const result = redactError(`${url} private! private%21 postgresql://other:secret@server/db`, url);
+    assert.equal(result.includes("private"), false); assert.equal(result.includes("secret"), false);
   });
 });

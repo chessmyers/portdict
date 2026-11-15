@@ -18,3 +18,16 @@ PostgreSQL database that is safe for seeded test data.
 The browser suite verifies direct and inflected search, plural aliases,
 autocomplete selection, ambiguity selection, bilingual lemma details,
 conjugation rendering, validation, no-results, and not-found behavior.
+
+Importer unit tests run with `test:unit`. PostgreSQL importer tests run separately:
+
+```powershell
+# Requires a fresh, disposable local database named dictionary_import_test
+# or dictionary_import_test_<suffix>, supplied through IMPORT_TEST_DATABASE_URL.
+npm.cmd run test:import:integration
+```
+
+The importer integration suite never uses `DATABASE_URL`; it applies migrations
+to its explicitly configured test database and leaves fixture rows there.
+Use a new disposable database for each run. See the
+[importer guide](../scripts/import/README.md) for import and update behavior.
