@@ -14,6 +14,8 @@ test("the shared footer stays off the homepage and fits other pages on mobile", 
   const footer = page.getByRole("contentinfo");
 
   await expect(footer).toBeVisible();
+  await expect(footer.locator(".site-logo-light")).toBeVisible();
+  await expect(footer.locator(".site-logo-dark")).toBeHidden();
   await expect(
     footer.getByRole("link", { name: `${SITE_NAME} home` }),
   ).toBeVisible();
@@ -35,4 +37,19 @@ test("the shared footer stays off the homepage and fits other pages on mobile", 
       () => document.documentElement.scrollWidth <= window.innerWidth,
     ),
   ).toBe(true);
+
+  await page.getByRole("button", { name: "Switch to dark mode" }).click();
+
+  for (const region of [page.getByRole("banner"), footer]) {
+    await expect(region.locator(".site-logo-dark")).toBeVisible();
+    await expect(region.locator(".site-logo-light")).toBeHidden();
+    expect(
+      await region.locator(".site-logo-dark").evaluate(
+        (image: HTMLImageElement) =>
+          image.complete &&
+          image.naturalWidth >=
+            Math.ceil(image.getBoundingClientRect().width * window.devicePixelRatio),
+      ),
+    ).toBe(true);
+  }
 });

@@ -132,6 +132,14 @@
   display: block;
 }
 
+:root[data-theme="dark"] .site-logo-light {
+  display: none;
+}
+
+:root[data-theme="dark"] .site-logo-dark {
+  display: block;
+}
+
 html {
   background: var(--background);
 }

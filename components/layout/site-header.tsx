@@ -1,5 +1,6 @@
 import Link from "next/link";
 import HeaderNavigation from "@/components/layout/header-navigation";
+import SiteLogo from "@/components/layout/site-logo";
 import { SITE_DESCRIPTOR, SITE_NAME } from "@/lib/site";
 
 const SiteHeader = () => (
@@ -10,12 +11,7 @@ const SiteHeader = () => (
         aria-label={`${SITE_NAME} home`}
         className="group flex min-w-0 items-center gap-2 rounded-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary sm:gap-3"
       >
-        <span
-          aria-hidden="true"
-          className="flex size-8 shrink-0 items-center justify-center rounded-lg bg-primary text-xs font-bold tracking-wide text-primary-foreground transition-colors group-hover:bg-primary/85 sm:size-9"
-        >
-          PD
-        </span>
+        <SiteLogo className="size-8 sm:size-9" />
         <span className="min-w-0 leading-tight">
           <span className="block truncate font-serif text-base font-semibold text-card-foreground sm:text-lg">
             {SITE_NAME}

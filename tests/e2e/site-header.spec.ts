@@ -11,11 +11,14 @@ test("theme follows the system preference and persists an explicit choice", asyn
 
   const root = page.locator("html");
   const toggle = page.locator("[data-theme-toggle]");
+  const header = page.getByRole("banner");
 
   await expect(root).toHaveAttribute("data-theme", "light");
   await expect(toggle).toHaveAccessibleName("Switch to dark mode");
   await expect(toggle.locator(".theme-toggle-moon")).toBeVisible();
   await expect(toggle.locator(".theme-toggle-sun")).toBeHidden();
+  await expect(header.locator(".site-logo-light")).toBeVisible();
+  await expect(header.locator(".site-logo-dark")).toBeHidden();
 
   await page.emulateMedia({ colorScheme: "dark" });
   await page.reload();
@@ -25,10 +28,14 @@ test("theme follows the system preference and persists an explicit choice", asyn
   await expect(toggle).toHaveAccessibleName("Switch to light mode");
   await expect(toggle.locator(".theme-toggle-sun")).toBeVisible();
   await expect(toggle.locator(".theme-toggle-moon")).toBeHidden();
+  await expect(header.locator(".site-logo-dark")).toBeVisible();
+  await expect(header.locator(".site-logo-light")).toBeHidden();
 
   await toggle.click();
 
   await expect(root).toHaveAttribute("data-theme", "light");
+  await expect(header.locator(".site-logo-light")).toBeVisible();
+  await expect(header.locator(".site-logo-dark")).toBeHidden();
   await expect(
     page.getByRole("button", { name: "Switch to dark mode" }),
   ).toBeVisible();
@@ -55,9 +62,12 @@ test("desktop navigation opens the grammar menu and reaches a guide", async ({
   await page.setViewportSize({ width: 1280, height: 800 });
   await page.goto("/");
 
-  const homeLink = page.getByRole("link", { name: `${SITE_NAME} home` });
+  const homeLink = page
+    .getByRole("banner")
+    .getByRole("link", { name: `${SITE_NAME} home` });
   await expect(homeLink).toBeVisible();
-  await expect(homeLink.getByText("PD", { exact: true })).toBeVisible();
+  await expect(homeLink.locator(".site-logo-light")).toBeVisible();
+  await expect(homeLink.locator(".site-logo-dark")).toBeHidden();
   await expect(homeLink.getByText(SITE_NAME, { exact: true })).toBeVisible();
   await expect(
     homeLink.getByText(SITE_DESCRIPTOR, { exact: true }),
@@ -104,7 +114,9 @@ test("mobile navigation fits the viewport and closes on Escape", async ({
   await page.setViewportSize({ width: 375, height: 812 });
   await page.goto("/");
 
-  const homeLink = page.getByRole("link", { name: `${SITE_NAME} home` });
+  const homeLink = page
+    .getByRole("banner")
+    .getByRole("link", { name: `${SITE_NAME} home` });
   await expect(homeLink).toBeVisible();
   const descriptor = homeLink.getByText(SITE_DESCRIPTOR, { exact: true });
   await expect(descriptor).toBeVisible();

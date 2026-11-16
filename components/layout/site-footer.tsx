@@ -1,4 +1,5 @@
 import Link from "next/link";
+import SiteLogo from "@/components/layout/site-logo";
 import { HOW_TO_USE_PATH, getGuideByPath } from "@/lib/grammar/guides";
 import { SITE_DESCRIPTOR, SITE_NAME } from "@/lib/site";
 
@@ -31,12 +32,7 @@ const SiteFooter = () => (
             aria-label={`${SITE_NAME} home`}
             className="group inline-flex items-center gap-3 rounded-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
           >
-            <span
-              aria-hidden="true"
-              className="flex size-9 shrink-0 items-center justify-center rounded-lg bg-primary text-xs font-bold tracking-wide text-primary-foreground transition-colors group-hover:bg-primary/85"
-            >
-              PD
-            </span>
+            <SiteLogo />
             <span className="leading-tight">
               <span className="block font-serif text-lg font-semibold text-card-foreground">
                 {SITE_NAME}
