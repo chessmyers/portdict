@@ -35,7 +35,7 @@ const SearchNoExactMatchFound = ({
     {suggestions.length > 0 ? (
       <div className="mx-auto mt-8 max-w-3xl text-left">
         <p className="text-center leading-7 text-muted-foreground">
-          Try one of these nearby matches.
+          Try one of these nearby words.
         </p>
         <div className="mt-5 grid gap-3">
           {suggestions.map((suggestion) => (
