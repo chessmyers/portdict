@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { redirect } from "next/navigation";
+import GenderPill from "@/components/dictionary/gender-pill";
+import LanguagePill from "@/components/dictionary/language-pill";
+import PartOfSpeechPill from "@/components/dictionary/part-of-speech-pill";
 import { SearchBox } from "@/components/search/search-box";
 import SearchNoExactMatchFound, {
   SearchTips,
@@ -173,12 +176,9 @@ function MatchCard({
           </h2>
         </div>
         <div className="flex flex-wrap gap-2">
-          <span className="rounded-full bg-secondary px-2.5 py-1 text-xs font-semibold uppercase tracking-[0.08em] text-secondary-foreground">
-            {formatPartOfSpeech(match.lemma.partOfSpeech)}
-          </span>
-          <span className="rounded-full bg-primary/10 px-2.5 py-1 text-xs font-semibold uppercase tracking-[0.08em] text-primary">
-            {formatLanguage(match.lemma.language)}
-          </span>
+          <LanguagePill language={match.lemma.language} />
+          <PartOfSpeechPill partOfSpeech={match.lemma.partOfSpeech} />
+          {match.lemma.gender && <GenderPill gender={match.lemma.gender} />}
         </div>
       </div>
       <dl className="mt-4 grid min-w-0 gap-3 text-sm sm:grid-cols-3">
