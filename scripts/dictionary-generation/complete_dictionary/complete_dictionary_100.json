@@ -38054,38 +38054,17 @@
     ]
   },
   {
-    "key": "pt-ónibus-noun",
-    "text": "ónibus",
+    "key": "pt-ônibus-noun",
+    "text": "ônibus",
     "language": "PT",
     "partOfSpeech": "NOUN",
     "gender": "MASCULINE",
     "senses": [
       {
-        "key": "pt-ónibus-noun-sense-001",
-        "definitionEn": "A road vehicle designed for the collective transport of passengers.",
-        "definitionPt": "veículo rodoviário destinado ao transporte coletivo de passageiros",
+        "key": "pt-ônibus-noun-sense-001",
+        "definitionEn": "A large motor vehicle used to transport passengers along urban, intercity, or tourist routes.",
+        "definitionPt": "Veículo automóvel de grande porte destinado ao transporte coletivo de passageiros em percursos urbanos, rodoviários ou turísticos.",
         "order": 1,
-        "translations": [
-          {
-            "text": "bus",
-            "language": "EN",
-            "order": 1,
-            "usageLabels": []
-          }
-        ],
-        "examples": [
-          {
-            "portuguese": "O ónibus transportava passageiros pela cidade.",
-            "english": "The bus carried passengers around the city."
-          }
-        ],
-        "usageLabels": []
-      },
-      {
-        "key": "pt-ónibus-noun-sense-002",
-        "definitionEn": "A road vehicle for collective passenger transport, called a camioneta in some varieties of Portuguese.",
-        "definitionPt": "veículo rodoviário de transporte coletivo de passageiros, denominado camioneta em certas variedades do português",
-        "order": 2,
         "translations": [
           {
             "text": "bus",
@@ -38102,19 +38081,18 @@
         ],
         "examples": [
           {
-            "portuguese": "A camioneta ligava a aldeia à cidade.",
-            "english": "The bus connected the village to the city."
+            "portuguese": "Peguei o ônibus para ir ao trabalho.",
+            "english": "I took the bus to work."
           }
         ],
-        "usageLabels": [
-          "PORTUGAL"
-        ]
+        "usageRegion": "BRAZIL",
+        "usageLabels": []
       },
       {
-        "key": "pt-ónibus-noun-sense-003",
-        "definitionEn": "A passenger train that stops at every station along its route because it makes many stops.",
-        "definitionPt": "comboio de passageiros que, por ter muitas paragens, para em todas as estações do percurso",
-        "order": 3,
+        "key": "pt-ônibus-noun-sense-002",
+        "definitionEn": "A passenger train that stops at every station along its route.",
+        "definitionPt": "Trem ou comboio de passageiros que para em todas as estações do percurso.",
+        "order": 2,
         "translations": [
           {
             "text": "stopping train",
@@ -38131,22 +38109,22 @@
         ],
         "examples": [
           {
-            "portuguese": "O ónibus parava em todas as estações do percurso.",
-            "english": "The stopping train stopped at every station along the route."
+            "portuguese": "O ônibus ferroviário parava em todas as estações.",
+            "english": "The local train stopped at every station."
           }
         ],
         "usageLabels": [
-          "RARE"
+          "TECHNICAL"
         ]
       },
       {
-        "key": "pt-ónibus-noun-sense-004",
-        "definitionEn": "A horse-drawn carriage formerly used to carry passengers along a regular route.",
-        "definitionPt": "carruagem puxada por cavalos, usada antigamente para transportar passageiros por um percurso regular",
-        "order": 4,
+        "key": "pt-ônibus-noun-sense-003",
+        "definitionEn": "A horse-drawn public carriage formerly used to carry multiple passengers.",
+        "definitionPt": "Carruagem pública puxada por cavalos, usada antigamente para transportar vários passageiros.",
+        "order": 3,
         "translations": [
           {
-            "text": "stagecoach",
+            "text": "horse-drawn omnibus",
             "language": "EN",
             "order": 1,
             "usageLabels": []
@@ -38154,23 +38132,22 @@
         ],
         "examples": [
           {
-            "portuguese": "A diligência levava passageiros entre as duas localidades.",
-            "english": "The stagecoach carried passengers between the two towns."
+            "portuguese": "No século XIX, os passageiros viajavam em ônibus puxados por cavalos.",
+            "english": "In the nineteenth century, passengers traveled in horse-drawn omnibuses."
           }
         ],
-        "usageLabels": [
-          "ARCHAIC"
-        ]
+        "usageLabels": []
       }
     ],
     "forms": [
       {
-        "form": "ônibus",
+        "form": "ónibus",
         "formKind": "SPELLING_VARIANT",
         "gender": "MASCULINE",
         "number": "BOTH"
       }
-    ]
+    ],
+    "notes": "Ónibus is the Portuguese spelling; Portugal normally uses autocarro for the modern vehicle. Both spellings are unchanged in the plural."
   },
   {
     "key": "pt-ónus-noun",
