@@ -92,6 +92,10 @@ test("an ambiguity result can be opened as its intended lemma", async ({
 
   const comerMatch = page.locator('a[href="/pt/comer-verb?form=como"]');
   await expect(comerMatch).toHaveCount(1);
+  await expect(comerMatch.getByRole("heading", { name: "comer", exact: true })).toBeVisible();
+  await expect(comerMatch.getByText("Root lemma", { exact: true })).toBeVisible();
+  await expect(comerMatch.getByText("Matched form", { exact: true })).toBeVisible();
+  await expect(comerMatch.getByText("First-person singular", { exact: true })).toBeVisible();
   await comerMatch.click();
 
   await expect(page).toHaveURL(/\/pt\/comer-verb\?form=como$/);

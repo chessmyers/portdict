@@ -1,6 +1,30 @@
 import { prisma } from "@/lib/prisma";
 import type { Prisma } from "@prisma/client";
 import type { SearchDataSource, SearchLemma } from "./types";
+import type { MatchCardFormAlias } from "./match-card-forms";
+
+export function findMatchCardFormAliases(
+  lemmaIds: string[],
+): Promise<MatchCardFormAlias[]> {
+  return prisma.searchAlias.findMany({
+    where: {
+      lemmaId: { in: lemmaIds },
+      formKind: "INFLECTION",
+      OR: [
+        { number: { in: ["PLURAL", "BOTH"] } },
+        { gender: "FEMININE", number: "SINGULAR" },
+      ],
+    },
+    select: {
+      lemmaId: true,
+      term: true,
+      formKind: true,
+      gender: true,
+      number: true,
+    },
+    orderBy: [{ gender: "asc" }, { term: "asc" }],
+  });
+}
 
 const lemmaSelect = {
   id: true,
