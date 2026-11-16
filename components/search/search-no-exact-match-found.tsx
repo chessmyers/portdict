@@ -1,18 +1,19 @@
 import Image from "next/image";
-import Link from "next/link";
-import { ArrowRight, Languages, Lightbulb, Sprout, Type } from "lucide-react";
-import { formatPartOfSpeech } from "@/lib/dictionary/formatters";
-import { buildLemmaHref } from "@/lib/routes";
+import { Languages, Lightbulb, Sprout, Type } from "lucide-react";
+import MatchCard from "@/components/search/match-card";
 import type { SearchSuggestion } from "@/lib/search";
+import type { MatchCardForms } from "@/lib/search/match-card-forms";
 
 type SearchNoExactMatchFoundProps = {
   query: string;
   suggestions: SearchSuggestion[];
+  forms?: ReadonlyMap<string, MatchCardForms>;
 };
 
 const SearchNoExactMatchFound = ({
   query,
   suggestions,
+  forms,
 }: Readonly<SearchNoExactMatchFoundProps>) => (
   <section className="min-w-0 text-center">
     <Image
@@ -39,9 +40,10 @@ const SearchNoExactMatchFound = ({
         </p>
         <div className="mt-5 grid gap-3">
           {suggestions.map((suggestion) => (
-            <SuggestionCard
+            <MatchCard
               key={`${suggestion.lemma.id}:${suggestion.normalizedText}`}
               suggestion={suggestion}
+              forms={forms?.get(suggestion.lemma.id)}
             />
           ))}
         </div>
@@ -130,36 +132,6 @@ function SearchTip({
         </dd>
       </div>
     </div>
-  );
-}
-
-function SuggestionCard({
-  suggestion,
-}: Readonly<{
-  suggestion: SearchSuggestion;
-}>) {
-  const href = buildLemmaHref(suggestion.lemma, {
-    form: suggestion.source === "form" ? suggestion.text : undefined,
-  });
-
-  return (
-    <Link
-      href={href}
-      className="block min-w-0 rounded-lg border border-border bg-card p-4 shadow-sm transition hover:border-primary hover:shadow-md sm:p-5"
-    >
-      <div className="flex min-w-0 flex-wrap items-center gap-2">
-        <h2 className="wrap-break-word text-xl font-semibold text-card-foreground">
-          {suggestion.text}
-        </h2>
-        <span className="rounded-full bg-secondary px-2.5 py-1 text-xs font-semibold uppercase tracking-[0.08em] text-secondary-foreground">
-          {formatPartOfSpeech(suggestion.lemma.partOfSpeech)}
-        </span>
-      </div>
-      <p className="mt-3 wrap-break-word text-sm leading-6 text-muted-foreground">
-        {suggestion.description ??
-          `Open ${suggestion.lemma.text} in the dictionary.`}
-      </p>
-    </Link>
   );
 }
 

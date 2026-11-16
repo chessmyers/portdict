@@ -9,17 +9,23 @@ import {
 } from "@/lib/dictionary/formatters";
 import { buildLemmaHref } from "@/lib/routes";
 import type { MatchCardForms } from "@/lib/search/match-card-forms";
-import type { SearchMatch } from "@/lib/search/types";
+import type { SearchMatch, SearchSuggestion } from "@/lib/search/types";
 
-type MatchCardProps = Readonly<{
-  match: SearchMatch;
-  query: string;
-  forms?: MatchCardForms;
-}>;
+type MatchCardProps = Readonly<
+  { forms?: MatchCardForms } &
+    ({ match: SearchMatch; query: string } | { suggestion: SearchSuggestion })
+>;
 
-export default function MatchCard({ match, query, forms }: MatchCardProps) {
-  const { lemma, morphology } = match;
-  const isFormMatch = match.matchKind !== "lemma";
+export default function MatchCard(props: MatchCardProps) {
+  const { forms } = props;
+  const isSuggestion = "suggestion" in props;
+  const { lemma, description } = isSuggestion ? props.suggestion : props.match;
+  const morphology = isSuggestion ? null : props.match.morphology;
+  const isFormMatch = isSuggestion
+    ? props.suggestion.source === "form"
+    : props.match.matchKind !== "lemma";
+  const formText = isSuggestion ? props.suggestion.text : props.match.matchedText;
+  const query = isSuggestion ? props.suggestion.text : props.query;
   const href = buildLemmaHref(lemma, {
     form: isFormMatch ? query : undefined,
   });
@@ -40,7 +46,7 @@ export default function MatchCard({ match, query, forms }: MatchCardProps) {
     rows.push({ label: "Plural", value: forms.plural.join(" / ") });
   }
 
-  if (match.matchKind === "conjugation" && morphology) {
+  if (!isSuggestion && props.match.matchKind === "conjugation" && morphology) {
     const personNumber = [formatPerson(morphology.person), morphology.number]
       .filter(Boolean)
       .join(" ");
@@ -69,7 +75,13 @@ export default function MatchCard({ match, query, forms }: MatchCardProps) {
     >
       <div className="flex min-w-0 flex-col bg-primary/10 p-5 sm:p-6">
         <p className="text-xs font-semibold uppercase tracking-[0.14em] text-primary">
-          {isFormMatch ? "Root lemma" : "Matched entry"}
+          {isSuggestion
+            ? isFormMatch
+              ? "Suggested root lemma"
+              : "Suggested entry"
+            : isFormMatch
+              ? "Root lemma"
+              : "Matched entry"}
         </p>
         <h2
           lang={lemma.language === "PT" ? "pt" : "en"}
@@ -95,12 +107,14 @@ export default function MatchCard({ match, query, forms }: MatchCardProps) {
         </div>
         {isFormMatch ? (
           <div className="flex w-full min-w-0 flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
-            <p className="text-sm text-muted-foreground">Matched form</p>
+            <p className="text-sm text-muted-foreground">
+              {isSuggestion ? "Suggested form" : "Matched form"}
+            </p>
             <p
               lang={lemma.language === "PT" ? "pt" : "en"}
               className="min-w-0 wrap-break-word font-(family-name:--font-serif) text-3xl"
             >
-              {match.matchedText}
+              {formText}
             </p>
           </div>
         ) : null}
@@ -122,14 +136,18 @@ export default function MatchCard({ match, query, forms }: MatchCardProps) {
             ))}
           </dl>
         ) : null}
-        {match.matchKind === "alias" && match.description?.trim() ? (
+        {(isSuggestion || props.match.matchKind === "alias") && description?.trim() ? (
           <p className="wrap-break-word text-sm leading-relaxed text-muted-foreground">
-            {match.description}
+            {description}
           </p>
         ) : null}
         <span className="mt-auto inline-flex max-w-full items-center gap-3 rounded-lg bg-primary px-4 py-2.5 text-sm font-semibold text-primary-foreground transition group-hover:bg-primary/85">
           <span className="min-w-0 wrap-break-word">
-            {isFormMatch ? `Open ${lemma.text}` : "Open entry"}
+            {isSuggestion
+              ? `Explore ${lemma.text}`
+              : isFormMatch
+                ? `Open ${lemma.text}`
+                : "Open entry"}
           </span>
           <ArrowUpRight aria-hidden="true" className="size-4 shrink-0" />
         </span>

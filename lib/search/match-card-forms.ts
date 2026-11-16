@@ -12,7 +12,7 @@ export type MatchCardFormAlias = Pick<
 >;
 
 export async function loadMatchCardForms(
-  matches: readonly SearchMatch[],
+  matches: readonly Pick<SearchMatch, "lemma">[],
   findAliases: (lemmaIds: string[]) => Promise<MatchCardFormAlias[]>,
 ): Promise<Map<string, MatchCardForms>> {
   const eligibleLemmas = new Map(

@@ -1,6 +1,18 @@
 import type { PartOfSpeech } from "@prisma/client";
 import type { MatchCardForms } from "@/lib/search/match-card-forms";
-import type { SearchMatch } from "@/lib/search/types";
+import type { SearchMatch, SearchSuggestion } from "@/lib/search/types";
+
+export function cardSuggestion(match: SearchMatch): SearchSuggestion {
+  return {
+    lemma: match.lemma,
+    text: match.matchedText,
+    normalizedText: match.normalizedMatchedText,
+    source: match.matchKind === "lemma" ? "lemma" : "form",
+    formSource: match.matchKind === "lemma" ? null : match.matchKind,
+    description: match.description,
+    score: 1,
+  };
+}
 
 export function cardMatch(
   text: string,

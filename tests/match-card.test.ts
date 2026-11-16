@@ -4,9 +4,10 @@ import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { PartOfSpeech } from "@prisma/client";
 import MatchCard from "@/components/search/match-card";
+import SearchNoExactMatchFound from "@/components/search/search-no-exact-match-found";
 import type { SearchMatch } from "@/lib/search/types";
 import type { MatchCardForms } from "@/lib/search/match-card-forms";
-import { cardMatch, matchCardFixtures } from "./helpers/match-card-fixtures";
+import { cardMatch, cardSuggestion, matchCardFixtures } from "./helpers/match-card-fixtures";
 
 function render(match: SearchMatch, forms?: MatchCardForms, query = match.matchedText) {
   return renderToStaticMarkup(createElement(MatchCard, { match, query, forms }));
@@ -119,5 +120,78 @@ describe("MatchCard", () => {
     assert.match(render({ ...base, lemma: { ...base.lemma, language: "EN" } }), /href="\/en\/house-noun"/);
     const match = cardMatch("avó", "NOUN", "Grandmother.");
     assert.match(render({ ...match, matchKind: "alias", matchedText: "avós" }, undefined, "avós"), /href="\/pt\/av%C3%B3-noun\?form=av%C3%B3s"/);
+  });
+
+  it("shows suggestion wording, meanings, and grammar in the no-match section", () => {
+    const noun = matchCardFixtures[1];
+    const adjective = matchCardFixtures[2];
+    const html = renderToStaticMarkup(createElement(SearchNoExactMatchFound, {
+      query: "cassa",
+      suggestions: [cardSuggestion(noun.match), cardSuggestion(adjective.match)],
+      forms: new Map([
+        [noun.match.lemma.id, noun.forms!],
+        [adjective.match.lemma.id, adjective.forms!],
+      ]),
+    }));
+
+    assert.match(html, /No results for/);
+    assert.match(html, /Suggested entry/);
+    assert.match(html, /House; a building where someone lives\./);
+    assert.match(html, /Portuguese/);
+    assert.match(html, /Gender<\/dt><dd[^>]*>Feminine/);
+    assert.match(html, /Plural<\/dt><dd[^>]*>casas/);
+    assert.match(html, /Feminine<\/dt><dd[^>]*>bonita/);
+    assert.match(html, /Explore casa/);
+    assert.match(html, /href="\/pt\/casa-noun"/);
+    assert.equal((html.match(/<a\b/g) ?? []).length, 2);
+    assert.doesNotMatch(html, /Matched entry|Matched form|\?form=cassa/);
+  });
+
+  it("keeps suggested alias and conjugation forms, descriptions, and destination URLs", () => {
+    const alias = {
+      ...matchCardFixtures[1].match,
+      lemma: { ...matchCardFixtures[1].match.lemma, slug: "casa-noun-alternate" },
+      matchKind: "alias" as const,
+      matchedText: "casas",
+      description: "Plural form of casa.",
+    };
+
+    for (const match of [alias, matchCardFixtures[0].match]) {
+      const html = renderToStaticMarkup(createElement(MatchCard, {
+        suggestion: cardSuggestion(match),
+      }));
+      assert.match(html, /Suggested root lemma/);
+      assert.match(html, /Suggested form/);
+      assert.ok(html.includes(`?form=${match.matchedText}`));
+      assert.ok(html.includes(match.lemma.slug));
+      assert.ok(html.includes(match.description!));
+      assert.doesNotMatch(html, /Matched entry|Matched form|Person<\/dt>|Tense<\/dt>|Mood<\/dt>/);
+    }
+  });
+
+  it("keeps English suggestion URLs, definition fallbacks, and contraction details", () => {
+    const english = cardSuggestion(cardMatch("house", "NOUN", ""));
+    english.lemma.language = "EN";
+    const html = renderToStaticMarkup(createElement(MatchCard, { suggestion: english }));
+    assert.match(html, /href="\/en\/house-noun"/);
+    assert.match(html, /English/);
+    assert.match(html, /No short definition available\./);
+    assert.doesNotMatch(html, /Suggested form|\?form=/);
+
+    const contraction = cardSuggestion(cardMatch("do", "CONTRACTION", "Of the."));
+    contraction.lemma.contractionParts = ["de", "o"];
+    const contractionHtml = renderToStaticMarkup(createElement(MatchCard, { suggestion: contraction }));
+    assert.match(contractionHtml, /Formed from/);
+    assert.equal((contractionHtml.match(/<a\b/g) ?? []).length, 1);
+  });
+
+  it("keeps search tips when there are no suggestions", () => {
+    const html = renderToStaticMarkup(createElement(SearchNoExactMatchFound, {
+      query: "zzzzz",
+      suggestions: [],
+    }));
+    assert.match(html, /Nothing close was found\./);
+    assert.match(html, /Portuguese forms/);
+    assert.doesNotMatch(html, /Suggested entry|Suggested root lemma/);
   });
 });

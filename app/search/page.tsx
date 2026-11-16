@@ -97,15 +97,18 @@ export default async function SearchPage({ searchParams }: SearchPageProps) {
     redirect(buildLemmaHref(result.redirectTo, { form: query }));
   }
 
+  let forms = new Map<string, MatchCardForms>();
+
+  try {
+    forms = await loadMatchCardForms(
+      result.kind === "ambiguous" ? result.matches : result.suggestions,
+      findMatchCardFormAliases,
+    );
+  } catch (error) {
+    console.error("Search entry forms could not be loaded.", error);
+  }
+
   if (result.kind === "ambiguous") {
-    let forms = new Map<string, MatchCardForms>();
-
-    try {
-      forms = await loadMatchCardForms(result.matches, findMatchCardFormAliases);
-    } catch (error) {
-      console.error("Search match forms could not be loaded.", error);
-    }
-
     return (
       <SearchPageShell query={query}>
         <section className="min-w-0">
@@ -136,7 +139,11 @@ export default async function SearchPage({ searchParams }: SearchPageProps) {
 
   return (
     <SearchPageShell query={query}>
-      <SearchNoExactMatchFound query={query} suggestions={result.suggestions} />
+      <SearchNoExactMatchFound
+        query={query}
+        suggestions={result.suggestions}
+        forms={forms}
+      />
     </SearchPageShell>
   );
 }
