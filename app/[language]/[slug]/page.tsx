@@ -118,6 +118,7 @@ export default async function LemmaPage({
             isIrregular={lemma.isIrregular}
             translations={translations}
             usageLabels={lemma.usageLabels}
+            contractionParts={lemma.contractionParts}
           />
 
           <SectionHeading id="definitions-heading" title="Definitions" />

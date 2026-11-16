@@ -11,6 +11,7 @@ const lemmaSelect = {
   partOfSpeech: true,
   slug: true,
   gender: true,
+  contractionParts: true,
   definitions: {
     select: {
       textEn: true,
@@ -203,6 +204,7 @@ function toSearchLemma(lemma: SelectedLemma): SearchLemma {
     slug: lemma.slug,
     gender: lemma.gender,
     shortDefinition: definition?.textEn ?? null,
+    contractionParts: lemma.contractionParts,
   };
 }
 

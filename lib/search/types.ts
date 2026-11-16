@@ -10,6 +10,7 @@ export type SearchLemma = {
   slug: string;
   gender: Gender | null;
   shortDefinition: string | null;
+  contractionParts: readonly string[];
 };
 
 export type SearchMorphology = {

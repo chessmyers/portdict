@@ -35542,6 +35542,7 @@
   },
   {
     "key": "pt-disso-contraction",
+    "contractionParts": ["de", "isso"],
     "text": "disso",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -42115,6 +42116,7 @@
   },
   {
     "key": "pt-disto-contraction",
+    "contractionParts": ["de", "isto"],
     "text": "disto",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -60787,6 +60789,7 @@
   },
   {
     "key": "pt-do-contraction",
+    "contractionParts": ["de", "o"],
     "text": "do",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",

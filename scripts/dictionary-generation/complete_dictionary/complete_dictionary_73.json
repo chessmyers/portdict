@@ -36778,6 +36778,7 @@
   },
   {
     "key": "pt-pela-contraction",
+    "contractionParts": ["per", "a"],
     "text": "pela",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -37998,6 +37999,7 @@
   },
   {
     "key": "pt-pelas-contraction",
+    "contractionParts": ["por", "as"],
     "text": "pelas",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -39734,6 +39736,7 @@
   },
   {
     "key": "pt-pelo-contraction",
+    "contractionParts": ["por", "o"],
     "text": "pelo",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",

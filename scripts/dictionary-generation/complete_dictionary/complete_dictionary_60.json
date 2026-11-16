@@ -33455,6 +33455,7 @@
   },
   {
     "key": "pt-lha-contraction",
+    "contractionParts": ["lhe", "a"],
     "text": "lha",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -33492,6 +33493,7 @@
   },
   {
     "key": "pt-lhas-contraction",
+    "contractionParts": ["lhe", "as"],
     "text": "lhas",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -33642,6 +33644,7 @@
   },
   {
     "key": "pt-lho-contraction",
+    "contractionParts": ["lhe", "o"],
     "text": "lho",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -33679,6 +33682,7 @@
   },
   {
     "key": "pt-lhos-contraction",
+    "contractionParts": ["lhe", "os"],
     "text": "lhos",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",

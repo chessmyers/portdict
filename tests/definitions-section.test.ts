@@ -122,3 +122,16 @@ describe("DefinitionsSection translations", () => {
     assert.doesNotMatch(html, /iconsmall\.png/);
   });
 });
+
+describe("DefinitionsSection historical explanations", () => {
+  it("retains historical and modern explanations without repeating a breakdown", () => {
+    const historical = { ...sense("historical", []), textEn: "Contraction of per with o." };
+    const modern = { ...sense("modern", []), textEn: "Contraction of por with o.", order: 2 };
+    const html = renderToStaticMarkup(createElement(DefinitionsSection, {
+      senses: [historical, modern],
+    }));
+    assert.match(html, /Contraction of per with o\./);
+    assert.match(html, /Contraction of por with o\./);
+    assert.doesNotMatch(html, /Formed from/);
+  });
+});

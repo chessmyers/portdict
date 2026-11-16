@@ -24773,6 +24773,7 @@
   },
   {
     "key": "pt-estoutro-contraction",
+    "contractionParts": ["este", "outro"],
     "text": "estoutro",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",

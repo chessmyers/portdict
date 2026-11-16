@@ -4122,6 +4122,7 @@
   },
   {
     "key": "pt-mo-contraction",
+    "contractionParts": ["me", "o"],
     "text": "mo",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",

@@ -27131,6 +27131,7 @@
   },
   {
     "key": "pt-àquela-contraction",
+    "contractionParts": ["a", "aquela"],
     "text": "àquela",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -27163,6 +27164,7 @@
   },
   {
     "key": "pt-àquelas-contraction",
+    "contractionParts": ["a", "aquelas"],
     "text": "àquelas",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -27195,6 +27197,7 @@
   },
   {
     "key": "pt-àquele-contraction",
+    "contractionParts": ["a", "aquele"],
     "text": "àquele",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -27222,6 +27225,7 @@
   },
   {
     "key": "pt-àqueles-contraction",
+    "contractionParts": ["a", "aqueles"],
     "text": "àqueles",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -27254,6 +27258,7 @@
   },
   {
     "key": "pt-àquilo-contraction",
+    "contractionParts": ["a", "aquilo"],
     "text": "àquilo",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -27281,6 +27286,7 @@
   },
   {
     "key": "pt-às-contraction",
+    "contractionParts": ["a", "as"],
     "text": "às",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",

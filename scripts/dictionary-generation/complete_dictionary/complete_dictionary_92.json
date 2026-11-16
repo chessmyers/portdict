@@ -25237,6 +25237,7 @@
   },
   {
     "key": "pt-ta-contraction",
+    "contractionParts": ["te", "a"],
     "text": "ta",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",

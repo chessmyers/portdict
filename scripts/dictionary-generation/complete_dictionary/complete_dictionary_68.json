@@ -110,6 +110,7 @@
   },
   {
     "key": "pt-naquela-contraction",
+    "contractionParts": ["em", "aquela"],
     "text": "naquela",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -147,6 +148,7 @@
   },
   {
     "key": "pt-naquelas-contraction",
+    "contractionParts": ["em", "aquelas"],
     "text": "naquelas",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -179,6 +181,7 @@
   },
   {
     "key": "pt-naquele-contraction",
+    "contractionParts": ["em", "aquele"],
     "text": "naquele",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -206,6 +209,7 @@
   },
   {
     "key": "pt-naqueles-contraction",
+    "contractionParts": ["em", "aqueles"],
     "text": "naqueles",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -238,6 +242,7 @@
   },
   {
     "key": "pt-naqueloutra-contraction",
+    "contractionParts": ["em", "aquela", "outra"],
     "text": "naqueloutra",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -270,6 +275,7 @@
   },
   {
     "key": "pt-naqueloutras-contraction",
+    "contractionParts": ["em", "aquelas", "outras"],
     "text": "naqueloutras",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -302,6 +308,7 @@
   },
   {
     "key": "pt-naqueloutro-contraction",
+    "contractionParts": ["naquele", "outro"],
     "text": "naqueloutro",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -334,6 +341,7 @@
   },
   {
     "key": "pt-naqueloutros-contraction",
+    "contractionParts": ["em", "aqueles", "outros"],
     "text": "naqueloutros",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -366,6 +374,7 @@
   },
   {
     "key": "pt-naquilo-contraction",
+    "contractionParts": ["em", "aquilo"],
     "text": "naquilo",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -3645,6 +3654,7 @@
   },
   {
     "key": "pt-nas-contraction",
+    "contractionParts": ["em", "as"],
     "text": "nas",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -23934,6 +23944,7 @@
   },
   {
     "key": "pt-nela-contraction",
+    "contractionParts": ["em", "ela"],
     "text": "nela",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -23971,6 +23982,7 @@
   },
   {
     "key": "pt-nelas-contraction",
+    "contractionParts": ["em", "elas"],
     "text": "nelas",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -24034,6 +24046,7 @@
   },
   {
     "key": "pt-nele-contraction",
+    "contractionParts": ["em", "ele"],
     "text": "nele",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -24138,6 +24151,7 @@
   },
   {
     "key": "pt-neles-contraction",
+    "contractionParts": ["em", "eles"],
     "text": "neles",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -27032,6 +27046,7 @@
   },
   {
     "key": "pt-nessa-contraction",
+    "contractionParts": ["em", "essa"],
     "text": "nessa",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -27064,6 +27079,7 @@
   },
   {
     "key": "pt-nessas-contraction",
+    "contractionParts": ["em", "essas"],
     "text": "nessas",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -27096,6 +27112,7 @@
   },
   {
     "key": "pt-nesse-contraction",
+    "contractionParts": ["em", "esse"],
     "text": "nesse",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -27128,6 +27145,7 @@
   },
   {
     "key": "pt-nesses-contraction",
+    "contractionParts": ["em", "esses"],
     "text": "nesses",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -27160,6 +27178,7 @@
   },
   {
     "key": "pt-nesta-contraction",
+    "contractionParts": ["em", "esta"],
     "text": "nesta",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -27192,6 +27211,7 @@
   },
   {
     "key": "pt-nestas-contraction",
+    "contractionParts": ["em", "estas"],
     "text": "nestas",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -27224,6 +27244,7 @@
   },
   {
     "key": "pt-neste-contraction",
+    "contractionParts": ["em", "este"],
     "text": "neste",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -27256,6 +27277,7 @@
   },
   {
     "key": "pt-nestes-contraction",
+    "contractionParts": ["em", "estes"],
     "text": "nestes",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -38741,6 +38763,7 @@
   },
   {
     "key": "pt-nisso-contraction",
+    "contractionParts": ["em", "isso"],
     "text": "nisso",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -38773,6 +38796,7 @@
   },
   {
     "key": "pt-nisto-contraction",
+    "contractionParts": ["em", "isto"],
     "text": "nisto",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -41664,6 +41688,7 @@
   },
   {
     "key": "pt-no-contraction",
+    "contractionParts": ["em", "o"],
     "text": "no",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",

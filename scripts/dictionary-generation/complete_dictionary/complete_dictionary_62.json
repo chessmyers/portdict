@@ -2616,6 +2616,7 @@
   },
   {
     "key": "pt-ma-contraction",
+    "contractionParts": ["me", "a"],
     "text": "ma",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",

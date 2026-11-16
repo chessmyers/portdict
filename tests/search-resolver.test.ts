@@ -566,6 +566,7 @@ function lemma(
     slug: `${normalizedText}-${partOfSpeech.toLocaleLowerCase()}`,
     gender: null,
     shortDefinition,
+    contractionParts: [],
   };
 }
 

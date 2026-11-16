@@ -14,6 +14,7 @@ export function lemmaFields(entry: ImportEntry, slug = entrySlug(entry)) {
     sourceKey: entry.key, text: entry.text, normalizedText: normalizeSearchTerm(entry.text),
     language: entry.language, partOfSpeech: entry.partOfSpeech, slug,
     gender: entry.gender ?? null, isIrregular: entry.isIrregular ?? null,
+    contractionParts: entry.contractionParts ?? [],
     usageLabels: entry.usageLabels ?? [], notes: entry.notes ?? null,
   };
 }
@@ -63,10 +64,12 @@ export function storedContent(row: StoredEntry): ReturnType<typeof expectedConte
     lemma: {
       sourceKey: row.sourceKey!, text: row.text, normalizedText: row.normalizedText,
       language: row.language, partOfSpeech: row.partOfSpeech, slug: row.slug,
-      gender: row.gender, isIrregular: row.isIrregular, usageLabels: row.usageLabels, notes: row.notes,
+      gender: row.gender, isIrregular: row.isIrregular, contractionParts: row.contractionParts,
+      usageLabels: row.usageLabels, notes: row.notes,
     },
     definitions: multiset(row.definitions.map((s) => ({
-      sourceKey: s.sourceKey!, textEn: s.textEn, textPt: s.textPt, order: s.order,
+      sourceKey: s.sourceKey!, textEn: s.textEn, textPt: s.textPt,
+      order: s.order,
       usageLabels: s.usageLabels, notes: s.notes,
       translations: multiset(s.translations.map((t) => ({
         text: t.text, normalizedText: t.normalizedText, language: t.language,

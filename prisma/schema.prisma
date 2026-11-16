@@ -75,6 +75,7 @@ model Lemma {
   slug             String
   gender           Gender?
   isIrregular      Boolean?
+  contractionParts String[]               @default([])
   usageLabels      UsageLabel[]           @default([])
   notes            String?
   createdAt        DateTime               @default(now())

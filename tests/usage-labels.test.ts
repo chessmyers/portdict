@@ -45,6 +45,7 @@ describe("WordHeaderCard usage labels", () => {
     verbGerundForm: null,
     verbParticipleForm: null,
     translations: ["heart", "color", "character"],
+    contractionParts: [],
   };
 
   it("shows lemma labels beneath the summary with middle-dot separators", () => {
@@ -62,5 +63,27 @@ describe("WordHeaderCard usage labels", () => {
     }));
 
     assert.doesNotMatch(html, /italic|mt-2 block/);
+  });
+
+  it("shows the canonical breakdown once in the contraction header", () => {
+    const html = renderToStaticMarkup(createElement(WordHeaderCard, {
+      ...props, partOfSpeech: PartOfSpeech.CONTRACTION, lemma: "pelo", gender: null,
+      usageLabels: [], contractionParts: ["por", "o"],
+    }));
+    assert.equal((html.match(/Formed from/g) ?? []).length, 1);
+    assert.match(html, /Formed from.*>por<.*>\+<.*>o<.*>→<.*>pelo</);
+    assert.doesNotMatch(html, />per</);
+  });
+
+  it("hides the breakdown for missing data and other parts of speech", () => {
+    for (const overrides of [
+      { partOfSpeech: PartOfSpeech.CONTRACTION, contractionParts: [] },
+      { partOfSpeech: PartOfSpeech.NOUN, contractionParts: ["de", "o"] },
+    ]) {
+      const html = renderToStaticMarkup(createElement(WordHeaderCard, {
+        ...props, ...overrides, usageLabels: [],
+      }));
+      assert.doesNotMatch(html, /Formed from/);
+    }
   });
 });

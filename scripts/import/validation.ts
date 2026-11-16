@@ -121,10 +121,17 @@ export function entrySlug(entry: Pick<ImportEntry, "key" | "language">): string 
 export function parseEntries(value: unknown, file: string, onError?: (error: Error) => void): ImportEntry[] {
   const parse = (v: unknown, i: number): ImportEntry => {
     const indexPath = `${file}[${i}]`;
-    const row = object(v, indexPath, ["key", "text", "language", "partOfSpeech", "gender", "isIrregular", "usageLabels", "notes", "senses", "forms", "conjugations"]);
+    const row = object(v, indexPath, ["key", "text", "language", "partOfSpeech", "contractionParts", "gender", "isIrregular", "usageLabels", "notes", "senses", "forms", "conjugations"]);
     const key = string(row.key, `${indexPath}.key`);
     const path = `${indexPath} (${key})`;
     const partOfSpeech = enumeration(row.partOfSpeech, PartOfSpeech, `${path}.partOfSpeech`);
+    const contractionParts = "contractionParts" in row
+      ? array(row.contractionParts, `${path}.contractionParts`).map((v, i) => string(v, `${path}.contractionParts[${i}]`))
+      : undefined;
+    if (contractionParts?.length === 1) fail(`${path}.contractionParts`, "must be empty or contain at least two parts");
+    if (contractionParts?.length && partOfSpeech !== PartOfSpeech.CONTRACTION) {
+      fail(`${path}.contractionParts`, "is only valid for contractions");
+    }
     const gender = optionalEnum(row, "gender", Gender, path);
     if (gender !== undefined && partOfSpeech !== PartOfSpeech.NOUN) fail(`${path}.gender`, "is only valid for nouns");
     if ("isIrregular" in row && (typeof row.isIrregular !== "boolean" || partOfSpeech !== PartOfSpeech.VERB)) {
@@ -138,6 +145,7 @@ export function parseEntries(value: unknown, file: string, onError?: (error: Err
     const entry: ImportEntry = {
       key, text: string(row.text, `${path}.text`),
       language: enumeration(row.language, Language, `${path}.language`), partOfSpeech,
+      contractionParts,
       gender, isIrregular: row.isIrregular as boolean | undefined,
       usageLabels: labels(row, path), notes: optionalString(row, "notes", path), senses,
       forms: "forms" in row ? array(row.forms, `${path}.forms`).map((f, j) => parseForm(f, `${path}.forms[${j}]`)) : undefined,

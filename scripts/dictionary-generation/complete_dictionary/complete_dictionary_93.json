@@ -5304,6 +5304,7 @@
   },
   {
     "key": "pt-tas-contraction",
+    "contractionParts": ["te", "as"],
     "text": "tas",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",

@@ -1268,6 +1268,7 @@
   },
   {
     "key": "pt-destas-contraction",
+    "contractionParts": ["de", "estas"],
     "text": "destas",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -1300,6 +1301,7 @@
   },
   {
     "key": "pt-deste-contraction",
+    "contractionParts": ["de", "este"],
     "text": "deste",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -4283,6 +4285,7 @@
   },
   {
     "key": "pt-destes-contraction",
+    "contractionParts": ["de", "estes"],
     "text": "destes",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",

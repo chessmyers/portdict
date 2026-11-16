@@ -14248,6 +14248,7 @@
   },
   {
     "key": "pt-polo-contraction",
+    "contractionParts": ["por", "o"],
     "text": "polo",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -14721,6 +14722,7 @@
   },
   {
     "key": "pt-polos-contraction",
+    "contractionParts": ["por", "os"],
     "text": "polos",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",

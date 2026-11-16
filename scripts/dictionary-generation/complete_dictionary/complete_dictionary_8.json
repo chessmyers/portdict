@@ -491,6 +491,7 @@
   },
   {
     "key": "pt-ao-contraction",
+    "contractionParts": ["a", "o"],
     "text": "ao",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -696,6 +697,7 @@
   },
   {
     "key": "pt-aos-contraction",
+    "contractionParts": ["a", "os"],
     "text": "aos",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",

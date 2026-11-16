@@ -319,6 +319,7 @@
   },
   {
     "key": "pt-mos-contraction",
+    "contractionParts": ["me", "os"],
     "text": "mos",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -41277,6 +41278,7 @@
   },
   {
     "key": "pt-na-contraction",
+    "contractionParts": ["em", "a"],
     "text": "na",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -45688,6 +45690,7 @@
   },
   {
     "key": "pt-nalgum-contraction",
+    "contractionParts": ["em", "algum"],
     "text": "nalgum",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -45720,6 +45723,7 @@
   },
   {
     "key": "pt-nalguma-contraction",
+    "contractionParts": ["em", "alguma"],
     "text": "nalguma",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -45752,6 +45756,7 @@
   },
   {
     "key": "pt-nalgumas-contraction",
+    "contractionParts": ["em", "algumas"],
     "text": "nalgumas",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -45784,6 +45789,7 @@
   },
   {
     "key": "pt-nalguns-contraction",
+    "contractionParts": ["em", "alguns"],
     "text": "nalguns",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",

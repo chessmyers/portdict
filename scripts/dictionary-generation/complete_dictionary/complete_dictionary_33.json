@@ -100313,6 +100313,7 @@
   },
   {
     "key": "pt-dessa-contraction",
+    "contractionParts": ["de", "essa"],
     "text": "dessa",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -101407,6 +101408,7 @@
   },
   {
     "key": "pt-dessas-contraction",
+    "contractionParts": ["de", "essas"],
     "text": "dessas",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -101439,6 +101441,7 @@
   },
   {
     "key": "pt-desse-contraction",
+    "contractionParts": ["de", "esse"],
     "text": "desse",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -102530,6 +102533,7 @@
   },
   {
     "key": "pt-desses-contraction",
+    "contractionParts": ["de", "esses"],
     "text": "desses",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -104110,6 +104114,7 @@
   },
   {
     "key": "pt-desta-contraction",
+    "contractionParts": ["de", "esta"],
     "text": "desta",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",

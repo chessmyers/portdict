@@ -10,9 +10,11 @@ import GenderPill from "./gender-pill";
 import LanguagePill from "./language-pill";
 import PartOfSpeechPill from "./part-of-speech-pill";
 import UsageLabels from "./usage-labels";
+import ContractionBreakdown from "./contraction-breakdown";
 
 type WordHeaderCardProps = WordSummaryInput & {
   usageLabels: readonly UsageLabel[];
+  contractionParts: readonly string[];
   verbGerundForm: string | null; // e.g. comendo
   verbParticipleForm: string | null; // e.g. comido
 };
@@ -27,6 +29,7 @@ const WordHeaderCard = ({
   isIrregular,
   translations,
   usageLabels,
+  contractionParts,
 }: WordHeaderCardProps) => {
   const isPortuguese = language === Language.PT;
   const verbForms = [
@@ -82,6 +85,12 @@ const WordHeaderCard = ({
           {gender && <GenderPill gender={gender} />}
         </div>
       </div>
+
+      {partOfSpeech === PartOfSpeech.CONTRACTION && contractionParts.length >= 2 ? (
+        <div className="mt-6 border-t border-border pt-5">
+          <ContractionBreakdown parts={contractionParts} result={lemma} />
+        </div>
+      ) : null}
 
       {/* Nominal forms strip for verbs only */}
       {partOfSpeech === PartOfSpeech.VERB ? (

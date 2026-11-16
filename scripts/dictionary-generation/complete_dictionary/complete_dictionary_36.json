@@ -12844,6 +12844,7 @@
   },
   {
     "key": "pt-donde-contraction",
+    "contractionParts": ["de", "onde"],
     "text": "donde",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -16019,6 +16020,7 @@
   },
   {
     "key": "pt-dos-contraction",
+    "contractionParts": ["de", "os"],
     "text": "dos",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -20611,6 +20613,7 @@
   },
   {
     "key": "pt-doutra-contraction",
+    "contractionParts": ["de", "outra"],
     "text": "doutra",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -20643,6 +20646,7 @@
   },
   {
     "key": "pt-doutras-contraction",
+    "contractionParts": ["de", "outras"],
     "text": "doutras",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -20675,6 +20679,7 @@
   },
   {
     "key": "pt-doutrem-contraction",
+    "contractionParts": ["de", "outrem"],
     "text": "doutrem",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -21760,6 +21765,7 @@
   },
   {
     "key": "pt-doutro-contraction",
+    "contractionParts": ["de", "outro"],
     "text": "doutro",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -21792,6 +21798,7 @@
   },
   {
     "key": "pt-doutrora-contraction",
+    "contractionParts": ["de", "outrora"],
     "text": "doutrora",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -21824,6 +21831,7 @@
   },
   {
     "key": "pt-doutros-contraction",
+    "contractionParts": ["de", "outros"],
     "text": "doutros",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -30502,6 +30510,7 @@
   },
   {
     "key": "pt-dum-contraction",
+    "contractionParts": ["de", "um"],
     "text": "dum",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -30539,6 +30548,7 @@
   },
   {
     "key": "pt-duma-contraction",
+    "contractionParts": ["de", "uma"],
     "text": "duma",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -30615,6 +30625,7 @@
   },
   {
     "key": "pt-dumas-contraction",
+    "contractionParts": ["de", "umas"],
     "text": "dumas",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -30680,6 +30691,7 @@
   },
   {
     "key": "pt-duns-contraction",
+    "contractionParts": ["de", "uns"],
     "text": "duns",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",

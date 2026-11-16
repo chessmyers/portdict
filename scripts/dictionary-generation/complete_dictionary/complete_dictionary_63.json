@@ -50545,6 +50545,7 @@
   },
   {
     "key": "pt-mas-contraction",
+    "contractionParts": ["me", "as"],
     "text": "mas",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",

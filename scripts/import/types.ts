@@ -24,6 +24,7 @@ export type ImportConjugation = {
 };
 export type ImportEntry = {
   key: string; text: string; language: Language; partOfSpeech: PartOfSpeech;
+  contractionParts?: string[];
   gender?: Gender; isIrregular?: boolean; usageLabels?: UsageLabel[];
   notes?: string; senses: ImportSense[];
   forms?: ImportForm[]; conjugations?: ImportConjugation[];

@@ -19,6 +19,36 @@ describe("finished dictionary validation", () => {
     assert.equal(entrySlug(result), "águar-verb");
     assert.deepEqual(result.senses[0], { ...entry.senses[0] });
   });
+  it("accepts optional, empty, repeated, and ordered contraction parts", () => {
+    const entry = fixtureEntry("pt-do-contraction", "do");
+    entry.partOfSpeech = "CONTRACTION"; delete entry.gender;
+    for (const parts of [undefined, [], ["de", "o"], ["a", "a"], ["em", "aquela", "outra"]]) {
+      entry.contractionParts = parts;
+      if (parts === undefined) delete entry.contractionParts;
+      assert.deepEqual(parseEntries([entry], "test.json")[0].contractionParts, parts);
+    }
+    const noun = fixtureEntry(); noun.contractionParts = [];
+    assert.deepEqual(parseEntries([noun], "test.json")[0].contractionParts, []);
+  });
+
+  it("rejects invalid breakdowns and populated parts on other parts of speech", () => {
+    for (const parts of [null, "de + o", ["de"], ["de", " "], ["de", 1], ["de", "o\0"]]) {
+      const entry = fixtureEntry("pt-do-contraction", "do");
+      entry.partOfSpeech = "CONTRACTION"; delete entry.gender;
+      Object.assign(entry, { contractionParts: parts });
+      assert.throws(() => parseEntries([entry], "test.json"), /contractionParts/);
+    }
+    const noun = fixtureEntry(); noun.contractionParts = ["de", "o"];
+    assert.throws(() => parseEntries([noun], "test.json"), /contractionParts: is only valid for contractions/);
+  });
+
+  it("rejects the old sense-level contraction field rather than silently ignoring it", () => {
+    const entry = fixtureEntry("pt-do-contraction", "do");
+    entry.partOfSpeech = "CONTRACTION"; delete entry.gender;
+    Object.assign(entry.senses[0], { contractionParts: ["de", "o"] });
+    assert.throws(() => parseEntries([entry], "test.json"), /senses\[0\]\.contractionParts: unknown field/);
+  });
+
   it("reports precise locations for invalid and unknown fields", () => {
     const changes: Array<[(e: Record<string, unknown>) => void, RegExp]> = [
       [(e) => { e.source = "old-source"; }, /test.json\[0\]\.source: unknown field/],

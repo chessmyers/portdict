@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import ContractionBreakdown from "@/components/dictionary/contraction-breakdown";
 import { redirect } from "next/navigation";
 import GenderPill from "@/components/dictionary/gender-pill";
 import LanguagePill from "@/components/dictionary/language-pill";
@@ -217,6 +218,11 @@ function MatchCard({
           </p>
         ) : null}
       </div>
+      {match.lemma.partOfSpeech === "CONTRACTION" ? (
+        <div className="mt-4">
+          <ContractionBreakdown parts={match.lemma.contractionParts} result={match.lemma.text} />
+        </div>
+      ) : null}
       {match.description && !isInflectedMatch ? (
         <p className="mt-3 wrap-break-word text-sm leading-6 text-muted-foreground">
           {match.description}

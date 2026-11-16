@@ -1235,6 +1235,7 @@
   },
   {
     "key": "pt-da-contraction",
+    "contractionParts": ["de", "a"],
     "text": "da",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -2657,6 +2658,7 @@
   },
   {
     "key": "pt-dalgum-contraction",
+    "contractionParts": ["de", "algum"],
     "text": "dalgum",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -2689,6 +2691,7 @@
   },
   {
     "key": "pt-dalguma-contraction",
+    "contractionParts": ["de", "alguma"],
     "text": "dalguma",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -2721,6 +2724,7 @@
   },
   {
     "key": "pt-dalgumas-contraction",
+    "contractionParts": ["de", "algumas"],
     "text": "dalgumas",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -2753,6 +2757,7 @@
   },
   {
     "key": "pt-dalguns-contraction",
+    "contractionParts": ["de", "alguns"],
     "text": "dalguns",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -2785,6 +2790,7 @@
   },
   {
     "key": "pt-dalgures-contraction",
+    "contractionParts": ["de", "algures"],
     "text": "dalgures",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -2812,6 +2818,7 @@
   },
   {
     "key": "pt-dalguém-contraction",
+    "contractionParts": ["de", "alguém"],
     "text": "dalguém",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -2844,6 +2851,7 @@
   },
   {
     "key": "pt-dali-contraction",
+    "contractionParts": ["de", "ali"],
     "text": "dali",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -3080,6 +3088,7 @@
   },
   {
     "key": "pt-dalém-contraction",
+    "contractionParts": ["de", "além"],
     "text": "dalém",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -6456,6 +6465,7 @@
   },
   {
     "key": "pt-dantes-contraction",
+    "contractionParts": ["de", "antes"],
     "text": "dantes",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -8296,6 +8306,7 @@
   },
   {
     "key": "pt-daquela-contraction",
+    "contractionParts": ["de", "aquela"],
     "text": "daquela",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -8328,6 +8339,7 @@
   },
   {
     "key": "pt-daquelas-contraction",
+    "contractionParts": ["de", "aquelas"],
     "text": "daquelas",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -8360,6 +8372,7 @@
   },
   {
     "key": "pt-daquele-contraction",
+    "contractionParts": ["de", "aquele"],
     "text": "daquele",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -8416,6 +8429,7 @@
   },
   {
     "key": "pt-daqueles-contraction",
+    "contractionParts": ["de", "aqueles"],
     "text": "daqueles",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -8448,6 +8462,7 @@
   },
   {
     "key": "pt-daqui-contraction",
+    "contractionParts": ["de", "aqui"],
     "text": "daqui",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -8542,6 +8557,7 @@
   },
   {
     "key": "pt-daquilo-contraction",
+    "contractionParts": ["de", "aquilo"],
     "text": "daquilo",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -8598,6 +8614,7 @@
   },
   {
     "key": "pt-daquém-contraction",
+    "contractionParts": ["de", "aquém"],
     "text": "daquém",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -10273,6 +10290,7 @@
   },
   {
     "key": "pt-das-contraction",
+    "contractionParts": ["de", "as"],
     "text": "das",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -11970,6 +11988,7 @@
   },
   {
     "key": "pt-daí-contraction",
+    "contractionParts": ["de", "aí"],
     "text": "daí",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -66639,6 +66658,7 @@
   },
   {
     "key": "pt-dela-contraction",
+    "contractionParts": ["de", "ela"],
     "text": "dela",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -67211,6 +67231,7 @@
   },
   {
     "key": "pt-delas-contraction",
+    "contractionParts": ["de", "elas"],
     "text": "delas",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -67976,6 +67997,7 @@
   },
   {
     "key": "pt-dele-contraction",
+    "contractionParts": ["de", "ele"],
     "text": "dele",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -69701,6 +69723,7 @@
   },
   {
     "key": "pt-deles-contraction",
+    "contractionParts": ["de", "eles"],
     "text": "deles",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",

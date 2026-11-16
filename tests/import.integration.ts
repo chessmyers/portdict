@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
-import { rm } from "node:fs/promises";
+import { readFile, rm } from "node:fs/promises";
 import { test } from "node:test";
 import { PrismaClient } from "@prisma/client";
 import { PrismaPg } from "@prisma/adapter-pg";
@@ -179,6 +179,71 @@ test("PostgreSQL importer integration", async (t) => {
       assert.equal((await run()).verified, 1);
       assert.equal(await prisma.searchAlias.count({ where: { lemma: { sourceKey: large.key } } }), 1001);
       assert.equal((await run()).unchanged, 1);
+    });
+    await t.test("lemma contraction parts round-trip, update and clear with sense content retained", async () => {
+      const contraction = fixtureEntry("pt-pelo-contraction", "pelo");
+      contraction.partOfSpeech = "CONTRACTION"; delete contraction.gender;
+      contraction.contractionParts = ["per", "o"];
+      const directory = await fixture([contraction]);
+      const run = (mode: "import" | "verify" | "update" = "import") => runImport({ directory, mode }, connectionString);
+      assert.equal((await run()).verified, 1);
+      const read = () => prisma.lemma.findUniqueOrThrow({ where: { sourceKey: contraction.key } });
+      const original = await read();
+      const originalSense = await prisma.definition.findUniqueOrThrow({ where: { sourceKey: contraction.senses[0].key } });
+      assert.deepEqual(original.contractionParts, ["per", "o"]);
+      assert.equal((await run()).unchanged, 1);
+
+      contraction.contractionParts = ["por", "o"];
+      await writeFixture(directory, [contraction]);
+      await assert.rejects(run(), /existing entries differ/);
+      assert.equal((await run("update")).updated, 1);
+      assert.equal((await read()).id, original.id);
+      assert.deepEqual((await read()).contractionParts, ["por", "o"]);
+      await prisma.lemma.update({ where: { id: original.id }, data: { contractionParts: ["o", "por"] } });
+      await assert.rejects(run("verify"), /contractionParts/);
+      assert.equal((await run("update")).verified, 1);
+
+      delete contraction.contractionParts;
+      await writeFixture(directory, [contraction]);
+      assert.equal((await run("update")).updated, 1);
+      assert.deepEqual((await read()).contractionParts, []);
+      contraction.contractionParts = [];
+      await writeFixture(directory, [contraction]);
+      assert.equal((await run()).unchanged, 1);
+      assert.equal((await run("verify")).verified, 1);
+      assert.deepEqual(await prisma.definition.findUniqueOrThrow({ where: { id: originalSense.id } }), originalSense);
+    });
+    await t.test("moving breakdowns to lemmas preserves definitions and canonicalizes pelo", async () => {
+      await sql.query('CREATE SCHEMA contraction_move_test');
+      try {
+        await sql.query('SET search_path TO contraction_move_test');
+        await sql.query(`
+          CREATE TABLE "Lemma" (id TEXT PRIMARY KEY, text TEXT, language TEXT, "partOfSpeech" TEXT);
+          CREATE TABLE "Definition" (id TEXT PRIMARY KEY, "lemmaId" TEXT, "order" INTEGER, text TEXT, "contractionParts" TEXT[] DEFAULT ARRAY[]::TEXT[]);
+          INSERT INTO "Lemma" VALUES ('do', 'do', 'PT', 'CONTRACTION'), ('pelo', 'pelo', 'PT', 'CONTRACTION'), ('empty', 'empty', 'PT', 'CONTRACTION'), ('noun', 'noun', 'PT', 'NOUN');
+          INSERT INTO "Definition" VALUES
+            ('do-1', 'do', 1, 'Original article sense.', ARRAY['de','o']),
+            ('do-2', 'do', 2, 'Original pronoun sense.', ARRAY['de','o']),
+            ('pelo-1', 'pelo', 1, 'Historical per with o.', ARRAY['per','o']),
+            ('pelo-2', 'pelo', 2, 'Modern por with o.', ARRAY['por','o']),
+            ('empty-1', 'empty', 1, 'No breakdown.', ARRAY[]::TEXT[]),
+            ('noun-1', 'noun', 1, 'Not a contraction.', ARRAY[]::TEXT[]);
+        `);
+        const original = await sql.query('SELECT id, "lemmaId", "order", text FROM "Definition" ORDER BY id');
+        await sql.query(await readFile('prisma/migrations/20261116010000_move_contraction_parts_to_lemma/migration.sql', 'utf8'));
+        assert.deepEqual((await sql.query('SELECT id, "contractionParts" FROM "Lemma" ORDER BY id')).rows, [
+          { id: 'do', contractionParts: ['de', 'o'] },
+          { id: 'empty', contractionParts: [] },
+          { id: 'noun', contractionParts: [] },
+          { id: 'pelo', contractionParts: ['por', 'o'] },
+        ]);
+        assert.deepEqual((await sql.query('SELECT id, "lemmaId", "order", text FROM "Definition" ORDER BY id')).rows, original.rows);
+        assert.equal((await sql.query("SELECT count(*)::int AS count FROM information_schema.columns WHERE table_schema='contraction_move_test' AND table_name='Definition' AND column_name='contractionParts'")).rows[0].count, 0);
+      } finally {
+        await sql.query('ROLLBACK');
+        await sql.query('SET search_path TO public');
+        await sql.query('DROP SCHEMA contraction_move_test CASCADE');
+      }
     });
   } finally {
     await Promise.allSettled([prisma.$disconnect(), sql.end()]);

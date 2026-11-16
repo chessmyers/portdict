@@ -35,6 +35,24 @@ describe("import content comparison", () => {
     assert.notDeepEqual(expectedContent(original), expectedContent(changed));
     assert.notDeepEqual(expectedContent(fixtureEntry("pt-avó-noun", "avó")), expectedContent(fixtureEntry("pt-avô-noun", "avô")));
   });
+  it("compares contraction part order, multiplicity, omission and empty arrays", () => {
+    const entry = fixtureEntry(); const row = storedFixture();
+    assert.deepEqual(row.contractionParts, []);
+    entry.contractionParts = [];
+    assert.equal(entryMatches(entry, row), true);
+    entry.contractionParts = ["de", "o"];
+    assert.equal(entryMatches(entry, row), false);
+    row.contractionParts = ["de", "o"];
+    assert.equal(entryMatches(entry, row), true);
+    row.contractionParts.reverse();
+    assert.equal(entryMatches(entry, row), false);
+    entry.contractionParts = ["a", "a"];
+    row.contractionParts = ["a", "a"];
+    assert.equal(entryMatches(entry, row), true);
+    delete entry.contractionParts;
+    assert.equal(entryMatches(entry, row), false);
+  });
+
   it("preserves a previously assigned slug", () => {
     const row = storedFixture(); row.slug = "existing-public-url";
     assert.equal(entryMatches(fixtureEntry(), row), true);

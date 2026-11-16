@@ -11676,6 +11676,7 @@
   },
   {
     "key": "pt-noutra-contraction",
+    "contractionParts": ["em", "outra"],
     "text": "noutra",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -11708,6 +11709,7 @@
   },
   {
     "key": "pt-noutras-contraction",
+    "contractionParts": ["em", "outras"],
     "text": "noutras",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -11740,6 +11742,7 @@
   },
   {
     "key": "pt-noutro-contraction",
+    "contractionParts": ["em", "outro"],
     "text": "noutro",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -11810,6 +11813,7 @@
   },
   {
     "key": "pt-noutros-contraction",
+    "contractionParts": ["em", "outros"],
     "text": "noutros",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -18288,6 +18292,7 @@
   },
   {
     "key": "pt-num-contraction",
+    "contractionParts": ["em", "um"],
     "text": "num",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -18359,6 +18364,7 @@
   },
   {
     "key": "pt-numa-contraction",
+    "contractionParts": ["em", "uma"],
     "text": "numa",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -18420,6 +18426,7 @@
   },
   {
     "key": "pt-numas-contraction",
+    "contractionParts": ["em", "umas"],
     "text": "numas",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -19920,6 +19927,7 @@
   },
   {
     "key": "pt-nuns-contraction",
+    "contractionParts": ["em", "uns"],
     "text": "nuns",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",

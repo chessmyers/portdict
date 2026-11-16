@@ -47039,6 +47039,7 @@
   },
   {
     "key": "pt-coa-contraction",
+    "contractionParts": ["com", "a"],
     "text": "coa",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
@@ -54343,6 +54344,7 @@
   },
   {
     "key": "pt-coas-contraction",
+    "contractionParts": ["com", "as"],
     "text": "coas",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",

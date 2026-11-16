@@ -20213,6 +20213,7 @@
   },
   {
     "key": "pt-dentre-contraction",
+    "contractionParts": ["de", "entre"],
     "text": "dentre",
     "language": "PT",
     "partOfSpeech": "CONTRACTION",
