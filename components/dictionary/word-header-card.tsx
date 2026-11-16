@@ -1,7 +1,7 @@
 import { Language, PartOfSpeech, type UsageLabel } from "@prisma/client";
 import Link from "next/link";
 import {
-  generateWordSummary,
+  generateWordSummaryParts,
   type WordSummaryInput,
 } from "@/lib/dictionary/word-summary";
 import { NOMINAL_FORM_GUIDE_PATHS } from "@/lib/grammar/guides";
@@ -64,14 +64,16 @@ const WordHeaderCard = ({
             {/*<PlayAloudButton />*/}
           </div>
           <p className="mt-3 text-lg text-muted-foreground text-pretty">
-            {generateWordSummary({
+            {generateWordSummaryParts({
               gender,
               isIrregular,
               language,
               lemma,
               partOfSpeech,
               translations,
-            })}
+            }).map(({ type, value }, index) =>
+              type === "element" ? <strong key={index}>{value}</strong> : value,
+            )}
           </p>
           <UsageLabels
             labels={usageLabels}

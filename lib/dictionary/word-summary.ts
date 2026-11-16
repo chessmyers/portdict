@@ -11,14 +11,20 @@ export type WordSummaryInput = {
   translations: readonly string[];
 };
 
-export function generateWordSummary({
+export function generateWordSummary(input: WordSummaryInput) {
+  return generateWordSummaryParts(input)
+    .map(({ value }) => value)
+    .join("");
+}
+
+export function generateWordSummaryParts({
   gender,
   isIrregular,
   language,
   lemma,
   partOfSpeech,
   translations,
-}: WordSummaryInput) {
+}: WordSummaryInput): { type: "literal" | "element"; value: string }[] {
   const meanings = translations
     .map((translation) => translation.trim())
     .filter(Boolean)
@@ -29,9 +35,12 @@ export function generateWordSummary({
           : `to ${translation}`
         : translation,
     );
-  const meaning = meanings.length
-    ? ` meaning ${new Intl.ListFormat("en", { type: "disjunction" }).format(meanings)}`
-    : "";
+  const meaning: { type: "literal" | "element"; value: string }[] = meanings.length
+    ? [
+        { type: "literal", value: " meaning " },
+        ...new Intl.ListFormat("en", { type: "disjunction" }).formatToParts(meanings),
+      ]
+    : [];
 
   if (partOfSpeech === PartOfSpeech.VERB) {
     const regularity =
@@ -46,7 +55,14 @@ export function generateWordSummary({
 
     // Potential outputs: "Regular -er verb meaning to eat."
     //                    "Irregular verb meaning comer."
-    return `${description.charAt(0).toUpperCase()}${description.slice(1)}${meaning}.`;
+    return [
+      {
+        type: "literal",
+        value: `${description.charAt(0).toUpperCase()}${description.slice(1)}`,
+      },
+      ...meaning,
+      { type: "literal", value: "." },
+    ];
   }
 
   const partOfSpeechLabel = partOfSpeech.toLocaleLowerCase().replace(/_/g, " ");
@@ -57,5 +73,9 @@ export function generateWordSummary({
 
   // Potential outputs: "Feminine noun meaning house."
   //                    "Adverb meaning how."
-  return `${description}${meaning}.`;
+  return [
+    { type: "literal", value: description },
+    ...meaning,
+    { type: "literal", value: "." },
+  ];
 }

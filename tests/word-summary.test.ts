@@ -1,7 +1,10 @@
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
 import { Gender, Language, PartOfSpeech } from "@prisma/client";
-import { generateWordSummary } from "@/lib/dictionary/word-summary";
+import {
+  generateWordSummary,
+  generateWordSummaryParts,
+} from "@/lib/dictionary/word-summary";
 
 const baseInput = {
   language: Language.PT,
@@ -12,6 +15,38 @@ const baseInput = {
 };
 
 describe("generateWordSummary", () => {
+  it("identifies complete translations separately from summary text and punctuation", () => {
+    const parts = generateWordSummaryParts({
+      ...baseInput,
+      lemma: "beber",
+      partOfSpeech: PartOfSpeech.VERB,
+      translations: [" drink ", "to toast", "", "absorb"],
+    });
+
+    assert.deepEqual(
+      parts.filter(({ type }) => type === "element").map(({ value }) => value),
+      ["to drink", "to toast", "to absorb"],
+    );
+    assert.equal(
+      parts.map(({ value }) => value).join(""),
+      "Verb meaning to drink, to toast, or to absorb.",
+    );
+  });
+
+  it("has no translation elements when translations are blank", () => {
+    assert.deepEqual(
+      generateWordSummaryParts({
+        ...baseInput,
+        partOfSpeech: PartOfSpeech.NOUN,
+        translations: [" "],
+      }),
+      [
+        { type: "literal", value: "Noun" },
+        { type: "literal", value: "." },
+      ],
+    );
+  });
+
   it("describes regular Portuguese verbs with their ending and translation", () => {
     assert.equal(
       generateWordSummary({
