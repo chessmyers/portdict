@@ -61,7 +61,7 @@ const WordHeaderCard = ({
             <h1 className="mt-1 font-serif text-5xl leading-none text-card-foreground sm:text-6xl">
               {lemma}
             </h1>
-            <PlayAloudButton />
+            {/*<PlayAloudButton />*/}
           </div>
           <p className="mt-3 text-lg text-muted-foreground text-pretty">
             {generateWordSummary({
