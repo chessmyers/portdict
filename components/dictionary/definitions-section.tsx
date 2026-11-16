@@ -132,7 +132,7 @@ const TranslationsList = ({
                     <UsageLabels
                       labels={translation.usageLabels}
                       parenthesized
-                      className="text-xl sm:text-2xl"
+                      className="text-base sm:text-lg"
                     />
                   </>
                 ) : null}
@@ -183,8 +183,8 @@ const DefinitionsSection = ({ senses, image }: DefinitionsSectionProps) => {
                           labels={sense.usageLabels}
                           className={
                             sense.translations.length > 0
-                              ? "text-xl sm:border-r sm:border-border sm:pr-4 sm:text-2xl"
-                              : "text-xl sm:text-2xl"
+                              ? "text-base sm:border-r sm:border-border sm:pr-4 sm:text-lg"
+                              : "text-base sm:text-lg"
                           }
                         />
                         {sense.translations.length > 0 ? (
