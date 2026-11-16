@@ -1,9 +1,9 @@
 import type { UsageLabel } from "@prisma/client";
 
 const USAGE_LABEL_TEXT = {
-  BRAZIL: "Brazil",
-  PORTUGAL: "Portugal",
-  MOZAMBIQUE: "Mozambique",
+  BRAZIL: "more common in Brazil",
+  PORTUGAL: "more common in Portugal",
+  MOZAMBIQUE: "more common in Mozambique",
   RARE: "rare",
   ARCHAIC: "archaic",
   OBSOLETE: "obsolete",

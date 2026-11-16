@@ -12,7 +12,7 @@ describe("UsageLabels", () => {
       createElement(UsageLabels, { labels: Object.values(UsageLabel) }),
     );
 
-    assert.match(html, /Brazil, Portugal, Mozambique, rare, archaic, obsolete, informal, slang, formal, literary, technical, vulgar/);
+    assert.match(html, /more common in Brazil, more common in Portugal, more common in Mozambique, rare, archaic, obsolete, informal, slang, formal, literary, technical, vulgar/);
     assert.match(html, /lang="en"/);
     assert.match(html, /font-serif.*italic.*text-muted-foreground/);
   });
@@ -31,7 +31,7 @@ describe("UsageLabels", () => {
       labels: [UsageLabel.SLANG, UsageLabel.BRAZIL], parenthesized: true,
     }));
 
-    assert.match(html, />\(slang, Brazil\)<\/span>/);
+    assert.match(html, />\(slang, more common in Brazil\)<\/span>/);
   });
 });
 
@@ -52,8 +52,8 @@ describe("WordHeaderCard usage labels", () => {
       ...props, usageLabels: [UsageLabel.PORTUGAL, UsageLabel.RARE],
     }));
 
-    assert.match(html, /Masculine noun meaning heart, color, or character\.<\/p><span[^>]*>Portugal · rare<\/span>/);
-    assert.doesNotMatch(html, /\(Portugal/);
+    assert.match(html, /Masculine noun meaning heart, color, or character\.<\/p><span[^>]*>more common in Portugal · rare<\/span>/);
+    assert.doesNotMatch(html, /\(more common in Portugal/);
   });
 
   it("omits the label line when the lemma has no labels", () => {
