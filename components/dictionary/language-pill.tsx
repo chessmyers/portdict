@@ -9,13 +9,15 @@ const LANGUAGE_ICON_PATHS: Record<Language, string> = {
 
 type LanguagePillProps = {
   language: Language;
+  size?: "default" | "compact";
 };
 
-const LanguagePill = ({ language }: LanguagePillProps) => {
+const LanguagePill = ({ language, size }: LanguagePillProps) => {
   const iconPath = LANGUAGE_ICON_PATHS[language];
 
   return (
     <Pill
+      size={size}
       text={language}
       icon={
         <Image

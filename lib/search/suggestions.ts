@@ -18,6 +18,8 @@ export type SuggestionResponseItem = {
   kind: SearchSuggestion["source"];
   formSource: SearchSuggestion["formSource"];
   description: string | null;
+  shortDefinition: string | null;
+  formLabel: string | null;
   href: string;
   rootLemma: {
     text: string;
@@ -79,6 +81,8 @@ export function toSuggestionResponseItem(
     kind: suggestion.source,
     formSource: suggestion.formSource,
     description: suggestion.description,
+    shortDefinition: suggestion.lemma.shortDefinition,
+    formLabel: suggestion.formLabel ?? null,
     href,
     rootLemma:
       suggestion.source === "form"

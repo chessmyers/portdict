@@ -211,6 +211,25 @@ describe("resolveSearchQuery", () => {
 });
 
 describe("rankSuggestions", () => {
+  it("includes the first definition for headwords and forms, preserving missing meanings", () => {
+    for (const shortDefinition of ["A building where someone lives.", null]) {
+      const noun = { ...casa, shortDefinition };
+      const candidates = [
+        suggestion(noun),
+        { ...formSuggestion("casas", noun, "Plural form of casa.", "alias"), formLabel: "Plural" },
+      ];
+      const responses = rankSuggestions("cas", candidates, 10).map(toSuggestionResponseItem);
+
+      assert.equal(responses.length, 2);
+      assert.equal(responses[0].shortDefinition, shortDefinition);
+      assert.equal(responses[0].rootLemma, null);
+      assert.equal(responses[1].shortDefinition, shortDefinition);
+      assert.equal(responses[1].formLabel, "Plural");
+      assert.equal(responses[1].rootLemma?.text, "casa");
+      assert.equal(responses[1].href, "/pt/casa-noun?form=casas");
+    }
+  });
+
   it("includes lemma gender in suggestion response items", () => {
     const [nounSuggestion] = rankSuggestions("cas", [suggestion(casa)], 10);
 
@@ -283,6 +302,8 @@ describe("rankSuggestions", () => {
       kind: "form",
       formSource: "conjugation",
       description: "eu como",
+      shortDefinition: comer.shortDefinition,
+      formLabel: null,
       href: "/pt/comer-verb?form=como",
       rootLemma: {
         text: "comer",

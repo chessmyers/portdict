@@ -11,13 +11,15 @@ const GENDER_ICONS = {
 
 type GenderPillProps = {
   gender: Gender;
+  size?: "default" | "compact";
 };
 
-const GenderPill = ({ gender }: GenderPillProps) => {
+const GenderPill = ({ gender, size }: GenderPillProps) => {
   const Icon = GENDER_ICONS[gender];
 
   return (
     <Pill
+      size={size}
       text={formatGender(gender)}
       icon={<Icon strokeWidth={2.5} aria-hidden="true" className="shrink-0" />}
     />

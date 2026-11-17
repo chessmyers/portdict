@@ -28,13 +28,15 @@ const PART_OF_SPEECH_ICONS: Record<PartOfSpeech, LucideIcon> = {
 
 type PartOfSpeechPillProps = {
   partOfSpeech: PartOfSpeech;
+  size?: "default" | "compact";
 };
 
-const PartOfSpeechPill = ({ partOfSpeech }: PartOfSpeechPillProps) => {
+const PartOfSpeechPill = ({ partOfSpeech, size }: PartOfSpeechPillProps) => {
   const Icon = PART_OF_SPEECH_ICONS[partOfSpeech];
 
   return (
     <Pill
+      size={size}
       text={toTitleCase(partOfSpeech)}
       icon={<Icon strokeWidth={2.5} aria-hidden="true" className="shrink-0" />}
     />

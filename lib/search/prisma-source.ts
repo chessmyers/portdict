@@ -249,6 +249,8 @@ const suggestionAliasSelect = {
   term: true,
   normalizedTerm: true,
   description: true,
+  formKind: true,
+  number: true,
   lemma: {
     select: lemmaSelect,
   },
@@ -264,12 +266,7 @@ const suggestionConjugationSelect = {
 } as const;
 
 function aliasToSuggestionCandidate(
-  alias: {
-    term: string;
-    normalizedTerm: string;
-    description: string | null;
-    lemma: SelectedLemma;
-  },
+  alias: Prisma.SearchAliasGetPayload<{ select: typeof suggestionAliasSelect }>,
 ) {
   return {
     text: alias.term,
@@ -277,6 +274,10 @@ function aliasToSuggestionCandidate(
     source: "form" as const,
     formSource: "alias" as const,
     description: alias.description,
+    formLabel:
+      alias.formKind === "INFLECTION" && alias.number === "PLURAL"
+        ? "Plural"
+        : undefined,
     lemma: toSearchLemma(alias.lemma),
   };
 }

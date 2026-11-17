@@ -2,6 +2,9 @@
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
 
+/* Design previews and browser artifacts are not application sources. */
+@source not "../output";
+
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {

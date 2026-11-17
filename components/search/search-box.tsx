@@ -1,8 +1,9 @@
 "use client";
 
-import { useEffect, useId, useRef, useState } from "react";
+import { Fragment, useEffect, useId, useRef, useState } from "react";
+import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { Search, X } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Search, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import {
@@ -13,6 +14,7 @@ import {
 } from "@/components/ui/tooltip";
 import type { SuggestionResponseItem } from "@/lib/search";
 import { MAX_SEARCH_QUERY_LENGTH } from "@/lib/search/validation";
+import { normalizeSearchTerm } from "@/lib/search/normalize";
 import LanguagePill from "../dictionary/language-pill";
 import PartOfSpeechPill from "../dictionary/part-of-speech-pill";
 import GenderPill from "../dictionary/gender-pill";
@@ -245,6 +247,7 @@ export function SearchBox({ defaultQuery = "" }: SearchBoxProps) {
           isOpen={isOpen}
           onPointerEnter={setActiveIndex}
           onSelect={selectSuggestion}
+          query={query}
           suggestions={suggestions}
         />
       </div>
@@ -288,6 +291,7 @@ function SuggestionList({
   isOpen,
   onPointerEnter,
   onSelect,
+  query,
   suggestions,
 }: Readonly<{
   activeIndex: number;
@@ -296,8 +300,17 @@ function SuggestionList({
   isOpen: boolean;
   onPointerEnter: (index: number) => void;
   onSelect: (suggestion: SuggestionResponseItem) => void;
+  query: string;
   suggestions: SuggestionResponseItem[];
 }>) {
+  useEffect(() => {
+    if (isOpen && activeIndex >= 0) {
+      document.getElementById(`${id}-option-${activeIndex}`)?.scrollIntoView({
+        block: "nearest",
+      });
+    }
+  }, [activeIndex, id, isOpen]);
+
   const shouldShowState =
     fetchState === "loading" ||
     fetchState === "empty" ||
@@ -307,76 +320,134 @@ function SuggestionList({
     return null;
   }
 
-  return (
-    <ul
-      aria-busy={fetchState === "loading"}
-      className="mt-2 max-h-72 overflow-y-auto rounded-xl border border-border bg-card py-2 text-left shadow-lg sm:absolute sm:left-0 sm:right-0 sm:top-full sm:z-20"
-      id={id}
-      role="listbox"
-    >
-      {fetchState === "loading" ? (
-        <li
-          className="px-4 py-3 text-sm text-muted-foreground"
-          role="presentation"
-        >
-          Loading suggestions...
-        </li>
-      ) : null}
-      {fetchState === "error" ? (
-        <li className="px-4 py-3 text-sm text-destructive" role="presentation">
-          Suggestions are unavailable. Press Search to continue.
-        </li>
-      ) : null}
-      {fetchState === "empty" ? (
-        <li
-          className="px-4 py-3 text-sm text-muted-foreground"
-          role="presentation"
-        >
-          No suggestions found. Press Search for full results.
-        </li>
-      ) : null}
-      {suggestions.map((suggestion, index) => {
-        const optionId = `${id}-option-${index}`;
-        const isActive = activeIndex === index;
-
-        return (
-          <li
-            aria-selected={isActive}
-            id={optionId}
-            key={`${suggestion.href}:${suggestion.displayText}:${index}`}
-            role="option"
-          >
-            <button
-              className={`block w-full px-4 py-3 text-left transition ${
-                isActive ? "bg-primary/10" : "hover:bg-secondary/60"
-              }`}
-              onClick={() => onSelect(suggestion)}
-              onMouseEnter={() => onPointerEnter(index)}
-              type="button"
-            >
-              <span className="flex min-w-0 flex-wrap items-center gap-x-2 gap-y-1">
-                <span className="font-serif text-lg text-card-foreground">
-                  {suggestion.displayText}
-                </span>
-                <LanguagePill language={suggestion.language} />
-                <PartOfSpeechPill partOfSpeech={suggestion.partOfSpeech} />
-                {suggestion.gender && <GenderPill gender={suggestion.gender} />}
-              </span>
-              <span className="mt-1 block text-sm text-muted-foreground">
-                {formatSuggestionDescription(suggestion)}
-              </span>
-            </button>
-          </li>
-        );
-      })}
-    </ul>
+  const normalizedQuery = normalizeSearchTerm(query);
+  const relatedFormsStart = suggestions.findIndex(
+    (suggestion) => suggestion.normalizedText !== normalizedQuery,
   );
-}
+  const relatedLabel = suggestions.slice(relatedFormsStart).every(
+    (suggestion) => suggestion.kind === "form",
+  ) ? "Related forms" : "Related entries";
 
-function formatSuggestionDescription(suggestion: SuggestionResponseItem) {
-  if (suggestion.rootLemma) {
-    return `${suggestion.description ?? "Inflected form"} of ${suggestion.rootLemma.text}.`;
-  }
+  return (
+    <div className="mt-2 overflow-hidden rounded-xl border border-border bg-card text-left shadow-lg sm:absolute sm:left-0 sm:right-0 sm:top-full sm:z-20">
+      <ul
+        aria-busy={fetchState === "loading"}
+        className="max-h-80 overflow-y-auto overscroll-contain sm:max-h-96"
+        id={id}
+        role="listbox"
+      >
+        {fetchState === "loading" ? (
+          <li
+            className="px-4 py-3 text-sm text-muted-foreground"
+            role="presentation"
+          >
+            Loading suggestions...
+          </li>
+        ) : null}
+        {fetchState === "error" ? (
+          <li className="px-4 py-3 text-sm text-destructive" role="presentation">
+            Suggestions are unavailable. Press Search to continue.
+          </li>
+        ) : null}
+        {fetchState === "empty" ? (
+          <li
+            className="px-4 py-3 text-sm text-muted-foreground"
+            role="presentation"
+          >
+            No suggestions found. Press Search for full results.
+          </li>
+        ) : null}
+        {suggestions.map((suggestion, index) => {
+          const optionId = `${id}-option-${index}`;
+          const isActive = activeIndex === index;
 
-  return suggestion.description ?? "Open dictionary entry.";
+          return (
+            <Fragment key={`${suggestion.href}:${suggestion.displayText}:${index}`}>
+              {index > 0 && index === relatedFormsStart ? (
+                <li
+                  className="border-t border-border bg-muted/30 px-4 py-2 text-[0.625rem] font-semibold uppercase tracking-[0.14em] text-muted-foreground"
+                  role="presentation"
+                >
+                  {relatedLabel}
+                </li>
+              ) : null}
+              <li
+                aria-selected={isActive}
+                className={index > 0 ? "border-t border-border/60" : undefined}
+                id={optionId}
+                role="option"
+              >
+                <button
+                  className={`relative block w-full cursor-pointer px-4 py-3.5 text-left transition-colors focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-primary ${
+                    isActive ? "bg-primary/5 dark:bg-primary/10" : "hover:bg-primary/5"
+                  }`}
+                  onFocus={() => onPointerEnter(index)}
+                  onClick={() => onSelect(suggestion)}
+                  onMouseEnter={() => onPointerEnter(index)}
+                  type="button"
+                >
+                  {isActive ? (
+                    <span
+                      aria-hidden="true"
+                      className="absolute inset-y-3 left-0 w-[3px] rounded-r bg-primary"
+                    />
+                  ) : null}
+                  <span className="flex min-w-0 items-center gap-3">
+                    <span className="flex min-w-0 flex-1 flex-wrap items-center gap-x-2 gap-y-1.5">
+                      <span
+                        className="wrap-anywhere font-(family-name:--font-serif) text-2xl leading-7 text-card-foreground"
+                        lang={suggestion.language === "PT" ? "pt" : "en"}
+                      >
+                        {suggestion.displayText}
+                      </span>
+                      <span className="flex flex-wrap items-center gap-1.5">
+                        <LanguagePill language={suggestion.language} size="compact" />
+                        <PartOfSpeechPill partOfSpeech={suggestion.partOfSpeech} size="compact" />
+                        {suggestion.gender && <GenderPill gender={suggestion.gender} size="compact" />}
+                      </span>
+                    </span>
+                    <ArrowUpRight aria-hidden="true" className="hidden size-4 shrink-0 text-muted-foreground sm:block" />
+                  </span>
+                  <span className="mt-1.5 flex min-w-0 flex-col gap-y-1 text-sm leading-5 text-muted-foreground sm:flex-row sm:items-baseline sm:gap-x-2">
+                    {suggestion.rootLemma ? (
+                      <span className="wrap-anywhere sm:max-w-[55%] sm:shrink-0 sm:truncate" title={suggestion.description ?? undefined}>
+                        {suggestion.formLabel ?? "Form"} of{" "}
+                        <strong className="font-medium text-foreground/75">{suggestion.rootLemma.text}</strong>
+                      </span>
+                    ) : null}
+                    {suggestion.rootLemma && suggestion.shortDefinition?.trim() ? (
+                      <span aria-hidden="true" className="hidden text-muted-foreground/60 sm:inline">·</span>
+                    ) : null}
+                    {suggestion.shortDefinition?.trim() || !suggestion.rootLemma ? (
+                      <span className="line-clamp-2 min-w-0 wrap-anywhere sm:line-clamp-1">
+                        {suggestion.shortDefinition?.trim() || suggestion.description || "Open dictionary entry."}
+                      </span>
+                    ) : null}
+                  </span>
+                </button>
+              </li>
+            </Fragment>
+          );
+        })}
+      </ul>
+      {suggestions.length > 0 ? (
+        <div className="flex items-center justify-end gap-3 border-t border-border bg-muted/20 px-4 py-3 sm:justify-between">
+          <span className="hidden items-center gap-1 text-[0.6875rem] text-muted-foreground sm:flex">
+            <kbd className="rounded border border-border bg-card px-1">↑</kbd>
+            <kbd className="rounded border border-border bg-card px-1">↓</kbd>
+            <span className="ml-1">to navigate</span>
+            <kbd className="ml-2 rounded border border-border bg-card px-1">↵</kbd>
+            <span>to open</span>
+          </span>
+          <Link
+            className="inline-flex items-center gap-2 text-xs font-medium text-primary hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
+            href={`/search?${new URLSearchParams({ q: query.trim() }).toString()}`}
+          >
+            See all results
+            <ArrowRight aria-hidden="true" className="size-3.5" />
+          </Link>
+        </div>
+      ) : null}
+    </div>
+  );
 }

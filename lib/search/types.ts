@@ -43,6 +43,7 @@ export type SearchSuggestionCandidate = {
   source: "lemma" | "form";
   formSource: "alias" | "conjugation" | null;
   description: string | null;
+  formLabel?: string;
   lemma: SearchLemma;
 };
 
@@ -77,6 +78,7 @@ export type SearchSuggestion = {
   source: "lemma" | "form";
   formSource: "alias" | "conjugation" | null;
   description: string | null;
+  formLabel?: string;
   lemma: SearchLemma;
   score: number;
 };
