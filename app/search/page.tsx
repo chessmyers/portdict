@@ -118,9 +118,6 @@ export default async function SearchPage({ searchParams }: SearchPageProps) {
           <h1 className="mt-3 wrap-break-word text-2xl font-semibold text-foreground sm:text-3xl">
             Choose the meaning for &ldquo;{query}&rdquo;.
           </h1>
-          <p className="mt-3 max-w-2xl leading-7 text-muted-foreground">
-            Choose a match to see its meaning, translations, examples, and conjugations.
-          </p>
           <div className="mt-6 grid gap-3">
             {result.matches.map((match) => (
               <MatchCard
