@@ -18133,68 +18133,6 @@
     ]
   },
   {
-    "key": "pt-mulheres-noun",
-    "text": "mulheres",
-    "language": "PT",
-    "partOfSpeech": "NOUN",
-    "gender": "FEMININE",
-    "senses": [
-      {
-        "key": "pt-mulheres-noun-sense-001",
-        "definitionEn": "Plural form of mulher (woman).",
-        "definitionPt": "Forma plural de mulher.",
-        "order": 1,
-        "translations": [
-          {
-            "text": "women",
-            "language": "EN",
-            "order": 1,
-            "usageLabels": []
-          }
-        ],
-        "examples": [
-          {
-            "portuguese": "As mulheres chegaram cedo.",
-            "english": "The women arrived early."
-          }
-        ],
-        "usageLabels": []
-      }
-    ],
-    "forms": [
-      {
-        "form": "mulher",
-        "formKind": "INFLECTION",
-        "gender": "FEMININE",
-        "number": "SINGULAR"
-      },
-      {
-        "form": "mulherzinha",
-        "formKind": "DIMINUTIVE",
-        "gender": "FEMININE",
-        "number": "SINGULAR"
-      },
-      {
-        "form": "mulherzinhas",
-        "formKind": "DIMINUTIVE",
-        "gender": "FEMININE",
-        "number": "PLURAL"
-      },
-      {
-        "form": "mulherão",
-        "formKind": "AUGMENTATIVE",
-        "gender": "MASCULINE",
-        "number": "SINGULAR"
-      },
-      {
-        "form": "mulherões",
-        "formKind": "AUGMENTATIVE",
-        "gender": "MASCULINE",
-        "number": "PLURAL"
-      }
-    ]
-  },
-  {
     "key": "pt-mulheril-adjective",
     "text": "mulheril",
     "language": "PT",
