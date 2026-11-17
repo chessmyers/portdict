@@ -137,7 +137,7 @@ export default async function LemmaPage({
                   lemma.language === Language.EN ? (
                     <EnglishVerbForms lemma={lemma} />
                   ) : (
-                    <ConjugationTable lemma={lemma} />
+                    <ConjugationTable lemma={lemma} searchedForm={searchedForm} />
                   )
                 ) : (
                   <TextPanel

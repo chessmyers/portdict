@@ -9,11 +9,13 @@ import {
   TabsTrigger,
 } from "@/components/ui/tabs";
 import { formatLabelFromKey } from "@/lib/dictionary/formatters";
+import { findSearchedForms } from "@/lib/dictionary/word-forms";
 
 type ConjugationTableProps = {
   lemma: Lemma & {
     conjugations: ConjugationForm[];
   };
+  searchedForm?: string;
 };
 
 const MOOD_ORDER = [
@@ -48,20 +50,39 @@ const MOOD_LABELS: Record<string, readonly [string, string]> = {
   subjunctive: ["Subjuntivo", "Subjunctive"],
 };
 
-const ConjugationTable = ({ lemma }: ConjugationTableProps) => {
+const ConjugationTable = ({ lemma, searchedForm = "" }: ConjugationTableProps) => {
+  const displayedConjugations = lemma.conjugations.filter(
+    ({ mood }) => !HIDDEN_MOODS.has(mood),
+  );
   const moods = [
     ...new Set(
-      lemma.conjugations
-        .filter(({ mood }) => !HIDDEN_MOODS.has(mood))
-        .map(({ mood }) => mood),
+      displayedConjugations.map(({ mood }) => mood),
     ),
   ].sort((left, right) =>
     compareByPreferredOrder(left, right, MOOD_ORDER),
   );
   const stem = getVerbStem(lemma.text);
+  const isLemma = searchedForm.trim().normalize("NFC").toLocaleLowerCase("pt")
+    === lemma.text.trim().normalize("NFC").toLocaleLowerCase("pt");
+  const matches = isLemma ? [] : findSearchedForms(
+    displayedConjugations.map((conjugation) => ({
+      term: conjugation.form,
+      normalizedTerm: conjugation.normalizedForm,
+      conjugation,
+    })),
+    searchedForm,
+  );
+  const matchedConjugationIds = new Set(matches.map(({ conjugation }) => conjugation.id));
+  const defaultMood = moods.find((mood) =>
+    matches.some(({ conjugation }) => conjugation.mood === mood),
+  ) ?? moods[0];
 
   return (
-    <Tabs defaultValue={moods[0]} className="gap-0">
+    <Tabs
+      key={JSON.stringify([lemma.id, searchedForm])}
+      defaultValue={defaultMood}
+      className="gap-0"
+    >
       <div className="sticky top-0 z-10 -mx-4 mb-6 bg-background/85 px-4 py-3 backdrop-blur">
         <TabsList
           aria-label="Verb moods"
@@ -114,6 +135,7 @@ const ConjugationTable = ({ lemma }: ConjugationTableProps) => {
                     conjugation.tense === tense,
                 )}
                 stem={stem}
+                matchedConjugationIds={matchedConjugationIds}
               />
             ))}
           </TabsContent>

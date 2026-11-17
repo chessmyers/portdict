@@ -71,6 +71,7 @@ type TenseCardProps = {
   tense: string;
   conjugations: ConjugationForm[];
   stem: string;
+  matchedConjugationIds?: ReadonlySet<string>;
 };
 
 export function TenseCard({
@@ -78,6 +79,7 @@ export function TenseCard({
   tense,
   conjugations,
   stem,
+  matchedConjugationIds,
 }: TenseCardProps) {
   const [name, english] = getTenseLabel(tense);
   const guideHref = getConjugationGuideHref(mood, tense);
@@ -133,6 +135,7 @@ export function TenseCard({
                         key={conjugation.id}
                         conjugation={conjugation}
                         stem={stem}
+                        isSearchedForm={matchedConjugationIds?.has(conjugation.id)}
                       />
                     ))
                   ) : (
@@ -150,7 +153,11 @@ export function TenseCard({
               key={conjugation.id}
               className="px-4 py-3 text-right font-medium tracking-tight text-card-foreground"
             >
-              <ConjugationVariant conjugation={conjugation} stem={stem} />
+              <ConjugationVariant
+                conjugation={conjugation}
+                stem={stem}
+                isSearchedForm={matchedConjugationIds?.has(conjugation.id)}
+              />
             </li>
           ))}
         </ul>
@@ -163,14 +170,22 @@ export function TenseCard({
 function ConjugationVariant({
   conjugation,
   stem,
+  isSearchedForm = false,
 }: {
   conjugation: ConjugationForm;
   stem: string;
+  isSearchedForm?: boolean;
 }) {
   return (
     <div className="flex flex-wrap items-baseline justify-end gap-x-1.5">
-      <span className="min-w-0 break-words">
+      <span
+        data-searched-form={isSearchedForm ? "true" : undefined}
+        className={`min-w-0 break-words ${
+          isSearchedForm ? "rounded-sm bg-primary/10 px-1 py-0.5 ring-1 ring-primary/30" : ""
+        }`}
+      >
         <VerbFormText form={conjugation.form} stem={stem} />
+        {isSearchedForm ? <span className="sr-only">(searched form)</span> : null}
       </span>
       {conjugation.usageRegion ? (
         <span className="text-xs font-normal tracking-normal text-muted-foreground">
