@@ -1,4 +1,5 @@
 import { normalizeSearchTerm } from "@/lib/search/normalize";
+import { describeWordForm, findSearchedForms, type WordForm } from "@/lib/dictionary/word-forms";
 
 type FormMatch = {
   form: string;
@@ -13,7 +14,7 @@ type AliasMatch = {
   term: string;
   normalizedTerm: string;
   description: string | null;
-};
+} & Partial<Pick<WordForm, "formKind" | "gender" | "number">>;
 
 type BuildFormNoticeOptions = {
   aliases: AliasMatch[];
@@ -99,9 +100,8 @@ export function buildFormNotice({
     };
   }
 
-  const alias = aliases.find(
-    (candidate) => candidate.normalizedTerm === normalizedForm,
-  );
+  const matches = findSearchedForms(aliases, form);
+  const alias = matches[0];
 
   if (!alias) {
     return null;
@@ -109,7 +109,8 @@ export function buildFormNotice({
 
   return {
     form,
-    description: formatAliasDescription(alias.description, lemmaText),
+    description: [...new Set(matches.map(describeWordForm).filter(Boolean))].join(" or ")
+      || formatAliasDescription(alias.description, lemmaText),
     lemmaText,
   };
 }

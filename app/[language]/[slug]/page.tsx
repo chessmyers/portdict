@@ -119,6 +119,8 @@ export default async function LemmaPage({
             translations={translations}
             usageLabels={lemma.usageLabels}
             contractionParts={lemma.contractionParts}
+            forms={lemma.aliases}
+            searchedForm={searchedForm}
           />
 
           <SectionHeading id="definitions-heading" title="Definitions" />

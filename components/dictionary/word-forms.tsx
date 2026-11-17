@@ -1,0 +1,63 @@
+import {
+  findSearchedForms,
+  FORM_GENDER_LABELS,
+  FORM_NUMBER_LABELS,
+  groupWordForms,
+  type WordForm,
+} from "@/lib/dictionary/word-forms";
+
+type WordFormsProps = {
+  forms: readonly WordForm[];
+  searchedForm: string;
+};
+
+export default function WordForms({ forms, searchedForm }: WordFormsProps) {
+  const groups = groupWordForms(forms);
+  if (!groups.length) return null;
+
+  const entries = groups.flatMap((group) => group.forms);
+  const matched = new Set(findSearchedForms(entries, searchedForm));
+
+  return (
+    <section aria-label="Word forms" className="mt-6 border-t border-border pt-5">
+      <h2 className="flex items-center gap-2 text-sm font-semibold text-card-foreground">
+        Word forms
+        <span className="text-xs font-normal text-muted-foreground">{entries.length}</span>
+      </h2>
+      <dl className="mt-3 space-y-4">
+        {groups.map(({ kind, label, forms: groupForms }) => (
+          <div key={kind} className="grid gap-2 sm:grid-cols-[8rem_minmax(0,1fr)] sm:gap-4">
+            <dt className="pt-0.5 text-sm text-muted-foreground">{label}</dt>
+            <dd className="min-w-0">
+              <ul className="flex flex-wrap gap-x-5 gap-y-2">
+                {groupForms.map((form, index) => (
+                  <li
+                    key={index}
+                    data-searched-form={matched.has(form) ? "true" : undefined}
+                    className={`inline-flex max-w-full flex-wrap items-baseline gap-x-2 rounded-sm px-1 py-0.5 ${
+                      matched.has(form) ? "bg-primary/10 ring-1 ring-primary/30" : ""
+                    }`}
+                  >
+                    <span className="break-words text-primary">{form.term}</span>
+                    {form.gender || form.number ? (
+                      <span className="text-xs text-muted-foreground">
+                        {form.gender ? (
+                          <abbr title={FORM_GENDER_LABELS[form.gender].full} className="no-underline">
+                            {FORM_GENDER_LABELS[form.gender].short}
+                          </abbr>
+                        ) : null}
+                        {form.gender && form.number ? " · " : null}
+                        {form.number ? FORM_NUMBER_LABELS[form.number] : null}
+                      </span>
+                    ) : null}
+                    {matched.has(form) ? <span className="sr-only">(searched form)</span> : null}
+                  </li>
+                ))}
+              </ul>
+            </dd>
+          </div>
+        ))}
+      </dl>
+    </section>
+  );
+}

@@ -11,12 +11,16 @@ import LanguagePill from "./language-pill";
 import PartOfSpeechPill from "./part-of-speech-pill";
 import UsageLabels from "./usage-labels";
 import ContractionBreakdown from "./contraction-breakdown";
+import WordForms from "./word-forms";
+import type { WordForm } from "@/lib/dictionary/word-forms";
 
 type WordHeaderCardProps = WordSummaryInput & {
   usageLabels: readonly UsageLabel[];
   contractionParts: readonly string[];
   verbGerundForm: string | null; // e.g. comendo
   verbParticipleForms: readonly string[]; // e.g. bem-querido, bem-quisto
+  forms?: readonly WordForm[];
+  searchedForm?: string;
 };
 
 const WordHeaderCard = ({
@@ -30,6 +34,8 @@ const WordHeaderCard = ({
   translations,
   usageLabels,
   contractionParts,
+  forms = [],
+  searchedForm = "",
 }: WordHeaderCardProps) => {
   const isPortuguese = language === Language.PT;
   const verbForms = [
@@ -93,6 +99,8 @@ const WordHeaderCard = ({
           <ContractionBreakdown parts={contractionParts} result={lemma} />
         </div>
       ) : null}
+
+      <WordForms forms={forms} searchedForm={searchedForm} />
 
       {/* Nominal forms strip for verbs only */}
       {partOfSpeech === PartOfSpeech.VERB ? (

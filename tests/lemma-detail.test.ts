@@ -150,6 +150,45 @@ describe("buildFormNotice", () => {
     );
   });
 
+  it("uses stored form metadata instead of a generic or outdated alias description", () => {
+    for (const [term, formKind, gender, number, description] of [
+      ["casas", "INFLECTION", "FEMININE", "PLURAL", "the feminine plural form"],
+      ["casinha", "DIMINUTIVE", "FEMININE", "SINGULAR", "the feminine singular diminutive form"],
+      ["casão", "AUGMENTATIVE", "MASCULINE", "SINGULAR", "the masculine singular augmentative form"],
+      ["ótimo", "SUPERLATIVE", null, null, "the superlative form"],
+      ["cousa", "SPELLING_VARIANT", null, null, "the spelling variant"],
+      ["etc.", "ABBREVIATION", null, null, "the abbreviation"],
+      ["casas", "INFLECTION", "COMMON", "BOTH", "the masculine or feminine singular and plural form"],
+    ] as const) {
+      const notice = buildFormNotice({
+        lemmaText: "casa", searchedForm: term,
+        aliases: [{ term, normalizedTerm: term.replace(/\.$/, ""), formKind, gender, number, description: "a search alias" }],
+        conjugations: [],
+      });
+      assert.equal(notice?.description, description);
+    }
+  });
+
+  it("prefers the exact accented alias and handles multiple stored types for the same spelling", () => {
+    const aliases = [
+      { term: "avós", normalizedTerm: "avos", description: null, formKind: "INFLECTION", gender: "FEMININE", number: "PLURAL" },
+      { term: "avôs", normalizedTerm: "avos", description: null, formKind: "INFLECTION", gender: "MASCULINE", number: "PLURAL" },
+    ] as const;
+    assert.equal(buildFormNotice({
+      lemmaText: "avô", searchedForm: "AVÔS", aliases: [...aliases], conjugations: [],
+    })?.description, "the masculine plural form");
+    assert.equal(buildFormNotice({
+      lemmaText: "avô", searchedForm: "avos", aliases: [...aliases], conjugations: [],
+    })?.description, "the feminine plural form or the masculine plural form");
+  });
+
+  it("keeps the description fallback for aliases without structured form metadata", () => {
+    assert.equal(buildFormNotice({
+      lemmaText: "casa", searchedForm: "home",
+      aliases: [{ term: "home", normalizedTerm: "home", description: null }], conjugations: [],
+    })?.description, "a search alias");
+  });
+
   it("does not describe an unrelated query-string value as an inflection", () => {
     assert.equal(
       buildFormNotice({
