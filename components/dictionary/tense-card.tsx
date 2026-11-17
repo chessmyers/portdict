@@ -1,4 +1,4 @@
-import type { ConjugationForm } from "@prisma/client";
+import type { ConjugationForm, PortugueseUsageRegion } from "@prisma/client";
 import {
   Ban,
   CalendarDays,
@@ -61,6 +61,11 @@ const PERSON_ROWS = [
   { person: "third", number: "plural", pronoun: "eles/elas/vocês" },
 ] as const;
 
+const REGION_LABELS: Record<PortugueseUsageRegion, string> = {
+  BRAZIL: "Brazil",
+  PORTUGAL: "Portugal",
+};
+
 type TenseCardProps = {
   mood: string;
   tense: string;
@@ -106,7 +111,7 @@ export function TenseCard({
       {hasPersonalForms ? (
         <dl className="flex-1 divide-y divide-border/60">
           {PERSON_ROWS.map((personRow) => {
-            const conjugation = conjugations.find(
+            const matchingConjugations = conjugations.filter(
               ({ person, number }) =>
                 person === personRow.person && number === personRow.number,
             );
@@ -121,8 +126,18 @@ export function TenseCard({
                     {personRow.pronoun}
                   </span>
                 </dt>
-                <dd className="shrink-0 text-right font-medium tracking-tight text-card-foreground tabular-nums">
-                  <VerbFormText form={conjugation?.form} stem={stem} />
+                <dd className="flex min-w-0 flex-col gap-1 text-right font-medium tracking-tight text-card-foreground tabular-nums">
+                  {matchingConjugations.length ? (
+                    matchingConjugations.map((conjugation) => (
+                      <ConjugationVariant
+                        key={conjugation.id}
+                        conjugation={conjugation}
+                        stem={stem}
+                      />
+                    ))
+                  ) : (
+                    <VerbFormText form={null} stem={stem} />
+                  )}
                 </dd>
               </div>
             );
@@ -135,13 +150,34 @@ export function TenseCard({
               key={conjugation.id}
               className="px-4 py-3 text-right font-medium tracking-tight text-card-foreground"
             >
-              <VerbFormText form={conjugation.form} stem={stem} />
+              <ConjugationVariant conjugation={conjugation} stem={stem} />
             </li>
           ))}
         </ul>
       )}
 
     </VerbFormCard>
+  );
+}
+
+function ConjugationVariant({
+  conjugation,
+  stem,
+}: {
+  conjugation: ConjugationForm;
+  stem: string;
+}) {
+  return (
+    <div className="flex flex-wrap items-baseline justify-end gap-x-1.5">
+      <span className="min-w-0 break-words">
+        <VerbFormText form={conjugation.form} stem={stem} />
+      </span>
+      {conjugation.usageRegion ? (
+        <span className="text-xs font-normal tracking-normal text-muted-foreground">
+          ({REGION_LABELS[conjugation.usageRegion]})
+        </span>
+      ) : null}
+    </div>
   );
 }
 
