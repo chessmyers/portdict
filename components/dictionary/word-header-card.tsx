@@ -87,7 +87,7 @@ const WordHeaderCard = ({
             )}
           </p>
         </div>
-        <div className="flex shrink-0 flex-wrap gap-1.5">
+        <div className="flex shrink-0 flex-wrap gap-1.5 sm:-mt-2 sm:-mr-2">
           <LanguagePill language={language} size="compact" />
           <PartOfSpeechPill partOfSpeech={partOfSpeech} size="compact" />
           {gender && <GenderPill gender={gender} size="compact" />}
