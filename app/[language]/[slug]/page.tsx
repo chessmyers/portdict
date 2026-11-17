@@ -105,6 +105,11 @@ export default async function LemmaPage({
               queriedWord={formNotice.form}
               description={formNotice.description}
               lemmaText={formNotice.lemmaText}
+              conjugationsHref={
+                lemma.partOfSpeech === PartOfSpeech.VERB && lemma.conjugations.length > 0
+                  ? "#conjugations-heading"
+                  : undefined
+              }
             />
           ) : null}
 
