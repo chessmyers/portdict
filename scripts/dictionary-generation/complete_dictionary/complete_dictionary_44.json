@@ -20456,7 +20456,12 @@
         "number": "plural"
       },
       {
-        "form": "excetuado, exceto",
+        "form": "excetuado",
+        "mood": "participle",
+        "tense": "past"
+      },
+      {
+        "form": "exceto",
         "mood": "participle",
         "tense": "past"
       },

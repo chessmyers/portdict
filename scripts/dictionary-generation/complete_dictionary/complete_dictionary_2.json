@@ -4613,7 +4613,17 @@
         "number": "plural"
       },
       {
-        "form": "aceitado, aceito, aceite",
+        "form": "aceitado",
+        "mood": "participle",
+        "tense": "past"
+      },
+      {
+        "form": "aceito",
+        "mood": "participle",
+        "tense": "past"
+      },
+      {
+        "form": "aceite",
         "mood": "participle",
         "tense": "past"
       },

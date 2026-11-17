@@ -23093,7 +23093,12 @@
         "number": "plural"
       },
       {
-        "form": "maisquerido, quisto",
+        "form": "maisquerido",
+        "mood": "participle",
+        "tense": "past"
+      },
+      {
+        "form": "quisto",
         "mood": "participle",
         "tense": "past"
       },

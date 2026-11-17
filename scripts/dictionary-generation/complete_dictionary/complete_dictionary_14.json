@@ -38566,7 +38566,12 @@
         "number": "plural"
       },
       {
-        "form": "bem-querido, bem-quisto",
+        "form": "bem-querido",
+        "mood": "participle",
+        "tense": "past"
+      },
+      {
+        "form": "bem-quisto",
         "mood": "participle",
         "tense": "past"
       },
@@ -45213,7 +45218,12 @@
         "number": "plural"
       },
       {
-        "form": "benquerido, quisto",
+        "form": "benquerido",
+        "mood": "participle",
+        "tense": "past"
+      },
+      {
+        "form": "quisto",
         "mood": "participle",
         "tense": "past"
       },

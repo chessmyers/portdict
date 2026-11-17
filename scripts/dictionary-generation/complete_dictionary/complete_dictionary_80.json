@@ -29510,7 +29510,12 @@
         "number": "plural"
       },
       {
-        "form": "querido, quisto",
+        "form": "querido",
+        "mood": "participle",
+        "tense": "past"
+      },
+      {
+        "form": "quisto",
         "mood": "participle",
         "tense": "past"
       },

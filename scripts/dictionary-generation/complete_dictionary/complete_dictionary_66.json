@@ -55053,7 +55053,12 @@
         "number": "plural"
       },
       {
-        "form": "morrido, morto",
+        "form": "morrido",
+        "mood": "participle",
+        "tense": "past"
+      },
+      {
+        "form": "morto",
         "mood": "participle",
         "tense": "past"
       },

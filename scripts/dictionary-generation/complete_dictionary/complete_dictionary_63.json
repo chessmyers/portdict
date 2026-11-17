@@ -60342,7 +60342,12 @@
         "number": "plural"
       },
       {
-        "form": "matado, morto",
+        "form": "matado",
+        "mood": "participle",
+        "tense": "past"
+      },
+      {
+        "form": "morto",
         "mood": "participle",
         "tense": "past"
       },

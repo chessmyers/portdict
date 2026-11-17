@@ -93593,7 +93593,12 @@
         "number": "plural"
       },
       {
-        "form": "desquerido, desquisto",
+        "form": "desquerido",
+        "mood": "participle",
+        "tense": "past"
+      },
+      {
+        "form": "desquisto",
         "mood": "participle",
         "tense": "past"
       },
