@@ -4,7 +4,31 @@ import {
   buildFormNotice,
   getEnglishPrincipalParts,
   getSummaryTranslations,
+  getVerbNominalForms,
 } from "@/lib/lemma-detail";
+
+describe("getVerbNominalForms", () => {
+  it("keeps all past participles in input order and selects the present gerund", () => {
+    const conjugations = [
+      { form: "bem-querendo", mood: "gerund", tense: "present" },
+      { form: "bem-querido", mood: "participle", tense: "past" },
+      { form: "bem-quisto", mood: "participle", tense: "past" },
+      { form: "unrelated tense", mood: "participle", tense: "present" },
+      { form: "unrelated mood", mood: "indicative", tense: "past" },
+    ];
+    const before = structuredClone(conjugations);
+
+    assert.deepEqual(getVerbNominalForms(conjugations), {
+      gerund: "bem-querendo",
+      participles: ["bem-querido", "bem-quisto"],
+    });
+    assert.deepEqual(conjugations, before);
+  });
+
+  it("returns an empty participle list and null gerund when unavailable", () => {
+    assert.deepEqual(getVerbNominalForms([]), { gerund: null, participles: [] });
+  });
+});
 
 describe("getSummaryTranslations", () => {
   it("returns only the first ordered translation from each ordered definition", () => {

@@ -43,7 +43,7 @@ describe("WordHeaderCard usage labels", () => {
     gender: Gender.MASCULINE,
     isIrregular: null,
     verbGerundForm: null,
-    verbParticipleForm: null,
+    verbParticipleForms: [],
     translations: ["heart", "color", "character"],
     contractionParts: [],
   };

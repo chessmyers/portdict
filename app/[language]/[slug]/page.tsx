@@ -113,7 +113,7 @@ export default async function LemmaPage({
             partOfSpeech={lemma.partOfSpeech}
             lemma={lemma.text}
             verbGerundForm={nominalForms.gerund}
-            verbParticipleForm={nominalForms.participle}
+            verbParticipleForms={nominalForms.participles}
             gender={lemma.gender}
             isIrregular={lemma.isIrregular}
             translations={translations}

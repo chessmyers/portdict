@@ -16,7 +16,7 @@ type WordHeaderCardProps = WordSummaryInput & {
   usageLabels: readonly UsageLabel[];
   contractionParts: readonly string[];
   verbGerundForm: string | null; // e.g. comendo
-  verbParticipleForm: string | null; // e.g. comido
+  verbParticipleForms: readonly string[]; // e.g. bem-querido, bem-quisto
 };
 
 const WordHeaderCard = ({
@@ -24,7 +24,7 @@ const WordHeaderCard = ({
   partOfSpeech,
   lemma,
   verbGerundForm,
-  verbParticipleForm,
+  verbParticipleForms,
   gender,
   isIrregular,
   translations,
@@ -47,7 +47,7 @@ const WordHeaderCard = ({
     },
     {
       label: isPortuguese ? "Particípio" : "Past participle",
-      form: verbParticipleForm,
+      form: verbParticipleForms.join(" / ") || null,
       href: isPortuguese ? NOMINAL_FORM_GUIDE_PATHS.participle : null,
       ariaLabel: "Learn about the Portuguese past participle",
     },

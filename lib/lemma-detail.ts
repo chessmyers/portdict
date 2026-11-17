@@ -48,7 +48,7 @@ type DefinitionSource = {
 
 export type VerbNominalForms = {
   gerund: string | null;
-  participle: string | null;
+  participles: string[];
 };
 
 export type EnglishPrincipalParts = {
@@ -165,7 +165,9 @@ export function getVerbNominalForms(
 
   return {
     gerund: findForm("gerund", "present"),
-    participle: findForm("participle", "past"),
+    participles: conjugations
+      .filter(({ mood, tense }) => mood === "participle" && tense === "past")
+      .map(({ form }) => form),
   };
 }
 
