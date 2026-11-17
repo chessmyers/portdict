@@ -45946,20 +45946,20 @@
         "number": "SINGULAR"
       },
       {
+        "form": "casinhas",
+        "formKind": "DIMINUTIVE",
+        "gender": "FEMININE",
+        "number": "PLURAL"
+      },
+      {
         "form": "casão",
         "formKind": "AUGMENTATIVE",
         "gender": "MASCULINE",
         "number": "SINGULAR"
       },
       {
-        "form": "casinhas",
-        "formKind": "INFLECTION",
-        "gender": "FEMININE",
-        "number": "PLURAL"
-      },
-      {
         "form": "casões",
-        "formKind": "INFLECTION",
+        "formKind": "AUGMENTATIVE",
         "gender": "MASCULINE",
         "number": "PLURAL"
       },
@@ -45971,7 +45971,7 @@
       },
       {
         "form": "casarões",
-        "formKind": "INFLECTION",
+        "formKind": "AUGMENTATIVE",
         "gender": "MASCULINE",
         "number": "PLURAL"
       }
