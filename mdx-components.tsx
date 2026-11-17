@@ -62,7 +62,10 @@ const components = {
     ),
   table: (props: ComponentPropsWithoutRef<"table">) => (
     <div className="mt-5 overflow-x-auto rounded-xl border border-border bg-card">
-      <table className="w-full border-collapse text-left text-sm" {...props} />
+      <table
+        className="w-full border-collapse text-left text-sm [&_tbody_tr:last-child_td]:border-b-0"
+        {...props}
+      />
     </div>
   ),
   thead: (props: ComponentPropsWithoutRef<"thead">) => (
@@ -73,7 +76,7 @@ const components = {
   ),
   td: (props: ComponentPropsWithoutRef<"td">) => (
     <td
-      className="border-b border-border/70 px-4 py-3 align-top text-muted-foreground last:border-b-0"
+      className="border-b border-border/70 px-4 py-3 align-top text-muted-foreground"
       {...props}
     />
   ),
