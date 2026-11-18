@@ -5,6 +5,7 @@ import {
   GRAMMAR_GUIDES,
   HEADER_GRAMMAR_PATHS,
   NOMINAL_FORM_GUIDE_PATHS,
+  WORD_FORM_GUIDE_HREFS,
   getConjugationGuideHref,
   getGrammarGuideBySegments,
   getGuideByPath,
@@ -61,6 +62,13 @@ describe("grammar guide registry", () => {
     }
   });
 
+  it("rejects the removed dictionary usage guide", () => {
+    const path = "/guides/how-to-use-the-dictionary";
+
+    assert.equal(getGuideByPath(path), null);
+    assert.ok(!GUIDE_CONTENT_PATHS.includes(path));
+  });
+
   it("maps every displayed finite conjugation section to a guide", () => {
     assert.equal(
       getConjugationGuideHref("indicative", "present"),
@@ -92,6 +100,17 @@ describe("grammar guide registry", () => {
     ]) {
       assert.ok(getGuideByPath(path), `Missing configured guide for ${path}`);
     }
+  });
+
+  it("maps word forms to the six anchored sections of one reference guide", () => {
+    const guide = getGrammarGuideBySegments(["word-forms"]);
+    assert.ok(guide);
+    assert.ok(guide.sections);
+    assert.ok(HEADER_GRAMMAR_PATHS.includes("/grammar/word-forms"));
+    assert.deepEqual(
+      Object.values(WORD_FORM_GUIDE_HREFS),
+      guide.sections.map(({ id }) => `${guide.path}#${id}`),
+    );
   });
 
   it("maps exactly one editable content module to every guide", () => {
@@ -148,6 +167,7 @@ describe("grammar guide registry", () => {
 });
 
 const expectedGrammarPaths = [
+  "/grammar/word-forms",
   "/grammar/brazilian-vs-european-portuguese",
   "/grammar/conjugation-tables",
   "/grammar/irregular-verbs",

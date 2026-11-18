@@ -1,6 +1,6 @@
 import Link from "next/link";
 import SiteLogo from "@/components/layout/site-logo";
-import { HOW_TO_USE_PATH, getGuideByPath } from "@/lib/grammar/guides";
+import { getGuideByPath } from "@/lib/grammar/guides";
 import { SITE_DESCRIPTOR, SITE_NAME } from "@/lib/site";
 
 const learningGuidePaths = [
@@ -50,7 +50,6 @@ const SiteFooter = () => (
           ariaLabel="Explore"
           links={[
             { href: "/", label: "Dictionary search" },
-            { href: HOW_TO_USE_PATH, label: "How to use" },
           ]}
         />
 

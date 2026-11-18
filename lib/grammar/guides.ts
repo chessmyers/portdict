@@ -1,3 +1,5 @@
+import type { FormKind } from "@prisma/client";
+
 export type GrammarGuide = {
   path: string;
   titlePt: string;
@@ -14,6 +16,24 @@ export type GrammarGuide = {
 };
 
 export const GRAMMAR_GUIDES = [
+  {
+    path: "/grammar/word-forms",
+    titlePt: "Formas das palavras",
+    titleEn: "Word forms",
+    summary:
+      "Understand inflections, diminutives, augmentatives, superlatives, spelling variants, and abbreviations in Portuguese dictionary entries.",
+    parentPath: null,
+    status: "draft",
+    sectionLabel: "Grammar guide",
+    sections: [
+      { id: "inflections", titlePt: "Flexões", titleEn: "Inflections" },
+      { id: "diminutives", titlePt: "Diminutivos", titleEn: "Diminutives" },
+      { id: "augmentatives", titlePt: "Aumentativos", titleEn: "Augmentatives" },
+      { id: "superlatives", titlePt: "Superlativos", titleEn: "Superlatives" },
+      { id: "spelling-variants", titlePt: "Variantes ortográficas", titleEn: "Spelling variants" },
+      { id: "abbreviations", titlePt: "Abreviaturas", titleEn: "Abbreviations" },
+    ],
+  },
   {
     path: "/grammar/conjugation-tables",
     titlePt: "Tabelas de conjugação",
@@ -228,25 +248,23 @@ export const GRAMMAR_GUIDES = [
     status: "draft",
     sectionLabel: "Grammar guide",
   },
-  {
-    path: "/guides/how-to-use-the-dictionary",
-    titlePt: "Como usar o dicionário",
-    titleEn: "How to use the dictionary",
-    summary:
-      "Learn how to search inflected forms, interpret ambiguous results, and read dictionary entries.",
-    parentPath: null,
-    status: "draft",
-    sectionLabel: "Dictionary guide",
-  },
 ] satisfies readonly GrammarGuide[];
 
 export const HEADER_GRAMMAR_PATHS = [
   "/grammar/conjugation-tables",
   "/grammar/irregular-verbs",
   "/grammar/brazilian-vs-european-portuguese",
+  "/grammar/word-forms",
 ] as const;
 
-export const HOW_TO_USE_PATH = "/guides/how-to-use-the-dictionary";
+export const WORD_FORM_GUIDE_HREFS = {
+  INFLECTION: "/grammar/word-forms#inflections",
+  DIMINUTIVE: "/grammar/word-forms#diminutives",
+  AUGMENTATIVE: "/grammar/word-forms#augmentatives",
+  SUPERLATIVE: "/grammar/word-forms#superlatives",
+  SPELLING_VARIANT: "/grammar/word-forms#spelling-variants",
+  ABBREVIATION: "/grammar/word-forms#abbreviations",
+} as const satisfies Record<FormKind, string>;
 
 export const NOMINAL_FORM_GUIDE_PATHS = {
   infinitive: "/grammar/verb-conjugations/non-finite-forms/infinitive",

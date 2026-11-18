@@ -9,9 +9,11 @@ test("the shared footer stays off the homepage and fits other pages on mobile", 
 
   await expect(page.getByRole("contentinfo")).toBeHidden();
 
-  await page.goto("/guides/how-to-use-the-dictionary");
+  await page.goto("/grammar/conjugation-tables");
 
   const footer = page.getByRole("contentinfo");
+
+  await expect(footer.getByRole("link", { name: "How to use", exact: true })).toHaveCount(0);
 
   await expect(footer).toBeVisible();
   await expect(footer.locator(".site-logo-light")).toBeVisible();
@@ -43,8 +45,9 @@ test("the shared footer stays off the homepage and fits other pages on mobile", 
   for (const region of [page.getByRole("banner"), footer]) {
     await expect(region.locator(".site-logo-dark")).toBeVisible();
     await expect(region.locator(".site-logo-light")).toBeHidden();
-    expect(
-      await region.locator(".site-logo-dark").evaluate(
+    await region.locator(".site-logo-dark").scrollIntoViewIfNeeded();
+    await expect.poll(() =>
+      region.locator(".site-logo-dark").evaluate(
         (image: HTMLImageElement) =>
           image.complete &&
           image.naturalWidth >=

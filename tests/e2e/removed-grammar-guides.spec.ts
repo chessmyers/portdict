@@ -9,9 +9,11 @@ const removedSlugs = [
 for (const width of [1280, 375]) {
   test(`reference navigation excludes removed guides at ${width}px`, async ({ page }) => {
     await page.setViewportSize({ width, height: 812 });
-    await page.goto("/guides/how-to-use-the-dictionary");
+    await page.goto("/grammar/conjugation-tables");
     await page.getByRole("button", { name: width < 768 ? "Menu" : "Reference", exact: true }).press("Enter");
     const menu = page.locator('[data-slot="navigation-menu-content"]');
+
+    await expect(page.locator('a[href="/guides/how-to-use-the-dictionary"]')).toHaveCount(0);
 
     for (const slug of removedSlugs) {
       await expect(page.locator(`a[href="/grammar/${slug}"]`)).toHaveCount(0);
@@ -35,6 +37,12 @@ for (const width of [1280, 375]) {
     await expect(page.getByRole("heading", { name: "Tabelas de conjugação", exact: true })).toBeVisible();
   });
 }
+
+test("removed dictionary usage guide returns 404", async ({ page }) => {
+  const response = await page.goto("/guides/how-to-use-the-dictionary");
+
+  expect(response?.status()).toBe(404);
+});
 
 for (const slug of removedSlugs) {
   test(`removed guide ${slug} returns 404`, async ({ page }) => {

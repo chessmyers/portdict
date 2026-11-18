@@ -52,13 +52,32 @@ describe("dictionary word forms", () => {
   });
 
   it("supports every form kind and missing grammatical metadata", () => {
+    const destinations = {
+      INFLECTION: "inflections",
+      DIMINUTIVE: "diminutives",
+      AUGMENTATIVE: "augmentatives",
+      SUPERLATIVE: "superlatives",
+      SPELLING_VARIANT: "spelling-variants",
+      ABBREVIATION: "abbreviations",
+    };
     for (const formKind of Object.values(FormKind)) {
       const entry = form("example", { formKind, gender: null, number: null });
       assert.equal(groupWordForms([entry]).length, 1);
       assert.ok(describeWordForm(entry));
       const html = renderToStaticMarkup(createElement(WordForms, { forms: [entry], searchedForm: "" }));
       assert.match(html, />example</);
+      assert.ok(html.includes(`href="/grammar/word-forms#${destinations[formKind]}"`));
+      assert.equal((html.match(/<a\s/g) ?? []).length, 1);
       assert.doesNotMatch(html, /undefined|null|<abbr/);
+    }
+  });
+
+  it("links singular and plural group labels only when their forms are present", () => {
+    for (const forms of [[form("casa")], [form("casa"), form("casas")]]) {
+      const html = renderToStaticMarkup(createElement(WordForms, { forms, searchedForm: "" }));
+      const label = forms.length === 1 ? "Inflection" : "Inflections";
+      assert.match(html, new RegExp(`<a[^>]*href="/grammar/word-forms#inflections"[^>]*>${label}</a>`));
+      assert.equal((html.match(/<a\s/g) ?? []).length, 1);
     }
   });
 

@@ -13,7 +13,6 @@ import {
 } from "@/components/ui/navigation-menu";
 import {
   HEADER_GRAMMAR_PATHS,
-  HOW_TO_USE_PATH,
   getGuideByPath,
 } from "@/lib/grammar/guides";
 import { cn } from "@/lib/utils";
@@ -27,12 +26,6 @@ const grammarLinks = HEADER_GRAMMAR_PATHS.map((path) => {
 
   return { href: guide.path, label: guide.titleEn };
 });
-
-const howToUseGuide = getGuideByPath(HOW_TO_USE_PATH);
-
-if (!howToUseGuide) {
-  throw new Error("The dictionary usage guide is not configured.");
-}
 
 const HeaderNavigation = () => {
   const pathname = usePathname();
@@ -73,15 +66,6 @@ const HeaderNavigation = () => {
               ))}
             </NavigationMenuContent>
           </NavigationMenuItem>
-
-          <NavigationMenuItem>
-            <HeaderLink
-              href={howToUseGuide.path}
-              isActive={pathname === howToUseGuide.path}
-            >
-              How to use
-            </HeaderLink>
-          </NavigationMenuItem>
         </NavigationMenuList>
       </NavigationMenu>
 
@@ -111,13 +95,6 @@ const HeaderNavigation = () => {
                   {link.label}
                 </HeaderMenuLink>
               ))}
-              <div className="my-2 border-t border-border" />
-              <HeaderMenuLink
-                href={howToUseGuide.path}
-                isActive={pathname === howToUseGuide.path}
-              >
-                How to use
-              </HeaderMenuLink>
             </NavigationMenuContent>
           </NavigationMenuItem>
         </NavigationMenuList>

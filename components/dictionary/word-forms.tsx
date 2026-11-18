@@ -1,3 +1,5 @@
+import Link from "next/link";
+import { WORD_FORM_GUIDE_HREFS } from "@/lib/grammar/guides";
 import {
   findSearchedForms,
   FORM_GENDER_LABELS,
@@ -27,7 +29,14 @@ export default function WordForms({ forms, searchedForm }: WordFormsProps) {
       <dl className="mt-3 space-y-4">
         {groups.map(({ kind, label, forms: groupForms }) => (
           <div key={kind} className="grid gap-2 sm:grid-cols-[8rem_minmax(0,1fr)] sm:gap-4">
-            <dt className="pt-0.5 text-sm text-muted-foreground">{label}</dt>
+            <dt className="pt-0.5 text-sm text-muted-foreground">
+              <Link
+                href={WORD_FORM_GUIDE_HREFS[kind]}
+                className="rounded-sm underline underline-offset-4 hover:text-accent-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+              >
+                {label}
+              </Link>
+            </dt>
             <dd className="min-w-0">
               <ul className="flex flex-wrap gap-x-5 gap-y-2">
                 {groupForms.map((form, index) => (

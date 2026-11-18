@@ -77,14 +77,14 @@ test("desktop navigation opens the grammar menu and reaches a guide", async ({
   const grammarButton = page.getByRole("button", { name: "Reference" });
   await expect(grammarButton).toBeVisible();
   const themeToggle = page.getByRole("button", { name: /Switch to .* mode/ });
-  const howToUseLink = page.getByRole("link", { name: "How to use" });
-  const [themeBox, howToUseBox] = await Promise.all([
+  await expect(page.getByRole("link", { name: "How to use", exact: true })).toHaveCount(0);
+  const [themeBox, referenceBox] = await Promise.all([
     themeToggle.boundingBox(),
-    howToUseLink.boundingBox(),
+    grammarButton.boundingBox(),
   ]);
   expect(themeBox).not.toBeNull();
-  expect(howToUseBox).not.toBeNull();
-  expect(themeBox!.x).toBeGreaterThan(howToUseBox!.x);
+  expect(referenceBox).not.toBeNull();
+  expect(themeBox!.x).toBeGreaterThan(referenceBox!.x);
   await grammarButton.click();
 
   const conjugationTables = page.getByRole("link", {

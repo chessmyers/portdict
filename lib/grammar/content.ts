@@ -8,6 +8,8 @@ const GUIDE_CONTENT_LOADERS: Record<
   string,
   () => Promise<GuideContentModule>
 > = {
+  "/grammar/word-forms": () =>
+    import("@/content/grammar/word-forms.mdx"),
   "/grammar/conjugation-tables": () =>
     import("@/content/grammar/conjugation-tables.mdx"),
   "/grammar/irregular-verbs": () =>
@@ -52,8 +54,6 @@ const GUIDE_CONTENT_LOADERS: Record<
     import(
       "@/content/grammar/verb-conjugations/non-finite-forms/past-participle.mdx"
     ),
-  "/guides/how-to-use-the-dictionary": () =>
-    import("@/content/guides/how-to-use-the-dictionary.mdx"),
 };
 
 export const GUIDE_CONTENT_PATHS = Object.freeze(
