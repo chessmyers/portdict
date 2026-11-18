@@ -1,0 +1,45 @@
+import { expect, test } from "@playwright/test";
+
+const removedSlugs = [
+  "lemmas-and-forms",
+  "gender-and-number",
+  "parts-of-speech",
+];
+
+for (const width of [1280, 375]) {
+  test(`reference navigation excludes removed guides at ${width}px`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 812 });
+    await page.goto("/guides/how-to-use-the-dictionary");
+    await page.getByRole("button", { name: width < 768 ? "Menu" : "Grammar", exact: true }).press("Enter");
+    const menu = page.locator('[data-slot="navigation-menu-content"]');
+
+    for (const slug of removedSlugs) {
+      await expect(page.locator(`a[href="/grammar/${slug}"]`)).toHaveCount(0);
+    }
+
+    for (const name of [
+      "Conjugation Tables",
+      "Irregular Verbs",
+      "Brazilian vs. European Portuguese",
+    ]) {
+      await expect(menu.getByRole("link", { name, exact: true })).toBeVisible();
+    }
+
+    const learningLinks = page.getByRole("navigation", { name: "Learning resources" }).getByRole("link");
+    await expect(learningLinks).toHaveCount(1);
+    await expect(learningLinks).toHaveAttribute("href", "/grammar/conjugation-tables");
+
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+
+    await menu.getByRole("link", { name: "Conjugation Tables", exact: true }).click();
+    await expect(page.getByRole("heading", { name: "Tabelas de conjugação", exact: true })).toBeVisible();
+  });
+}
+
+for (const slug of removedSlugs) {
+  test(`removed guide ${slug} returns 404`, async ({ page }) => {
+    const response = await page.goto(`/grammar/${slug}`);
+
+    expect(response?.status()).toBe(404);
+  });
+}

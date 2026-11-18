@@ -19,7 +19,7 @@ export default function NotFound() {
           We could not find that dictionary entry.
         </h1>
         <p className="mt-3 leading-7 text-muted-foreground">
-          Check the spelling or search for an English or Portuguese word.
+          Check the spelling or search for a Portuguese word.
         </p>
         <div className="mt-6">
           <SearchBox />

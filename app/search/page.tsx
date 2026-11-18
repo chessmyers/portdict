@@ -55,7 +55,7 @@ export default async function SearchPage({ searchParams }: SearchPageProps) {
           </h1>
           <p className="mt-3 max-w-2xl leading-7 text-muted-foreground">
             {isEmpty
-              ? "Try an English or Portuguese lemma, plural, or conjugated form."
+              ? "Try a Portuguese lemma, plural, or conjugated form."
               : "Short, plain-text words and phrases work best."}
           </p>
           <SearchTips />

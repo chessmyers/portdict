@@ -50,6 +50,17 @@ describe("grammar guide registry", () => {
     assert.equal(getGrammarGuideBySegments(["verb-conjugations"]), null);
   });
 
+  it("rejects removed introductory guide routes", () => {
+    for (const slug of ["lemmas-and-forms", "gender-and-number", "parts-of-speech"]) {
+      const path = `/grammar/${slug}`;
+
+      assert.equal(getGuideByPath(path), null);
+      assert.equal(getGrammarGuideBySegments([slug]), null);
+      assert.ok(!GUIDE_CONTENT_PATHS.includes(path));
+      assert.ok(!HEADER_GRAMMAR_PATHS.some((headerPath) => headerPath === path));
+    }
+  });
+
   it("maps every displayed finite conjugation section to a guide", () => {
     assert.equal(
       getConjugationGuideHref("indicative", "present"),
@@ -139,10 +150,7 @@ describe("grammar guide registry", () => {
 const expectedGrammarPaths = [
   "/grammar/brazilian-vs-european-portuguese",
   "/grammar/conjugation-tables",
-  "/grammar/gender-and-number",
   "/grammar/irregular-verbs",
-  "/grammar/lemmas-and-forms",
-  "/grammar/parts-of-speech",
   "/grammar/verb-conjugations/conditional",
   "/grammar/verb-conjugations/imperative",
   "/grammar/verb-conjugations/indicative",

@@ -5,8 +5,6 @@ import { SITE_DESCRIPTOR, SITE_NAME } from "@/lib/site";
 
 const learningGuidePaths = [
   "/grammar/conjugation-tables",
-  "/grammar/lemmas-and-forms",
-  "/grammar/parts-of-speech",
 ] as const;
 
 const learningGuideLinks = learningGuidePaths.map((path) => {

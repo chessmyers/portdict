@@ -92,7 +92,7 @@ function hasControlCharacters(value: string) {
 }
 
 function invalidSearchQuery(
-  message = "Enter a valid English or Portuguese word.",
+  message = "Enter a valid Portuguese word.",
 ): SearchQueryValidation {
   return {
     ok: false,

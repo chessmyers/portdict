@@ -12,12 +12,6 @@ const GUIDE_CONTENT_LOADERS: Record<
     import("@/content/grammar/conjugation-tables.mdx"),
   "/grammar/irregular-verbs": () =>
     import("@/content/grammar/irregular-verbs.mdx"),
-  "/grammar/lemmas-and-forms": () =>
-    import("@/content/grammar/lemmas-and-forms.mdx"),
-  "/grammar/parts-of-speech": () =>
-    import("@/content/grammar/parts-of-speech.mdx"),
-  "/grammar/gender-and-number": () =>
-    import("@/content/grammar/gender-and-number.mdx"),
   "/grammar/brazilian-vs-european-portuguese": () =>
     import("@/content/grammar/brazilian-vs-european-portuguese.mdx"),
   "/grammar/verb-conjugations/indicative": () =>
