@@ -55,6 +55,16 @@ export const GRAMMAR_GUIDES = [
     sectionLabel: "Grammar guide",
   },
   {
+    path: "/grammar/irregular-verbs",
+    titlePt: "Verbos irregulares",
+    titleEn: "Irregular Verbs",
+    summary:
+      "Explore 20 common Portuguese irregular verbs, their meanings, and forms to notice, with links to full conjugation tables.",
+    parentPath: "/grammar/conjugation-tables",
+    status: "draft",
+    sectionLabel: "Grammar guide",
+  },
+  {
     path: "/grammar/verb-conjugations/indicative",
     titlePt: "Indicativo",
     titleEn: "Indicative mood",
@@ -262,6 +272,7 @@ export const GRAMMAR_GUIDES = [
 
 export const HEADER_GRAMMAR_PATHS = [
   "/grammar/conjugation-tables",
+  "/grammar/irregular-verbs",
   "/grammar/lemmas-and-forms",
   "/grammar/gender-and-number",
   "/grammar/parts-of-speech",

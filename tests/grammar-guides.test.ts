@@ -98,6 +98,7 @@ describe("grammar guide registry", () => {
     assert.equal(guide.parentPath, null);
     assert.equal(HEADER_GRAMMAR_PATHS[0], guide.path);
     assert.deepEqual(getGuideChildren(guide.path).map((child) => child.path), [
+      "/grammar/irregular-verbs",
       "/grammar/verb-conjugations/indicative",
       "/grammar/verb-conjugations/subjunctive",
       "/grammar/verb-conjugations/imperative",
@@ -139,6 +140,7 @@ const expectedGrammarPaths = [
   "/grammar/brazilian-vs-european-portuguese",
   "/grammar/conjugation-tables",
   "/grammar/gender-and-number",
+  "/grammar/irregular-verbs",
   "/grammar/lemmas-and-forms",
   "/grammar/parts-of-speech",
   "/grammar/verb-conjugations/conditional",

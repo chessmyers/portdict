@@ -10,6 +10,8 @@ const GUIDE_CONTENT_LOADERS: Record<
 > = {
   "/grammar/conjugation-tables": () =>
     import("@/content/grammar/conjugation-tables.mdx"),
+  "/grammar/irregular-verbs": () =>
+    import("@/content/grammar/irregular-verbs.mdx"),
   "/grammar/lemmas-and-forms": () =>
     import("@/content/grammar/lemmas-and-forms.mdx"),
   "/grammar/parts-of-speech": () =>

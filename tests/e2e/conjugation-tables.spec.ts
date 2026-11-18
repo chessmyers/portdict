@@ -52,7 +52,7 @@ test("regular conjugation tables cover the reference forms and highlight endings
   await expect(page.locator("#personal-infinitive").getByRole("row").nth(6)).toHaveText("vocês / eles / elascantaremvenderemdecidirem");
   await expect(page.locator("#other-forms").getByRole("row").nth(2)).toHaveText("Gerundcantandovendendodecidindo");
   await expect(page.locator("#other-forms").getByRole("row").nth(3)).toHaveText("Past participlecantadovendidodecidido");
-  await expect(page.locator("#irregular-verbs")).toContainText("Irregular verb tables coming soon.");
+  await expect(page.locator("#irregular-verbs").getByRole("link", { name: "20 common irregular verbs" })).toHaveAttribute("href", "/grammar/irregular-verbs");
 
   const jumps = page.getByRole("navigation", { name: "Conjugation table sections" });
   await jumps.getByRole("link", { name: "Irregular verbs" }).click();
