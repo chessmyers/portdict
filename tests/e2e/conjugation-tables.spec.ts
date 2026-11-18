@@ -70,17 +70,22 @@ test("regular conjugation tables cover the reference forms and highlight endings
 });
 
 for (const width of [1280, 375]) {
-  test(`${width}px menu reaches conjugation tables and the parent guide links back`, async ({ page }) => {
+  test(`${width}px menu reaches conjugation tables and child guides link back`, async ({ page }) => {
     await page.setViewportSize({ width, height: 900 });
-    await page.goto("/grammar/verb-conjugations");
-    await expect(page.getByRole("main").getByRole("link", { name: /Tabelas de conjugação/ })).toHaveAttribute("href", path);
+    await page.goto("/");
     await page.getByRole("button", { name: width >= 768 ? "Grammar" : "Menu", exact: true }).click();
     const link = page.getByRole("link", { name: "Conjugation Tables", exact: true });
+    await expect(link).toHaveCount(1);
+    await expect(page.getByRole("link", { name: "Verb conjugations", exact: true })).toHaveCount(0);
     await expect(link).toBeVisible();
     await link.click();
     await expect(page).toHaveURL(new RegExp(`${path}$`), { timeout: 15_000 });
     await expect(page.getByRole("heading", { name: "Tabelas de conjugação", exact: true })).toBeVisible();
-    await expect(page.getByRole("navigation", { name: "Breadcrumb" }).getByRole("link", { name: "Verb conjugations" })).toHaveAttribute("href", "/grammar/verb-conjugations");
+    await expect(page.getByRole("navigation", { name: "Breadcrumb" })).toHaveText("Dictionary/Conjugation Tables");
+    await page.getByRole("main").getByRole("link", { name: "Indicativo Indicative mood", exact: true }).click();
+    await expect(page).toHaveURL(/\/grammar\/verb-conjugations\/indicative$/);
+    await page.getByRole("navigation", { name: "Breadcrumb" }).getByRole("link", { name: "Conjugation Tables" }).click();
+    await expect(page).toHaveURL(new RegExp(`${path}$`));
   });
 }
 

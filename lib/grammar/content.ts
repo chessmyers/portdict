@@ -18,8 +18,6 @@ const GUIDE_CONTENT_LOADERS: Record<
     import("@/content/grammar/gender-and-number.mdx"),
   "/grammar/brazilian-vs-european-portuguese": () =>
     import("@/content/grammar/brazilian-vs-european-portuguese.mdx"),
-  "/grammar/verb-conjugations": () =>
-    import("@/content/grammar/verb-conjugations/index.mdx"),
   "/grammar/verb-conjugations/indicative": () =>
     import("@/content/grammar/verb-conjugations/indicative/index.mdx"),
   "/grammar/verb-conjugations/indicative/present": () =>

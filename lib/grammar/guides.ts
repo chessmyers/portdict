@@ -45,22 +45,12 @@ export const GRAMMAR_GUIDES = [
     sectionLabel: "Grammar guide",
   },
   {
-    path: "/grammar/verb-conjugations",
-    titlePt: "Conjugações verbais",
-    titleEn: "Verb conjugations",
-    summary:
-      "Learn how Portuguese verb forms express mood, tense, person, and number.",
-    parentPath: null,
-    status: "draft",
-    sectionLabel: "Grammar guide",
-  },
-  {
     path: "/grammar/conjugation-tables",
     titlePt: "Tabelas de conjugação",
     titleEn: "Conjugation Tables",
     summary:
       "Compare complete regular Portuguese verb forms for cantar, vender, and decidir, with the endings highlighted in every tense.",
-    parentPath: "/grammar/verb-conjugations",
+    parentPath: null,
     status: "draft",
     sectionLabel: "Grammar guide",
   },
@@ -70,7 +60,7 @@ export const GRAMMAR_GUIDES = [
     titleEn: "Indicative mood",
     summary:
       "Explore the forms generally used for statements, facts, descriptions, and expected events.",
-    parentPath: "/grammar/verb-conjugations",
+    parentPath: "/grammar/conjugation-tables",
     status: "draft",
     sectionLabel: "Grammar guide",
   },
@@ -130,7 +120,7 @@ export const GRAMMAR_GUIDES = [
     titleEn: "Subjunctive mood",
     summary:
       "Explore forms used for uncertainty, wishes, conditions, reactions, and dependent ideas.",
-    parentPath: "/grammar/verb-conjugations",
+    parentPath: "/grammar/conjugation-tables",
     status: "draft",
     sectionLabel: "Grammar guide",
   },
@@ -170,7 +160,7 @@ export const GRAMMAR_GUIDES = [
     titleEn: "Imperative mood",
     summary:
       "Learn how affirmative and negative imperative forms express instructions, requests, and advice.",
-    parentPath: "/grammar/verb-conjugations",
+    parentPath: "/grammar/conjugation-tables",
     status: "draft",
     sectionLabel: "Grammar guide",
     sections: [
@@ -192,7 +182,7 @@ export const GRAMMAR_GUIDES = [
     titleEn: "Conditional",
     summary:
       "Learn how the conditional describes hypothetical results, polite requests, and future events viewed from the past.",
-    parentPath: "/grammar/verb-conjugations",
+    parentPath: "/grammar/conjugation-tables",
     status: "draft",
     sectionLabel: "Grammar guide",
   },
@@ -202,7 +192,7 @@ export const GRAMMAR_GUIDES = [
     titleEn: "Non-finite verb forms",
     summary:
       "Explore the infinitive, gerund, and participle forms shown with Portuguese verb entries.",
-    parentPath: "/grammar/verb-conjugations",
+    parentPath: "/grammar/conjugation-tables",
     status: "draft",
     sectionLabel: "Grammar guide",
   },
@@ -271,7 +261,6 @@ export const GRAMMAR_GUIDES = [
 ] satisfies readonly GrammarGuide[];
 
 export const HEADER_GRAMMAR_PATHS = [
-  "/grammar/verb-conjugations",
   "/grammar/conjugation-tables",
   "/grammar/lemmas-and-forms",
   "/grammar/gender-and-number",

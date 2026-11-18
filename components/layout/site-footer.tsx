@@ -4,7 +4,7 @@ import { HOW_TO_USE_PATH, getGuideByPath } from "@/lib/grammar/guides";
 import { SITE_DESCRIPTOR, SITE_NAME } from "@/lib/site";
 
 const learningGuidePaths = [
-  "/grammar/verb-conjugations",
+  "/grammar/conjugation-tables",
   "/grammar/lemmas-and-forms",
   "/grammar/parts-of-speech",
 ] as const;

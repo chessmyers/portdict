@@ -8,6 +8,7 @@ import {
   getConjugationGuideHref,
   getGrammarGuideBySegments,
   getGuideByPath,
+  getGuideBreadcrumbs,
   getGuideChildren,
 } from "@/lib/grammar/guides";
 import { buildGuideMetadata } from "@/lib/grammar/metadata";
@@ -46,6 +47,7 @@ describe("grammar guide registry", () => {
     assert.equal(getGrammarGuideBySegments(["not-configured"]), null);
     assert.equal(getGuideByPath("/grammar"), null);
     assert.equal(getGuideByPath("/grammar/ambiguity-and-context"), null);
+    assert.equal(getGrammarGuideBySegments(["verb-conjugations"]), null);
   });
 
   it("maps every displayed finite conjugation section to a guide", () => {
@@ -88,15 +90,27 @@ describe("grammar guide registry", () => {
     );
   });
 
-  it("exposes conjugation tables in the menu and verb conjugation topic", () => {
+  it("exposes conjugation tables as the top-level verb topic", () => {
     const guide = getGrammarGuideBySegments(["conjugation-tables"]);
 
     assert.ok(guide);
     assert.equal(guide.titleEn, "Conjugation Tables");
-    assert.equal(guide.parentPath, "/grammar/verb-conjugations");
-    assert.ok(getGuideChildren("/grammar/verb-conjugations").includes(guide));
-    const verbIndex = HEADER_GRAMMAR_PATHS.indexOf("/grammar/verb-conjugations");
-    assert.equal(HEADER_GRAMMAR_PATHS[verbIndex + 1], guide.path);
+    assert.equal(guide.parentPath, null);
+    assert.equal(HEADER_GRAMMAR_PATHS[0], guide.path);
+    assert.deepEqual(getGuideChildren(guide.path).map((child) => child.path), [
+      "/grammar/verb-conjugations/indicative",
+      "/grammar/verb-conjugations/subjunctive",
+      "/grammar/verb-conjugations/imperative",
+      "/grammar/verb-conjugations/conditional",
+      "/grammar/verb-conjugations/non-finite-forms",
+    ]);
+    const tense = getGuideByPath("/grammar/verb-conjugations/indicative/present");
+    assert.ok(tense);
+    assert.deepEqual(getGuideBreadcrumbs(tense).map((crumb) => crumb.path), [
+      guide.path,
+      "/grammar/verb-conjugations/indicative",
+      tense.path,
+    ]);
     assert.ok(GUIDE_CONTENT_PATHS.includes(guide.path));
     assert.deepEqual(buildGuideMetadata(guide).robots, { index: false, follow: true });
   });
@@ -127,7 +141,6 @@ const expectedGrammarPaths = [
   "/grammar/gender-and-number",
   "/grammar/lemmas-and-forms",
   "/grammar/parts-of-speech",
-  "/grammar/verb-conjugations",
   "/grammar/verb-conjugations/conditional",
   "/grammar/verb-conjugations/imperative",
   "/grammar/verb-conjugations/indicative",

@@ -29,8 +29,8 @@ test("the shared footer stays off the homepage and fits other pages on mobile", 
     footer.getByRole("link", { name: "Dictionary search" }),
   ).toHaveAttribute("href", "/");
   await expect(
-    footer.getByRole("link", { name: "Verb conjugations" }),
-  ).toHaveAttribute("href", "/grammar/verb-conjugations");
+    footer.getByRole("link", { name: "Conjugation Tables" }),
+  ).toHaveAttribute("href", "/grammar/conjugation-tables");
 
   expect(
     await page.evaluate(

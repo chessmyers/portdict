@@ -87,10 +87,11 @@ test("desktop navigation opens the grammar menu and reaches a guide", async ({
   expect(themeBox!.x).toBeGreaterThan(howToUseBox!.x);
   await grammarButton.click();
 
-  const verbConjugations = page.getByRole("link", {
-    name: "Verb conjugations",
+  const conjugationTables = page.getByRole("link", {
+    name: "Conjugation Tables",
   });
-  await expect(verbConjugations).toBeVisible();
+  await expect(conjugationTables).toBeVisible();
+  await expect(page.getByRole("link", { name: "Verb conjugations", exact: true })).toHaveCount(0);
   await expect(
     page.getByRole("link", { name: "Brazilian vs. European Portuguese" }),
   ).toBeVisible();
@@ -100,11 +101,11 @@ test("desktop navigation opens the grammar menu and reaches a guide", async ({
   await expect(
     page.getByRole("link", { name: "Ambiguity and context" }),
   ).toHaveCount(0);
-  await verbConjugations.click();
+  await conjugationTables.click();
 
-  await expect(page).toHaveURL(/\/grammar\/verb-conjugations$/);
+  await expect(page).toHaveURL(/\/grammar\/conjugation-tables$/);
   await expect(
-    page.getByRole("heading", { name: "Conjugações verbais" }),
+    page.getByRole("heading", { name: "Tabelas de conjugação" }),
   ).toBeVisible();
 });
 
@@ -142,7 +143,7 @@ test("mobile navigation fits the viewport and closes on Escape", async ({
   expect(themeBox!.x).toBeGreaterThan(menuBox!.x);
   await menuButton.click();
   await expect(
-    page.getByRole("link", { name: "Verb conjugations" }),
+    page.getByRole("link", { name: "Conjugation Tables" }),
   ).toBeVisible();
   await expect(
     page.getByRole("link", { name: "Brazilian vs. European Portuguese" }),
@@ -155,7 +156,7 @@ test("mobile navigation fits the viewport and closes on Escape", async ({
 
   await page.keyboard.press("Escape");
   await expect(
-    page.getByRole("link", { name: "Verb conjugations" }),
+    page.getByRole("link", { name: "Conjugation Tables" }),
   ).toBeHidden();
   await expect(menuButton).toBeFocused();
 });
@@ -212,6 +213,7 @@ test("all configured guides render starter content and unknown routes are missin
 
   for (const removedPath of [
     "/grammar",
+    "/grammar/verb-conjugations",
     "/grammar/ambiguity-and-context",
   ]) {
     const removedResponse = await request.get(removedPath);
