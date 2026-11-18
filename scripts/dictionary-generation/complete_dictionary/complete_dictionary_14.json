@@ -28741,17 +28741,32 @@
     "language": "PT",
     "partOfSpeech": "NOUN",
     "gender": "MASCULINE",
+    "forms": [
+      {
+        "form": "bebés",
+        "formKind": "INFLECTION",
+        "gender": "MASCULINE",
+        "number": "PLURAL"
+      }
+    ],
     "senses": [
       {
         "key": "pt-bebé-noun-sense-001",
-        "definitionEn": "A baby who is still young enough to be carried in someone's arms.",
-        "definitionPt": "Criança de colo.",
+        "definitionEn": "A very young child; an infant.",
+        "definitionPt": "Criança muito pequena, nos primeiros meses de vida.",
         "order": 1,
         "translations": [
           {
             "text": "baby",
             "language": "EN",
-            "order": 1
+            "order": 1,
+            "usageLabels": []
+          },
+          {
+            "text": "infant",
+            "language": "EN",
+            "order": 2,
+            "usageLabels": []
           }
         ],
         "examples": [
@@ -28759,7 +28774,8 @@
             "portuguese": "O bebé dormiu no colo da mãe.",
             "english": "The baby slept in its mother's arms."
           }
-        ]
+        ],
+        "usageLabels": []
       }
     ]
   },
