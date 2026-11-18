@@ -223,7 +223,7 @@ export function SearchBox({ defaultQuery = "" }: SearchBoxProps) {
               }
             }}
             onKeyDown={handleKeyDown}
-            placeholder="Search in Portuguese or English"
+            placeholder="Search in Portuguese..."
             ref={inputRef}
             role="combobox"
             type="search"

@@ -43,7 +43,7 @@ const SiteFooter = () => (
             </span>
           </Link>
           <p className="mt-4 text-sm leading-6 text-muted-foreground">
-            Explore English and Portuguese words, translations, and grammar.
+            Explore Portuguese words, translations, and grammar.
           </p>
         </div>
 

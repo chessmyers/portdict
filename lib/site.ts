@@ -1,5 +1,5 @@
 export const SITE_NAME = "PortDict.com";
-export const SITE_DESCRIPTOR = "English–Portuguese Dictionary";
+export const SITE_DESCRIPTOR = "Portuguese-English Dictionary";
 
 export function buildSiteTitle(pageTitle?: string) {
   return pageTitle
