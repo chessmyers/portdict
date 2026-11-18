@@ -59,7 +59,7 @@ const HeaderNavigation = () => {
                 grammarIsActive && navigationControlActiveClass,
               )}
             >
-              Grammar
+              Reference
             </NavigationMenuTrigger>
             <NavigationMenuContent className="w-72 p-2">
               {grammarLinks.map((link) => (
@@ -100,7 +100,7 @@ const HeaderNavigation = () => {
                 Search
               </HeaderMenuLink>
               <p className="px-3 pb-1 pt-3 text-xs font-semibold uppercase tracking-[0.14em] text-muted-foreground">
-                Grammar
+                Reference
               </p>
               {grammarLinks.map((link) => (
                 <HeaderMenuLink

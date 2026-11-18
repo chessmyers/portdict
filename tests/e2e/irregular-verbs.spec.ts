@@ -9,7 +9,7 @@ for (const width of [1280, 375]) {
       await page.setViewportSize({ width, height: 900 });
       await page.emulateMedia({ colorScheme: theme });
       await page.goto("/");
-      await page.getByRole("button", { name: width >= 768 ? "Grammar" : "Menu", exact: true }).click();
+      await page.getByRole("button", { name: width >= 768 ? "Reference" : "Menu", exact: true }).click();
       await page.getByRole("link", { name: "Irregular Verbs", exact: true }).click();
       await expect(page).toHaveURL(new RegExp(`${path}$`));
       await expect(page).toHaveTitle("Irregular Verbs | PortDict.com");

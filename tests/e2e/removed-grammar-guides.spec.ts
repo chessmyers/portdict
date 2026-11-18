@@ -10,7 +10,7 @@ for (const width of [1280, 375]) {
   test(`reference navigation excludes removed guides at ${width}px`, async ({ page }) => {
     await page.setViewportSize({ width, height: 812 });
     await page.goto("/guides/how-to-use-the-dictionary");
-    await page.getByRole("button", { name: width < 768 ? "Menu" : "Grammar", exact: true }).press("Enter");
+    await page.getByRole("button", { name: width < 768 ? "Menu" : "Reference", exact: true }).press("Enter");
     const menu = page.locator('[data-slot="navigation-menu-content"]');
 
     for (const slug of removedSlugs) {

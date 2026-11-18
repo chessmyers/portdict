@@ -74,7 +74,7 @@ test("desktop navigation opens the grammar menu and reaches a guide", async ({
   ).toBeVisible();
   await expect(page).toHaveTitle(`${SITE_NAME} | ${SITE_DESCRIPTOR}`);
 
-  const grammarButton = page.getByRole("button", { name: "Grammar" });
+  const grammarButton = page.getByRole("button", { name: "Reference" });
   await expect(grammarButton).toBeVisible();
   const themeToggle = page.getByRole("button", { name: /Switch to .* mode/ });
   const howToUseLink = page.getByRole("link", { name: "How to use" });

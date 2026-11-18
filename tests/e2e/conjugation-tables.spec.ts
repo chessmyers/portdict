@@ -73,7 +73,7 @@ for (const width of [1280, 375]) {
   test(`${width}px menu reaches conjugation tables and child guides link back`, async ({ page }) => {
     await page.setViewportSize({ width, height: 900 });
     await page.goto("/");
-    await page.getByRole("button", { name: width >= 768 ? "Grammar" : "Menu", exact: true }).click();
+    await page.getByRole("button", { name: width >= 768 ? "Reference" : "Menu", exact: true }).click();
     const link = page.getByRole("link", { name: "Conjugation Tables", exact: true });
     await expect(link).toHaveCount(1);
     await expect(page.getByRole("link", { name: "Verb conjugations", exact: true })).toHaveCount(0);
