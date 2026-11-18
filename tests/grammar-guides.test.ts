@@ -8,6 +8,7 @@ import {
   getConjugationGuideHref,
   getGrammarGuideBySegments,
   getGuideByPath,
+  getGuideChildren,
 } from "@/lib/grammar/guides";
 import { buildGuideMetadata } from "@/lib/grammar/metadata";
 
@@ -87,6 +88,19 @@ describe("grammar guide registry", () => {
     );
   });
 
+  it("exposes conjugation tables in the menu and verb conjugation topic", () => {
+    const guide = getGrammarGuideBySegments(["conjugation-tables"]);
+
+    assert.ok(guide);
+    assert.equal(guide.titleEn, "Conjugation Tables");
+    assert.equal(guide.parentPath, "/grammar/verb-conjugations");
+    assert.ok(getGuideChildren("/grammar/verb-conjugations").includes(guide));
+    const verbIndex = HEADER_GRAMMAR_PATHS.indexOf("/grammar/verb-conjugations");
+    assert.equal(HEADER_GRAMMAR_PATHS[verbIndex + 1], guide.path);
+    assert.ok(GUIDE_CONTENT_PATHS.includes(guide.path));
+    assert.deepEqual(buildGuideMetadata(guide).robots, { index: false, follow: true });
+  });
+
   it("keeps drafts out of search indexes until a guide is published", () => {
     const draftGuide = GRAMMAR_GUIDES[0];
 
@@ -109,6 +123,7 @@ describe("grammar guide registry", () => {
 
 const expectedGrammarPaths = [
   "/grammar/brazilian-vs-european-portuguese",
+  "/grammar/conjugation-tables",
   "/grammar/gender-and-number",
   "/grammar/lemmas-and-forms",
   "/grammar/parts-of-speech",

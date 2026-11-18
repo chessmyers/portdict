@@ -8,6 +8,8 @@ const GUIDE_CONTENT_LOADERS: Record<
   string,
   () => Promise<GuideContentModule>
 > = {
+  "/grammar/conjugation-tables": () =>
+    import("@/content/grammar/conjugation-tables.mdx"),
   "/grammar/lemmas-and-forms": () =>
     import("@/content/grammar/lemmas-and-forms.mdx"),
   "/grammar/parts-of-speech": () =>
