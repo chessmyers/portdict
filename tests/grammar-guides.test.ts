@@ -120,6 +120,18 @@ describe("grammar guide registry", () => {
     );
   });
 
+  it("exposes contractions as a top-level draft reference in the header", () => {
+    const guide = getGrammarGuideBySegments(["contractions"]);
+
+    assert.ok(guide);
+    assert.equal(guide.titlePt, "Contrações");
+    assert.equal(guide.titleEn, "Contractions");
+    assert.equal(guide.parentPath, null);
+    assert.equal(HEADER_GRAMMAR_PATHS.at(-1), guide.path);
+    assert.ok(GUIDE_CONTENT_PATHS.includes(guide.path));
+    assert.deepEqual(buildGuideMetadata(guide).robots, { index: false, follow: true });
+  });
+
   it("exposes conjugation tables as the top-level verb topic", () => {
     const guide = getGrammarGuideBySegments(["conjugation-tables"]);
 
@@ -167,6 +179,7 @@ describe("grammar guide registry", () => {
 });
 
 const expectedGrammarPaths = [
+  "/grammar/contractions",
   "/grammar/word-forms",
   "/grammar/brazilian-vs-european-portuguese",
   "/grammar/conjugation-tables",

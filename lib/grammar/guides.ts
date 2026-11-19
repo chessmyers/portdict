@@ -17,6 +17,25 @@ export type GrammarGuide = {
 
 export const GRAMMAR_GUIDES = [
   {
+    path: "/grammar/contractions",
+    titlePt: "Contrações",
+    titleEn: "Contractions",
+    summary:
+      "Look up Portuguese contractions with articles and pronouns, understand à and às, and recognize informal forms such as pra and pro.",
+    parentPath: null,
+    status: "draft",
+    sectionLabel: "Grammar guide",
+    sections: [
+      { id: "definite-articles", titlePt: "Artigos definidos", titleEn: "Definite articles" },
+      { id: "indefinite-articles", titlePt: "Artigos indefinidos", titleEn: "Indefinite articles" },
+      { id: "demonstratives", titlePt: "Demonstrativos", titleEn: "Demonstratives" },
+      { id: "personal-pronouns", titlePt: "Pronomes pessoais", titleEn: "Personal pronouns" },
+      { id: "crase", titlePt: "À e às", titleEn: "The grave accent and crase" },
+      { id: "informal-forms", titlePt: "Formas informais", titleEn: "Informal forms" },
+      { id: "keeping-words-separate", titlePt: "Quando separar", titleEn: "When to keep words separate" },
+    ],
+  },
+  {
     path: "/grammar/word-forms",
     titlePt: "Formas das palavras",
     titleEn: "Word forms",
@@ -255,6 +274,7 @@ export const HEADER_GRAMMAR_PATHS = [
   "/grammar/irregular-verbs",
   "/grammar/brazilian-vs-european-portuguese",
   "/grammar/word-forms",
+  "/grammar/contractions",
 ] as const;
 
 export const WORD_FORM_GUIDE_HREFS = {
