@@ -23,8 +23,11 @@ export default function MatchCard(props: MatchCardProps) {
   const morphology = isSuggestion ? null : props.match.morphology;
   const isFormMatch = isSuggestion
     ? props.suggestion.source === "form"
-    : props.match.matchKind !== "lemma";
-  const formText = isSuggestion ? props.suggestion.text : props.match.matchedText;
+    : props.match.matchKind === "alias" || props.match.matchKind === "conjugation";
+  const isTranslationMatch = isSuggestion
+    ? props.suggestion.source === "translation"
+    : props.match.matchKind === "translation";
+  const matchedText = isSuggestion ? props.suggestion.text : props.match.matchedText;
   const query = isSuggestion ? props.suggestion.text : props.query;
   const href = buildLemmaHref(lemma, {
     form: isFormMatch ? query : undefined,
@@ -105,16 +108,18 @@ export default function MatchCard(props: MatchCardProps) {
             {lemma.shortDefinition?.trim() || "No short definition available."}
           </p>
         </div>
-        {isFormMatch ? (
+        {isFormMatch || isTranslationMatch ? (
           <div className="flex w-full min-w-0 flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
             <p className="text-sm text-muted-foreground">
-              {isSuggestion ? "Suggested form" : "Matched form"}
+              {isTranslationMatch
+                ? "English translation"
+                : isSuggestion ? "Suggested form" : "Matched form"}
             </p>
             <p
-              lang={lemma.language === "PT" ? "pt" : "en"}
+              lang={isTranslationMatch || lemma.language === "EN" ? "en" : "pt"}
               className="min-w-0 wrap-break-word font-(family-name:--font-serif) text-3xl"
             >
-              {formText}
+              {matchedText}
             </p>
           </div>
         ) : null}

@@ -3,12 +3,14 @@ import type { MatchCardForms } from "@/lib/search/match-card-forms";
 import type { SearchMatch, SearchSuggestion } from "@/lib/search/types";
 
 export function cardSuggestion(match: SearchMatch): SearchSuggestion {
+  const { matchKind } = match;
+  const isForm = matchKind === "alias" || matchKind === "conjugation";
   return {
     lemma: match.lemma,
     text: match.matchedText,
     normalizedText: match.normalizedMatchedText,
-    source: match.matchKind === "lemma" ? "lemma" : "form",
-    formSource: match.matchKind === "lemma" ? null : match.matchKind,
+    source: isForm ? "form" : matchKind,
+    formSource: isForm ? matchKind : null,
     description: match.description,
     score: 1,
   };

@@ -3,7 +3,7 @@ import SearchTermButton from "@/components/search/search-term-button";
 import { Pill } from "@/components/ui/pill";
 import { Sparkles } from "lucide-react";
 
-const TRY_IT_TERMS = ["bebo", "casas", "como"] as const;
+const TRY_IT_TERMS = ["bebo", "casas", "como", "bread"] as const;
 
 export default function Home() {
   return (
@@ -31,10 +31,7 @@ export default function Home() {
         </div>
 
         <p className="mx-auto mt-5 max-w-4xl text-center text-base leading-7 text-muted-foreground lg:whitespace-nowrap">
-          Enter a Portuguese word. Inflected forms resolve to their root lemma.
-        </p>
-        <p className="italic mx-auto max-w-4xl text-center text-sm leading-7 text-muted-foreground">
-          English word search coming soon.
+          Search an English or a Portuguese word, including plurals and conjugated forms.
         </p>
 
         <div className="mx-auto w-full max-w-3xl">

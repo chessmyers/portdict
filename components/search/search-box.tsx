@@ -223,7 +223,7 @@ export function SearchBox({ defaultQuery = "" }: SearchBoxProps) {
               }
             }}
             onKeyDown={handleKeyDown}
-            placeholder="Search in Portuguese..."
+            placeholder="Search in English or Portuguese..."
             ref={inputRef}
             role="combobox"
             type="search"
@@ -415,7 +415,12 @@ function SuggestionList({
                         <strong className="font-medium text-foreground/75">{suggestion.rootLemma.text}</strong>
                       </span>
                     ) : null}
-                    {suggestion.rootLemma && suggestion.shortDefinition?.trim() ? (
+                    {suggestion.matchedTranslation ? (
+                      <span className="wrap-anywhere sm:max-w-[55%] sm:shrink-0 sm:truncate" lang="en">
+                        {suggestion.matchedTranslation}
+                      </span>
+                    ) : null}
+                    {(suggestion.rootLemma || suggestion.matchedTranslation) && suggestion.shortDefinition?.trim() ? (
                       <span aria-hidden="true" className="hidden text-muted-foreground/60 sm:inline">·</span>
                     ) : null}
                     {suggestion.shortDefinition?.trim() || !suggestion.rootLemma ? (

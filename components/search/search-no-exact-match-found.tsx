@@ -81,7 +81,7 @@ export function SearchTips() {
         title="Portuguese forms"
       />
       <SearchTip
-        description="See English word translations"
+        description="Find Portuguese entries by their English translations."
         examples="drink, house, how"
         icon={
           <Languages aria-hidden="true" className="size-6" strokeWidth={2.25} />

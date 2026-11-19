@@ -44,10 +44,11 @@ export async function resolveSearchQuery(
     };
   }
 
-  const [lemmas, conjugations, aliases] = await Promise.all([
+  const [lemmas, conjugations, aliases, translations] = await Promise.all([
     source.findLemmasByNormalizedText(normalizedQuery),
     source.findConjugationsByNormalizedForm(normalizedQuery),
     source.findAliasesByNormalizedTerm(normalizedQuery),
+    source.findTranslationsByNormalizedText(normalizedQuery),
   ]);
 
   const matches = dedupeMatches([
@@ -56,18 +57,25 @@ export async function resolveSearchQuery(
       conjugationToMatch(conjugation),
     ),
     ...aliases.map((alias) => aliasToMatch(alias)),
+    ...translations.map(({ lemma, text, normalizedText }): SearchMatch => ({
+      lemma,
+      matchKind: "translation",
+      matchedText: text,
+      normalizedMatchedText: normalizedText,
+      description: null,
+      morphology: null,
+    })),
   ]);
 
-  if (matches.length > 1) {
+  const [onlyMatch] = matches;
+  if (matches.length > 1 || onlyMatch?.matchKind === "translation") {
     return {
-      kind: "ambiguous",
+      kind: matches.length > 1 ? "ambiguous" : "translation",
       query,
       normalizedQuery,
       matches,
     };
   }
-
-  const [onlyMatch] = matches;
 
   if (onlyMatch?.matchKind === "lemma") {
     return {
@@ -178,6 +186,8 @@ function matchPriority(match: SearchMatch) {
       return 2;
     case "alias":
       return 1;
+    case "translation":
+      return 0;
   }
 }
 

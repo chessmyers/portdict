@@ -69,7 +69,10 @@ test("handles missing definitions without repeating the root in a description", 
 
 test("Enter uses the highlighted form's stored URL", async ({ page }) => {
   // Observe navigation without requiring fixture lemmas in the database.
-  await page.route("**/pt/casar-verb?form=casas", route => route.fulfill({ body: "Selected casar" }));
+  await page.route(
+    url => url.pathname === "/pt/casar-verb" && url.searchParams.get("form") === "casas",
+    route => route.fulfill({ contentType: "text/html", body: "<h1>Selected casar</h1>" }),
+  );
   const search = page.getByRole("combobox", { name: "Search a word" });
   await search.fill("casas");
   await expect(page.getByRole("option")).toHaveCount(3);
@@ -77,4 +80,27 @@ test("Enter uses the highlighted form's stored URL", async ({ page }) => {
   await search.press("ArrowDown");
   await search.press("Enter");
   await expect(page).toHaveURL(/\/pt\/casar-verb\?form=casas$/);
+});
+
+test("shows the translation under the Portuguese suggestion and opens the stored entry", async ({ page }) => {
+  const href = "/pt/p%C3%A3o-noun";
+  const translation: SuggestionResponseItem = {
+    displayText: "pão", normalizedText: "bread", language: "PT",
+    partOfSpeech: "NOUN", gender: "MASCULINE", kind: "translation",
+    matchedTranslation: "bread", formSource: null, formLabel: null, description: null,
+    shortDefinition: "A food made from flour.", href, rootLemma: null,
+  };
+  await page.route("**/api/suggest?**", route => route.fulfill({ json: [translation] }));
+  await page.route(
+    url => url.pathname === href,
+    route => route.fulfill({ contentType: "text/html", body: "<h1>Selected pão</h1>" }),
+  );
+  const search = page.getByRole("combobox", { name: "Search a word" });
+  await search.fill("brea");
+  const option = page.getByRole("option");
+  await expect(option).toContainText("pão");
+  await expect(option.locator('[lang="en"]')).toHaveText("bread");
+  await expect(option).toContainText("A food made from flour.");
+  await option.click();
+  await expect(page).toHaveURL(/\/pt\/p%C3%A3o-noun$/);
 });

@@ -55,7 +55,7 @@ export default async function SearchPage({ searchParams }: SearchPageProps) {
           </h1>
           <p className="mt-3 max-w-2xl leading-7 text-muted-foreground">
             {isEmpty
-              ? "Try a Portuguese lemma, plural, or conjugated form."
+              ? "Try an English translation or a Portuguese word or form."
               : "Short, plain-text words and phrases work best."}
           </p>
           <SearchTips />
@@ -101,22 +101,26 @@ export default async function SearchPage({ searchParams }: SearchPageProps) {
 
   try {
     forms = await loadMatchCardForms(
-      result.kind === "ambiguous" ? result.matches : result.suggestions,
+      result.kind === "no_match" ? result.suggestions : result.matches,
       findMatchCardFormAliases,
     );
   } catch (error) {
     console.error("Search entry forms could not be loaded.", error);
   }
 
-  if (result.kind === "ambiguous") {
+  if (result.kind !== "no_match") {
+    const multiple = result.kind === "ambiguous";
     return (
       <SearchPageShell query={query}>
         <section className="min-w-0">
-          <p className="text-xs font-semibold uppercase tracking-[0.16em] text-primary">
-            Multiple matches
-          </p>
+          {multiple ? (
+            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-primary">
+              Multiple matches
+            </p>
+          ) : null}
           <h1 className="mt-3 wrap-break-word text-2xl font-semibold text-foreground sm:text-3xl">
-            Choose the meaning for &ldquo;{query}&rdquo;.
+            {multiple ? "Choose the meaning for " : "Match for "}
+            &ldquo;{query}&rdquo;{multiple ? "." : ""}
           </h1>
           <div className="mt-6 grid gap-3">
             {result.matches.map((match) => (

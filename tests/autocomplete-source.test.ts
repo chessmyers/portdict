@@ -22,6 +22,7 @@ it("labels only verified plural inflections and carries the root's first meaning
     lemma: { findMany: async () => [] },
     searchAlias: { findMany: findAliases },
     conjugationForm: { findMany: async () => [] },
+    translation: { findMany: async () => [] },
   };
   process.env.DATABASE_URL = "postgresql://unused:unused@127.0.0.1:1/unused";
   try {

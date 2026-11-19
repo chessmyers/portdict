@@ -16,6 +16,7 @@ export type SuggestionResponseItem = {
   partOfSpeech: SearchSuggestion["lemma"]["partOfSpeech"];
   gender: SearchSuggestion["lemma"]["gender"];
   kind: SearchSuggestion["source"];
+  matchedTranslation?: string;
   formSource: SearchSuggestion["formSource"];
   description: string | null;
   shortDefinition: string | null;
@@ -71,14 +72,16 @@ export function toSuggestionResponseItem(
   const href = buildLemmaHref(suggestion.lemma, {
     form: suggestion.source === "form" ? suggestion.text : undefined,
   });
+  const isTranslation = suggestion.source === "translation";
 
   return {
-    displayText: suggestion.text,
+    displayText: isTranslation ? suggestion.lemma.text : suggestion.text,
     normalizedText: suggestion.normalizedText,
     language: suggestion.lemma.language,
     partOfSpeech: suggestion.lemma.partOfSpeech,
     gender: suggestion.lemma.gender,
     kind: suggestion.source,
+    ...(isTranslation ? { matchedTranslation: suggestion.text } : {}),
     formSource: suggestion.formSource,
     description: suggestion.description,
     shortDefinition: suggestion.lemma.shortDefinition,
@@ -111,7 +114,9 @@ export function rankSuggestions(
       continue;
     }
 
-    const key = `${candidate.lemma.id}:${candidate.normalizedText}`;
+    const key = candidate.source === "translation"
+      ? `translation:${candidate.lemma.id}`
+      : `${candidate.lemma.id}:${candidate.normalizedText}`;
     const suggestion: SearchSuggestion = {
       ...candidate,
       score,
@@ -135,20 +140,27 @@ function scoreSuggestion(
   const { normalizedText } = candidate;
 
   if (normalizedText.startsWith(normalizedQuery)) {
-    const category = candidate.source === "lemma" ? 0 : 1;
+    const extraLength = normalizedText.length - normalizedQuery.length;
 
-    return (
-      category * 1000 +
-      normalizedText.length -
-      normalizedQuery.length
-    );
+    switch (candidate.source) {
+      case "lemma":
+        return extraLength;
+      case "form":
+        return extraLength === 0 ? 1000 : 3000 + extraLength;
+      case "translation":
+        return 2000 + extraLength;
+    }
+  }
+
+  if (candidate.source === "translation") {
+    return null;
   }
 
   const containsIndex = normalizedText.indexOf(normalizedQuery);
 
   if (containsIndex >= 0) {
     return (
-      2000 +
+      4000 +
       containsIndex * 10 +
       normalizedText.length -
       normalizedQuery.length
@@ -159,7 +171,7 @@ function scoreSuggestion(
   const threshold = Math.max(2, Math.floor(normalizedQuery.length / 3));
 
   if (distance <= threshold) {
-    return 3000 + distance * 10 + normalizedText.length;
+    return 5000 + distance * 10 + normalizedText.length;
   }
 
   return null;
@@ -178,7 +190,9 @@ function compareSuggestions(a: SearchSuggestion, b: SearchSuggestion) {
     return languageDifference;
   }
 
-  const textDifference = a.text.localeCompare(b.text);
+  const textDifference = a.source === "translation" && b.source === "translation"
+    ? a.normalizedText.localeCompare(b.normalizedText) || a.lemma.text.localeCompare(b.lemma.text)
+    : a.text.localeCompare(b.text);
 
   if (textDifference !== 0) {
     return textDifference;

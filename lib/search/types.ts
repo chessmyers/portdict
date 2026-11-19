@@ -37,10 +37,16 @@ export type SearchAliasMatch = {
   lemma: SearchLemma;
 };
 
+export type SearchTranslationMatch = {
+  text: string;
+  normalizedText: string;
+  lemma: SearchLemma;
+};
+
 export type SearchSuggestionCandidate = {
   text: string;
   normalizedText: string;
-  source: "lemma" | "form";
+  source: "lemma" | "form" | "translation";
   formSource: "alias" | "conjugation" | null;
   description: string | null;
   formLabel?: string;
@@ -57,6 +63,9 @@ export type SearchDataSource = {
   findAliasesByNormalizedTerm: (
     normalizedTerm: string,
   ) => Promise<SearchAliasMatch[]>;
+  findTranslationsByNormalizedText: (
+    normalizedText: string,
+  ) => Promise<SearchTranslationMatch[]>;
   findSuggestionCandidates: (
     normalizedTerm: string,
     limit: number,
@@ -65,21 +74,14 @@ export type SearchDataSource = {
 
 export type SearchMatch = {
   lemma: SearchLemma;
-  matchKind: "lemma" | "conjugation" | "alias";
+  matchKind: "lemma" | "conjugation" | "alias" | "translation";
   matchedText: string;
   normalizedMatchedText: string;
   description: string | null;
   morphology: SearchMorphology | null;
 };
 
-export type SearchSuggestion = {
-  text: string;
-  normalizedText: string;
-  source: "lemma" | "form";
-  formSource: "alias" | "conjugation" | null;
-  description: string | null;
-  formLabel?: string;
-  lemma: SearchLemma;
+export type SearchSuggestion = SearchSuggestionCandidate & {
   score: number;
 };
 
@@ -98,7 +100,7 @@ export type SearchResolutionResult =
       match: SearchMatch;
     }
   | {
-      kind: "ambiguous";
+      kind: "ambiguous" | "translation";
       query: string;
       normalizedQuery: string;
       matches: SearchMatch[];

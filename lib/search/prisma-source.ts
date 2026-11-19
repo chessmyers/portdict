@@ -1,6 +1,6 @@
 import { prisma } from "@/lib/prisma";
 import type { Prisma } from "@prisma/client";
-import type { SearchDataSource, SearchLemma } from "./types";
+import type { SearchDataSource, SearchLemma, SearchTranslationMatch } from "./types";
 import type { MatchCardFormAlias } from "./match-card-forms";
 
 export function findMatchCardFormAliases(
@@ -26,7 +26,7 @@ export function findMatchCardFormAliases(
   });
 }
 
-const lemmaSelect = {
+const lemmaIdentitySelect = {
   id: true,
   sourceKey: true,
   text: true,
@@ -36,6 +36,10 @@ const lemmaSelect = {
   slug: true,
   gender: true,
   contractionParts: true,
+} satisfies Prisma.LemmaSelect;
+
+const lemmaSelect = {
+  ...lemmaIdentitySelect,
   definitions: {
     select: {
       textEn: true,
@@ -46,6 +50,28 @@ const lemmaSelect = {
 } satisfies Prisma.LemmaSelect;
 
 type SelectedLemma = Prisma.LemmaGetPayload<{ select: typeof lemmaSelect }>;
+
+const translationSelect = {
+  text: true,
+  normalizedText: true,
+  definition: {
+    select: {
+      textEn: true,
+      lemma: { select: lemmaIdentitySelect },
+    },
+  },
+} satisfies Prisma.TranslationSelect;
+
+const englishTranslationOfPortugueseEntry = {
+  language: "EN",
+  definition: { lemma: { language: "PT" } },
+} satisfies Prisma.TranslationWhereInput;
+
+const translationSenseOrder = [
+  { definition: { order: "asc" } },
+  { order: "asc" },
+  { id: "asc" },
+] satisfies Prisma.TranslationOrderByWithRelationInput[];
 
 export const prismaSearchDataSource: SearchDataSource = {
   async findLemmasByNormalizedText(normalizedText) {
@@ -105,6 +131,16 @@ export const prismaSearchDataSource: SearchDataSource = {
     }));
   },
 
+  async findTranslationsByNormalizedText(normalizedText) {
+    const translations = await prisma.translation.findMany({
+      where: { ...englishTranslationOfPortugueseEntry, normalizedText },
+      select: translationSelect,
+      orderBy: translationSenseOrder,
+    });
+
+    return translations.map(toTranslationMatch);
+  },
+
   async findSuggestionCandidates(normalizedTerm, limit) {
     const candidateLimit = Math.max(limit, 20);
     const fallbackLimit = Math.max(limit * 2, 100);
@@ -113,6 +149,7 @@ export const prismaSearchDataSource: SearchDataSource = {
       prefixLemmas,
       prefixAliases,
       prefixConjugations,
+      prefixTranslations,
       containsLemmas,
       containsAliases,
       containsConjugations,
@@ -149,6 +186,17 @@ export const prismaSearchDataSource: SearchDataSource = {
         select: suggestionConjugationSelect,
         take: candidateLimit,
         orderBy: [{ normalizedForm: "asc" }, { form: "asc" }],
+      }),
+      prisma.translation.findMany({
+        where: {
+          ...englishTranslationOfPortugueseEntry,
+          normalizedText: normalizedTerm.length < 3
+            ? normalizedTerm
+            : { startsWith: normalizedTerm.replace(/[\\%_]/g, "\\$&") },
+        },
+        select: translationSelect,
+        take: candidateLimit,
+        orderBy: [{ normalizedText: "asc" }, ...translationSenseOrder],
       }),
       prisma.lemma.findMany({
         where: {
@@ -199,6 +247,12 @@ export const prismaSearchDataSource: SearchDataSource = {
 
     return [
       ...prefixLemmas.map(toLemmaSuggestionCandidate),
+      ...prefixTranslations.map((translation) => ({
+        ...toTranslationMatch(translation),
+        source: "translation" as const,
+        formSource: null,
+        description: null,
+      })),
       ...[
         ...prefixAliases,
         ...containsAliases,
@@ -215,20 +269,19 @@ export const prismaSearchDataSource: SearchDataSource = {
   },
 };
 
-function toSearchLemma(lemma: SelectedLemma): SearchLemma {
-  const [definition] = lemma.definitions;
-
+function toSearchLemma({ definitions: [definition], ...lemma }: SelectedLemma): SearchLemma {
   return {
-    id: lemma.id,
-    sourceKey: lemma.sourceKey,
-    text: lemma.text,
-    normalizedText: lemma.normalizedText,
-    language: lemma.language,
-    partOfSpeech: lemma.partOfSpeech,
-    slug: lemma.slug,
-    gender: lemma.gender,
+    ...lemma,
     shortDefinition: definition?.textEn ?? null,
-    contractionParts: lemma.contractionParts,
+  };
+}
+
+function toTranslationMatch(
+  { definition, ...translation }: Prisma.TranslationGetPayload<{ select: typeof translationSelect }>,
+): SearchTranslationMatch {
+  return {
+    ...translation,
+    lemma: { ...definition.lemma, shortDefinition: definition.textEn },
   };
 }
 

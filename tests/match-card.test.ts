@@ -52,6 +52,26 @@ describe("MatchCard", () => {
     assert.doesNotMatch(html, /\?form=|Matched form/);
   });
 
+  it("shows the matched English translation and links directly to its Portuguese entry", () => {
+    const match = {
+      ...cardMatch("pão", "NOUN", "Dough prepared for making bread."),
+      matchKind: "translation" as const,
+      matchedText: "bread dough",
+      normalizedMatchedText: "bread dough",
+    };
+
+    for (const html of [
+      render(match),
+      renderToStaticMarkup(createElement(MatchCard, { suggestion: cardSuggestion(match) })),
+    ]) {
+      assert.match(html, /href="\/pt\/p%C3%A3o-noun"/);
+      assert.match(html, /<h2[^>]*>pão<\/h2>/);
+      assert.match(html, /English translation<\/p><p lang="en"[^>]*>bread dough<\/p>/);
+      assert.match(html, /Dough prepared for making bread\./);
+      assert.doesNotMatch(html, /\?form=|Matched form|Suggested form/);
+    }
+  });
+
   it("shows feminine adjective forms and both plurals", () => {
     const fixture = matchCardFixtures[2];
     const html = render(fixture.match, fixture.forms);

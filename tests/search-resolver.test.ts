@@ -14,6 +14,7 @@ import type {
   SearchDataSource,
   SearchLemma,
   SearchSuggestionCandidate,
+  SearchTranslationMatch,
 } from "@/lib/search/types";
 
 const beber = lemma("lemma-beber", "beber", Language.PT, PartOfSpeech.VERB);
@@ -40,6 +41,16 @@ const comoConjunction = lemma(
   PartOfSpeech.CONJUNCTION,
   "Used to indicate a comparison, role, or manner; as or like.",
 );
+const pao = {
+  ...lemma("lemma-pao", "pão", Language.PT, PartOfSpeech.NOUN),
+  slug: "pão-noun",
+};
+const bread = { text: "bread", normalizedText: "bread", lemma: pao };
+const breadDough = {
+  text: "bread dough",
+  normalizedText: "bread dough",
+  lemma: { ...pao, shortDefinition: "Dough prepared for making bread." },
+};
 
 describe("normalizeSearchTerm", () => {
   it("trims, lowercases, collapses whitespace, and removes accents", () => {
@@ -168,6 +179,41 @@ describe("resolveSearchQuery", () => {
     );
   });
 
+  it("shows a single exact translation with the matching sense and deduplicates later senses", async () => {
+    const result = await resolveSearchQuery("  BREAD   DOUGH!  ", testSource);
+
+    assert.equal(result.kind, "translation");
+    assert.equal(result.normalizedQuery, "bread dough");
+    assert.deepEqual(result.matches.map(({ matchKind, matchedText, lemma }) => ({
+      matchKind,
+      matchedText,
+      lemma,
+    })), [{ matchKind: "translation", matchedText: "bread dough", lemma: breadDough.lemma }]);
+    assert.equal((await resolveSearchQuery("dough", testSource)).kind, "no_match");
+  });
+
+  it("includes translation matches after headword and form matches for the same query", async () => {
+    const breadHeadword = lemma("en-bread", "bread", Language.EN, PartOfSpeech.NOUN);
+    const panar = lemma("pt-panar", "panar", Language.PT, PartOfSpeech.VERB);
+    const result = await resolveSearchQuery("bread", {
+      ...testSource,
+      async findLemmasByNormalizedText() {
+        return [breadHeadword];
+      },
+      async findAliasesByNormalizedTerm() {
+        return [alias("alias-bread", "bread", panar, "An exact form match.")];
+      },
+      async findTranslationsByNormalizedText() {
+        return [bread, { ...bread, lemma: panar }];
+      },
+    });
+
+    assert.equal(result.kind, "ambiguous");
+    assert.deepEqual(result.matches.map(({ matchKind, lemma }) => [matchKind, lemma.text]), [
+      ["lemma", "bread"], ["alias", "panar"], ["translation", "pão"],
+    ]);
+  });
+
   it("returns useful suggestions for unknown words", async () => {
     const result = await resolveSearchQuery("bebr", testSource);
 
@@ -211,6 +257,29 @@ describe("resolveSearchQuery", () => {
 });
 
 describe("rankSuggestions", () => {
+  it("ranks translation prefixes, keeps the best sense per entry, and links to the lemma", () => {
+    const asSuggestion = (match: SearchTranslationMatch): SearchSuggestionCandidate => ({
+      ...match, source: "translation", formSource: null, description: null,
+    });
+    const results = rankSuggestions("brea", [
+      asSuggestion(breadDough),
+      asSuggestion(bread),
+      formSuggestion("bream", beber, "", "alias"),
+      formSuggestion("brea", beber, "", "alias"),
+      suggestion(lemma("en-break", "break", Language.EN, PartOfSpeech.VERB)),
+      asSuggestion({ ...bread, text: "whole bread", normalizedText: "whole bread" }),
+    ], 8).map(toSuggestionResponseItem);
+
+    assert.deepEqual(results.map(({ kind, displayText }) => [kind, displayText]), [
+      ["lemma", "break"], ["form", "brea"], ["translation", "pão"], ["form", "bream"],
+    ]);
+    assert.equal(results[2].matchedTranslation, "bread");
+    assert.equal(results[2].shortDefinition, pao.shortDefinition);
+    assert.equal(results[2].href, "/pt/p%C3%A3o-noun");
+    assert.equal(results[2].rootLemma, null);
+    assert.equal(results[2].formSource, null);
+  });
+
   it("includes the first definition for headwords and forms, preserving missing meanings", () => {
     for (const shortDefinition of ["A building where someone lives.", null]) {
       const noun = { ...casa, shortDefinition };
@@ -482,6 +551,9 @@ const testSource: SearchDataSource = {
       (candidate) => candidate.normalizedTerm === normalizedTerm,
     );
   },
+  async findTranslationsByNormalizedText(normalizedText) {
+    return translations.filter((translation) => translation.normalizedText === normalizedText);
+  },
 
   async findSuggestionCandidates() {
     return suggestionCandidates;
@@ -498,12 +570,20 @@ const throwingSource: SearchDataSource = {
   async findAliasesByNormalizedTerm() {
     throw new Error("blank queries must not load aliases");
   },
+  async findTranslationsByNormalizedText() {
+    throw new Error("blank queries must not load translations");
+  },
   async findSuggestionCandidates() {
     throw new Error("blank queries must not load suggestions");
   },
 };
 
 const allLemmas = [beber, comer, casa, comoAdverb, comoConjunction];
+const translations = [
+  bread,
+  breadDough,
+  { ...breadDough, lemma: { ...pao, shortDefinition: "A later sense." } },
+];
 
 const conjugations: SearchConjugationMatch[] = [
   {
