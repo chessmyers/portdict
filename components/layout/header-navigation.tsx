@@ -11,21 +11,8 @@ import {
   NavigationMenuList,
   NavigationMenuTrigger,
 } from "@/components/ui/navigation-menu";
-import {
-  HEADER_GRAMMAR_PATHS,
-  getGuideByPath,
-} from "@/lib/grammar/guides";
+import { REFERENCE_LINKS } from "@/lib/grammar/guides";
 import { cn } from "@/lib/utils";
-
-const grammarLinks = HEADER_GRAMMAR_PATHS.map((path) => {
-  const guide = getGuideByPath(path);
-
-  if (!guide) {
-    throw new Error(`Header grammar guide is not configured: ${path}`);
-  }
-
-  return { href: guide.path, label: guide.titleEn };
-});
 
 const HeaderNavigation = () => {
   const pathname = usePathname();
@@ -55,7 +42,7 @@ const HeaderNavigation = () => {
               Reference
             </NavigationMenuTrigger>
             <NavigationMenuContent className="w-72 p-2">
-              {grammarLinks.map((link) => (
+              {REFERENCE_LINKS.map((link) => (
                 <HeaderMenuLink
                   key={link.href}
                   href={link.href}
@@ -86,7 +73,7 @@ const HeaderNavigation = () => {
               <p className="px-3 pb-1 pt-3 text-xs font-semibold uppercase tracking-[0.14em] text-muted-foreground">
                 Reference
               </p>
-              {grammarLinks.map((link) => (
+              {REFERENCE_LINKS.map((link) => (
                 <HeaderMenuLink
                   key={link.href}
                   href={link.href}

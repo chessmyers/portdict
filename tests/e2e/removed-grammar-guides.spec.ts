@@ -23,13 +23,24 @@ for (const width of [1280, 375]) {
       "Conjugation Tables",
       "Irregular Verbs",
       "Brazilian vs. European Portuguese",
+      "Word forms",
+      "Contractions",
     ]) {
       await expect(menu.getByRole("link", { name, exact: true })).toBeVisible();
     }
 
-    const learningLinks = page.getByRole("navigation", { name: "Learning resources" }).getByRole("link");
-    await expect(learningLinks).toHaveCount(1);
-    await expect(learningLinks).toHaveAttribute("href", "/grammar/conjugation-tables");
+    const footerLinks = page.getByRole("contentinfo")
+      .getByRole("navigation", { name: "Reference", exact: true })
+      .getByRole("link");
+    const [menuItems, footerItems] = await Promise.all(
+      [menu.locator('a[href^="/grammar/"]'), footerLinks].map((links) =>
+        links.evaluateAll((elements) => elements.map((link) => ({
+          label: link.textContent,
+          href: link.getAttribute("href"),
+        }))),
+      ),
+    );
+    expect(footerItems).toEqual(menuItems.slice(0, 3));
 
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
 

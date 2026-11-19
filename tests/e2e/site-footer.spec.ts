@@ -25,7 +25,8 @@ test("the shared footer stays off the homepage and fits other pages on mobile", 
     footer.getByRole("navigation", { name: "Explore" }),
   ).toBeVisible();
   await expect(
-    footer.getByRole("navigation", { name: "Learning resources" }),
+    footer.getByRole("navigation", { name: "Reference", exact: true })
+      .getByRole("heading", { name: "Reference", exact: true }),
   ).toBeVisible();
   await expect(
     footer.getByRole("link", { name: "Dictionary search" }),

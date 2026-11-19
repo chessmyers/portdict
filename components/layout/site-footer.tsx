@@ -1,21 +1,7 @@
 import Link from "next/link";
 import SiteLogo from "@/components/layout/site-logo";
-import { getGuideByPath } from "@/lib/grammar/guides";
+import { REFERENCE_LINKS } from "@/lib/grammar/guides";
 import { SITE_DESCRIPTOR, SITE_NAME } from "@/lib/site";
-
-const learningGuidePaths = [
-  "/grammar/conjugation-tables",
-] as const;
-
-const learningGuideLinks = learningGuidePaths.map((path) => {
-  const guide = getGuideByPath(path);
-
-  if (!guide) {
-    throw new Error(`Footer grammar guide is not configured: ${path}`);
-  }
-
-  return { href: guide.path, label: guide.titleEn };
-});
 
 const footerLinkClass =
   "inline-flex min-h-9 items-center rounded-md text-sm text-muted-foreground transition-colors hover:text-primary focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary";
@@ -54,9 +40,9 @@ const SiteFooter = () => (
         />
 
         <FooterLinkGroup
-          title="Learn"
-          ariaLabel="Learning resources"
-          links={learningGuideLinks}
+          title="Reference"
+          ariaLabel="Reference"
+          links={REFERENCE_LINKS.slice(0, 3)}
         />
       </div>
 

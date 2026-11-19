@@ -277,6 +277,16 @@ export const HEADER_GRAMMAR_PATHS = [
   "/grammar/contractions",
 ] as const;
 
+export const REFERENCE_LINKS = HEADER_GRAMMAR_PATHS.map((path) => {
+  const guide = getGuideByPath(path);
+
+  if (!guide) {
+    throw new Error(`Reference guide is not configured: ${path}`);
+  }
+
+  return { href: guide.path, label: guide.titleEn };
+});
+
 export const WORD_FORM_GUIDE_HREFS = {
   INFLECTION: "/grammar/word-forms#inflections",
   DIMINUTIVE: "/grammar/word-forms#diminutives",
