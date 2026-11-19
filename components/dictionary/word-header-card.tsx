@@ -5,7 +5,6 @@ import {
   type WordSummaryInput,
 } from "@/lib/dictionary/word-summary";
 import { NOMINAL_FORM_GUIDE_PATHS } from "@/lib/grammar/guides";
-import PlayAloudButton from "@/components/ui/play-aloud-button";
 import GenderPill from "./gender-pill";
 import LanguagePill from "./language-pill";
 import PartOfSpeechPill from "./part-of-speech-pill";

@@ -1,4 +1,3 @@
-import Link from "next/link";
 import type { ReactNode } from "react";
 import SearchTermButton from "../search/search-term-button";
 
