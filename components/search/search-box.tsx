@@ -359,7 +359,15 @@ function SuggestionList({
             className="px-4 py-3 text-sm text-muted-foreground"
             role="presentation"
           >
-            Loading suggestions...
+            Loading suggestions
+            <span
+              aria-hidden="true"
+              className="motion-safe:[&>span]:animate-pulse motion-safe:[&>span]:[animation-delay:var(--dot-delay,0ms)] motion-safe:[&>span]:[animation-duration:900ms]"
+            >
+              <span>.</span>
+              <span className="[--dot-delay:150ms]">.</span>
+              <span className="[--dot-delay:300ms]">.</span>
+            </span>
           </li>
         ) : null}
         {fetchState === "error" ? (

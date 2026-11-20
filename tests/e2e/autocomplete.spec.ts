@@ -105,12 +105,15 @@ test.describe("touchscreen autocomplete", () => {
   });
 
   test("shows pending suggestions after the input loses focus", async ({ page }) => {
+    await page.emulateMedia({ reducedMotion: "no-preference" });
     const response = Promise.withResolvers<void>();
     await page.route("**/api/suggest?**", async route => {
       await response.promise;
       await route.fulfill({ json: [noun, verb, related] });
     });
     const search = page.getByRole("combobox", { name: "Search a word" });
+    const loadingMessage = page.getByText("Loading suggestions...", { exact: true });
+    const dots = loadingMessage.locator('[aria-hidden="true"] > span');
     await search.tap();
     try {
       await Promise.all([
@@ -120,11 +123,27 @@ test.describe("touchscreen autocomplete", () => {
       await expect(page.getByRole("listbox")).toHaveAttribute("aria-busy", "true");
       await search.blur();
       await expect(search).not.toBeFocused();
+      await expect(loadingMessage).toBeVisible();
+      await expect.poll(() => dots.evaluateAll(elements => elements.map(dot => {
+        const { animationDelay, animationDuration } = getComputedStyle(dot);
+        return { count: dot.getAnimations().length, animationDelay, animationDuration };
+      }))).toEqual([
+        { count: 1, animationDelay: "0s", animationDuration: "0.9s" },
+        { count: 1, animationDelay: "0.15s", animationDuration: "0.9s" },
+        { count: 1, animationDelay: "0.3s", animationDuration: "0.9s" },
+      ]);
+
+      await page.emulateMedia({ reducedMotion: "reduce" });
+      await expect(loadingMessage).toBeVisible();
+      await expect.poll(() => dots.evaluateAll(elements =>
+        elements.map(dot => dot.getAnimations().length),
+      )).toEqual([0, 0, 0]);
     } finally {
       response.resolve();
     }
 
     await expect(page.getByRole("option")).toHaveCount(3);
+    await expect(loadingMessage).toHaveCount(0);
   });
 });
 
