@@ -18,11 +18,11 @@ const SearchNoExactMatchFound = ({
   <section className="min-w-0 text-center">
     <Image
       alt="A magnifying glass between the flags of Portugal and Brazil"
-      className="mx-auto h-auto w-full max-w-sm"
-      height={155}
+      className="mx-auto h-auto max-w-full"
+      height={74}
       priority
       src="/images/wordnotfoundsmall.webp"
-      width={300}
+      width={144}
     />
     <p className="mt-1 text-xs font-semibold uppercase tracking-[0.18em] text-primary">
       No exact match
