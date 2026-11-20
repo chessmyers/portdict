@@ -109,6 +109,7 @@ export async function resolveSearchQuery(
       normalizedQuery,
       suggestionCandidates,
       suggestionLimit,
+      { dedupeByLemma: true },
     ),
   };
 }

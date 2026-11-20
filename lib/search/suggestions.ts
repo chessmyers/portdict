@@ -104,6 +104,7 @@ export function rankSuggestions(
   normalizedQuery: string,
   candidates: SearchSuggestionCandidate[],
   limit: number,
+  { dedupeByLemma = false }: { dedupeByLemma?: boolean } = {},
 ) {
   const suggestionsByKey = new Map<string, SearchSuggestion>();
 
@@ -114,9 +115,12 @@ export function rankSuggestions(
       continue;
     }
 
-    const key = candidate.source === "translation"
-      ? `translation:${candidate.lemma.id}`
-      : `${candidate.lemma.id}:${candidate.normalizedText}`;
+    let key = candidate.lemma.id;
+    if (!dedupeByLemma) {
+      key = candidate.source === "translation"
+        ? `translation:${candidate.lemma.id}`
+        : `${candidate.lemma.id}:${candidate.normalizedText}`;
+    }
     const suggestion: SearchSuggestion = {
       ...candidate,
       score,

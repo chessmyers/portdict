@@ -222,6 +222,67 @@ describe("resolveSearchQuery", () => {
     assert.equal(result.suggestions[0]?.lemma.text, "beber");
   });
 
+  it("ranks one suggestion per entry before limiting no-match results", async () => {
+    const portugalizar = lemma(
+      "lemma-portugalizar", "portugalizar", Language.PT, PartOfSpeech.VERB,
+    );
+    const noun = lemma(
+      "lemma-portugalense-noun", "luso-portugalense", Language.PT, PartOfSpeech.NOUN,
+    );
+    const adjective = lemma(
+      "lemma-portugalense-adjective", noun.text, Language.PT, PartOfSpeech.ADJECTIVE,
+    );
+    const headword = suggestion(portugalizar);
+    const candidates: SearchSuggestionCandidate[] = [
+      formSuggestion("portugaliza", portugalizar, "Present indicative.", "conjugation"),
+      {
+        ...headword,
+        text: "Portugalize",
+        normalizedText: "portugalize",
+        source: "translation",
+      },
+      formSuggestion("portugalizam", portugalizar, "Present indicative.", "conjugation"),
+      headword,
+      suggestion(noun),
+      suggestion(adjective),
+    ];
+    const result = await resolveSearchQuery(
+      "portugal",
+      {
+        ...testSource,
+        async findSuggestionCandidates() {
+          return candidates;
+        },
+      },
+      { suggestionLimit: 3 },
+    );
+
+    assert.equal(result.kind, "no_match");
+    assert.deepEqual(
+      result.suggestions.map(({ lemma, source, text }) => [lemma.id, source, text]),
+      [
+        [portugalizar.id, "lemma", portugalizar.text],
+        [adjective.id, "lemma", adjective.text],
+        [noun.id, "lemma", noun.text],
+      ],
+    );
+  });
+
+  it("retains a suggested form when it ranks above its headword", async () => {
+    const form = formSuggestion("bebendo", beber, "Gerund.", "conjugation");
+    const result = await resolveSearchQuery("bebend", {
+      ...testSource,
+      async findSuggestionCandidates() {
+        return [suggestion(beber), form];
+      },
+    });
+
+    assert.equal(result.kind, "no_match");
+    assert.equal(result.suggestions.length, 1);
+    assert.equal(result.suggestions[0]?.source, "form");
+    assert.equal(result.suggestions[0]?.text, form.text);
+  });
+
   it("orders equivalent ambiguous results by stable lemma IDs", async () => {
     const first = lemma(
       "lemma-bank-a",
