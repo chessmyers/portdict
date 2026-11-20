@@ -82,6 +82,52 @@ test("Enter uses the highlighted form's stored URL", async ({ page }) => {
   await expect(page).toHaveURL(/\/pt\/casar-verb\?form=casas$/);
 });
 
+test.describe("touchscreen autocomplete", () => {
+  test.use({ hasTouch: true, isMobile: true, viewport: { width: 390, height: 844 } });
+
+  test("keeps suggestions tappable after the input loses focus", async ({ page }) => {
+    await page.route(
+      url => url.pathname === "/pt/casa-noun" && url.searchParams.get("form") === "casas",
+      route => route.fulfill({ contentType: "text/html", body: "<h1>Selected casa</h1>" }),
+    );
+    const search = page.getByRole("combobox", { name: "Search a word" });
+    const suggestion = page.getByRole("option").first().getByRole("button");
+    await search.tap();
+    await search.fill("casas");
+    await expect(suggestion).toBeVisible();
+
+    await page.getByRole("heading", { level: 1 }).tap();
+    await expect(search).not.toBeFocused();
+    await expect(search).toHaveAttribute("aria-expanded", "true");
+    await expect(suggestion).toBeVisible();
+    await suggestion.tap();
+    await expect(page).toHaveURL(/\/pt\/casa-noun\?form=casas$/);
+  });
+
+  test("shows pending suggestions after the input loses focus", async ({ page }) => {
+    const response = Promise.withResolvers<void>();
+    await page.route("**/api/suggest?**", async route => {
+      await response.promise;
+      await route.fulfill({ json: [noun, verb, related] });
+    });
+    const search = page.getByRole("combobox", { name: "Search a word" });
+    await search.tap();
+    try {
+      await Promise.all([
+        page.waitForRequest("**/api/suggest?**"),
+        search.fill("casas"),
+      ]);
+      await expect(page.getByRole("listbox")).toHaveAttribute("aria-busy", "true");
+      await search.blur();
+      await expect(search).not.toBeFocused();
+    } finally {
+      response.resolve();
+    }
+
+    await expect(page.getByRole("option")).toHaveCount(3);
+  });
+});
+
 test("shows the translation under the Portuguese suggestion and opens the stored entry", async ({ page }) => {
   const href = "/pt/p%C3%A3o-noun";
   const translation: SuggestionResponseItem = {

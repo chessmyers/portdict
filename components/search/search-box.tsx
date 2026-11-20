@@ -36,11 +36,13 @@ export function SearchBox({ defaultQuery = "" }: SearchBoxProps) {
   const [query, setQuery] = useState(defaultQuery);
   const [suggestions, setSuggestions] = useState<SuggestionResponseItem[]>([]);
   const [activeIndex, setActiveIndex] = useState(-1);
-  const [isOpen, setIsOpen] = useState(false);
+  const [showSuggestions, setShowSuggestions] = useState(false);
   const [fetchState, setFetchState] = useState<FetchState>("idle");
   const latestQueryRef = useRef(defaultQuery);
-  const isFocusedRef = useRef(false);
+  const formRef = useRef<HTMLFormElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
+  const isOpen =
+    showSuggestions && (fetchState !== "empty" || query.trim().length > 1);
 
   useEffect(() => {
     latestQueryRef.current = query;
@@ -72,10 +74,6 @@ export function SearchBox({ defaultQuery = "" }: SearchBoxProps) {
 
         if (latestQueryRef.current.trim() === trimmedQuery) {
           setSuggestions(nextSuggestions);
-          setIsOpen(
-            isFocusedRef.current &&
-              (nextSuggestions.length > 0 || trimmedQuery.length > 1),
-          );
           setFetchState(nextSuggestions.length > 0 ? "idle" : "empty");
         }
       } catch (error) {
@@ -95,9 +93,32 @@ export function SearchBox({ defaultQuery = "" }: SearchBoxProps) {
     };
   }, [query]);
 
+  useEffect(() => {
+    if (!showSuggestions) {
+      return;
+    }
+
+    function handleOutsidePointerDown(event: PointerEvent) {
+      // An outside tap can dismiss the on-screen keyboard.
+      if (
+        event.pointerType === "mouse" &&
+        event.target instanceof Node &&
+        !formRef.current?.contains(event.target)
+      ) {
+        setShowSuggestions(false);
+        setActiveIndex(-1);
+      }
+    }
+
+    document.addEventListener("pointerdown", handleOutsidePointerDown);
+    return () => {
+      document.removeEventListener("pointerdown", handleOutsidePointerDown);
+    };
+  }, [showSuggestions]);
+
   function selectSuggestion(suggestion: SuggestionResponseItem) {
     setQuery(suggestion.displayText);
-    setIsOpen(false);
+    setShowSuggestions(false);
     setActiveIndex(-1);
     router.push(suggestion.href);
   }
@@ -118,19 +139,19 @@ export function SearchBox({ defaultQuery = "" }: SearchBoxProps) {
   }
 
   function clearQuery() {
+    inputRef.current?.focus();
     setQuery("");
     setSuggestions([]);
     setActiveIndex(-1);
-    setIsOpen(false);
+    setShowSuggestions(false);
     setFetchState("idle");
-    inputRef.current?.focus();
   }
 
   function handleKeyDown(event: React.KeyboardEvent<HTMLInputElement>) {
     if (event.key === "Escape") {
       if (isOpen) {
         event.preventDefault();
-        setIsOpen(false);
+        setShowSuggestions(false);
         setActiveIndex(-1);
       }
 
@@ -143,7 +164,7 @@ export function SearchBox({ defaultQuery = "" }: SearchBoxProps) {
 
     if (event.key === "ArrowDown") {
       event.preventDefault();
-      setIsOpen(true);
+      setShowSuggestions(true);
       setActiveIndex((currentIndex) =>
         currentIndex >= suggestions.length - 1 ? 0 : currentIndex + 1,
       );
@@ -152,7 +173,7 @@ export function SearchBox({ defaultQuery = "" }: SearchBoxProps) {
 
     if (event.key === "ArrowUp") {
       event.preventDefault();
-      setIsOpen(true);
+      setShowSuggestions(true);
       setActiveIndex((currentIndex) =>
         currentIndex <= 0 ? suggestions.length - 1 : currentIndex - 1,
       );
@@ -170,13 +191,12 @@ export function SearchBox({ defaultQuery = "" }: SearchBoxProps) {
       action="/search"
       className="mx-auto flex w-full max-w-3xl flex-col gap-2 rounded-xl border border-border bg-card p-2 shadow-sm transition-[border-color,box-shadow] focus-within:border-primary/40 focus-within:ring-3 focus-within:ring-primary/10 sm:flex-row sm:items-start"
       onSubmit={handleSubmit}
+      ref={formRef}
     >
       <div
         className="relative min-w-0 flex-1"
         onBlur={(event) => {
           if (!event.currentTarget.contains(event.relatedTarget)) {
-            isFocusedRef.current = false;
-            setIsOpen(false);
             setActiveIndex(-1);
           }
         }}
@@ -206,7 +226,7 @@ export function SearchBox({ defaultQuery = "" }: SearchBoxProps) {
 
               setQuery(nextQuery);
               setActiveIndex(-1);
-              setIsOpen(Boolean(nextQuery.trim()));
+              setShowSuggestions(Boolean(nextQuery.trim()));
               setSuggestions([]);
 
               if (!nextQuery.trim()) {
@@ -216,10 +236,8 @@ export function SearchBox({ defaultQuery = "" }: SearchBoxProps) {
               }
             }}
             onFocus={() => {
-              isFocusedRef.current = true;
-
-              if (suggestions.length > 0 || fetchState !== "idle") {
-                setIsOpen(true);
+              if (query.trim()) {
+                setShowSuggestions(true);
               }
             }}
             onKeyDown={handleKeyDown}
