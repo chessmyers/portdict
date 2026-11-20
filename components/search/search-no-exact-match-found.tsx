@@ -21,7 +21,7 @@ const SearchNoExactMatchFound = ({
       className="mx-auto h-auto max-w-full"
       height={74}
       priority
-      src="/images/wordnotfoundsmall.webp"
+      src="/images/wordnotfoundsmall.svg"
       width={144}
     />
     <p className="mt-1 text-xs font-semibold uppercase tracking-[0.18em] text-primary">

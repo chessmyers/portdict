@@ -205,11 +205,12 @@ describe("MatchCard", () => {
     assert.equal((contractionHtml.match(/<a\b/g) ?? []).length, 1);
   });
 
-  it("keeps search tips when there are no suggestions", () => {
+  it("shows the SVG illustration and search tips when there are no suggestions", () => {
     const html = renderToStaticMarkup(createElement(SearchNoExactMatchFound, {
       query: "zzzzz",
       suggestions: [],
     }));
+    assert.match(html, /<img\b[^>]*src="\/images\/wordnotfoundsmall\.svg"/);
     assert.match(html, /Nothing close was found\./);
     assert.match(html, /Portuguese forms/);
     assert.doesNotMatch(html, /Suggested entry|Suggested root lemma/);
