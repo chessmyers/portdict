@@ -128,25 +128,39 @@ test.describe("touchscreen autocomplete", () => {
   });
 });
 
-test("shows the translation under the Portuguese suggestion and opens the stored entry", async ({ page }) => {
+test("pairs a Portuguese headword with English only when the translation matches", async ({ page }) => {
   const href = "/pt/p%C3%A3o-noun";
-  const translation: SuggestionResponseItem = {
-    displayText: "pão", normalizedText: "bread", language: "PT",
-    partOfSpeech: "NOUN", gender: "MASCULINE", kind: "translation",
-    matchedTranslation: "bread", formSource: null, formLabel: null, description: null,
+  const lemma: SuggestionResponseItem = {
+    displayText: "pão", normalizedText: "pao", language: "PT",
+    partOfSpeech: "NOUN", gender: "MASCULINE", kind: "lemma",
+    formSource: null, formLabel: null, description: null,
     shortDefinition: "A food made from flour.", href, rootLemma: null,
   };
-  await page.route("**/api/suggest?**", route => route.fulfill({ json: [translation] }));
+  const translation: SuggestionResponseItem = {
+    ...lemma, normalizedText: "bread", kind: "translation", matchedTranslation: "bread",
+  };
+  await page.route("**/api/suggest?**", route => {
+    const query = new URL(route.request().url()).searchParams.get("q");
+    return route.fulfill({ json: [query === "pão" ? lemma : translation] });
+  });
   await page.route(
     url => url.pathname === href,
     route => route.fulfill({ contentType: "text/html", body: "<h1>Selected pão</h1>" }),
   );
+  await page.setViewportSize({ width: 320, height: 900 });
   const search = page.getByRole("combobox", { name: "Search a word" });
-  await search.fill("brea");
   const option = page.getByRole("option");
-  await expect(option).toContainText("pão");
-  await expect(option.locator('[lang="en"]')).toHaveText("bread");
+
+  await search.fill("pão");
+  await expect(option.getByText("PT", { exact: true })).toBeVisible();
+  await expect(option.getByText("EN", { exact: true })).toHaveCount(0);
+  await expect(option.locator('[lang="en"]')).toHaveCount(0);
+
+  await search.fill("brea");
+  await expect(option.getByText("EN", { exact: true })).toBeVisible();
+  await expect(option).toHaveAccessibleName(/pão\s+English translation\s+bread/);
   await expect(option).toContainText("A food made from flour.");
+  expect(await option.evaluate(element => element.scrollWidth <= element.clientWidth)).toBeTruthy();
   await option.click();
   await expect(page).toHaveURL(/\/pt\/p%C3%A3o-noun$/);
 });

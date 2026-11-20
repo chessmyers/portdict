@@ -412,14 +412,28 @@ function SuggestionList({
                   ) : null}
                   <span className="flex min-w-0 items-center gap-3">
                     <span className="flex min-w-0 flex-1 flex-wrap items-center gap-x-2 gap-y-1.5">
-                      <span
-                        className="wrap-anywhere font-(family-name:--font-serif) text-2xl leading-7 text-card-foreground"
-                        lang={suggestion.language === "PT" ? "pt" : "en"}
-                      >
-                        {suggestion.displayText}
+                      <span className="flex min-w-0 max-w-full flex-wrap items-center gap-x-2 gap-y-1">
+                        <span
+                          className="min-w-0 wrap-anywhere font-(family-name:--font-serif) text-2xl leading-7 text-card-foreground"
+                          lang={suggestion.language === "PT" ? "pt" : "en"}
+                        >
+                          {suggestion.displayText}
+                        </span>
+                        {suggestion.matchedTranslation ? (
+                          <span className="flex min-w-0 max-w-full items-center gap-1.5">
+                            <ArrowRight aria-hidden="true" className="size-4 shrink-0 text-muted-foreground" />
+                            <span aria-hidden="true" className="rounded border border-border px-1 text-[0.625rem] font-medium text-muted-foreground">
+                              EN
+                            </span>
+                            <span className="sr-only">English translation </span>
+                            <span className="min-w-0 wrap-anywhere text-sm font-semibold text-primary sm:text-base" lang="en">
+                              {suggestion.matchedTranslation}
+                            </span>
+                          </span>
+                        ) : null}
                       </span>
                       <span className="flex flex-wrap items-center gap-1.5">
-                        <LanguagePill language={suggestion.language} size="compact" />
+                        {!suggestion.matchedTranslation && <LanguagePill language={suggestion.language} size="compact" />}
                         <PartOfSpeechPill partOfSpeech={suggestion.partOfSpeech} size="compact" />
                         {suggestion.gender && <GenderPill gender={suggestion.gender} size="compact" />}
                       </span>
@@ -433,12 +447,7 @@ function SuggestionList({
                         <strong className="font-medium text-foreground/75">{suggestion.rootLemma.text}</strong>
                       </span>
                     ) : null}
-                    {suggestion.matchedTranslation ? (
-                      <span className="wrap-anywhere sm:max-w-[55%] sm:shrink-0 sm:truncate" lang="en">
-                        {suggestion.matchedTranslation}
-                      </span>
-                    ) : null}
-                    {(suggestion.rootLemma || suggestion.matchedTranslation) && suggestion.shortDefinition?.trim() ? (
+                    {suggestion.rootLemma && suggestion.shortDefinition?.trim() ? (
                       <span aria-hidden="true" className="hidden text-muted-foreground/60 sm:inline">·</span>
                     ) : null}
                     {suggestion.shortDefinition?.trim() || !suggestion.rootLemma ? (
