@@ -85,6 +85,34 @@ test("Enter uses the highlighted form's stored URL", async ({ page }) => {
 test.describe("touchscreen autocomplete", () => {
   test.use({ hasTouch: true, isMobile: true, viewport: { width: 390, height: 844 } });
 
+  for (const viewport of [{ width: 320, height: 640 }, { width: 390, height: 844 }]) {
+    test(`keeps the homepage tagline below the header at ${viewport.width}px`, async ({ page }) => {
+      await page.setViewportSize(viewport);
+      await page.evaluate(() => document.fonts.ready);
+
+      const tagline = page.locator('[data-slot="badge"]').filter({
+        hasText: "Your bridge between Portuguese and English",
+      });
+      const headerGap = () => tagline.evaluate(element => {
+        const header = document.querySelector("header")!;
+        return element.getBoundingClientRect().top - header.getBoundingClientRect().bottom;
+      });
+
+      const initialGap = await headerGap();
+      const search = page.getByRole("combobox", { name: "Search a word" });
+      await search.tap();
+      await search.fill("casas");
+      await expect(page.getByRole("option")).toHaveCount(3);
+      const openGap = await headerGap();
+      expect(openGap).toBeGreaterThan(0);
+      expect(openGap).toBeCloseTo(initialGap);
+
+      await page.getByRole("button", { name: "Clear search" }).tap();
+      await expect(page.getByRole("listbox")).toHaveCount(0);
+      expect(await headerGap()).toBeCloseTo(initialGap);
+    });
+  }
+
   test("keeps suggestions tappable after the input loses focus", async ({ page }) => {
     await page.route(
       url => url.pathname === "/pt/casa-noun" && url.searchParams.get("form") === "casas",

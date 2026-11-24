@@ -9,14 +9,14 @@ export default function Home() {
   return (
     <main
       data-page="home"
-      className="relative flex flex-1 items-center px-4 py-6 sm:px-6 sm:py-10"
+      className="relative flex flex-1 items-start px-4 py-6 sm:items-center sm:px-6 sm:py-10"
     >
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 bg-[url('/images/homepagebackground.webp')] bg-cover bg-center bg-no-repeat opacity-20"
       />
 
-      <section className="relative mx-auto w-full max-w-7xl -translate-y-12 sm:-translate-y-14">
+      <section className="relative mx-auto w-full max-w-7xl sm:-translate-y-14">
         <div className="text-center">
           <Pill
             icon={
