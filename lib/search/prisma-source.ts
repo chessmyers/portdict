@@ -239,6 +239,7 @@ export const prismaSearchDataSource: SearchDataSource = {
         orderBy: [{ normalizedTerm: "asc" }, { term: "asc" }],
       }),
       prisma.conjugationForm.findMany({
+        where: { normalizedForm: { not: "" } },
         select: suggestionConjugationSelect,
         take: fallbackLimit,
         orderBy: [{ normalizedForm: "asc" }, { form: "asc" }],

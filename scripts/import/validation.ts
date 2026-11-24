@@ -2,6 +2,7 @@ import {
   FormKind, Gender, GrammaticalNumber, Language, PartOfSpeech,
   PortugueseUsageRegion, UsageLabel,
 } from "@prisma/client";
+import { normalizeSearchTerm } from "../../lib/search/normalize";
 import { validateLemmaSlug } from "../../lib/search/validation";
 import type {
   ImportConjugation, ImportEntry, ImportForm, ImportSense, ImportTranslation,
@@ -99,15 +100,23 @@ function parseForm(value: unknown, path: string): ImportForm {
     description: optionalString(row, "description", path),
   };
 }
-function parseConjugation(value: unknown, path: string): ImportConjugation {
-  const row = object(value, path, ["form", "mood", "tense", "person", "number", "usageRegion", "description"]);
-  return {
-    form: string(row.form, `${path}.form`), mood: string(row.mood, `${path}.mood`),
+function parseConjugation(value: unknown, path: string): ImportConjugation | null {
+  const row = object(value, path, ["form", "isDefective", "mood", "tense", "person", "number", "usageRegion", "description"]);
+  const slot = {
+    mood: string(row.mood, `${path}.mood`),
     tense: string(row.tense, `${path}.tense`), person: nullableConjugationString(row, "person", path),
     number: nullableConjugationString(row, "number", path),
     usageRegion: optionalEnum(row, "usageRegion", PortugueseUsageRegion, path),
     description: nullableConjugationString(row, "description", path),
   };
+  if ("isDefective" in row) {
+    if (row.isDefective !== true) fail(`${path}.isDefective`, "must be true when present");
+    if ("form" in row) fail(`${path}.form`, "must be omitted for a defective slot");
+    return null;
+  }
+  const form = string(row.form, `${path}.form`);
+  if (!normalizeSearchTerm(form)) fail(`${path}.form`, "must have a nonempty normalized form");
+  return { form, ...slot };
 }
 export function entrySlug(entry: Pick<ImportEntry, "key" | "language">): string {
   const prefix = `${entry.language.toLowerCase()}-`;
@@ -139,9 +148,11 @@ export function parseEntries(value: unknown, file: string, onError?: (error: Err
     }
     const senses = array(row.senses, `${path}.senses`, true).map((s, j) => parseSense(s, `${path}.senses[${j}]`));
     uniqueOrders(senses, `${path}.senses`);
-    const conjugations = "conjugations" in row
-      ? array(row.conjugations, `${path}.conjugations`).map((c, j) => parseConjugation(c, `${path}.conjugations[${j}]`)) : undefined;
-    if (conjugations?.length && partOfSpeech !== PartOfSpeech.VERB) fail(`${path}.conjugations`, "is only valid for verbs");
+    const conjugationRows = "conjugations" in row ? array(row.conjugations, `${path}.conjugations`) : undefined;
+    if (conjugationRows?.length && partOfSpeech !== PartOfSpeech.VERB) fail(`${path}.conjugations`, "is only valid for verbs");
+    const conjugations = conjugationRows
+      ?.map((c, j) => parseConjugation(c, `${path}.conjugations[${j}]`))
+      .filter((conjugation) => conjugation !== null);
     const entry: ImportEntry = {
       key, text: string(row.text, `${path}.text`),
       language: enumeration(row.language, Language, `${path}.language`), partOfSpeech,

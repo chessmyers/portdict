@@ -75751,7 +75751,7 @@
         "tense": "present"
       },
       {
-        "form": "–",
+        "isDefective": true,
         "mood": "imperative",
         "tense": "affirmative",
         "person": "first",
@@ -75765,56 +75765,56 @@
         "number": "plural"
       },
       {
-        "form": "–",
+        "isDefective": true,
         "mood": "imperative",
         "tense": "affirmative",
         "person": "second",
         "number": "singular"
       },
       {
-        "form": "–",
+        "isDefective": true,
         "mood": "imperative",
         "tense": "affirmative",
         "person": "third",
         "number": "plural"
       },
       {
-        "form": "–",
+        "isDefective": true,
         "mood": "imperative",
         "tense": "affirmative",
         "person": "third",
         "number": "singular"
       },
       {
-        "form": "–",
+        "isDefective": true,
         "mood": "imperative",
         "tense": "negative",
         "person": "first",
         "number": "plural"
       },
       {
-        "form": "–",
+        "isDefective": true,
         "mood": "imperative",
         "tense": "negative",
         "person": "second",
         "number": "plural"
       },
       {
-        "form": "–",
+        "isDefective": true,
         "mood": "imperative",
         "tense": "negative",
         "person": "second",
         "number": "singular"
       },
       {
-        "form": "–",
+        "isDefective": true,
         "mood": "imperative",
         "tense": "negative",
         "person": "third",
         "number": "plural"
       },
       {
-        "form": "–",
+        "isDefective": true,
         "mood": "imperative",
         "tense": "negative",
         "person": "third",
@@ -75954,7 +75954,7 @@
         "number": "plural"
       },
       {
-        "form": "–",
+        "isDefective": true,
         "mood": "indicative",
         "tense": "present",
         "person": "first",
@@ -75968,21 +75968,21 @@
         "number": "plural"
       },
       {
-        "form": "–",
+        "isDefective": true,
         "mood": "indicative",
         "tense": "present",
         "person": "second",
         "number": "singular"
       },
       {
-        "form": "–",
+        "isDefective": true,
         "mood": "indicative",
         "tense": "present",
         "person": "third",
         "number": "plural"
       },
       {
-        "form": "–",
+        "isDefective": true,
         "mood": "indicative",
         "tense": "present",
         "person": "third",
@@ -76134,42 +76134,42 @@
         "number": "singular"
       },
       {
-        "form": "–",
+        "isDefective": true,
         "mood": "subjunctive",
         "tense": "present",
         "person": "first",
         "number": "plural"
       },
       {
-        "form": "–",
+        "isDefective": true,
         "mood": "subjunctive",
         "tense": "present",
         "person": "first",
         "number": "singular"
       },
       {
-        "form": "–",
+        "isDefective": true,
         "mood": "subjunctive",
         "tense": "present",
         "person": "second",
         "number": "plural"
       },
       {
-        "form": "–",
+        "isDefective": true,
         "mood": "subjunctive",
         "tense": "present",
         "person": "second",
         "number": "singular"
       },
       {
-        "form": "–",
+        "isDefective": true,
         "mood": "subjunctive",
         "tense": "present",
         "person": "third",
         "number": "plural"
       },
       {
-        "form": "–",
+        "isDefective": true,
         "mood": "subjunctive",
         "tense": "present",
         "person": "third",

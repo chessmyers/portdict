@@ -18514,7 +18514,7 @@
         "tense": "present"
       },
       {
-        "form": "–",
+        "isDefective": true,
         "mood": "imperative",
         "tense": "affirmative",
         "person": "first",
@@ -18528,56 +18528,56 @@
         "number": "plural"
       },
       {
-        "form": "–",
+        "isDefective": true,
         "mood": "imperative",
         "tense": "affirmative",
         "person": "second",
         "number": "singular"
       },
       {
-        "form": "–",
+        "isDefective": true,
         "mood": "imperative",
         "tense": "affirmative",
         "person": "third",
         "number": "plural"
       },
       {
-        "form": "–",
+        "isDefective": true,
         "mood": "imperative",
         "tense": "affirmative",
         "person": "third",
         "number": "singular"
       },
       {
-        "form": "–",
+        "isDefective": true,
         "mood": "imperative",
         "tense": "negative",
         "person": "first",
         "number": "plural"
       },
       {
-        "form": "–",
+        "isDefective": true,
         "mood": "imperative",
         "tense": "negative",
         "person": "second",
         "number": "plural"
       },
       {
-        "form": "–",
+        "isDefective": true,
         "mood": "imperative",
         "tense": "negative",
         "person": "second",
         "number": "singular"
       },
       {
-        "form": "–",
+        "isDefective": true,
         "mood": "imperative",
         "tense": "negative",
         "person": "third",
         "number": "plural"
       },
       {
-        "form": "–",
+        "isDefective": true,
         "mood": "imperative",
         "tense": "negative",
         "person": "third",
@@ -18717,7 +18717,7 @@
         "number": "plural"
       },
       {
-        "form": "–",
+        "isDefective": true,
         "mood": "indicative",
         "tense": "present",
         "person": "first",
@@ -18731,21 +18731,21 @@
         "number": "plural"
       },
       {
-        "form": "–",
+        "isDefective": true,
         "mood": "indicative",
         "tense": "present",
         "person": "second",
         "number": "singular"
       },
       {
-        "form": "–",
+        "isDefective": true,
         "mood": "indicative",
         "tense": "present",
         "person": "third",
         "number": "plural"
       },
       {
-        "form": "–",
+        "isDefective": true,
         "mood": "indicative",
         "tense": "present",
         "person": "third",
@@ -18897,42 +18897,42 @@
         "number": "singular"
       },
       {
-        "form": "–",
+        "isDefective": true,
         "mood": "subjunctive",
         "tense": "present",
         "person": "first",
         "number": "plural"
       },
       {
-        "form": "–",
+        "isDefective": true,
         "mood": "subjunctive",
         "tense": "present",
         "person": "first",
         "number": "singular"
       },
       {
-        "form": "–",
+        "isDefective": true,
         "mood": "subjunctive",
         "tense": "present",
         "person": "second",
         "number": "plural"
       },
       {
-        "form": "–",
+        "isDefective": true,
         "mood": "subjunctive",
         "tense": "present",
         "person": "second",
         "number": "singular"
       },
       {
-        "form": "–",
+        "isDefective": true,
         "mood": "subjunctive",
         "tense": "present",
         "person": "third",
         "number": "plural"
       },
       {
-        "form": "–",
+        "isDefective": true,
         "mood": "subjunctive",
         "tense": "present",
         "person": "third",
@@ -44761,7 +44761,7 @@
         "tense": "present"
       },
       {
-        "form": "–",
+        "form": "primamos",
         "mood": "imperative",
         "tense": "affirmative",
         "person": "first",
@@ -44782,49 +44782,49 @@
         "number": "singular"
       },
       {
-        "form": "–",
+        "form": "primam",
         "mood": "imperative",
         "tense": "affirmative",
         "person": "third",
         "number": "plural"
       },
       {
-        "form": "–",
+        "form": "prima",
         "mood": "imperative",
         "tense": "affirmative",
         "person": "third",
         "number": "singular"
       },
       {
-        "form": "–",
+        "form": "não primamos",
         "mood": "imperative",
         "tense": "negative",
         "person": "first",
         "number": "plural"
       },
       {
-        "form": "–",
+        "form": "não primais",
         "mood": "imperative",
         "tense": "negative",
         "person": "second",
         "number": "plural"
       },
       {
-        "form": "–",
+        "form": "não primas",
         "mood": "imperative",
         "tense": "negative",
         "person": "second",
         "number": "singular"
       },
       {
-        "form": "–",
+        "form": "não primam",
         "mood": "imperative",
         "tense": "negative",
         "person": "third",
         "number": "plural"
       },
       {
-        "form": "–",
+        "form": "não prima",
         "mood": "imperative",
         "tense": "negative",
         "person": "third",
@@ -44964,7 +44964,7 @@
         "number": "plural"
       },
       {
-        "form": "–",
+        "form": "primo",
         "mood": "indicative",
         "tense": "present",
         "person": "first",
@@ -45144,42 +45144,42 @@
         "number": "singular"
       },
       {
-        "form": "–",
+        "form": "primamos",
         "mood": "subjunctive",
         "tense": "present",
         "person": "first",
         "number": "plural"
       },
       {
-        "form": "–",
+        "form": "prima",
         "mood": "subjunctive",
         "tense": "present",
         "person": "first",
         "number": "singular"
       },
       {
-        "form": "–",
+        "form": "primais",
         "mood": "subjunctive",
         "tense": "present",
         "person": "second",
         "number": "plural"
       },
       {
-        "form": "–",
+        "form": "primas",
         "mood": "subjunctive",
         "tense": "present",
         "person": "second",
         "number": "singular"
       },
       {
-        "form": "–",
+        "form": "primam",
         "mood": "subjunctive",
         "tense": "present",
         "person": "third",
         "number": "plural"
       },
       {
-        "form": "–",
+        "form": "prima",
         "mood": "subjunctive",
         "tense": "present",
         "person": "third",

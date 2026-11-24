@@ -20390,7 +20390,7 @@
         "tense": "present"
       },
       {
-        "form": "–",
+        "isDefective": true,
         "mood": "imperative",
         "tense": "affirmative",
         "person": "first",
@@ -20411,49 +20411,49 @@
         "number": "singular"
       },
       {
-        "form": "–",
+        "isDefective": true,
         "mood": "imperative",
         "tense": "affirmative",
         "person": "third",
         "number": "plural"
       },
       {
-        "form": "–",
+        "isDefective": true,
         "mood": "imperative",
         "tense": "affirmative",
         "person": "third",
         "number": "singular"
       },
       {
-        "form": "–",
+        "isDefective": true,
         "mood": "imperative",
         "tense": "negative",
         "person": "first",
         "number": "plural"
       },
       {
-        "form": "–",
+        "isDefective": true,
         "mood": "imperative",
         "tense": "negative",
         "person": "second",
         "number": "plural"
       },
       {
-        "form": "–",
+        "isDefective": true,
         "mood": "imperative",
         "tense": "negative",
         "person": "second",
         "number": "singular"
       },
       {
-        "form": "–",
+        "isDefective": true,
         "mood": "imperative",
         "tense": "negative",
         "person": "third",
         "number": "plural"
       },
       {
-        "form": "–",
+        "isDefective": true,
         "mood": "imperative",
         "tense": "negative",
         "person": "third",
@@ -20593,7 +20593,7 @@
         "number": "plural"
       },
       {
-        "form": "–",
+        "isDefective": true,
         "mood": "indicative",
         "tense": "present",
         "person": "first",
@@ -20773,42 +20773,42 @@
         "number": "singular"
       },
       {
-        "form": "–",
+        "isDefective": true,
         "mood": "subjunctive",
         "tense": "present",
         "person": "first",
         "number": "plural"
       },
       {
-        "form": "–",
+        "isDefective": true,
         "mood": "subjunctive",
         "tense": "present",
         "person": "first",
         "number": "singular"
       },
       {
-        "form": "–",
+        "isDefective": true,
         "mood": "subjunctive",
         "tense": "present",
         "person": "second",
         "number": "plural"
       },
       {
-        "form": "–",
+        "isDefective": true,
         "mood": "subjunctive",
         "tense": "present",
         "person": "second",
         "number": "singular"
       },
       {
-        "form": "–",
+        "isDefective": true,
         "mood": "subjunctive",
         "tense": "present",
         "person": "third",
         "number": "plural"
       },
       {
-        "form": "–",
+        "isDefective": true,
         "mood": "subjunctive",
         "tense": "present",
         "person": "third",
@@ -40768,7 +40768,7 @@
         "tense": "present"
       },
       {
-        "form": "–",
+        "form": "forajamos",
         "mood": "imperative",
         "tense": "affirmative",
         "person": "first",
@@ -40782,56 +40782,56 @@
         "number": "plural"
       },
       {
-        "form": "–",
+        "form": "forage",
         "mood": "imperative",
         "tense": "affirmative",
         "person": "second",
         "number": "singular"
       },
       {
-        "form": "–",
+        "form": "forajam",
         "mood": "imperative",
         "tense": "affirmative",
         "person": "third",
         "number": "plural"
       },
       {
-        "form": "–",
+        "form": "foraja",
         "mood": "imperative",
         "tense": "affirmative",
         "person": "third",
         "number": "singular"
       },
       {
-        "form": "–",
+        "form": "não forajamos",
         "mood": "imperative",
         "tense": "negative",
         "person": "first",
         "number": "plural"
       },
       {
-        "form": "–",
+        "form": "não forajais",
         "mood": "imperative",
         "tense": "negative",
         "person": "second",
         "number": "plural"
       },
       {
-        "form": "–",
+        "form": "não forajas",
         "mood": "imperative",
         "tense": "negative",
         "person": "second",
         "number": "singular"
       },
       {
-        "form": "–",
+        "form": "não forajam",
         "mood": "imperative",
         "tense": "negative",
         "person": "third",
         "number": "plural"
       },
       {
-        "form": "–",
+        "form": "não foraja",
         "mood": "imperative",
         "tense": "negative",
         "person": "third",
@@ -40971,7 +40971,7 @@
         "number": "plural"
       },
       {
-        "form": "–",
+        "form": "forajo",
         "mood": "indicative",
         "tense": "present",
         "person": "first",
@@ -40985,21 +40985,21 @@
         "number": "plural"
       },
       {
-        "form": "–",
+        "form": "forages",
         "mood": "indicative",
         "tense": "present",
         "person": "second",
         "number": "singular"
       },
       {
-        "form": "–",
+        "form": "foragem",
         "mood": "indicative",
         "tense": "present",
         "person": "third",
         "number": "plural"
       },
       {
-        "form": "–",
+        "form": "forage",
         "mood": "indicative",
         "tense": "present",
         "person": "third",
@@ -41151,42 +41151,42 @@
         "number": "singular"
       },
       {
-        "form": "–",
+        "form": "forajamos",
         "mood": "subjunctive",
         "tense": "present",
         "person": "first",
         "number": "plural"
       },
       {
-        "form": "–",
+        "form": "foraja",
         "mood": "subjunctive",
         "tense": "present",
         "person": "first",
         "number": "singular"
       },
       {
-        "form": "–",
+        "form": "forajais",
         "mood": "subjunctive",
         "tense": "present",
         "person": "second",
         "number": "plural"
       },
       {
-        "form": "–",
+        "form": "forajas",
         "mood": "subjunctive",
         "tense": "present",
         "person": "second",
         "number": "singular"
       },
       {
-        "form": "–",
+        "form": "forajam",
         "mood": "subjunctive",
         "tense": "present",
         "person": "third",
         "number": "plural"
       },
       {
-        "form": "–",
+        "form": "foraja",
         "mood": "subjunctive",
         "tense": "present",
         "person": "third",

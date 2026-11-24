@@ -19,14 +19,18 @@ and PostgreSQL-incompatible NUL characters. Unknown fields are errors rather tha
 silently discarded metadata. Errors include file, zero-based entry index, key,
 and field path. Resolve reported source errors separately; the importer never
 guesses a correction. Optional conjugation person, number, and description fields
-can contain explicit `null` values.
+can contain explicit `null` values. A missing conjugation slot uses
+`"isDefective": true` in place of `form`. The importer validates the slot
+metadata and skips the slot when writing or verifying database conjugations.
+Actual conjugation forms must normalize to nonempty text.
 
 Database-connected modes also check that PostgreSQL supports every enum value
 in the Prisma client before importing or verifying entries. If this check fails,
 apply the committed migrations with `npm.cmd run db:migrate:deploy`. A successful
 file-only dry run does not check the database schema.
 
-The final JSON summary includes SHA-256 hashes and source counts. Failed content
+The final JSON summary includes SHA-256 hashes and source counts, including
+defective slots in the conjugation count. Failed content
 validation also reports counts and hashes of the readable shards. If a file is
 unreadable or invalid JSON, its totals cannot be included. Save the output with
 your release evidence and use the same files and application commit remotely.
