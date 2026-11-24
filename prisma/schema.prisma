@@ -184,6 +184,7 @@ model ConjugationForm {
   lemma            Lemma                  @relation(fields: [lemmaId], references: [id], onDelete: Cascade)
   form             String
   normalizedForm   String
+  isDefective      Boolean                @default(false)
   tense            String
   mood             String
   person           String?

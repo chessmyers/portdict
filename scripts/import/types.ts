@@ -19,6 +19,7 @@ export type ImportForm = {
 };
 export type ImportConjugation = {
   form: string; mood: string; tense: string;
+  isDefective?: boolean;
   person?: string | null; number?: string | null; usageRegion?: PortugueseUsageRegion;
   description?: string | null;
 };

@@ -65,11 +65,13 @@ const ConjugationTable = ({ lemma, searchedForm = "" }: ConjugationTableProps) =
   const isLemma = searchedForm.trim().normalize("NFC").toLocaleLowerCase("pt")
     === lemma.text.trim().normalize("NFC").toLocaleLowerCase("pt");
   const matches = isLemma ? [] : findSearchedForms(
-    displayedConjugations.map((conjugation) => ({
-      term: conjugation.form,
-      normalizedTerm: conjugation.normalizedForm,
-      conjugation,
-    })),
+    displayedConjugations
+      .filter(({ isDefective }) => !isDefective)
+      .map((conjugation) => ({
+        term: conjugation.form,
+        normalizedTerm: conjugation.normalizedForm,
+        conjugation,
+      })),
     searchedForm,
   );
   const matchedConjugationIds = new Set(matches.map(({ conjugation }) => conjugation.id));

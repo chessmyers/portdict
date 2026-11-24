@@ -3,6 +3,7 @@ import { describeWordForm, findSearchedForms, type WordForm } from "@/lib/dictio
 
 type FormMatch = {
   form: string;
+  isDefective?: boolean;
   normalizedForm: string;
   mood: string;
   tense: string;
@@ -31,6 +32,7 @@ export type FormNotice = {
 
 type NominalFormSource = {
   form: string;
+  isDefective?: boolean;
   mood: string;
   number?: string | null;
   person?: string | null;
@@ -82,14 +84,14 @@ export function buildFormNotice({
   searchedForm,
 }: BuildFormNoticeOptions): FormNotice | null {
   const form = searchedForm.trim();
+  const normalizedForm = normalizeSearchTerm(form);
 
-  if (!form) {
+  if (!normalizedForm) {
     return null;
   }
 
-  const normalizedForm = normalizeSearchTerm(form);
   const conjugation = conjugations.find(
-    (candidate) => candidate.normalizedForm === normalizedForm,
+    (candidate) => !candidate.isDefective && candidate.normalizedForm === normalizedForm,
   );
 
   if (conjugation) {
@@ -159,7 +161,8 @@ export function getVerbNominalForms(
   function findForm(mood: string, tense: string) {
     return (
       conjugations.find(
-        (candidate) => candidate.mood === mood && candidate.tense === tense,
+        (candidate) =>
+          !candidate.isDefective && candidate.mood === mood && candidate.tense === tense,
       )?.form ?? null
     );
   }
@@ -167,7 +170,8 @@ export function getVerbNominalForms(
   return {
     gerund: findForm("gerund", "present"),
     participles: conjugations
-      .filter(({ mood, tense }) => mood === "participle" && tense === "past")
+      .filter(({ isDefective, mood, tense }) =>
+        !isDefective && mood === "participle" && tense === "past")
       .map(({ form }) => form),
   };
 }
@@ -180,10 +184,11 @@ export function getEnglishPrincipalParts(
     number,
     person,
     tense,
-  }: Omit<NominalFormSource, "form">) {
+  }: Omit<NominalFormSource, "form" | "isDefective">) {
     return (
       conjugations.find(
         (candidate) =>
+          !candidate.isDefective &&
           candidate.mood === mood &&
           candidate.tense === tense &&
           (person === undefined || candidate.person === person) &&

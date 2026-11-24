@@ -13,6 +13,7 @@ function conjugation(
 ): ConjugationForm {
   return {
     id, lemmaId: "beber", form, normalizedForm: normalizeSearchTerm(form),
+    isDefective: false,
     mood: "indicative", tense: "present", person: "first", number: "singular",
     usageRegion: null, description: null, createdAt: new Date(0), ...overrides,
   };

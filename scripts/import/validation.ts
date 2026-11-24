@@ -100,7 +100,7 @@ function parseForm(value: unknown, path: string): ImportForm {
     description: optionalString(row, "description", path),
   };
 }
-function parseConjugation(value: unknown, path: string): ImportConjugation | null {
+function parseConjugation(value: unknown, path: string): ImportConjugation {
   const row = object(value, path, ["form", "isDefective", "mood", "tense", "person", "number", "usageRegion", "description"]);
   const slot = {
     mood: string(row.mood, `${path}.mood`),
@@ -109,10 +109,12 @@ function parseConjugation(value: unknown, path: string): ImportConjugation | nul
     usageRegion: optionalEnum(row, "usageRegion", PortugueseUsageRegion, path),
     description: nullableConjugationString(row, "description", path),
   };
-  if ("isDefective" in row) {
-    if (row.isDefective !== true) fail(`${path}.isDefective`, "must be true when present");
-    if ("form" in row) fail(`${path}.form`, "must be omitted for a defective slot");
-    return null;
+  if ("isDefective" in row && typeof row.isDefective !== "boolean") {
+    fail(`${path}.isDefective`, "must be a boolean");
+  }
+  if (row.isDefective === true) {
+    if ("form" in row && row.form !== "") fail(`${path}.form`, "must be empty for a defective slot");
+    return { form: "", isDefective: true, ...slot };
   }
   const form = string(row.form, `${path}.form`);
   if (!normalizeSearchTerm(form)) fail(`${path}.form`, "must have a nonempty normalized form");
@@ -150,9 +152,7 @@ export function parseEntries(value: unknown, file: string, onError?: (error: Err
     uniqueOrders(senses, `${path}.senses`);
     const conjugationRows = "conjugations" in row ? array(row.conjugations, `${path}.conjugations`) : undefined;
     if (conjugationRows?.length && partOfSpeech !== PartOfSpeech.VERB) fail(`${path}.conjugations`, "is only valid for verbs");
-    const conjugations = conjugationRows
-      ?.map((c, j) => parseConjugation(c, `${path}.conjugations[${j}]`))
-      .filter((conjugation) => conjugation !== null);
+    const conjugations = conjugationRows?.map((c, j) => parseConjugation(c, `${path}.conjugations[${j}]`));
     const entry: ImportEntry = {
       key, text: string(row.text, `${path}.text`),
       language: enumeration(row.language, Language, `${path}.language`), partOfSpeech,

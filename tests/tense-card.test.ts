@@ -15,6 +15,7 @@ function conjugation(
     lemmaId: "acadeirar",
     form,
     normalizedForm: form,
+    isDefective: false,
     mood: "indicative",
     tense: "preterite",
     person: "first",
@@ -82,5 +83,17 @@ describe("TenseCard", () => {
       "another form(Portugal)",
       "shared form",
     ]);
+  });
+
+  it("labels flagged slots and distinguishes them from missing rows", () => {
+    const html = render([
+      conjugation("defective", "", { isDefective: true, number: "singular" }),
+      conjugation("valid", "acadeiramos"),
+    ]);
+    const rows = [...html.matchAll(/<dt\b[^>]*>(.*?)<\/dt><dd\b[^>]*>(.*?)<\/dd>/g)];
+
+    assert.equal(textContent(rows[0][2]), "Defective");
+    assert.equal(textContent(rows[1][2]), "—");
+    assert.equal(textContent(rows[3][2]), "acadeiramos");
   });
 });

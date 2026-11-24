@@ -86,7 +86,7 @@ export const prismaSearchDataSource: SearchDataSource = {
 
   async findConjugationsByNormalizedForm(normalizedForm) {
     const conjugations = await prisma.conjugationForm.findMany({
-      where: { normalizedForm },
+      where: { normalizedForm, isDefective: false },
       select: {
         id: true,
         form: true,
@@ -179,6 +179,7 @@ export const prismaSearchDataSource: SearchDataSource = {
       }),
       prisma.conjugationForm.findMany({
         where: {
+          isDefective: false,
           normalizedForm: {
             startsWith: normalizedTerm,
           },
@@ -220,6 +221,7 @@ export const prismaSearchDataSource: SearchDataSource = {
       }),
       prisma.conjugationForm.findMany({
         where: {
+          isDefective: false,
           normalizedForm: {
             contains: normalizedTerm,
           },
@@ -239,7 +241,7 @@ export const prismaSearchDataSource: SearchDataSource = {
         orderBy: [{ normalizedTerm: "asc" }, { term: "asc" }],
       }),
       prisma.conjugationForm.findMany({
-        where: { normalizedForm: { not: "" } },
+        where: { isDefective: false, normalizedForm: { not: "" } },
         select: suggestionConjugationSelect,
         take: fallbackLimit,
         orderBy: [{ normalizedForm: "asc" }, { form: "asc" }],

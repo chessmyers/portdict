@@ -176,16 +176,22 @@ function ConjugationVariant({
   stem: string;
   isSearchedForm?: boolean;
 }) {
+  const highlight = isSearchedForm && !conjugation.isDefective;
+
   return (
     <div className="flex flex-wrap items-baseline justify-end gap-x-1.5">
       <span
-        data-searched-form={isSearchedForm ? "true" : undefined}
+        data-searched-form={highlight ? "true" : undefined}
         className={`min-w-0 break-words ${
-          isSearchedForm ? "rounded-sm bg-primary/10 px-1 py-0.5 ring-1 ring-primary/30" : ""
+          highlight ? "rounded-sm bg-primary/10 px-1 py-0.5 ring-1 ring-primary/30" : ""
         }`}
       >
-        <VerbFormText form={conjugation.form} stem={stem} />
-        {isSearchedForm ? <span className="sr-only">(searched form)</span> : null}
+        {conjugation.isDefective ? (
+          <span className="text-xs font-normal tracking-normal text-muted-foreground">Defective</span>
+        ) : (
+          <VerbFormText form={conjugation.form} stem={stem} />
+        )}
+        {highlight ? <span className="sr-only">(searched form)</span> : null}
       </span>
       {conjugation.usageRegion ? (
         <span className="text-xs font-normal tracking-normal text-muted-foreground">

@@ -33,7 +33,8 @@ export function formFields(entry: ImportEntry) {
 }
 export function conjugationFields(entry: ImportEntry) {
   return (entry.conjugations ?? []).map((form) => ({
-    form: form.form, normalizedForm: normalizeSearchTerm(form.form), mood: form.mood, tense: form.tense,
+    form: form.form, normalizedForm: normalizeSearchTerm(form.form), isDefective: form.isDefective ?? false,
+    mood: form.mood, tense: form.tense,
     person: form.person ?? null, number: form.number ?? null, usageRegion: form.usageRegion ?? null,
     description: form.description ?? null,
   }));
@@ -82,7 +83,7 @@ export function storedContent(row: StoredEntry): ReturnType<typeof expectedConte
       formKind: f.formKind, gender: f.gender, number: f.number, description: f.description,
     }))),
     conjugations: multiset(row.conjugations.map((f) => ({
-      form: f.form, normalizedForm: f.normalizedForm, mood: f.mood, tense: f.tense,
+      form: f.form, normalizedForm: f.normalizedForm, isDefective: f.isDefective, mood: f.mood, tense: f.tense,
       person: f.person, number: f.number, usageRegion: f.usageRegion, description: f.description,
     }))),
   };

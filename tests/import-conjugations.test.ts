@@ -9,17 +9,22 @@ const verb = fixtureEntry("pt-ressarcir-verb", "ressarcir");
 verb.partOfSpeech = "VERB";
 delete verb.gender;
 
-test("defective conjugation slots are omitted from the database projection", () => {
+test("defective conjugation slots keep their coordinates and blank form in the database projection", () => {
   const [parsed] = parseEntries([{
     ...verb,
     conjugations: [
-      { ...slot, mood: "subjunctive", isDefective: true },
+      { ...slot, mood: "subjunctive", form: "", isDefective: true },
+      { ...slot, mood: "imperative", isDefective: true },
       { ...slot, form: "ressarço" },
     ],
   }], "dictionary.json");
 
-  assert.deepEqual(conjugationFields(parsed).map(({ form, normalizedForm }) => ({ form, normalizedForm })), [
-    { form: "ressarço", normalizedForm: "ressarco" },
+  assert.deepEqual(conjugationFields(parsed).map(({ mood, form, normalizedForm, isDefective }) => ({
+    mood, form, normalizedForm, isDefective,
+  })), [
+    { mood: "subjunctive", form: "", normalizedForm: "", isDefective: true },
+    { mood: "imperative", form: "", normalizedForm: "", isDefective: true },
+    { mood: "indicative", form: "ressarço", normalizedForm: "ressarco", isDefective: false },
   ]);
 });
 
@@ -27,8 +32,9 @@ test("conjugation validation rejects placeholders and malformed defective slots"
   const parse = (conjugation: object) => parseEntries([{ ...verb, conjugations: [conjugation] }], "dictionary.json");
 
   assert.throws(() => parse({ ...slot, form: "–" }), /\.conjugations\[0\]\.form: must have a nonempty normalized form/);
-  assert.throws(() => parse({ ...slot, form: "ressarço", isDefective: true }), /\.form: must be omitted/);
-  assert.throws(() => parse({ ...slot, isDefective: false }), /\.isDefective: must be true/);
+  assert.throws(() => parse({ ...slot, form: "ressarço", isDefective: true }), /\.form: must be empty/);
+  assert.throws(() => parse({ ...slot, form: "", isDefective: "true" }), /\.isDefective: must be a boolean/);
+  assert.throws(() => parse({ ...slot, form: "", isDefective: false }), /\.form: must be a nonempty string/);
   assert.throws(() => parse({ ...slot, tense: null, isDefective: true }), /\.tense: must be a nonempty string/);
   assert.throws(() => parse(slot), /\.form: must be a nonempty string/);
 });
