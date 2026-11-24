@@ -31,7 +31,7 @@ export default function Home() {
         </div>
 
         <p className="mx-auto mt-5 max-w-4xl text-center text-base leading-7 text-muted-foreground lg:whitespace-nowrap">
-          Search an English or a Portuguese word, including plurals and conjugated forms.
+          Search an English or a Portuguese word, including inflections and conjugated forms.
         </p>
 
         <div className="mx-auto w-full max-w-3xl">
