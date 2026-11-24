@@ -24,6 +24,30 @@ test.beforeEach(async ({ page }) => {
   await page.goto("/");
 });
 
+test("waits 700 ms after the latest edit before requesting suggestions", async ({ page }) => {
+  const start = new Date("2026-01-01T00:00:00Z");
+  await page.clock.install({ time: start });
+  await page.clock.pauseAt(new Date(start.getTime() + 60_000));
+
+  const queries: string[] = [];
+  await page.route("**/api/suggest?**", route => {
+    const query = new URL(route.request().url()).searchParams.get("q");
+    queries.push(query ?? "");
+    return route.fulfill({ json: [noun] });
+  });
+
+  const search = page.getByRole("combobox", { name: "Search a word" });
+  await search.fill("cas");
+  await page.clock.runFor(500);
+  await search.fill("casas");
+  await page.clock.runFor(699);
+  expect(queries).toEqual([]);
+
+  await page.clock.runFor(1);
+  await expect(page.getByRole("option")).toHaveCount(1);
+  expect(queries).toEqual(["casas"]);
+});
+
 for (const width of [320, 390, 1280]) {
   test(`compact autocomplete shows meanings and fits at ${width}px`, async ({ page }, testInfo) => {
     await page.setViewportSize({ width, height: 900 });

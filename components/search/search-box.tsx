@@ -25,7 +25,7 @@ type SearchBoxProps = {
 
 type FetchState = "idle" | "loading" | "empty" | "error";
 
-const DEBOUNCE_MS = 200;
+const DEBOUNCE_MS = 700;
 const SUGGESTION_LIMIT = 8;
 
 export function SearchBox({ defaultQuery = "" }: SearchBoxProps) {
