@@ -58,6 +58,12 @@ test("regular conjugation tables cover the reference forms and highlight endings
   await jumps.getByRole("link", { name: "Irregular verbs" }).click();
   await expect(page).toHaveURL(/#irregular-verbs$/);
   await expect(page.locator("#irregular-verbs")).toBeInViewport();
+  await jumps.getByRole("link", { name: "Defective verbs" }).click();
+  await expect(page).toHaveURL(/#defective-verbs$/);
+  const defectiveVerbs = page.locator("#defective-verbs");
+  await expect(defectiveVerbs.getByRole("heading", { name: "Verbos defectivos" })).toBeInViewport();
+  await expect(defectiveVerbs).toContainText("Choveu ontem.");
+  await expect(defectiveVerbs).toContainText("Espero que ela recupere o dinheiro.");
   for (const link of await page.locator('main a[href^="/grammar/"]').all()) {
     const href = await link.getAttribute("href");
     const [guidePath, anchor] = href!.split("#");

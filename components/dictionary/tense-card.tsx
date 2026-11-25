@@ -1,3 +1,4 @@
+import { Popover } from "@base-ui/react/popover";
 import type { ConjugationForm, PortugueseUsageRegion } from "@prisma/client";
 import {
   Ban,
@@ -6,6 +7,7 @@ import {
   Clock3,
   CloudRain,
   History,
+  Info,
   InfinityIcon,
   Send,
   Sun,
@@ -13,6 +15,7 @@ import {
   type LucideIcon,
 } from "lucide-react";
 import Link from "next/link";
+import type { ReactNode } from "react";
 import { getConjugationGuideHref } from "@/lib/grammar/guides";
 import { formatLabelFromKey } from "@/lib/dictionary/formatters";
 import {
@@ -113,6 +116,10 @@ export function TenseCard({
       {hasPersonalForms ? (
         <dl className="flex-1 divide-y divide-border/60">
           {PERSON_ROWS.map((personRow) => {
+            const isFirstPersonSingularImperative =
+              mood === "imperative" &&
+              personRow.person === "first" &&
+              personRow.number === "singular";
             const matchingConjugations = conjugations.filter(
               ({ person, number }) =>
                 person === personRow.person && number === personRow.number,
@@ -129,7 +136,13 @@ export function TenseCard({
                   </span>
                 </dt>
                 <dd className="flex min-w-0 flex-col gap-1 text-right font-medium tracking-tight text-card-foreground tabular-nums">
-                  {matchingConjugations.length ? (
+                  {isFirstPersonSingularImperative ? (
+                    <UnavailableFormInfo
+                      triggerLabel="Why there is no imperative form for eu"
+                      popupLabel="First-person singular imperative"
+                      description="The imperative addresses a listener, so Portuguese has no imperative form for eu (I)."
+                    />
+                  ) : matchingConjugations.length ? (
                     matchingConjugations.map((conjugation) => (
                       <ConjugationVariant
                         key={conjugation.id}
@@ -187,7 +200,18 @@ function ConjugationVariant({
         }`}
       >
         {conjugation.isDefective ? (
-          <span className="text-xs font-normal tracking-normal text-muted-foreground">Defective</span>
+          <UnavailableFormInfo
+            triggerLabel="About this defective form"
+            popupLabel="Defective form"
+            description="This form is unused because the verb is defective."
+          >
+            <Link
+              href="/grammar/conjugation-tables#defective-verbs"
+              className="mt-2 inline-block rounded-sm font-medium text-accent-foreground underline underline-offset-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+            >
+              About defective verbs
+            </Link>
+          </UnavailableFormInfo>
         ) : (
           <VerbFormText form={conjugation.form} stem={stem} />
         )}
@@ -199,6 +223,43 @@ function ConjugationVariant({
         </span>
       ) : null}
     </div>
+  );
+}
+
+function UnavailableFormInfo({
+  triggerLabel,
+  popupLabel,
+  description,
+  children,
+}: {
+  triggerLabel: string;
+  popupLabel: string;
+  description: string;
+  children?: ReactNode;
+}) {
+  return (
+    <span className="inline-flex items-center gap-1.5 align-middle text-muted-foreground">
+      <span aria-hidden="true" className="text-[1.75rem] font-normal leading-6">—</span>
+      <Popover.Root>
+        <Popover.Trigger
+          aria-label={triggerLabel}
+          className="inline-flex size-6 items-center justify-center rounded-sm hover:bg-muted hover:text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+        >
+          <Info aria-hidden="true" className="size-[1.125rem]" />
+        </Popover.Trigger>
+        <Popover.Portal>
+          <Popover.Positioner side="top" align="end" sideOffset={6} className="z-50">
+            <Popover.Popup
+              aria-label={popupLabel}
+              className="w-52 max-w-[calc(100vw-2rem)] rounded-md border border-border bg-popover px-3 py-2 text-left text-sm font-normal leading-snug tracking-normal text-popover-foreground shadow-md"
+            >
+              <Popover.Description>{description}</Popover.Description>
+              {children}
+            </Popover.Popup>
+          </Popover.Positioner>
+        </Popover.Portal>
+      </Popover.Root>
+    </span>
   );
 }
 

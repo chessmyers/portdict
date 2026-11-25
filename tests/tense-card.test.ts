@@ -85,15 +85,17 @@ describe("TenseCard", () => {
     ]);
   });
 
-  it("labels flagged slots and distinguishes them from missing rows", () => {
+  it("shows a dash followed by an info button for flagged slots", () => {
     const html = render([
       conjugation("defective", "", { isDefective: true, number: "singular" }),
       conjugation("valid", "acadeiramos"),
     ]);
     const rows = [...html.matchAll(/<dt\b[^>]*>(.*?)<\/dt><dd\b[^>]*>(.*?)<\/dd>/g)];
 
-    assert.equal(textContent(rows[0][2]), "Defective");
+    assert.match(rows[0][2], /—<\/span><button\b[^>]*aria-label="About this defective form"/);
+    assert.equal(textContent(rows[0][2]), "—");
     assert.equal(textContent(rows[1][2]), "—");
+    assert.doesNotMatch(rows[1][2], /<button\b/);
     assert.equal(textContent(rows[3][2]), "acadeiramos");
   });
 });

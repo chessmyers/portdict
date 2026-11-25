@@ -22,6 +22,29 @@ test("searching bebo lands on beber with form notice and conjugations", async ({
   await expect(page.getByText("bebo").first()).toBeVisible();
 });
 
+test("both imperative cards explain why the eu form is absent", async ({ page }) => {
+  await page.goto("/pt/beber-verb#conjugations-heading");
+  await page.getByRole("tab", { name: /^Imperativo/ }).click();
+
+  const panel = page.getByRole("tabpanel", { name: /^Imperativo/ });
+  const euRows = panel.locator("dl > div").filter({
+    has: page.locator("dt").getByText("eu", { exact: true }),
+  });
+  const buttonName = "Why there is no imperative form for eu";
+  await expect(euRows).toHaveCount(2);
+  await expect(panel.getByRole("button", { name: buttonName })).toHaveCount(2);
+
+  for (const row of await euRows.all()) {
+    await expect(row.locator("dd")).toHaveText("—");
+    await row.getByRole("button", { name: buttonName }).click();
+    const popup = page.getByRole("dialog", { name: "First-person singular imperative" });
+    await expect(popup).toBeVisible();
+    await expect(popup).toContainText("The imperative addresses a listener, so Portuguese has no imperative form for eu (I).");
+    await page.keyboard.press("Escape");
+    await expect(popup).toBeHidden();
+  }
+});
+
 test("autocomplete opens a selected inflected form", async ({ page }) => {
   await page.goto("/");
 
