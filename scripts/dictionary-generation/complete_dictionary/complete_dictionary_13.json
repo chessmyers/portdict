@@ -49296,6 +49296,14 @@
         "tense": "present"
       },
       {
+        "form": "",
+        "isDefective": true,
+        "mood": "imperative",
+        "tense": "affirmative",
+        "person": "first",
+        "number": "plural"
+      },
+      {
         "form": "bandi",
         "mood": "imperative",
         "tense": "affirmative",
@@ -49310,46 +49318,102 @@
         "number": "singular"
       },
       {
-        "form": "não bandi",
+        "form": "",
+        "isDefective": true,
+        "mood": "imperative",
+        "tense": "affirmative",
+        "person": "third",
+        "number": "plural"
+      },
+      {
+        "form": "",
+        "isDefective": true,
+        "mood": "imperative",
+        "tense": "affirmative",
+        "person": "third",
+        "number": "singular"
+      },
+      {
+        "form": "",
+        "isDefective": true,
+        "mood": "imperative",
+        "tense": "negative",
+        "person": "first",
+        "number": "plural"
+      },
+      {
+        "form": "",
+        "isDefective": true,
         "mood": "imperative",
         "tense": "negative",
         "person": "second",
         "number": "plural"
       },
       {
-        "form": "não bande",
+        "form": "",
+        "isDefective": true,
         "mood": "imperative",
         "tense": "negative",
         "person": "second",
         "number": "singular"
       },
       {
-        "form": "bandirmos",
+        "form": "",
+        "isDefective": true,
+        "mood": "imperative",
+        "tense": "negative",
+        "person": "third",
+        "number": "plural"
+      },
+      {
+        "form": "",
+        "isDefective": true,
+        "mood": "imperative",
+        "tense": "negative",
+        "person": "third",
+        "number": "singular"
+      },
+      {
+        "form": "bandiremos",
         "mood": "indicative",
         "tense": "future",
         "person": "first",
         "number": "plural"
       },
       {
-        "form": "bandirdes",
+        "form": "bandirei",
+        "mood": "indicative",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
+        "form": "bandireis",
         "mood": "indicative",
         "tense": "future",
         "person": "second",
         "number": "plural"
       },
       {
-        "form": "bandires",
+        "form": "bandirás",
         "mood": "indicative",
         "tense": "future",
         "person": "second",
         "number": "singular"
       },
       {
-        "form": "bandirem",
+        "form": "bandirão",
         "mood": "indicative",
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "bandirá",
+        "mood": "indicative",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "bandíamos",
@@ -49443,6 +49507,14 @@
         "number": "plural"
       },
       {
+        "form": "",
+        "isDefective": true,
+        "mood": "indicative",
+        "tense": "present",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "bandis",
         "mood": "indicative",
         "tense": "present",
@@ -49513,11 +49585,23 @@
         "number": "singular"
       },
       {
+        "form": "bandir",
+        "mood": "infinitive",
+        "tense": "impersonal"
+      },
+      {
         "form": "bandirmos",
         "mood": "infinitive",
         "tense": "personal",
         "person": "first",
         "number": "plural"
+      },
+      {
+        "form": "bandir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
       },
       {
         "form": "bandirdes",
@@ -49539,6 +49623,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "bandir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "bandido",
@@ -49553,6 +49644,13 @@
         "number": "plural"
       },
       {
+        "form": "bandir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "bandirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -49572,6 +49670,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "bandir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "bandíssemos",
@@ -49612,6 +49717,54 @@
         "form": "bandisse",
         "mood": "subjunctive",
         "tense": "imperfect",
+        "person": "third",
+        "number": "singular"
+      },
+      {
+        "form": "",
+        "isDefective": true,
+        "mood": "subjunctive",
+        "tense": "present",
+        "person": "first",
+        "number": "plural"
+      },
+      {
+        "form": "",
+        "isDefective": true,
+        "mood": "subjunctive",
+        "tense": "present",
+        "person": "first",
+        "number": "singular"
+      },
+      {
+        "form": "",
+        "isDefective": true,
+        "mood": "subjunctive",
+        "tense": "present",
+        "person": "second",
+        "number": "plural"
+      },
+      {
+        "form": "",
+        "isDefective": true,
+        "mood": "subjunctive",
+        "tense": "present",
+        "person": "second",
+        "number": "singular"
+      },
+      {
+        "form": "",
+        "isDefective": true,
+        "mood": "subjunctive",
+        "tense": "present",
+        "person": "third",
+        "number": "plural"
+      },
+      {
+        "form": "",
+        "isDefective": true,
+        "mood": "subjunctive",
+        "tense": "present",
         "person": "third",
         "number": "singular"
       }

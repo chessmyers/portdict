@@ -73595,6 +73595,14 @@
         "tense": "present"
       },
       {
+        "form": "",
+        "isDefective": true,
+        "mood": "imperative",
+        "tense": "affirmative",
+        "person": "first",
+        "number": "plural"
+      },
+      {
         "form": "descomedi",
         "mood": "imperative",
         "tense": "affirmative",
@@ -73602,9 +73610,66 @@
         "number": "plural"
       },
       {
-        "form": "descomede",
+        "form": "",
+        "isDefective": true,
         "mood": "imperative",
         "tense": "affirmative",
+        "person": "second",
+        "number": "singular"
+      },
+      {
+        "form": "",
+        "isDefective": true,
+        "mood": "imperative",
+        "tense": "affirmative",
+        "person": "third",
+        "number": "plural"
+      },
+      {
+        "form": "",
+        "isDefective": true,
+        "mood": "imperative",
+        "tense": "affirmative",
+        "person": "third",
+        "number": "singular"
+      },
+      {
+        "form": "",
+        "isDefective": true,
+        "mood": "imperative",
+        "tense": "negative",
+        "person": "first",
+        "number": "plural"
+      },
+      {
+        "form": "",
+        "isDefective": true,
+        "mood": "imperative",
+        "tense": "negative",
+        "person": "second",
+        "number": "plural"
+      },
+      {
+        "form": "",
+        "isDefective": true,
+        "mood": "imperative",
+        "tense": "negative",
+        "person": "second",
+        "number": "singular"
+      },
+      {
+        "form": "",
+        "isDefective": true,
+        "mood": "imperative",
+        "tense": "negative",
+        "person": "third",
+        "number": "plural"
+      },
+      {
+        "form": "",
+        "isDefective": true,
+        "mood": "imperative",
+        "tense": "negative",
         "person": "third",
         "number": "singular"
       },
@@ -73742,6 +73807,14 @@
         "number": "plural"
       },
       {
+        "form": "",
+        "isDefective": true,
+        "mood": "indicative",
+        "tense": "present",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "descomedis",
         "mood": "indicative",
         "tense": "present",
@@ -73749,21 +73822,24 @@
         "number": "plural"
       },
       {
-        "form": "descomedes",
+        "form": "",
+        "isDefective": true,
         "mood": "indicative",
         "tense": "present",
         "person": "second",
         "number": "singular"
       },
       {
-        "form": "descomedem",
+        "form": "",
+        "isDefective": true,
         "mood": "indicative",
         "tense": "present",
         "person": "third",
         "number": "plural"
       },
       {
-        "form": "descomede",
+        "form": "",
+        "isDefective": true,
         "mood": "indicative",
         "tense": "present",
         "person": "third",
@@ -73812,11 +73888,23 @@
         "number": "singular"
       },
       {
+        "form": "descomedir",
+        "mood": "infinitive",
+        "tense": "impersonal"
+      },
+      {
         "form": "descomedirmos",
         "mood": "infinitive",
         "tense": "personal",
         "person": "first",
         "number": "plural"
+      },
+      {
+        "form": "descomedir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
       },
       {
         "form": "descomedirdes",
@@ -73838,6 +73926,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "descomedir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "descomedido",
@@ -73852,6 +73947,13 @@
         "number": "plural"
       },
       {
+        "form": "descomedir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "descomedirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -73871,6 +73973,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "descomedir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "descomedíssemos",
@@ -73911,6 +74020,54 @@
         "form": "descomedisse",
         "mood": "subjunctive",
         "tense": "imperfect",
+        "person": "third",
+        "number": "singular"
+      },
+      {
+        "form": "",
+        "isDefective": true,
+        "mood": "subjunctive",
+        "tense": "present",
+        "person": "first",
+        "number": "plural"
+      },
+      {
+        "form": "",
+        "isDefective": true,
+        "mood": "subjunctive",
+        "tense": "present",
+        "person": "first",
+        "number": "singular"
+      },
+      {
+        "form": "",
+        "isDefective": true,
+        "mood": "subjunctive",
+        "tense": "present",
+        "person": "second",
+        "number": "plural"
+      },
+      {
+        "form": "",
+        "isDefective": true,
+        "mood": "subjunctive",
+        "tense": "present",
+        "person": "second",
+        "number": "singular"
+      },
+      {
+        "form": "",
+        "isDefective": true,
+        "mood": "subjunctive",
+        "tense": "present",
+        "person": "third",
+        "number": "plural"
+      },
+      {
+        "form": "",
+        "isDefective": true,
+        "mood": "subjunctive",
+        "tense": "present",
         "person": "third",
         "number": "singular"
       }
