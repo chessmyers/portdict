@@ -834,6 +834,13 @@
         "number": "plural"
       },
       {
+        "form": "tetanizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tetanizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -853,6 +860,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tetanizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tetanizado",
@@ -867,6 +881,13 @@
         "number": "plural"
       },
       {
+        "form": "tetanizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tetanizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -886,6 +907,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tetanizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tetanizássemos",
@@ -3910,6 +3938,13 @@
         "number": "plural"
       },
       {
+        "form": "ticar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ticardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -3929,6 +3964,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ticar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ticado",
@@ -3943,6 +3985,13 @@
         "number": "plural"
       },
       {
+        "form": "ticar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ticardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -3962,6 +4011,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ticar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ticássemos",
@@ -5180,6 +5236,13 @@
         "number": "plural"
       },
       {
+        "form": "tilintar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tilintardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -5199,6 +5262,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tilintar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tilintado",
@@ -5213,6 +5283,13 @@
         "number": "plural"
       },
       {
+        "form": "tilintar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tilintardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -5232,6 +5309,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tilintar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tilintássemos",
@@ -5872,6 +5956,13 @@
         "number": "plural"
       },
       {
+        "form": "timbrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "timbrardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -5891,6 +5982,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "timbrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "timbrado",
@@ -5905,6 +6003,13 @@
         "number": "plural"
       },
       {
+        "form": "timbrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "timbrardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -5924,6 +6029,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "timbrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "timbrássemos",
@@ -6774,6 +6886,13 @@
         "number": "plural"
       },
       {
+        "form": "timonar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "timonardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -6793,6 +6912,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "timonar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "timonado",
@@ -6807,6 +6933,13 @@
         "number": "plural"
       },
       {
+        "form": "timonar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "timonardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -6826,6 +6959,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "timonar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "timonássemos",
@@ -7559,6 +7699,13 @@
         "number": "plural"
       },
       {
+        "form": "tingar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tingardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -7578,6 +7725,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tingar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tingado",
@@ -7592,6 +7746,13 @@
         "number": "plural"
       },
       {
+        "form": "tingar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tingardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -7611,6 +7772,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tingar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tingássemos",
@@ -8274,6 +8442,13 @@
         "number": "plural"
       },
       {
+        "form": "tingir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tingirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -8293,6 +8468,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tingir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tingido",
@@ -8307,6 +8489,13 @@
         "number": "plural"
       },
       {
+        "form": "tingir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tingirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -8326,6 +8515,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tingir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tingíssemos",
@@ -9213,6 +9409,13 @@
         "number": "plural"
       },
       {
+        "form": "tinir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tinirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -9232,6 +9435,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tinir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tinido",
@@ -9246,6 +9456,13 @@
         "number": "plural"
       },
       {
+        "form": "tinir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tinirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -9265,6 +9482,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tinir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tiníssemos",
@@ -9998,6 +10222,13 @@
         "number": "plural"
       },
       {
+        "form": "tintar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tintardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -10017,6 +10248,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tintar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tintado",
@@ -10031,6 +10269,13 @@
         "number": "plural"
       },
       {
+        "form": "tintar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tintardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -10050,6 +10295,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tintar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tintássemos",
@@ -10761,6 +11013,13 @@
         "number": "plural"
       },
       {
+        "form": "tintinar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tintinardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -10780,6 +11039,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tintinar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tintinado",
@@ -10794,6 +11060,13 @@
         "number": "plural"
       },
       {
+        "form": "tintinar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tintinardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -10813,6 +11086,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tintinar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tintinássemos",
@@ -12145,6 +12425,13 @@
         "number": "plural"
       },
       {
+        "form": "tipificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tipificardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -12164,6 +12451,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tipificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tipificado",
@@ -12178,6 +12472,13 @@
         "number": "plural"
       },
       {
+        "form": "tipificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tipificardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -12197,6 +12498,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tipificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tipificássemos",
@@ -13250,6 +13558,13 @@
         "number": "plural"
       },
       {
+        "form": "tiquetaquear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tiquetaqueardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -13269,6 +13584,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tiquetaquear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tiquetaqueado",
@@ -13283,6 +13605,13 @@
         "number": "plural"
       },
       {
+        "form": "tiquetaquear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tiquetaqueardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -13302,6 +13631,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tiquetaquear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tiquetaqueássemos",
@@ -14692,6 +15028,13 @@
         "number": "plural"
       },
       {
+        "form": "tiranizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tiranizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -14711,6 +15054,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tiranizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tiranizado",
@@ -14725,6 +15075,13 @@
         "number": "plural"
       },
       {
+        "form": "tiranizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tiranizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -14744,6 +15101,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tiranizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tiranizássemos",
@@ -16081,6 +16445,13 @@
         "number": "plural"
       },
       {
+        "form": "tirar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tirardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -16100,6 +16471,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tirar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tirado",
@@ -16114,6 +16492,13 @@
         "number": "plural"
       },
       {
+        "form": "tirar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tirardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -16133,6 +16518,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tirar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tirássemos",
@@ -16597,6 +16989,13 @@
         "number": "plural"
       },
       {
+        "form": "tiritar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tiritardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -16616,6 +17015,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tiritar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tiritado",
@@ -16630,6 +17036,13 @@
         "number": "plural"
       },
       {
+        "form": "tiritar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tiritardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -16649,6 +17062,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tiritar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tiritássemos",
@@ -17616,6 +18036,13 @@
         "number": "plural"
       },
       {
+        "form": "tironear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tironeardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -17635,6 +18062,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tironear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tironeado",
@@ -17649,6 +18083,13 @@
         "number": "plural"
       },
       {
+        "form": "tironear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tironeardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -17668,6 +18109,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tironear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tironeássemos",
@@ -18463,6 +18911,13 @@
         "number": "plural"
       },
       {
+        "form": "tisnar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tisnardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -18482,6 +18937,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tisnar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tisnado",
@@ -18496,6 +18958,13 @@
         "number": "plural"
       },
       {
+        "form": "tisnar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tisnardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -18515,6 +18984,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tisnar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tisnássemos",
@@ -19049,6 +19525,13 @@
         "number": "plural"
       },
       {
+        "form": "titerear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "titereardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -19068,6 +19551,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "titerear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "titereado",
@@ -19082,6 +19572,13 @@
         "number": "plural"
       },
       {
+        "form": "titerear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "titereardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -19101,6 +19598,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "titerear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "titereássemos",
@@ -19640,6 +20144,13 @@
         "number": "plural"
       },
       {
+        "form": "titubear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "titubeardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -19659,6 +20170,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "titubear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "titubeado",
@@ -19673,6 +20191,13 @@
         "number": "plural"
       },
       {
+        "form": "titubear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "titubeardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -19692,6 +20217,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "titubear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "titubeássemos",
@@ -20364,6 +20896,13 @@
         "number": "plural"
       },
       {
+        "form": "titular",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "titulardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -20383,6 +20922,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "titular",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "titulado",
@@ -20397,6 +20943,13 @@
         "number": "plural"
       },
       {
+        "form": "titular",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "titulardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -20416,6 +20969,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "titular",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "titulássemos",
@@ -21302,6 +21862,13 @@
         "number": "plural"
       },
       {
+        "form": "tlintar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tlintardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -21321,6 +21888,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tlintar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tlintado",
@@ -21335,6 +21909,13 @@
         "number": "plural"
       },
       {
+        "form": "tlintar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tlintardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -21354,6 +21935,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tlintar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tlintássemos",
@@ -22360,6 +22948,13 @@
         "number": "plural"
       },
       {
+        "form": "toar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "toardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -22379,6 +22974,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "toar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "toado",
@@ -22393,6 +22995,13 @@
         "number": "plural"
       },
       {
+        "form": "toar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "toardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -22412,6 +23021,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "toar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "toássemos",
@@ -23816,6 +24432,13 @@
         "number": "plural"
       },
       {
+        "form": "tocar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tocardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -23835,6 +24458,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tocar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tocado",
@@ -23849,6 +24479,13 @@
         "number": "plural"
       },
       {
+        "form": "tocar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tocardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -23868,6 +24505,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tocar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tocássemos",
@@ -25381,6 +26025,13 @@
         "number": "plural"
       },
       {
+        "form": "togar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "togardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -25400,6 +26051,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "togar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "togado",
@@ -25414,6 +26072,13 @@
         "number": "plural"
       },
       {
+        "form": "togar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "togardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -25433,6 +26098,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "togar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "togássemos",
@@ -26061,6 +26733,13 @@
         "number": "plural"
       },
       {
+        "form": "toirear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "toireardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -26080,6 +26759,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "toirear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "toireado",
@@ -26094,6 +26780,13 @@
         "number": "plural"
       },
       {
+        "form": "toirear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "toireardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -26113,6 +26806,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "toirear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "toireássemos",
@@ -26897,6 +27597,13 @@
         "number": "plural"
       },
       {
+        "form": "tolar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tolardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -26916,6 +27623,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tolar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tolado",
@@ -26930,6 +27644,13 @@
         "number": "plural"
       },
       {
+        "form": "tolar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tolardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -26949,6 +27670,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tolar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tolássemos",
@@ -27723,6 +28451,13 @@
         "number": "plural"
       },
       {
+        "form": "toldar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "toldardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -27742,6 +28477,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "toldar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "toldado",
@@ -27756,6 +28498,13 @@
         "number": "plural"
       },
       {
+        "form": "toldar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "toldardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -27775,6 +28524,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "toldar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "toldássemos",
@@ -28392,6 +29148,13 @@
         "number": "plural"
       },
       {
+        "form": "tolear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "toleardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -28411,6 +29174,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tolear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "toleado",
@@ -28425,6 +29195,13 @@
         "number": "plural"
       },
       {
+        "form": "tolear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "toleardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -28444,6 +29221,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tolear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "toleássemos",
@@ -28951,6 +29735,13 @@
         "number": "plural"
       },
       {
+        "form": "toler",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tolerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -28970,6 +29761,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "toler",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tolido",
@@ -28984,6 +29782,13 @@
         "number": "plural"
       },
       {
+        "form": "toler",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tolerdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -29003,6 +29808,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "toler",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tolêssemos",
@@ -29749,6 +30561,13 @@
         "number": "plural"
       },
       {
+        "form": "tolerar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tolerardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -29768,6 +30587,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tolerar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tolerado",
@@ -29782,6 +30608,13 @@
         "number": "plural"
       },
       {
+        "form": "tolerar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tolerardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -29801,6 +30634,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tolerar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tolerássemos",
@@ -30331,6 +31171,13 @@
         "number": "plural"
       },
       {
+        "form": "tolher",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tolherdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -30350,6 +31197,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tolher",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tolhido",
@@ -30364,6 +31218,13 @@
         "number": "plural"
       },
       {
+        "form": "tolher",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tolherdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -30383,6 +31244,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tolher",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tolhêssemos",
@@ -32447,6 +33315,13 @@
         "number": "plural"
       },
       {
+        "form": "tomar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tomardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -32466,6 +33341,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tomar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tomado",
@@ -32480,6 +33362,13 @@
         "number": "plural"
       },
       {
+        "form": "tomar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tomardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -32499,6 +33388,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tomar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tomássemos",
@@ -33611,6 +34507,13 @@
         "number": "plural"
       },
       {
+        "form": "tombar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tombardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -33630,6 +34533,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tombar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tombado",
@@ -33644,6 +34554,13 @@
         "number": "plural"
       },
       {
+        "form": "tombar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tombardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -33663,6 +34580,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tombar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tombássemos",
@@ -34120,6 +35044,13 @@
         "number": "plural"
       },
       {
+        "form": "tombear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tombeardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -34139,6 +35070,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tombear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tombeado",
@@ -34153,6 +35091,13 @@
         "number": "plural"
       },
       {
+        "form": "tombear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tombeardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -34172,6 +35117,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tombear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tombeássemos",
@@ -34722,6 +35674,13 @@
         "number": "plural"
       },
       {
+        "form": "tombolar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tombolardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -34741,6 +35700,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tombolar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tombolado",
@@ -34755,6 +35721,13 @@
         "number": "plural"
       },
       {
+        "form": "tombolar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tombolardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -34774,6 +35747,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tombolar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tombolássemos",
@@ -35831,6 +36811,13 @@
         "number": "plural"
       },
       {
+        "form": "tonalizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tonalizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -35850,6 +36837,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tonalizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tonalizado",
@@ -35864,6 +36858,13 @@
         "number": "plural"
       },
       {
+        "form": "tonalizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tonalizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -35883,6 +36884,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tonalizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tonalizássemos",
@@ -36337,6 +37345,13 @@
         "number": "plural"
       },
       {
+        "form": "tonar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tonardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -36356,6 +37371,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tonar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tonado",
@@ -36370,6 +37392,13 @@
         "number": "plural"
       },
       {
+        "form": "tonar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tonardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -36389,6 +37418,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tonar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tonássemos",
@@ -37325,6 +38361,13 @@
         "number": "plural"
       },
       {
+        "form": "tonificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tonificardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -37344,6 +38387,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tonificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tonificado",
@@ -37358,6 +38408,13 @@
         "number": "plural"
       },
       {
+        "form": "tonificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tonificardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -37377,6 +38434,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tonificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tonificássemos",
@@ -38102,6 +39166,13 @@
         "number": "plural"
       },
       {
+        "form": "tonsurar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tonsurardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -38121,6 +39192,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tonsurar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tonsurado",
@@ -38135,6 +39213,13 @@
         "number": "plural"
       },
       {
+        "form": "tonsurar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tonsurardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -38154,6 +39239,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tonsurar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tonsurássemos",
@@ -38733,6 +39825,13 @@
         "number": "plural"
       },
       {
+        "form": "tontear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tonteardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -38752,6 +39851,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tontear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tonteado",
@@ -38766,6 +39872,13 @@
         "number": "plural"
       },
       {
+        "form": "tontear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tonteardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -38785,6 +39898,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tontear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tonteássemos",
@@ -40059,6 +41179,13 @@
         "number": "plural"
       },
       {
+        "form": "topar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "topardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -40078,6 +41205,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "topar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "topado",
@@ -40092,6 +41226,13 @@
         "number": "plural"
       },
       {
+        "form": "topar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "topardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -40111,6 +41252,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "topar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "topássemos",
@@ -40891,6 +42039,13 @@
         "number": "plural"
       },
       {
+        "form": "topetar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "topetardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -40910,6 +42065,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "topetar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "topetado",
@@ -40924,6 +42086,13 @@
         "number": "plural"
       },
       {
+        "form": "topetar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "topetardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -40943,6 +42112,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "topetar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "topetássemos",
@@ -41599,6 +42775,13 @@
         "number": "plural"
       },
       {
+        "form": "topografar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "topografardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -41618,6 +42801,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "topografar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "topografado",
@@ -41632,6 +42822,13 @@
         "number": "plural"
       },
       {
+        "form": "topografar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "topografardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -41651,6 +42848,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "topografar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "topografássemos",
@@ -42920,6 +44124,13 @@
         "number": "plural"
       },
       {
+        "form": "toquear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "toqueardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -42939,6 +44150,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "toquear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "toqueado",
@@ -42953,6 +44171,13 @@
         "number": "plural"
       },
       {
+        "form": "toquear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "toqueardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -42972,6 +44197,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "toquear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "toqueássemos",
@@ -43430,6 +44662,13 @@
         "number": "plural"
       },
       {
+        "form": "toquenear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "toqueneardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -43449,6 +44688,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "toquenear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "toqueneado",
@@ -43463,6 +44709,13 @@
         "number": "plural"
       },
       {
+        "form": "toquenear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "toqueneardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -43482,6 +44735,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "toquenear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "toqueneássemos",
@@ -44257,6 +45517,13 @@
         "number": "plural"
       },
       {
+        "form": "torar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "torardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -44276,6 +45543,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "torar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "torado",
@@ -44290,6 +45564,13 @@
         "number": "plural"
       },
       {
+        "form": "torar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "torardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -44309,6 +45590,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "torar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "torássemos",
@@ -45066,6 +46354,13 @@
         "number": "plural"
       },
       {
+        "form": "torcer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "torcerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -45085,6 +46380,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "torcer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "torcido",
@@ -45099,6 +46401,13 @@
         "number": "plural"
       },
       {
+        "form": "torcer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "torcerdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -45118,6 +46427,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "torcer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "torcêssemos",
@@ -46072,6 +47388,13 @@
         "number": "plural"
       },
       {
+        "form": "torgar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "torgardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -46091,6 +47414,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "torgar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "torgado",
@@ -46105,6 +47435,13 @@
         "number": "plural"
       },
       {
+        "form": "torgar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "torgardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -46124,6 +47461,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "torgar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "torgássemos",
@@ -47095,6 +48439,13 @@
         "number": "plural"
       },
       {
+        "form": "tornar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tornardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -47114,6 +48465,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tornar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tornado",
@@ -47128,6 +48486,13 @@
         "number": "plural"
       },
       {
+        "form": "tornar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tornardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -47147,6 +48512,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tornar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tornássemos",
@@ -47748,6 +49120,13 @@
         "number": "plural"
       },
       {
+        "form": "tornear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "torneardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -47767,6 +49146,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tornear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "torneado",
@@ -47781,6 +49167,13 @@
         "number": "plural"
       },
       {
+        "form": "tornear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "torneardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -47800,6 +49193,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tornear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "torneássemos",
@@ -49044,6 +50444,13 @@
         "number": "plural"
       },
       {
+        "form": "torpecer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "torpecerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -49063,6 +50470,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "torpecer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "torpecido",
@@ -49077,6 +50491,13 @@
         "number": "plural"
       },
       {
+        "form": "torpecer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "torpecerdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -49096,6 +50517,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "torpecer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "torpecêssemos",
@@ -49614,6 +51042,13 @@
         "number": "plural"
       },
       {
+        "form": "torpedar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "torpedardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -49633,6 +51068,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "torpedar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "torpedado",
@@ -49647,6 +51089,13 @@
         "number": "plural"
       },
       {
+        "form": "torpedar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "torpedardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -49666,6 +51115,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "torpedar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "torpedássemos",
@@ -51022,6 +52478,13 @@
         "number": "plural"
       },
       {
+        "form": "torrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "torrardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -51041,6 +52504,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "torrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "torrado",
@@ -51055,6 +52525,13 @@
         "number": "plural"
       },
       {
+        "form": "torrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "torrardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -51074,6 +52551,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "torrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "torrássemos",
@@ -51699,6 +53183,13 @@
         "number": "plural"
       },
       {
+        "form": "torrear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "torreardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -51718,6 +53209,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "torrear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "torreado",
@@ -51732,6 +53230,13 @@
         "number": "plural"
       },
       {
+        "form": "torrear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "torreardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -51751,6 +53256,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "torrear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "torreássemos",
@@ -52214,6 +53726,13 @@
         "number": "plural"
       },
       {
+        "form": "torrefazer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "torrefazerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -52235,6 +53754,13 @@
         "number": "plural"
       },
       {
+        "form": "torrefazer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
+      },
+      {
         "form": "torrefeito",
         "mood": "participle",
         "tense": "past"
@@ -52245,6 +53771,13 @@
         "tense": "future",
         "person": "first",
         "number": "plural"
+      },
+      {
+        "form": "torrefizer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
       },
       {
         "form": "torrefizerdes",
@@ -52266,6 +53799,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "torrefizer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "torrefizéssemos",
@@ -53206,6 +54746,13 @@
         "number": "plural"
       },
       {
+        "form": "torrificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "torrificardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -53225,6 +54772,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "torrificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "torrificado",
@@ -53239,6 +54793,13 @@
         "number": "plural"
       },
       {
+        "form": "torrificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "torrificardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -53258,6 +54819,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "torrificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "torrificássemos",
@@ -55092,6 +56660,13 @@
         "number": "plural"
       },
       {
+        "form": "torturar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "torturardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -55111,6 +56686,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "torturar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "torturado",
@@ -55125,6 +56707,13 @@
         "number": "plural"
       },
       {
+        "form": "torturar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "torturardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -55144,6 +56733,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "torturar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "torturássemos",
@@ -55789,6 +57385,13 @@
         "number": "plural"
       },
       {
+        "form": "torvar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "torvardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -55808,6 +57411,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "torvar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "torvado",
@@ -55822,6 +57432,13 @@
         "number": "plural"
       },
       {
+        "form": "torvar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "torvardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -55841,6 +57458,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "torvar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "torvássemos",
@@ -56307,6 +57931,13 @@
         "number": "plural"
       },
       {
+        "form": "torvelinhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "torvelinhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -56326,6 +57957,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "torvelinhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "torvelinhado",
@@ -56340,6 +57978,13 @@
         "number": "plural"
       },
       {
+        "form": "torvelinhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "torvelinhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -56359,6 +58004,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "torvelinhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "torvelinhássemos",
@@ -57669,6 +59321,13 @@
         "number": "plural"
       },
       {
+        "form": "tosquiar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tosquiardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -57688,6 +59347,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tosquiar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tosquiado",
@@ -57702,6 +59368,13 @@
         "number": "plural"
       },
       {
+        "form": "tosquiar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tosquiardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -57721,6 +59394,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tosquiar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tosquiássemos",
@@ -58223,6 +59903,13 @@
         "number": "plural"
       },
       {
+        "form": "tossicar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tossicardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -58242,6 +59929,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tossicar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tossicado",
@@ -58256,6 +59950,13 @@
         "number": "plural"
       },
       {
+        "form": "tossicar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tossicardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -58275,6 +59976,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tossicar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tossicássemos",
@@ -58778,6 +60486,13 @@
         "number": "plural"
       },
       {
+        "form": "tossir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tossirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -58797,6 +60512,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tossir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tossido",
@@ -58811,6 +60533,13 @@
         "number": "plural"
       },
       {
+        "form": "tossir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tossirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -58830,6 +60559,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tossir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tossíssemos",
@@ -59561,6 +61297,13 @@
         "number": "plural"
       },
       {
+        "form": "tostar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tostardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -59580,6 +61323,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tostar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tostado",
@@ -59594,6 +61344,13 @@
         "number": "plural"
       },
       {
+        "form": "tostar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tostardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -59613,6 +61370,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tostar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tostássemos",
@@ -60751,6 +62515,13 @@
         "number": "plural"
       },
       {
+        "form": "totalizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "totalizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -60770,6 +62541,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "totalizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "totalizado",
@@ -60784,6 +62562,13 @@
         "number": "plural"
       },
       {
+        "form": "totalizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "totalizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -60803,6 +62588,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "totalizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "totalizássemos",

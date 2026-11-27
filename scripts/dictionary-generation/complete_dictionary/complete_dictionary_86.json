@@ -434,6 +434,13 @@
         "number": "plural"
       },
       {
+        "form": "rifar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rifardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -453,6 +460,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rifar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rifado",
@@ -467,6 +481,13 @@
         "number": "plural"
       },
       {
+        "form": "rifar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rifardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -486,6 +507,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rifar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rifássemos",
@@ -1642,6 +1670,13 @@
         "number": "plural"
       },
       {
+        "form": "rijar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rijardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -1661,6 +1696,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rijar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rijado",
@@ -1675,6 +1717,13 @@
         "number": "plural"
       },
       {
+        "form": "rijar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rijardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -1694,6 +1743,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rijar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rijássemos",
@@ -2659,6 +2715,13 @@
         "number": "plural"
       },
       {
+        "form": "rilhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rilhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -2678,6 +2741,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rilhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rilhado",
@@ -2692,6 +2762,13 @@
         "number": "plural"
       },
       {
+        "form": "rilhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rilhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -2711,6 +2788,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rilhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rilhássemos",
@@ -3356,6 +3440,13 @@
         "number": "plural"
       },
       {
+        "form": "rimar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rimardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -3375,6 +3466,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rimar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rimado",
@@ -3389,6 +3487,13 @@
         "number": "plural"
       },
       {
+        "form": "rimar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rimardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -3408,6 +3513,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rimar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rimássemos",
@@ -4469,6 +4581,13 @@
         "number": "plural"
       },
       {
+        "form": "ripar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ripardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -4488,6 +4607,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ripar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ripado",
@@ -4502,6 +4628,13 @@
         "number": "plural"
       },
       {
+        "form": "ripar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ripardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -4521,6 +4654,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ripar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ripássemos",
@@ -5008,6 +5148,13 @@
         "number": "plural"
       },
       {
+        "form": "ripostar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ripostardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -5027,6 +5174,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ripostar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ripostado",
@@ -5041,6 +5195,13 @@
         "number": "plural"
       },
       {
+        "form": "ripostar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ripostardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -5060,6 +5221,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ripostar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ripostássemos",
@@ -5766,6 +5934,13 @@
         "number": "plural"
       },
       {
+        "form": "rir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -5785,6 +5960,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rido",
@@ -5799,6 +5981,13 @@
         "number": "plural"
       },
       {
+        "form": "rir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -5818,6 +6007,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ríssemos",
@@ -6710,6 +6906,13 @@
         "number": "plural"
       },
       {
+        "form": "riscar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "riscardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -6729,6 +6932,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "riscar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "riscado",
@@ -6743,6 +6953,13 @@
         "number": "plural"
       },
       {
+        "form": "riscar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "riscardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -6762,6 +6979,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "riscar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "riscássemos",
@@ -8106,6 +8330,13 @@
         "number": "plural"
       },
       {
+        "form": "ritmar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ritmardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -8125,6 +8356,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ritmar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ritmado",
@@ -8139,6 +8377,13 @@
         "number": "plural"
       },
       {
+        "form": "ritmar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ritmardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -8158,6 +8403,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ritmar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ritmássemos",
@@ -8946,6 +9198,13 @@
         "number": "plural"
       },
       {
+        "form": "ritualizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ritualizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -8965,6 +9224,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ritualizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ritualizado",
@@ -8979,6 +9245,13 @@
         "number": "plural"
       },
       {
+        "form": "ritualizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ritualizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -8998,6 +9271,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ritualizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ritualizássemos",
@@ -9972,6 +10252,13 @@
         "number": "plural"
       },
       {
+        "form": "rivalizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rivalizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -9991,6 +10278,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rivalizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rivalizado",
@@ -10005,6 +10299,13 @@
         "number": "plural"
       },
       {
+        "form": "rivalizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rivalizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -10024,6 +10325,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rivalizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rivalizássemos",
@@ -10607,6 +10915,13 @@
         "number": "plural"
       },
       {
+        "form": "rixar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rixardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -10626,6 +10941,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rixar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rixado",
@@ -10640,6 +10962,13 @@
         "number": "plural"
       },
       {
+        "form": "rixar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rixardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -10659,6 +10988,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rixar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rixássemos",
@@ -11341,6 +11677,13 @@
         "number": "plural"
       },
       {
+        "form": "riçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "riçardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -11360,6 +11703,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "riçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "riçado",
@@ -11374,6 +11724,13 @@
         "number": "plural"
       },
       {
+        "form": "riçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "riçardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -11393,6 +11750,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "riçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "riçássemos",
@@ -12075,6 +12439,13 @@
         "number": "plural"
       },
       {
+        "form": "robotizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "robotizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -12094,6 +12465,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "robotizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "robotizado",
@@ -12108,6 +12486,13 @@
         "number": "plural"
       },
       {
+        "form": "robotizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "robotizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -12127,6 +12512,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "robotizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "robotizássemos",
@@ -12638,6 +13030,13 @@
         "number": "plural"
       },
       {
+        "form": "robustecer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "robustecerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -12657,6 +13056,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "robustecer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "robustecido",
@@ -12671,6 +13077,13 @@
         "number": "plural"
       },
       {
+        "form": "robustecer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "robustecerdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -12690,6 +13103,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "robustecer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "robustecêssemos",
@@ -13985,6 +14405,13 @@
         "number": "plural"
       },
       {
+        "form": "rocar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rocardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -14004,6 +14431,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rocar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rocado",
@@ -14018,6 +14452,13 @@
         "number": "plural"
       },
       {
+        "form": "rocar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rocardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -14037,6 +14478,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rocar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rocássemos",
@@ -16344,6 +16792,13 @@
         "number": "plural"
       },
       {
+        "form": "rodar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rodardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -16363,6 +16818,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rodar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rodado",
@@ -16377,6 +16839,13 @@
         "number": "plural"
       },
       {
+        "form": "rodar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rodardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -16396,6 +16865,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rodar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rodássemos",
@@ -17136,6 +17612,13 @@
         "number": "plural"
       },
       {
+        "form": "rodear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rodeardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -17155,6 +17638,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rodear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rodeado",
@@ -17169,6 +17659,13 @@
         "number": "plural"
       },
       {
+        "form": "rodear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rodeardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -17188,6 +17685,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rodear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rodeássemos",
@@ -18130,6 +18634,13 @@
         "number": "plural"
       },
       {
+        "form": "rodopiar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rodopiardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -18149,6 +18660,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rodopiar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rodopiado",
@@ -18163,6 +18681,13 @@
         "number": "plural"
       },
       {
+        "form": "rodopiar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rodopiardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -18182,6 +18707,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rodopiar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rodopiássemos",
@@ -19172,6 +19704,13 @@
         "number": "plural"
       },
       {
+        "form": "roer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "roerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -19191,6 +19730,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "roer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "roído",
@@ -19205,6 +19751,13 @@
         "number": "plural"
       },
       {
+        "form": "roer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "roerdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -19224,6 +19777,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "roer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "roêssemos",
@@ -19788,6 +20348,13 @@
         "number": "plural"
       },
       {
+        "form": "rogar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rogardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -19807,6 +20374,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rogar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rogado",
@@ -19821,6 +20395,13 @@
         "number": "plural"
       },
       {
+        "form": "rogar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rogardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -19840,6 +20421,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rogar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rogássemos",
@@ -21464,6 +22052,13 @@
         "number": "plural"
       },
       {
+        "form": "rolar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rolardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -21483,6 +22078,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rolar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rolado",
@@ -21497,6 +22099,13 @@
         "number": "plural"
       },
       {
+        "form": "rolar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rolardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -21516,6 +22125,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rolar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rolássemos",
@@ -22339,6 +22955,13 @@
         "number": "plural"
       },
       {
+        "form": "rolhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rolhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -22358,6 +22981,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rolhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rolhado",
@@ -22372,6 +23002,13 @@
         "number": "plural"
       },
       {
+        "form": "rolhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rolhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -22391,6 +23028,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rolhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rolhássemos",
@@ -23998,6 +24642,13 @@
         "number": "plural"
       },
       {
+        "form": "romancear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "romanceardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -24017,6 +24668,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "romancear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "romanceado",
@@ -24031,6 +24689,13 @@
         "number": "plural"
       },
       {
+        "form": "romancear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "romanceardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -24050,6 +24715,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "romancear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "romanceássemos",
@@ -24754,6 +25426,13 @@
         "number": "plural"
       },
       {
+        "form": "romanizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "romanizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -24773,6 +25452,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "romanizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "romanizado",
@@ -24787,6 +25473,13 @@
         "number": "plural"
       },
       {
+        "form": "romanizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "romanizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -24806,6 +25499,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "romanizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "romanizássemos",
@@ -25571,6 +26271,13 @@
         "number": "plural"
       },
       {
+        "form": "romantizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "romantizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -25590,6 +26297,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "romantizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "romantizado",
@@ -25604,6 +26318,13 @@
         "number": "plural"
       },
       {
+        "form": "romantizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "romantizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -25623,6 +26344,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "romantizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "romantizássemos",
@@ -26090,6 +26818,13 @@
         "number": "plural"
       },
       {
+        "form": "romar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "romardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -26109,6 +26844,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "romar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "romado",
@@ -26123,6 +26865,13 @@
         "number": "plural"
       },
       {
+        "form": "romar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "romardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -26142,6 +26891,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "romar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "romássemos",
@@ -27437,6 +28193,13 @@
         "number": "plural"
       },
       {
+        "form": "romper",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "romperdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -27456,6 +28219,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "romper",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rompido",
@@ -27470,6 +28240,13 @@
         "number": "plural"
       },
       {
+        "form": "romper",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "romperdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -27489,6 +28266,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "romper",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rompêssemos",
@@ -28679,6 +29463,13 @@
         "number": "plural"
       },
       {
+        "form": "roncar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "roncardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -28698,6 +29489,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "roncar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "roncado",
@@ -28712,6 +29510,13 @@
         "number": "plural"
       },
       {
+        "form": "roncar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "roncardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -28731,6 +29536,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "roncar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "roncássemos",
@@ -29192,6 +30004,13 @@
         "number": "plural"
       },
       {
+        "form": "roncear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ronceardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -29211,6 +30030,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "roncear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ronceado",
@@ -29225,6 +30051,13 @@
         "number": "plural"
       },
       {
+        "form": "roncear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ronceardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -29244,6 +30077,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "roncear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ronceássemos",
@@ -30303,6 +31143,13 @@
         "number": "plural"
       },
       {
+        "form": "rondar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rondardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -30322,6 +31169,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rondar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rondado",
@@ -30336,6 +31190,13 @@
         "number": "plural"
       },
       {
+        "form": "rondar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rondardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -30355,6 +31216,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rondar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rondássemos",
@@ -30907,6 +31775,13 @@
         "number": "plural"
       },
       {
+        "form": "ronquear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ronqueardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -30926,6 +31801,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ronquear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ronqueado",
@@ -30940,6 +31822,13 @@
         "number": "plural"
       },
       {
+        "form": "ronquear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ronqueardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -30959,6 +31848,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ronquear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ronqueássemos",
@@ -31456,6 +32352,13 @@
         "number": "plural"
       },
       {
+        "form": "ronronar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ronronardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -31475,6 +32378,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ronronar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ronronado",
@@ -31489,6 +32399,13 @@
         "number": "plural"
       },
       {
+        "form": "ronronar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ronronardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -31508,6 +32425,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ronronar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ronronássemos",
@@ -32632,6 +33556,13 @@
         "number": "plural"
       },
       {
+        "form": "rosar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rosardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -32651,6 +33582,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rosar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rosado",
@@ -32665,6 +33603,13 @@
         "number": "plural"
       },
       {
+        "form": "rosar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rosardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -32684,6 +33629,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rosar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rosássemos",
@@ -33329,6 +34281,13 @@
         "number": "plural"
       },
       {
+        "form": "roscar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "roscardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -33348,6 +34307,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "roscar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "roscado",
@@ -33362,6 +34328,13 @@
         "number": "plural"
       },
       {
+        "form": "roscar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "roscardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -33381,6 +34354,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "roscar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "roscássemos",
@@ -34201,6 +35181,13 @@
         "number": "plural"
       },
       {
+        "form": "rosnar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rosnardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -34220,6 +35207,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rosnar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rosnado",
@@ -34234,6 +35228,13 @@
         "number": "plural"
       },
       {
+        "form": "rosnar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rosnardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -34253,6 +35254,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rosnar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rosnássemos",
@@ -35440,6 +36448,13 @@
         "number": "plural"
       },
       {
+        "form": "rotar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rotardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -35459,6 +36474,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rotar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rotado",
@@ -35473,6 +36495,13 @@
         "number": "plural"
       },
       {
+        "form": "rotar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rotardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -35492,6 +36521,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rotar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rotássemos",
@@ -36453,6 +37489,13 @@
         "number": "plural"
       },
       {
+        "form": "rotear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "roteardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -36472,6 +37515,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rotear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "roteado",
@@ -36486,6 +37536,13 @@
         "number": "plural"
       },
       {
+        "form": "rotear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "roteardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -36505,6 +37562,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rotear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "roteássemos",
@@ -37866,6 +38930,13 @@
         "number": "plural"
       },
       {
+        "form": "rotular",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rotulardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -37885,6 +38956,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rotular",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rotulado",
@@ -37899,6 +38977,13 @@
         "number": "plural"
       },
       {
+        "form": "rotular",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rotulardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -37918,6 +39003,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rotular",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rotulássemos",
@@ -39101,6 +40193,13 @@
         "number": "plural"
       },
       {
+        "form": "roubar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "roubardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -39120,6 +40219,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "roubar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "roubado",
@@ -39134,6 +40240,13 @@
         "number": "plural"
       },
       {
+        "form": "roubar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "roubardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -39153,6 +40266,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "roubar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "roubássemos",
@@ -39957,6 +41077,13 @@
         "number": "plural"
       },
       {
+        "form": "roufenhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "roufenhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -39976,6 +41103,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "roufenhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "roufenhado",
@@ -39990,6 +41124,13 @@
         "number": "plural"
       },
       {
+        "form": "roufenhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "roufenhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -40009,6 +41150,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "roufenhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "roufenhássemos",
@@ -40942,6 +42090,13 @@
         "number": "plural"
       },
       {
+        "form": "roxear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "roxeardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -40961,6 +42116,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "roxear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "roxeado",
@@ -40975,6 +42137,13 @@
         "number": "plural"
       },
       {
+        "form": "roxear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "roxeardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -40994,6 +42163,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "roxear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "roxeássemos",
@@ -42476,6 +43652,13 @@
         "number": "plural"
       },
       {
+        "form": "roçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "roçardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -42495,6 +43678,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "roçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "roçado",
@@ -42509,6 +43699,13 @@
         "number": "plural"
       },
       {
+        "form": "roçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "roçardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -42528,6 +43725,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "roçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "roçássemos",
@@ -43607,6 +44811,13 @@
         "number": "plural"
       },
       {
+        "form": "rubescer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rubescerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -43626,6 +44837,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rubescer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rubescido",
@@ -43640,6 +44858,13 @@
         "number": "plural"
       },
       {
+        "form": "rubescer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rubescerdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -43659,6 +44884,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rubescer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rubescêssemos",
@@ -44522,6 +45754,13 @@
         "number": "plural"
       },
       {
+        "form": "ruborescer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ruborescerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -44541,6 +45780,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ruborescer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ruborescido",
@@ -44555,6 +45801,13 @@
         "number": "plural"
       },
       {
+        "form": "ruborescer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ruborescerdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -44574,6 +45827,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ruborescer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ruborescêssemos",
@@ -45196,6 +46456,13 @@
         "number": "plural"
       },
       {
+        "form": "ruborizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ruborizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -45215,6 +46482,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ruborizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ruborizado",
@@ -45229,6 +46503,13 @@
         "number": "plural"
       },
       {
+        "form": "ruborizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ruborizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -45248,6 +46529,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ruborizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ruborizássemos",
@@ -46212,6 +47500,13 @@
         "number": "plural"
       },
       {
+        "form": "rubricar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rubricardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -46231,6 +47526,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rubricar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rubricado",
@@ -46245,6 +47547,13 @@
         "number": "plural"
       },
       {
+        "form": "rubricar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rubricardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -46264,6 +47573,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rubricar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rubricássemos",
@@ -47583,6 +48899,13 @@
         "number": "plural"
       },
       {
+        "form": "rufar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rufardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -47602,6 +48925,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rufar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rufado",
@@ -47616,6 +48946,13 @@
         "number": "plural"
       },
       {
+        "form": "rufar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rufardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -47635,6 +48972,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rufar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rufássemos",
@@ -48123,6 +49467,13 @@
         "number": "plural"
       },
       {
+        "form": "rufiar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rufiardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -48142,6 +49493,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rufiar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rufiado",
@@ -48156,6 +49514,13 @@
         "number": "plural"
       },
       {
+        "form": "rufiar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rufiardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -48175,6 +49540,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rufiar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rufiássemos",
@@ -49303,6 +50675,13 @@
         "number": "plural"
       },
       {
+        "form": "rugir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rugirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -49322,6 +50701,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rugir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rugido",
@@ -49336,6 +50722,13 @@
         "number": "plural"
       },
       {
+        "form": "rugir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rugirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -49355,6 +50748,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rugir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rugíssemos",
@@ -50625,6 +52025,13 @@
         "number": "plural"
       },
       {
+        "form": "ruir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ruirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -50644,6 +52051,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ruir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ruído",
@@ -50658,6 +52072,13 @@
         "number": "plural"
       },
       {
+        "form": "ruir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ruirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -50677,6 +52098,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ruir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ruíssemos",
@@ -51570,6 +52998,13 @@
         "number": "plural"
       },
       {
+        "form": "rumar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rumardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -51589,6 +53024,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rumar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rumado",
@@ -51603,6 +53045,13 @@
         "number": "plural"
       },
       {
+        "form": "rumar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rumardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -51622,6 +53071,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rumar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rumássemos",
@@ -52237,6 +53693,13 @@
         "number": "plural"
       },
       {
+        "form": "ruminar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ruminardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -52256,6 +53719,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ruminar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ruminado",
@@ -52270,6 +53740,13 @@
         "number": "plural"
       },
       {
+        "form": "ruminar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ruminardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -52289,6 +53766,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ruminar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ruminássemos",
@@ -53134,6 +54618,13 @@
         "number": "plural"
       },
       {
+        "form": "rumorejar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rumorejardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -53153,6 +54644,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rumorejar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rumorejado",
@@ -53167,6 +54665,13 @@
         "number": "plural"
       },
       {
+        "form": "rumorejar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rumorejardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -53186,6 +54691,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rumorejar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rumorejássemos",
@@ -54116,6 +55628,13 @@
         "number": "plural"
       },
       {
+        "form": "ruralizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ruralizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -54135,6 +55654,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ruralizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ruralizado",
@@ -54149,6 +55675,13 @@
         "number": "plural"
       },
       {
+        "form": "ruralizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ruralizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -54168,6 +55701,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ruralizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ruralizássemos",
@@ -54840,6 +56380,13 @@
         "number": "plural"
       },
       {
+        "form": "rusgar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rusgardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -54859,6 +56406,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rusgar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rusgado",
@@ -54873,6 +56427,13 @@
         "number": "plural"
       },
       {
+        "form": "rusgar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rusgardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -54892,6 +56453,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rusgar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rusgássemos",
@@ -55384,6 +56952,13 @@
         "number": "plural"
       },
       {
+        "form": "russificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "russificardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -55403,6 +56978,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "russificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "russificado",
@@ -55417,6 +56999,13 @@
         "number": "plural"
       },
       {
+        "form": "russificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "russificardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -55436,6 +57025,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "russificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "russificássemos",
@@ -56319,6 +57915,13 @@
         "number": "plural"
       },
       {
+        "form": "rustificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rustificardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -56338,6 +57941,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rustificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rustificado",
@@ -56352,6 +57962,13 @@
         "number": "plural"
       },
       {
+        "form": "rustificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rustificardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -56371,6 +57988,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rustificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rustificássemos",

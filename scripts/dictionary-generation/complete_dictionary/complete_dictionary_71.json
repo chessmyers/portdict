@@ -876,6 +876,13 @@
         "number": "plural"
       },
       {
+        "form": "orvalhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "orvalhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -895,6 +902,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "orvalhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "orvalhado",
@@ -909,6 +923,13 @@
         "number": "plural"
       },
       {
+        "form": "orvalhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "orvalhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -928,6 +949,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "orvalhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "orvalhássemos",
@@ -1726,6 +1754,13 @@
         "number": "plural"
       },
       {
+        "form": "orçamentar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "orçamentardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -1745,6 +1780,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "orçamentar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "orçamentado",
@@ -1759,6 +1801,13 @@
         "number": "plural"
       },
       {
+        "form": "orçamentar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "orçamentardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -1778,6 +1827,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "orçamentar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "orçamentássemos",
@@ -2637,6 +2693,13 @@
         "number": "plural"
       },
       {
+        "form": "orçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "orçardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -2656,6 +2719,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "orçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "orçado",
@@ -2670,6 +2740,13 @@
         "number": "plural"
       },
       {
+        "form": "orçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "orçardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -2689,6 +2766,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "orçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "orçássemos",
@@ -3337,6 +3421,13 @@
         "number": "plural"
       },
       {
+        "form": "oscilar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "oscilardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -3356,6 +3447,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "oscilar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "oscilado",
@@ -3370,6 +3468,13 @@
         "number": "plural"
       },
       {
+        "form": "oscilar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "oscilardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -3389,6 +3494,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "oscilar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "oscilássemos",
@@ -4339,6 +4451,13 @@
         "number": "plural"
       },
       {
+        "form": "ossificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ossificardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -4358,6 +4477,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ossificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ossificado",
@@ -4372,6 +4498,13 @@
         "number": "plural"
       },
       {
+        "form": "ossificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ossificardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -4391,6 +4524,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ossificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ossificássemos",
@@ -5548,6 +5688,13 @@
         "number": "plural"
       },
       {
+        "form": "ostentar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ostentardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -5567,6 +5714,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ostentar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ostentado",
@@ -5581,6 +5735,13 @@
         "number": "plural"
       },
       {
+        "form": "ostentar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ostentardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -5600,6 +5761,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ostentar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ostentássemos",
@@ -6715,6 +6883,13 @@
         "number": "plural"
       },
       {
+        "form": "ostracizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ostracizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -6734,6 +6909,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ostracizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ostracizado",
@@ -6748,6 +6930,13 @@
         "number": "plural"
       },
       {
+        "form": "ostracizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ostracizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -6767,6 +6956,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ostracizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ostracizássemos",
@@ -7765,6 +7961,13 @@
         "number": "plural"
       },
       {
+        "form": "otimizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "otimizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -7784,6 +7987,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "otimizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "otimizado",
@@ -7798,6 +8008,13 @@
         "number": "plural"
       },
       {
+        "form": "otimizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "otimizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -7817,6 +8034,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "otimizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "otimizássemos",
@@ -8761,6 +8985,13 @@
         "number": "plural"
       },
       {
+        "form": "ougar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ougardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -8780,6 +9011,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ougar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ougado",
@@ -8794,6 +9032,13 @@
         "number": "plural"
       },
       {
+        "form": "ougar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ougardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -8813,6 +9058,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ougar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ougássemos",
@@ -9379,6 +9631,13 @@
         "number": "plural"
       },
       {
+        "form": "ourar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ourardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -9398,6 +9657,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ourar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ourado",
@@ -9412,6 +9678,13 @@
         "number": "plural"
       },
       {
+        "form": "ourar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ourardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -9431,6 +9704,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ourar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ourássemos",
@@ -10153,6 +10433,13 @@
         "number": "plural"
       },
       {
+        "form": "ouriçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ouriçardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -10172,6 +10459,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ouriçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ouriçado",
@@ -10186,6 +10480,13 @@
         "number": "plural"
       },
       {
+        "form": "ouriçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ouriçardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -10205,6 +10506,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ouriçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ouriçássemos",
@@ -11556,6 +11864,13 @@
         "number": "plural"
       },
       {
+        "form": "ousar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ousardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -11575,6 +11890,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ousar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ousado",
@@ -11589,6 +11911,13 @@
         "number": "plural"
       },
       {
+        "form": "ousar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ousardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -11608,6 +11937,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ousar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ousássemos",
@@ -12285,6 +12621,13 @@
         "number": "plural"
       },
       {
+        "form": "outonar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "outonardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -12304,6 +12647,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "outonar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "outonado",
@@ -12318,6 +12668,13 @@
         "number": "plural"
       },
       {
+        "form": "outonar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "outonardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -12337,6 +12694,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "outonar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "outonássemos",
@@ -13263,6 +13627,13 @@
         "number": "plural"
       },
       {
+        "form": "outorgar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "outorgardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -13282,6 +13653,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "outorgar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "outorgado",
@@ -13296,6 +13674,13 @@
         "number": "plural"
       },
       {
+        "form": "outorgar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "outorgardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -13315,6 +13700,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "outorgar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "outorgássemos",
@@ -14180,6 +14572,13 @@
         "number": "plural"
       },
       {
+        "form": "ouviar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ouviardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -14199,6 +14598,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ouviar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ouviado",
@@ -14213,6 +14619,13 @@
         "number": "plural"
       },
       {
+        "form": "ouviar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ouviardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -14232,6 +14645,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ouviar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ouviássemos",
@@ -15074,6 +15494,13 @@
         "number": "plural"
       },
       {
+        "form": "ouvir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ouvirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -15093,6 +15520,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ouvir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ouvido",
@@ -15107,6 +15541,13 @@
         "number": "plural"
       },
       {
+        "form": "ouvir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ouvirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -15126,6 +15567,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ouvir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ouvíssemos",
@@ -15935,6 +16383,13 @@
         "number": "plural"
       },
       {
+        "form": "ovacionar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ovacionardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -15954,6 +16409,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ovacionar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ovacionado",
@@ -15968,6 +16430,13 @@
         "number": "plural"
       },
       {
+        "form": "ovacionar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ovacionardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -15987,6 +16456,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ovacionar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ovacionássemos",
@@ -16577,6 +17053,13 @@
         "number": "plural"
       },
       {
+        "form": "ovalar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ovalardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -16596,6 +17079,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ovalar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ovalado",
@@ -16610,6 +17100,13 @@
         "number": "plural"
       },
       {
+        "form": "ovalar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ovalardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -16629,6 +17126,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ovalar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ovalássemos",
@@ -17984,6 +18488,13 @@
         "number": "plural"
       },
       {
+        "form": "ovular",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ovulardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -18003,6 +18514,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ovular",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ovulado",
@@ -18017,6 +18535,13 @@
         "number": "plural"
       },
       {
+        "form": "ovular",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ovulardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -18036,6 +18561,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ovular",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ovulássemos",
@@ -19048,6 +19580,13 @@
         "number": "plural"
       },
       {
+        "form": "oxidar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "oxidardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -19067,6 +19606,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "oxidar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "oxidado",
@@ -19081,6 +19627,13 @@
         "number": "plural"
       },
       {
+        "form": "oxidar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "oxidardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -19100,6 +19653,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "oxidar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "oxidássemos",
@@ -19651,6 +20211,13 @@
         "number": "plural"
       },
       {
+        "form": "oxidular",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "oxidulardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -19670,6 +20237,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "oxidular",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "oxidulado",
@@ -19684,6 +20258,13 @@
         "number": "plural"
       },
       {
+        "form": "oxidular",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "oxidulardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -19703,6 +20284,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "oxidular",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "oxidulássemos",
@@ -20333,6 +20921,13 @@
         "number": "plural"
       },
       {
+        "form": "oxigenar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "oxigenardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -20352,6 +20947,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "oxigenar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "oxigenado",
@@ -20366,6 +20968,13 @@
         "number": "plural"
       },
       {
+        "form": "oxigenar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "oxigenardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -20385,6 +20994,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "oxigenar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "oxigenássemos",
@@ -20937,6 +21553,13 @@
         "number": "plural"
       },
       {
+        "form": "ozonar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ozonardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -20956,6 +21579,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ozonar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ozonado",
@@ -20970,6 +21600,13 @@
         "number": "plural"
       },
       {
+        "form": "ozonar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ozonardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -20989,6 +21626,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ozonar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ozonássemos",
@@ -21447,6 +22091,13 @@
         "number": "plural"
       },
       {
+        "form": "ozonificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ozonificardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -21466,6 +22117,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ozonificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ozonificado",
@@ -21480,6 +22138,13 @@
         "number": "plural"
       },
       {
+        "form": "ozonificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ozonificardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -21499,6 +22164,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ozonificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ozonificássemos",
@@ -21964,6 +22636,13 @@
         "number": "plural"
       },
       {
+        "form": "ozonizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ozonizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -21983,6 +22662,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ozonizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ozonizado",
@@ -21997,6 +22683,13 @@
         "number": "plural"
       },
       {
+        "form": "ozonizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ozonizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -22016,6 +22709,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ozonizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ozonizássemos",
@@ -23078,6 +23778,13 @@
         "number": "plural"
       },
       {
+        "form": "pacer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pacerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -23097,6 +23804,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pacer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pacido",
@@ -23111,6 +23825,13 @@
         "number": "plural"
       },
       {
+        "form": "pacer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pacerdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -23130,6 +23851,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pacer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pacêssemos",
@@ -23991,6 +24719,13 @@
         "number": "plural"
       },
       {
+        "form": "pacientar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pacientardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -24010,6 +24745,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pacientar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pacientado",
@@ -24024,6 +24766,13 @@
         "number": "plural"
       },
       {
+        "form": "pacientar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pacientardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -24043,6 +24792,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pacientar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pacientássemos",
@@ -24988,6 +25744,13 @@
         "number": "plural"
       },
       {
+        "form": "pacificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pacificardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -25007,6 +25770,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pacificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pacificado",
@@ -25021,6 +25791,13 @@
         "number": "plural"
       },
       {
+        "form": "pacificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pacificardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -25040,6 +25817,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pacificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pacificássemos",
@@ -26073,6 +26857,13 @@
         "number": "plural"
       },
       {
+        "form": "pactear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pacteardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -26092,6 +26883,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pactear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pacteado",
@@ -26106,6 +26904,13 @@
         "number": "plural"
       },
       {
+        "form": "pactear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pacteardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -26125,6 +26930,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pactear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pacteássemos",
@@ -26724,6 +27536,13 @@
         "number": "plural"
       },
       {
+        "form": "pactuar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pactuardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -26743,6 +27562,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pactuar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pactuado",
@@ -26757,6 +27583,13 @@
         "number": "plural"
       },
       {
+        "form": "pactuar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pactuardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -26776,6 +27609,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pactuar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pactuássemos",
@@ -27755,6 +28595,13 @@
         "number": "plural"
       },
       {
+        "form": "padecer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "padecerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -27774,6 +28621,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "padecer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "padecido",
@@ -27788,6 +28642,13 @@
         "number": "plural"
       },
       {
+        "form": "padecer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "padecerdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -27807,6 +28668,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "padecer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "padecêssemos",
@@ -28575,6 +29443,13 @@
         "number": "plural"
       },
       {
+        "form": "padejar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "padejardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -28594,6 +29469,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "padejar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "padejado",
@@ -28608,6 +29490,13 @@
         "number": "plural"
       },
       {
+        "form": "padejar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "padejardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -28627,6 +29516,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "padejar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "padejássemos",
@@ -29435,6 +30331,13 @@
         "number": "plural"
       },
       {
+        "form": "padrear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "padreardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -29454,6 +30357,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "padrear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "padreado",
@@ -29468,6 +30378,13 @@
         "number": "plural"
       },
       {
+        "form": "padrear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "padreardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -29487,6 +30404,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "padrear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "padreássemos",
@@ -30593,6 +31517,13 @@
         "number": "plural"
       },
       {
+        "form": "padronizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "padronizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -30612,6 +31543,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "padronizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "padronizado",
@@ -30626,6 +31564,13 @@
         "number": "plural"
       },
       {
+        "form": "padronizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "padronizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -30645,6 +31590,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "padronizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "padronizássemos",
@@ -31623,6 +32575,13 @@
         "number": "plural"
       },
       {
+        "form": "paganizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "paganizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -31642,6 +32601,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "paganizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "paganizado",
@@ -31656,6 +32622,13 @@
         "number": "plural"
       },
       {
+        "form": "paganizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "paganizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -31675,6 +32648,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "paganizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "paganizássemos",
@@ -32338,6 +33318,13 @@
         "number": "plural"
       },
       {
+        "form": "pagar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pagardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -32357,6 +33344,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pagar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pagado",
@@ -32371,6 +33365,13 @@
         "number": "plural"
       },
       {
+        "form": "pagar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pagardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -32390,6 +33391,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pagar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pagássemos",
@@ -32981,6 +33989,13 @@
         "number": "plural"
       },
       {
+        "form": "paginar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "paginardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -33000,6 +34015,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "paginar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "paginado",
@@ -33014,6 +34036,13 @@
         "number": "plural"
       },
       {
+        "form": "paginar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "paginardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -33033,6 +34062,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "paginar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "paginássemos",
@@ -34141,6 +35177,13 @@
         "number": "plural"
       },
       {
+        "form": "pagodear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pagodeardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -34160,6 +35203,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pagodear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pagodeado",
@@ -34174,6 +35224,13 @@
         "number": "plural"
       },
       {
+        "form": "pagodear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pagodeardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -34193,6 +35250,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pagodear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pagodeássemos",
@@ -36034,6 +37098,13 @@
         "number": "plural"
       },
       {
+        "form": "pairar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pairardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -36053,6 +37124,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pairar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pairado",
@@ -36067,6 +37145,13 @@
         "number": "plural"
       },
       {
+        "form": "pairar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pairardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -36086,6 +37171,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pairar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pairássemos",
@@ -37965,6 +39057,13 @@
         "number": "plural"
       },
       {
+        "form": "palancar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "palancardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -37984,6 +39083,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "palancar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "palancado",
@@ -37998,6 +39104,13 @@
         "number": "plural"
       },
       {
+        "form": "palancar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "palancardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -38017,6 +39130,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "palancar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "palancássemos",
@@ -38756,6 +39876,13 @@
         "number": "plural"
       },
       {
+        "form": "palatalizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "palatalizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -38775,6 +39902,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "palatalizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "palatalizado",
@@ -38789,6 +39923,13 @@
         "number": "plural"
       },
       {
+        "form": "palatalizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "palatalizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -38808,6 +39949,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "palatalizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "palatalizássemos",
@@ -39498,6 +40646,13 @@
         "number": "plural"
       },
       {
+        "form": "palatizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "palatizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -39517,6 +40672,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "palatizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "palatizado",
@@ -39531,6 +40693,13 @@
         "number": "plural"
       },
       {
+        "form": "palatizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "palatizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -39550,6 +40719,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "palatizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "palatizássemos",
@@ -40639,6 +41815,13 @@
         "number": "plural"
       },
       {
+        "form": "palavrear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "palavreardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -40658,6 +41841,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "palavrear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "palavreado",
@@ -40672,6 +41862,13 @@
         "number": "plural"
       },
       {
+        "form": "palavrear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "palavreardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -40691,6 +41888,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "palavrear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "palavreássemos",
@@ -41391,6 +42595,13 @@
         "number": "plural"
       },
       {
+        "form": "palear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "paleardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -41410,6 +42621,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "palear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "paleado",
@@ -41424,6 +42642,13 @@
         "number": "plural"
       },
       {
+        "form": "palear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "paleardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -41443,6 +42668,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "palear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "paleássemos",
@@ -42943,6 +44175,13 @@
         "number": "plural"
       },
       {
+        "form": "palestrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "palestrardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -42962,6 +44201,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "palestrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "palestrado",
@@ -42976,6 +44222,13 @@
         "number": "plural"
       },
       {
+        "form": "palestrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "palestrardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -42995,6 +44248,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "palestrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "palestrássemos",
@@ -43987,6 +45247,13 @@
         "number": "plural"
       },
       {
+        "form": "palhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "palhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -44006,6 +45273,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "palhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "palhado",
@@ -44020,6 +45294,13 @@
         "number": "plural"
       },
       {
+        "form": "palhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "palhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -44039,6 +45320,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "palhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "palhássemos",
@@ -45607,6 +46895,13 @@
         "number": "plural"
       },
       {
+        "form": "paliar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "paliardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -45626,6 +46921,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "paliar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "paliado",
@@ -45640,6 +46942,13 @@
         "number": "plural"
       },
       {
+        "form": "paliar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "paliardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -45659,6 +46968,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "paliar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "paliássemos",
@@ -46281,6 +47597,13 @@
         "number": "plural"
       },
       {
+        "form": "palidejar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "palidejardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -46300,6 +47623,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "palidejar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "palidejado",
@@ -46314,6 +47644,13 @@
         "number": "plural"
       },
       {
+        "form": "palidejar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "palidejardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -46333,6 +47670,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "palidejar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "palidejássemos",
@@ -46841,6 +48185,13 @@
         "number": "plural"
       },
       {
+        "form": "palitar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "palitardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -46860,6 +48211,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "palitar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "palitado",
@@ -46874,6 +48232,13 @@
         "number": "plural"
       },
       {
+        "form": "palitar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "palitardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -46893,6 +48258,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "palitar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "palitássemos",
@@ -47914,6 +49286,13 @@
         "number": "plural"
       },
       {
+        "form": "palmar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "palmardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -47933,6 +49312,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "palmar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "palmado",
@@ -47947,6 +49333,13 @@
         "number": "plural"
       },
       {
+        "form": "palmar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "palmardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -47966,6 +49359,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "palmar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "palmássemos",
@@ -48563,6 +49963,13 @@
         "number": "plural"
       },
       {
+        "form": "palmatoar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "palmatoardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -48582,6 +49989,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "palmatoar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "palmatoado",
@@ -48596,6 +50010,13 @@
         "number": "plural"
       },
       {
+        "form": "palmatoar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "palmatoardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -48615,6 +50036,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "palmatoar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "palmatoássemos",
@@ -49082,6 +50510,13 @@
         "number": "plural"
       },
       {
+        "form": "palmatoriar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "palmatoriardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -49101,6 +50536,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "palmatoriar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "palmatoriado",
@@ -49115,6 +50557,13 @@
         "number": "plural"
       },
       {
+        "form": "palmatoriar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "palmatoriardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -49134,6 +50583,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "palmatoriar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "palmatoriássemos",
@@ -49728,6 +51184,13 @@
         "number": "plural"
       },
       {
+        "form": "palmear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "palmeardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -49747,6 +51210,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "palmear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "palmeado",
@@ -49761,6 +51231,13 @@
         "number": "plural"
       },
       {
+        "form": "palmear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "palmeardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -49780,6 +51257,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "palmear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "palmeássemos",
@@ -50412,6 +51896,13 @@
         "number": "plural"
       },
       {
+        "form": "palmejar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "palmejardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -50431,6 +51922,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "palmejar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "palmejado",
@@ -50445,6 +51943,13 @@
         "number": "plural"
       },
       {
+        "form": "palmejar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "palmejardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -50464,6 +51969,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "palmejar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "palmejássemos",
@@ -51005,6 +52517,13 @@
         "number": "plural"
       },
       {
+        "form": "palmilhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "palmilhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -51024,6 +52543,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "palmilhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "palmilhado",
@@ -51038,6 +52564,13 @@
         "number": "plural"
       },
       {
+        "form": "palmilhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "palmilhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -51057,6 +52590,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "palmilhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "palmilhássemos",
@@ -51519,6 +53059,13 @@
         "number": "plural"
       },
       {
+        "form": "palmitar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "palmitardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -51538,6 +53085,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "palmitar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "palmitado",
@@ -51552,6 +53106,13 @@
         "number": "plural"
       },
       {
+        "form": "palmitar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "palmitardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -51571,6 +53132,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "palmitar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "palmitássemos",
@@ -52430,6 +53998,13 @@
         "number": "plural"
       },
       {
+        "form": "palpabilizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "palpabilizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -52449,6 +54024,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "palpabilizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "palpabilizado",
@@ -52463,6 +54045,13 @@
         "number": "plural"
       },
       {
+        "form": "palpabilizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "palpabilizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -52482,6 +54071,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "palpabilizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "palpabilizássemos",
@@ -52997,6 +54593,13 @@
         "number": "plural"
       },
       {
+        "form": "palpar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "palpardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -53016,6 +54619,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "palpar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "palpado",
@@ -53030,6 +54640,13 @@
         "number": "plural"
       },
       {
+        "form": "palpar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "palpardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -53049,6 +54666,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "palpar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "palpássemos",
@@ -53664,6 +55288,13 @@
         "number": "plural"
       },
       {
+        "form": "palpitar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "palpitardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -53683,6 +55314,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "palpitar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "palpitado",
@@ -53697,6 +55335,13 @@
         "number": "plural"
       },
       {
+        "form": "palpitar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "palpitardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -53716,6 +55361,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "palpitar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "palpitássemos",
@@ -54750,6 +56402,13 @@
         "number": "plural"
       },
       {
+        "form": "palrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "palrardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -54769,6 +56428,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "palrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "palrado",
@@ -54783,6 +56449,13 @@
         "number": "plural"
       },
       {
+        "form": "palrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "palrardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -54802,6 +56475,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "palrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "palrássemos",
@@ -56341,6 +58021,13 @@
         "description": "third-person plural preterite indicative"
       },
       {
+        "form": "panar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "panares",
         "mood": "infinitive",
         "tense": "personal",
@@ -56373,12 +58060,26 @@
         "description": "third-person plural personal infinitive"
       },
       {
+        "form": "panar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
+      },
+      {
         "form": "panado",
         "mood": "participle",
         "tense": "past",
         "person": null,
         "number": null,
         "description": "past participle"
+      },
+      {
+        "form": "panar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
       },
       {
         "form": "panares",
@@ -56411,6 +58112,13 @@
         "person": "third",
         "number": "plural",
         "description": "third-person plural future subjunctive"
+      },
+      {
+        "form": "panar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "panasse",

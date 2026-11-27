@@ -418,6 +418,13 @@
         "number": "plural"
       },
       {
+        "form": "assinar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "assinardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -437,6 +444,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "assinar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "assinado",
@@ -451,6 +465,13 @@
         "number": "plural"
       },
       {
+        "form": "assinar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "assinardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -470,6 +491,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "assinar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "assinássemos",
@@ -1172,6 +1200,13 @@
         "number": "plural"
       },
       {
+        "form": "assingelar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "assingelardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -1191,6 +1226,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "assingelar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "assingelado",
@@ -1205,6 +1247,13 @@
         "number": "plural"
       },
       {
+        "form": "assingelar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "assingelardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -1224,6 +1273,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "assingelar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "assingelássemos",
@@ -2162,6 +2218,13 @@
         "number": "plural"
       },
       {
+        "form": "assistir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "assistirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -2181,6 +2244,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "assistir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "assistido",
@@ -2195,6 +2265,13 @@
         "number": "plural"
       },
       {
+        "form": "assistir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "assistirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -2214,6 +2291,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "assistir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "assistíssemos",
@@ -3263,6 +3347,13 @@
         "number": "plural"
       },
       {
+        "form": "assoalhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "assoalhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -3282,6 +3373,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "assoalhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "assoalhado",
@@ -3296,6 +3394,13 @@
         "number": "plural"
       },
       {
+        "form": "assoalhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "assoalhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -3315,6 +3420,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "assoalhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "assoalhássemos",
@@ -3871,6 +3983,13 @@
         "number": "plural"
       },
       {
+        "form": "assoar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "assoardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -3890,6 +4009,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "assoar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "assoado",
@@ -3904,6 +4030,13 @@
         "number": "plural"
       },
       {
+        "form": "assoar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "assoardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -3923,6 +4056,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "assoar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "assoássemos",
@@ -4594,6 +4734,13 @@
         "number": "plural"
       },
       {
+        "form": "assoberbar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "assoberbardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -4613,6 +4760,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "assoberbar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "assoberbado",
@@ -4627,6 +4781,13 @@
         "number": "plural"
       },
       {
+        "form": "assoberbar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "assoberbardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -4646,6 +4807,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "assoberbar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "assoberbássemos",
@@ -5350,6 +5518,13 @@
         "number": "plural"
       },
       {
+        "form": "assobiar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "assobiardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -5369,6 +5544,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "assobiar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "assobiado",
@@ -5383,6 +5565,13 @@
         "number": "plural"
       },
       {
+        "form": "assobiar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "assobiardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -5402,6 +5591,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "assobiar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "assobiássemos",
@@ -6193,6 +6389,13 @@
         "number": "plural"
       },
       {
+        "form": "assocializar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "assocializardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -6212,6 +6415,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "assocializar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "assocializado",
@@ -6226,6 +6436,13 @@
         "number": "plural"
       },
       {
+        "form": "assocializar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "assocializardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -6245,6 +6462,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "assocializar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "assocializássemos",
@@ -6736,6 +6960,13 @@
         "number": "plural"
       },
       {
+        "form": "associar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "associardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -6755,6 +6986,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "associar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "associado",
@@ -6769,6 +7007,13 @@
         "number": "plural"
       },
       {
+        "form": "associar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "associardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -6788,6 +7033,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "associar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "associássemos",
@@ -7839,6 +8091,13 @@
         "number": "plural"
       },
       {
+        "form": "assolapar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "assolapardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -7858,6 +8117,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "assolapar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "assolapado",
@@ -7872,6 +8138,13 @@
         "number": "plural"
       },
       {
+        "form": "assolapar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "assolapardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -7891,6 +8164,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "assolapar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "assolapássemos",
@@ -8382,6 +8662,13 @@
         "number": "plural"
       },
       {
+        "form": "assolar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "assolardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -8401,6 +8688,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "assolar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "assolado",
@@ -8415,6 +8709,13 @@
         "number": "plural"
       },
       {
+        "form": "assolar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "assolardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -8434,6 +8735,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "assolar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "assolássemos",
@@ -8922,6 +9230,13 @@
         "number": "plural"
       },
       {
+        "form": "assoldadar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "assoldadardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -8941,6 +9256,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "assoldadar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "assoldadado",
@@ -8955,6 +9277,13 @@
         "number": "plural"
       },
       {
+        "form": "assoldadar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "assoldadardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -8974,6 +9303,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "assoldadar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "assoldadássemos",
@@ -9438,6 +9774,13 @@
         "number": "plural"
       },
       {
+        "form": "assoleimar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "assoleimardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -9457,6 +9800,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "assoleimar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "assoleimado",
@@ -9471,6 +9821,13 @@
         "number": "plural"
       },
       {
+        "form": "assoleimar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "assoleimardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -9490,6 +9847,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "assoleimar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "assoleimássemos",
@@ -10093,6 +10457,13 @@
         "number": "plural"
       },
       {
+        "form": "assomar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "assomardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -10112,6 +10483,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "assomar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "assomado",
@@ -10126,6 +10504,13 @@
         "number": "plural"
       },
       {
+        "form": "assomar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "assomardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -10145,6 +10530,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "assomar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "assomássemos",
@@ -10778,6 +11170,13 @@
         "number": "plural"
       },
       {
+        "form": "assombrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "assombrardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -10797,6 +11196,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "assombrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "assombrado",
@@ -10811,6 +11217,13 @@
         "number": "plural"
       },
       {
+        "form": "assombrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "assombrardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -10830,6 +11243,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "assombrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "assombrássemos",
@@ -11422,6 +11842,13 @@
         "number": "plural"
       },
       {
+        "form": "assombrear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "assombreardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -11441,6 +11868,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "assombrear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "assombreado",
@@ -11455,6 +11889,13 @@
         "number": "plural"
       },
       {
+        "form": "assombrear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "assombreardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -11474,6 +11915,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "assombrear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "assombreássemos",
@@ -12324,6 +12772,13 @@
         "number": "plural"
       },
       {
+        "form": "assoprar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "assoprardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -12343,6 +12798,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "assoprar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "assoprado",
@@ -12357,6 +12819,13 @@
         "number": "plural"
       },
       {
+        "form": "assoprar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "assoprardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -12376,6 +12845,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "assoprar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "assoprássemos",
@@ -12892,6 +13368,13 @@
         "number": "plural"
       },
       {
+        "form": "assorear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "assoreardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -12911,6 +13394,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "assorear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "assoreado",
@@ -12925,6 +13415,13 @@
         "number": "plural"
       },
       {
+        "form": "assorear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "assoreardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -12944,6 +13441,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "assorear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "assoreássemos",
@@ -13538,6 +14042,13 @@
         "number": "plural"
       },
       {
+        "form": "assossegar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "assossegardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -13557,6 +14068,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "assossegar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "assossegado",
@@ -13571,6 +14089,13 @@
         "number": "plural"
       },
       {
+        "form": "assossegar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "assossegardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -13590,6 +14115,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "assossegar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "assossegássemos",
@@ -14102,6 +14634,13 @@
         "number": "plural"
       },
       {
+        "form": "assotar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "assotardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -14121,6 +14660,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "assotar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "assotado",
@@ -14135,6 +14681,13 @@
         "number": "plural"
       },
       {
+        "form": "assotar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "assotardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -14154,6 +14707,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "assotar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "assotássemos",
@@ -14616,6 +15176,13 @@
         "number": "plural"
       },
       {
+        "form": "assovinar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "assovinardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -14635,6 +15202,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "assovinar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "assovinado",
@@ -14649,6 +15223,13 @@
         "number": "plural"
       },
       {
+        "form": "assovinar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "assovinardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -14668,6 +15249,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "assovinar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "assovinássemos",
@@ -15452,6 +16040,13 @@
         "number": "plural"
       },
       {
+        "form": "assumir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "assumirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -15471,6 +16066,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "assumir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "assumido",
@@ -15485,6 +16087,13 @@
         "number": "plural"
       },
       {
+        "form": "assumir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "assumirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -15504,6 +16113,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "assumir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "assumíssemos",
@@ -15998,6 +16614,13 @@
         "number": "plural"
       },
       {
+        "form": "assuntar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "assuntardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -16017,6 +16640,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "assuntar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "assuntado",
@@ -16031,6 +16661,13 @@
         "number": "plural"
       },
       {
+        "form": "assuntar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "assuntardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -16050,6 +16687,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "assuntar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "assuntássemos",
@@ -17479,6 +18123,13 @@
         "number": "plural"
       },
       {
+        "form": "assustar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "assustardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -17498,6 +18149,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "assustar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "assustado",
@@ -17512,6 +18170,13 @@
         "number": "plural"
       },
       {
+        "form": "assustar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "assustardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -17531,6 +18196,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "assustar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "assustássemos",
@@ -18946,6 +19618,13 @@
         "number": "plural"
       },
       {
+        "form": "astralizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "astralizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -18965,6 +19644,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "astralizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "astralizado",
@@ -18979,6 +19665,13 @@
         "number": "plural"
       },
       {
+        "form": "astralizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "astralizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -18998,6 +19691,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "astralizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "astralizássemos",
@@ -20175,6 +20875,13 @@
         "number": "plural"
       },
       {
+        "form": "astuciar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "astuciardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -20194,6 +20901,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "astuciar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "astuciado",
@@ -20208,6 +20922,13 @@
         "number": "plural"
       },
       {
+        "form": "astuciar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "astuciardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -20227,6 +20948,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "astuciar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "astuciássemos",
@@ -21656,6 +22384,13 @@
         "number": "plural"
       },
       {
+        "form": "atabalhoar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atabalhoardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -21675,6 +22410,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atabalhoar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atabalhoado",
@@ -21689,6 +22431,13 @@
         "number": "plural"
       },
       {
+        "form": "atabalhoar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atabalhoardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -21708,6 +22457,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atabalhoar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atabalhoássemos",
@@ -22169,6 +22925,13 @@
         "number": "plural"
       },
       {
+        "form": "atabernar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atabernardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -22188,6 +22951,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atabernar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atabernado",
@@ -22202,6 +22972,13 @@
         "number": "plural"
       },
       {
+        "form": "atabernar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atabernardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -22221,6 +22998,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atabernar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atabernássemos",
@@ -23115,6 +23899,13 @@
         "number": "plural"
       },
       {
+        "form": "atacanhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atacanhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -23134,6 +23925,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atacanhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atacanhado",
@@ -23148,6 +23946,13 @@
         "number": "plural"
       },
       {
+        "form": "atacanhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atacanhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -23167,6 +23972,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atacanhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atacanhássemos",
@@ -23782,6 +24594,13 @@
         "number": "plural"
       },
       {
+        "form": "atacar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atacardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -23801,6 +24620,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atacar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atacado",
@@ -23815,6 +24641,13 @@
         "number": "plural"
       },
       {
+        "form": "atacar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atacardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -23834,6 +24667,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atacar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atacássemos",
@@ -24786,6 +25626,13 @@
         "number": "plural"
       },
       {
+        "form": "atafegar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atafegardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -24805,6 +25652,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atafegar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atafegado",
@@ -24819,6 +25673,13 @@
         "number": "plural"
       },
       {
+        "form": "atafegar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atafegardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -24838,6 +25699,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atafegar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atafegássemos",
@@ -25566,6 +26434,13 @@
         "number": "plural"
       },
       {
+        "form": "atafulhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atafulhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -25585,6 +26460,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atafulhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atafulhado",
@@ -25599,6 +26481,13 @@
         "number": "plural"
       },
       {
+        "form": "atafulhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atafulhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -25618,6 +26507,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atafulhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atafulhássemos",
@@ -26201,6 +27097,13 @@
         "number": "plural"
       },
       {
+        "form": "atalaiar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atalaiardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -26220,6 +27123,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atalaiar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atalaiado",
@@ -26234,6 +27144,13 @@
         "number": "plural"
       },
       {
+        "form": "atalaiar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atalaiardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -26253,6 +27170,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atalaiar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atalaiássemos",
@@ -26710,6 +27634,13 @@
         "number": "plural"
       },
       {
+        "form": "atalançar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atalançardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -26729,6 +27660,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atalançar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atalançado",
@@ -26743,6 +27681,13 @@
         "number": "plural"
       },
       {
+        "form": "atalançar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atalançardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -26762,6 +27707,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atalançar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atalançássemos",
@@ -27531,6 +28483,13 @@
         "number": "plural"
       },
       {
+        "form": "atalhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atalhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -27550,6 +28509,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atalhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atalhado",
@@ -27564,6 +28530,13 @@
         "number": "plural"
       },
       {
+        "form": "atalhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atalhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -27583,6 +28556,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atalhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atalhássemos",
@@ -28246,6 +29226,13 @@
         "number": "plural"
       },
       {
+        "form": "atamancar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atamancardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -28265,6 +29252,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atamancar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atamancado",
@@ -28279,6 +29273,13 @@
         "number": "plural"
       },
       {
+        "form": "atamancar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atamancardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -28298,6 +29299,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atamancar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atamancássemos",
@@ -28953,6 +29961,13 @@
         "number": "plural"
       },
       {
+        "form": "atapetar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atapetardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -28972,6 +29987,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atapetar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atapetado",
@@ -28986,6 +30008,13 @@
         "number": "plural"
       },
       {
+        "form": "atapetar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atapetardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -29005,6 +30034,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atapetar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atapetássemos",
@@ -29645,6 +30681,13 @@
         "number": "plural"
       },
       {
+        "form": "atar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -29664,6 +30707,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atado",
@@ -29678,6 +30728,13 @@
         "number": "plural"
       },
       {
+        "form": "atar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -29697,6 +30754,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atássemos",
@@ -30243,6 +31307,13 @@
         "number": "plural"
       },
       {
+        "form": "atarantar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atarantardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -30262,6 +31333,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atarantar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atarantado",
@@ -30276,6 +31354,13 @@
         "number": "plural"
       },
       {
+        "form": "atarantar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atarantardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -30295,6 +31380,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atarantar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atarantássemos",
@@ -30789,6 +31881,13 @@
         "number": "plural"
       },
       {
+        "form": "atardar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atardardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -30808,6 +31907,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atardar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atardado",
@@ -30822,6 +31928,13 @@
         "number": "plural"
       },
       {
+        "form": "atardar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atardardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -30841,6 +31954,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atardar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atardássemos",
@@ -31501,6 +32621,13 @@
         "number": "plural"
       },
       {
+        "form": "atarefar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atarefardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -31520,6 +32647,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atarefar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atarefado",
@@ -31534,6 +32668,13 @@
         "number": "plural"
       },
       {
+        "form": "atarefar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atarefardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -31553,6 +32694,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atarefar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atarefássemos",
@@ -32113,6 +33261,13 @@
         "number": "plural"
       },
       {
+        "form": "atarracar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atarracardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -32132,6 +33287,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atarracar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atarracado",
@@ -32146,6 +33308,13 @@
         "number": "plural"
       },
       {
+        "form": "atarracar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atarracardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -32165,6 +33334,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atarracar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atarracássemos",
@@ -32653,6 +33829,13 @@
         "number": "plural"
       },
       {
+        "form": "atarraxar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atarraxardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -32672,6 +33855,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atarraxar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atarraxado",
@@ -32686,6 +33876,13 @@
         "number": "plural"
       },
       {
+        "form": "atarraxar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atarraxardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -32705,6 +33902,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atarraxar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atarraxássemos",
@@ -33332,6 +34536,13 @@
         "number": "plural"
       },
       {
+        "form": "ataviar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ataviardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -33351,6 +34562,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ataviar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ataviado",
@@ -33365,6 +34583,13 @@
         "number": "plural"
       },
       {
+        "form": "ataviar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ataviardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -33384,6 +34609,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ataviar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ataviássemos",
@@ -33979,6 +35211,13 @@
         "number": "plural"
       },
       {
+        "form": "atazanar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atazanardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -33998,6 +35237,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atazanar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atazanado",
@@ -34012,6 +35258,13 @@
         "number": "plural"
       },
       {
+        "form": "atazanar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atazanardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -34031,6 +35284,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atazanar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atazanássemos",
@@ -34665,6 +35925,13 @@
         "number": "plural"
       },
       {
+        "form": "atear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ateardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -34684,6 +35951,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ateado",
@@ -34698,6 +35972,13 @@
         "number": "plural"
       },
       {
+        "form": "atear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ateardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -34717,6 +35998,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ateássemos",
@@ -35230,6 +36518,13 @@
         "number": "plural"
       },
       {
+        "form": "atediar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atediardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -35249,6 +36544,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atediar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atediado",
@@ -35263,6 +36565,13 @@
         "number": "plural"
       },
       {
+        "form": "atediar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atediardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -35282,6 +36591,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atediar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atediássemos",
@@ -35941,6 +37257,13 @@
         "number": "plural"
       },
       {
+        "form": "atemorizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atemorizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -35960,6 +37283,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atemorizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atemorizado",
@@ -35974,6 +37304,13 @@
         "number": "plural"
       },
       {
+        "form": "atemorizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atemorizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -35993,6 +37330,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atemorizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atemorizássemos",
@@ -36631,6 +37975,13 @@
         "number": "plural"
       },
       {
+        "form": "atempar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atempardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -36650,6 +38001,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atempar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atempado",
@@ -36664,6 +38022,13 @@
         "number": "plural"
       },
       {
+        "form": "atempar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atempardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -36683,6 +38048,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atempar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atempássemos",
@@ -37400,6 +38772,13 @@
         "number": "plural"
       },
       {
+        "form": "atendar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atendardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -37419,6 +38798,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atendar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atendado",
@@ -37433,6 +38819,13 @@
         "number": "plural"
       },
       {
+        "form": "atendar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atendardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -37452,6 +38845,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atendar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atendássemos",
@@ -38034,6 +39434,13 @@
         "number": "plural"
       },
       {
+        "form": "atender",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atenderdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -38053,6 +39460,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atender",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atendido",
@@ -38067,6 +39481,13 @@
         "number": "plural"
       },
       {
+        "form": "atender",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atenderdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -38086,6 +39507,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atender",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atendêssemos",
@@ -39101,6 +40529,13 @@
         "number": "plural"
       },
       {
+        "form": "atentar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atentardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -39120,6 +40555,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atentar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atentado",
@@ -39134,6 +40576,13 @@
         "number": "plural"
       },
       {
+        "form": "atentar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atentardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -39153,6 +40602,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atentar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atentássemos",
@@ -40019,6 +41475,13 @@
         "number": "plural"
       },
       {
+        "form": "atenuar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atenuardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -40038,6 +41501,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atenuar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atenuado",
@@ -40052,6 +41522,13 @@
         "number": "plural"
       },
       {
+        "form": "atenuar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atenuardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -40071,6 +41548,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atenuar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atenuássemos",
@@ -40999,6 +42483,13 @@
         "number": "plural"
       },
       {
+        "form": "ater",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "aterdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -41020,6 +42511,13 @@
         "number": "plural"
       },
       {
+        "form": "ater",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
+      },
+      {
         "form": "atido",
         "mood": "participle",
         "tense": "past"
@@ -41030,6 +42528,13 @@
         "tense": "future",
         "person": "first",
         "number": "plural"
+      },
+      {
+        "form": "ativer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
       },
       {
         "form": "ativerdes",
@@ -41051,6 +42556,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ativer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ativéssemos",
@@ -41944,6 +43456,13 @@
         "number": "plural"
       },
       {
+        "form": "aterraplenar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "aterraplenardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -41963,6 +43482,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "aterraplenar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "aterraplenado",
@@ -41977,6 +43503,13 @@
         "number": "plural"
       },
       {
+        "form": "aterraplenar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "aterraplenardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -41996,6 +43529,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "aterraplenar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "aterraplenássemos",
@@ -42560,6 +44100,13 @@
         "number": "plural"
       },
       {
+        "form": "aterrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "aterrardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -42579,6 +44126,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "aterrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "aterrado",
@@ -42593,6 +44147,13 @@
         "number": "plural"
       },
       {
+        "form": "aterrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "aterrardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -42612,6 +44173,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "aterrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "aterrássemos",
@@ -43171,6 +44739,13 @@
         "number": "plural"
       },
       {
+        "form": "aterroar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "aterroardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -43190,6 +44765,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "aterroar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "aterroado",
@@ -43204,6 +44786,13 @@
         "number": "plural"
       },
       {
+        "form": "aterroar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "aterroardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -43223,6 +44812,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "aterroar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "aterroássemos",
@@ -43869,6 +45465,13 @@
         "number": "plural"
       },
       {
+        "form": "aterrorizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "aterrorizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -43888,6 +45491,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "aterrorizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "aterrorizado",
@@ -43902,6 +45512,13 @@
         "number": "plural"
       },
       {
+        "form": "aterrorizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "aterrorizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -43921,6 +45538,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "aterrorizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "aterrorizássemos",
@@ -44589,6 +46213,13 @@
         "number": "plural"
       },
       {
+        "form": "atestar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atestardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -44608,6 +46239,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atestar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atestado",
@@ -44622,6 +46260,13 @@
         "number": "plural"
       },
       {
+        "form": "atestar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atestardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -44641,6 +46286,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atestar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atestássemos",
@@ -45527,6 +47179,13 @@
         "number": "plural"
       },
       {
+        "form": "atijolar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atijolardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -45546,6 +47205,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atijolar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atijolado",
@@ -45560,6 +47226,13 @@
         "number": "plural"
       },
       {
+        "form": "atijolar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atijolardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -45579,6 +47252,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atijolar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atijolássemos",
@@ -46310,6 +47990,13 @@
         "number": "plural"
       },
       {
+        "form": "atinar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atinardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -46329,6 +48016,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atinar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atinado",
@@ -46343,6 +48037,13 @@
         "number": "plural"
       },
       {
+        "form": "atinar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atinardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -46362,6 +48063,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atinar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atinássemos",
@@ -47093,6 +48801,13 @@
         "number": "plural"
       },
       {
+        "form": "atingir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atingirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -47112,6 +48827,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atingir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atingido",
@@ -47126,6 +48848,13 @@
         "number": "plural"
       },
       {
+        "form": "atingir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atingirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -47145,6 +48874,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atingir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atingíssemos",
@@ -47754,6 +49490,13 @@
         "number": "plural"
       },
       {
+        "form": "atintar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atintardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -47773,6 +49516,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atintar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atintado",
@@ -47787,6 +49537,13 @@
         "number": "plural"
       },
       {
+        "form": "atintar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atintardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -47806,6 +49563,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atintar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atintássemos",
@@ -48501,6 +50265,13 @@
         "number": "plural"
       },
       {
+        "form": "atirar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atirardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -48520,6 +50291,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atirar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atirado",
@@ -48534,6 +50312,13 @@
         "number": "plural"
       },
       {
+        "form": "atirar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atirardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -48553,6 +50338,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atirar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atirássemos",
@@ -49281,6 +51073,13 @@
         "number": "plural"
       },
       {
+        "form": "ativar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ativardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -49300,6 +51099,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ativar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ativado",
@@ -49314,6 +51120,13 @@
         "number": "plural"
       },
       {
+        "form": "ativar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ativardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -49333,6 +51146,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ativar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ativássemos",
@@ -50734,6 +52554,13 @@
         "number": "plural"
       },
       {
+        "form": "atiçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atiçardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -50753,6 +52580,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atiçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atiçado",
@@ -50767,6 +52601,13 @@
         "number": "plural"
       },
       {
+        "form": "atiçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atiçardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -50786,6 +52627,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atiçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atiçássemos",
@@ -51298,6 +53146,13 @@
         "number": "plural"
       },
       {
+        "form": "atiçoar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atiçoardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -51317,6 +53172,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atiçoar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atiçoado",
@@ -51331,6 +53193,13 @@
         "number": "plural"
       },
       {
+        "form": "atiçoar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atiçoardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -51350,6 +53219,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atiçoar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atiçoássemos",
@@ -52573,6 +54449,13 @@
         "number": "plural"
       },
       {
+        "form": "atoalhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atoalhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -52592,6 +54475,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atoalhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atoalhado",
@@ -52606,6 +54496,13 @@
         "number": "plural"
       },
       {
+        "form": "atoalhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atoalhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -52625,6 +54522,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atoalhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atoalhássemos",
@@ -53389,6 +55293,13 @@
         "number": "plural"
       },
       {
+        "form": "atolambar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atolambardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -53408,6 +55319,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atolambar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atolambado",
@@ -53422,6 +55340,13 @@
         "number": "plural"
       },
       {
+        "form": "atolambar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atolambardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -53441,6 +55366,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atolambar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atolambássemos",
@@ -53938,6 +55870,13 @@
         "number": "plural"
       },
       {
+        "form": "atolar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atolardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -53957,6 +55896,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atolar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atolado",
@@ -53971,6 +55917,13 @@
         "number": "plural"
       },
       {
+        "form": "atolar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atolardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -53990,6 +55943,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atolar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atolássemos",
@@ -54527,6 +56487,13 @@
         "number": "plural"
       },
       {
+        "form": "atoleimar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atoleimardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -54546,6 +56513,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atoleimar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atoleimado",
@@ -54560,6 +56534,13 @@
         "number": "plural"
       },
       {
+        "form": "atoleimar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atoleimardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -54579,6 +56560,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atoleimar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atoleimássemos",
@@ -55264,6 +57252,13 @@
         "number": "plural"
       },
       {
+        "form": "atomatar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atomatardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -55283,6 +57278,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atomatar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atomatado",
@@ -55297,6 +57299,13 @@
         "number": "plural"
       },
       {
+        "form": "atomatar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atomatardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -55316,6 +57325,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atomatar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atomatássemos",
@@ -55867,6 +57883,13 @@
         "number": "plural"
       },
       {
+        "form": "atombar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atombardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -55886,6 +57909,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atombar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atombado",
@@ -55900,6 +57930,13 @@
         "number": "plural"
       },
       {
+        "form": "atombar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atombardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -55919,6 +57956,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atombar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atombássemos",
@@ -56604,6 +58648,13 @@
         "number": "plural"
       },
       {
+        "form": "atomizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atomizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -56623,6 +58674,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atomizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atomizado",
@@ -56637,6 +58695,13 @@
         "number": "plural"
       },
       {
+        "form": "atomizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atomizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -56656,6 +58721,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atomizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atomizássemos",
@@ -57170,6 +59242,13 @@
         "number": "plural"
       },
       {
+        "form": "atonar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atonardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -57189,6 +59268,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atonar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atonado",
@@ -57203,6 +59289,13 @@
         "number": "plural"
       },
       {
+        "form": "atonar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atonardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -57222,6 +59315,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atonar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atonássemos",
@@ -57754,6 +59854,13 @@
         "number": "plural"
       },
       {
+        "form": "atoniar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atoniardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -57773,6 +59880,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atoniar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atoniado",
@@ -57787,6 +59901,13 @@
         "number": "plural"
       },
       {
+        "form": "atoniar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atoniardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -57806,6 +59927,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atoniar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atoniássemos",
@@ -58291,6 +60419,13 @@
         "number": "plural"
       },
       {
+        "form": "atontar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atontardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -58310,6 +60445,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atontar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atontado",
@@ -58324,6 +60466,13 @@
         "number": "plural"
       },
       {
+        "form": "atontar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atontardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -58343,6 +60492,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atontar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atontássemos",
@@ -58807,6 +60963,13 @@
         "number": "plural"
       },
       {
+        "form": "atontear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atonteardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -58826,6 +60989,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atontear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atonteado",
@@ -58840,6 +61010,13 @@
         "number": "plural"
       },
       {
+        "form": "atontear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atonteardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -58859,6 +61036,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atontear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atonteássemos",
@@ -59548,6 +61732,13 @@
         "number": "plural"
       },
       {
+        "form": "atorar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atorardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -59567,6 +61758,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atorar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atorado",
@@ -59581,6 +61779,13 @@
         "number": "plural"
       },
       {
+        "form": "atorar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atorardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -59600,6 +61805,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atorar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atorássemos",
@@ -60531,6 +62743,13 @@
         "number": "plural"
       },
       {
+        "form": "atordoar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atordoardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -60550,6 +62769,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atordoar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atordoado",
@@ -60564,6 +62790,13 @@
         "number": "plural"
       },
       {
+        "form": "atordoar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atordoardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -60583,6 +62816,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atordoar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atordoássemos",
@@ -61483,6 +63723,13 @@
         "number": "plural"
       },
       {
+        "form": "atormentar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atormentardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -61502,6 +63749,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atormentar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atormentado",
@@ -61516,6 +63770,13 @@
         "number": "plural"
       },
       {
+        "form": "atormentar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atormentardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -61535,6 +63796,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atormentar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atormentássemos",
@@ -62002,6 +64270,13 @@
         "number": "plural"
       },
       {
+        "form": "atoucinhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atoucinhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -62021,6 +64296,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atoucinhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atoucinhado",
@@ -62035,6 +64317,13 @@
         "number": "plural"
       },
       {
+        "form": "atoucinhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atoucinhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -62054,6 +64343,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atoucinhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atoucinhássemos",
@@ -62538,6 +64834,13 @@
         "number": "plural"
       },
       {
+        "form": "atoxicar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atoxicardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -62557,6 +64860,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atoxicar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atoxicado",
@@ -62571,6 +64881,13 @@
         "number": "plural"
       },
       {
+        "form": "atoxicar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atoxicardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -62590,6 +64907,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atoxicar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atoxicássemos",
@@ -63181,6 +65505,13 @@
         "number": "plural"
       },
       {
+        "form": "atracar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atracardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -63200,6 +65531,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atracar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atracado",
@@ -63214,6 +65552,13 @@
         "number": "plural"
       },
       {
+        "form": "atracar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atracardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -63233,6 +65578,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atracar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atracássemos",
@@ -63981,6 +66333,13 @@
         "number": "plural"
       },
       {
+        "form": "atrair",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atrairdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -64000,6 +66359,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atrair",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atraído",
@@ -64014,6 +66380,13 @@
         "number": "plural"
       },
       {
+        "form": "atrair",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atrairdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -64033,6 +66406,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atrair",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atraíssemos",
@@ -64687,6 +67067,13 @@
         "number": "plural"
       },
       {
+        "form": "atraiçoar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atraiçoardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -64706,6 +67093,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atraiçoar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atraiçoado",
@@ -64720,6 +67114,13 @@
         "number": "plural"
       },
       {
+        "form": "atraiçoar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atraiçoardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -64739,6 +67140,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atraiçoar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atraiçoássemos",
@@ -65308,6 +67716,13 @@
         "number": "plural"
       },
       {
+        "form": "atrancar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atrancardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -65327,6 +67742,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atrancar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atrancado",
@@ -65341,6 +67763,13 @@
         "number": "plural"
       },
       {
+        "form": "atrancar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atrancardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -65360,6 +67789,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atrancar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atrancássemos",
@@ -66080,6 +68516,13 @@
         "number": "plural"
       },
       {
+        "form": "atrapalhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atrapalhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -66099,6 +68542,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atrapalhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atrapalhado",
@@ -66113,6 +68563,13 @@
         "number": "plural"
       },
       {
+        "form": "atrapalhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atrapalhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -66132,6 +68589,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atrapalhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atrapalhássemos",
@@ -67038,6 +69502,13 @@
         "number": "plural"
       },
       {
+        "form": "atrasar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atrasardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -67057,6 +69528,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atrasar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atrasado",
@@ -67071,6 +69549,13 @@
         "number": "plural"
       },
       {
+        "form": "atrasar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atrasardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -67090,6 +69575,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atrasar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atrasássemos",
@@ -68118,6 +70610,13 @@
         "number": "plural"
       },
       {
+        "form": "atravancar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atravancardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -68137,6 +70636,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atravancar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atravancado",
@@ -68151,6 +70657,13 @@
         "number": "plural"
       },
       {
+        "form": "atravancar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atravancardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -68170,6 +70683,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atravancar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atravancássemos",
@@ -69137,6 +71657,13 @@
         "number": "plural"
       },
       {
+        "form": "atravessar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atravessardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -69156,6 +71683,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atravessar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atravessado",
@@ -69170,6 +71704,13 @@
         "number": "plural"
       },
       {
+        "form": "atravessar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atravessardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -69189,6 +71730,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atravessar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atravessássemos",
@@ -70195,6 +72743,13 @@
         "number": "plural"
       },
       {
+        "form": "atrelar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atrelardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -70214,6 +72769,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atrelar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atrelado",
@@ -70228,6 +72790,13 @@
         "number": "plural"
       },
       {
+        "form": "atrelar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atrelardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -70247,6 +72816,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atrelar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atrelássemos",
@@ -70714,6 +73290,13 @@
         "number": "plural"
       },
       {
+        "form": "atrepar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atrepardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -70733,6 +73316,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atrepar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atrepado",
@@ -70747,6 +73337,13 @@
         "number": "plural"
       },
       {
+        "form": "atrepar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atrepardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -70766,6 +73363,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atrepar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atrepássemos",
@@ -72079,6 +74683,13 @@
         "number": "plural"
       },
       {
+        "form": "atribuir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atribuirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -72098,6 +74709,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atribuir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atribuído",
@@ -72112,6 +74730,13 @@
         "number": "plural"
       },
       {
+        "form": "atribuir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atribuirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -72131,6 +74756,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atribuir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atribuíssemos",
@@ -72758,6 +75390,13 @@
         "number": "plural"
       },
       {
+        "form": "atribular",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atribulardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -72777,6 +75416,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atribular",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atribulado",
@@ -72791,6 +75437,13 @@
         "number": "plural"
       },
       {
+        "form": "atribular",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atribulardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -72810,6 +75463,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atribular",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atribulássemos",
@@ -73342,6 +76002,13 @@
         "number": "plural"
       },
       {
+        "form": "atributar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atributardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -73361,6 +76028,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atributar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atributado",
@@ -73375,6 +76049,13 @@
         "number": "plural"
       },
       {
+        "form": "atributar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atributardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -73394,6 +76075,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atributar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atributássemos",
@@ -74255,6 +76943,13 @@
         "number": "plural"
       },
       {
+        "form": "atrincheirar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atrincheirardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -74274,6 +76969,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atrincheirar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atrincheirado",
@@ -74288,6 +76990,13 @@
         "number": "plural"
       },
       {
+        "form": "atrincheirar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atrincheirardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -74307,6 +77016,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atrincheirar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atrincheirássemos",
@@ -75127,6 +77843,13 @@
         "number": "plural"
       },
       {
+        "form": "atroar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atroardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -75146,6 +77869,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atroar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atroado",
@@ -75160,6 +77890,13 @@
         "number": "plural"
       },
       {
+        "form": "atroar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atroardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -75179,6 +77916,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atroar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atroássemos",
@@ -75852,6 +78596,13 @@
         "number": "plural"
       },
       {
+        "form": "atrofiar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atrofiardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -75871,6 +78622,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atrofiar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atrofiado",
@@ -75885,6 +78643,13 @@
         "number": "plural"
       },
       {
+        "form": "atrofiar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atrofiardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -75904,6 +78669,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atrofiar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atrofiássemos",
@@ -76415,6 +79187,13 @@
         "number": "plural"
       },
       {
+        "form": "atropar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atropardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -76434,6 +79213,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atropar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atropado",
@@ -76448,6 +79234,13 @@
         "number": "plural"
       },
       {
+        "form": "atropar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atropardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -76467,6 +79260,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atropar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atropássemos",
@@ -77267,6 +80067,13 @@
         "number": "plural"
       },
       {
+        "form": "atropelar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atropelardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -77286,6 +80093,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atropelar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atropelado",
@@ -77300,6 +80114,13 @@
         "number": "plural"
       },
       {
+        "form": "atropelar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atropelardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -77319,6 +80140,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atropelar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atropelássemos",
@@ -77930,6 +80758,13 @@
         "number": "plural"
       },
       {
+        "form": "atroçoar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atroçoardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -77949,6 +80784,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atroçoar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atroçoado",
@@ -77963,6 +80805,13 @@
         "number": "plural"
       },
       {
+        "form": "atroçoar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atroçoardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -77982,6 +80831,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atroçoar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atroçoássemos",
@@ -79082,6 +81938,13 @@
         "number": "plural"
       },
       {
+        "form": "atualizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atualizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -79101,6 +81964,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atualizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atualizado",
@@ -79115,6 +81985,13 @@
         "number": "plural"
       },
       {
+        "form": "atualizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atualizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -79134,6 +82011,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atualizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atualizássemos",
@@ -79962,6 +82846,13 @@
         "number": "plural"
       },
       {
+        "form": "atuar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atuardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -79981,6 +82872,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atuar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atuado",
@@ -79995,6 +82893,13 @@
         "number": "plural"
       },
       {
+        "form": "atuar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atuardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -80014,6 +82919,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atuar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atuássemos",
@@ -80524,6 +83436,13 @@
         "number": "plural"
       },
       {
+        "form": "atuir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atuirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -80543,6 +83462,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atuir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atuído",
@@ -80557,6 +83483,13 @@
         "number": "plural"
       },
       {
+        "form": "atuir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atuirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -80576,6 +83509,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atuir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atuíssemos",
@@ -81162,6 +84102,13 @@
         "number": "plural"
       },
       {
+        "form": "atulhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atulhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -81181,6 +84128,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atulhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atulhado",
@@ -81195,6 +84149,13 @@
         "number": "plural"
       },
       {
+        "form": "atulhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atulhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -81214,6 +84175,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atulhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atulhássemos",
@@ -81799,6 +84767,13 @@
         "number": "plural"
       },
       {
+        "form": "atumultuar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atumultuardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -81818,6 +84793,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atumultuar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atumultuado",
@@ -81832,6 +84814,13 @@
         "number": "plural"
       },
       {
+        "form": "atumultuar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "atumultuardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -81851,6 +84840,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "atumultuar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "atumultuássemos",

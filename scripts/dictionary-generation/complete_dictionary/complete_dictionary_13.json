@@ -471,6 +471,13 @@
         "number": "plural"
       },
       {
+        "form": "açambarcar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "açambarcardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -490,6 +497,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "açambarcar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "açambarcado",
@@ -504,6 +518,13 @@
         "number": "plural"
       },
       {
+        "form": "açambarcar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "açambarcardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -523,6 +544,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "açambarcar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "açambarcássemos",
@@ -1156,6 +1184,13 @@
         "number": "plural"
       },
       {
+        "form": "açoitar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "açoitardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -1175,6 +1210,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "açoitar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "açoitado",
@@ -1189,6 +1231,13 @@
         "number": "plural"
       },
       {
+        "form": "açoitar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "açoitardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -1208,6 +1257,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "açoitar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "açoitássemos",
@@ -1899,6 +1955,13 @@
         "number": "plural"
       },
       {
+        "form": "açorar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "açorardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -1918,6 +1981,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "açorar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "açorado",
@@ -1932,6 +2002,13 @@
         "number": "plural"
       },
       {
+        "form": "açorar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "açorardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -1951,6 +2028,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "açorar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "açorássemos",
@@ -2924,6 +3008,13 @@
         "number": "plural"
       },
       {
+        "form": "açoutar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "açoutardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -2943,6 +3034,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "açoutar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "açoutado",
@@ -2957,6 +3055,13 @@
         "number": "plural"
       },
       {
+        "form": "açoutar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "açoutardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -2976,6 +3081,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "açoutar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "açoutássemos",
@@ -3716,6 +3828,13 @@
         "number": "plural"
       },
       {
+        "form": "açucarar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "açucarardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -3735,6 +3854,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "açucarar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "açucarado",
@@ -3749,6 +3875,13 @@
         "number": "plural"
       },
       {
+        "form": "açucarar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "açucarardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -3768,6 +3901,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "açucarar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "açucarássemos",
@@ -4562,6 +4702,13 @@
         "number": "plural"
       },
       {
+        "form": "açudar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "açudardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -4581,6 +4728,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "açudar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "açudado",
@@ -4595,6 +4749,13 @@
         "number": "plural"
       },
       {
+        "form": "açudar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "açudardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -4614,6 +4775,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "açudar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "açudássemos",
@@ -6005,6 +6173,13 @@
         "number": "plural"
       },
       {
+        "form": "babar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "babardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -6024,6 +6199,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "babar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "babado",
@@ -6038,6 +6220,13 @@
         "number": "plural"
       },
       {
+        "form": "babar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "babardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -6057,6 +6246,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "babar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "babássemos",
@@ -7277,6 +7473,13 @@
         "number": "plural"
       },
       {
+        "form": "babujar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "babujardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -7296,6 +7499,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "babujar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "babujado",
@@ -7310,6 +7520,13 @@
         "number": "plural"
       },
       {
+        "form": "babujar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "babujardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -7329,6 +7546,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "babujar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "babujássemos",
@@ -8956,6 +9180,13 @@
         "number": "plural"
       },
       {
+        "form": "bacanalizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "bacanalizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -8975,6 +9206,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "bacanalizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "bacanalizado",
@@ -8989,6 +9227,13 @@
         "number": "plural"
       },
       {
+        "form": "bacanalizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "bacanalizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -9008,6 +9253,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "bacanalizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "bacanalizássemos",
@@ -9526,6 +9778,13 @@
         "number": "plural"
       },
       {
+        "form": "bacelar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "bacelardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -9545,6 +9804,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "bacelar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "bacelado",
@@ -9559,6 +9825,13 @@
         "number": "plural"
       },
       {
+        "form": "bacelar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "bacelardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -9578,6 +9851,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "bacelar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "bacelássemos",
@@ -10349,6 +10629,13 @@
         "number": "plural"
       },
       {
+        "form": "bacharelar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "bacharelardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -10368,6 +10655,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "bacharelar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "bacharelado",
@@ -10382,6 +10676,13 @@
         "number": "plural"
       },
       {
+        "form": "bacharelar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "bacharelardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -10401,6 +10702,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "bacharelar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "bacharelássemos",
@@ -10920,6 +11228,13 @@
         "number": "plural"
       },
       {
+        "form": "bachicar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "bachicardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -10939,6 +11254,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "bachicar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "bachicado",
@@ -10953,6 +11275,13 @@
         "number": "plural"
       },
       {
+        "form": "bachicar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "bachicardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -10972,6 +11301,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "bachicar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "bachicássemos",
@@ -11647,6 +11983,13 @@
         "number": "plural"
       },
       {
+        "form": "bacilizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "bacilizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -11666,6 +12009,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "bacilizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "bacilizado",
@@ -11680,6 +12030,13 @@
         "number": "plural"
       },
       {
+        "form": "bacilizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "bacilizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -11699,6 +12056,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "bacilizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "bacilizássemos",
@@ -13056,6 +13420,13 @@
         "number": "plural"
       },
       {
+        "form": "badalar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "badalardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -13075,6 +13446,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "badalar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "badalado",
@@ -13089,6 +13467,13 @@
         "number": "plural"
       },
       {
+        "form": "badalar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "badalardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -13108,6 +13493,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "badalar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "badalássemos",
@@ -13569,6 +13961,13 @@
         "number": "plural"
       },
       {
+        "form": "badalejar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "badalejardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -13588,6 +13987,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "badalejar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "badalejado",
@@ -13602,6 +14008,13 @@
         "number": "plural"
       },
       {
+        "form": "badalejar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "badalejardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -13621,6 +14034,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "badalejar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "badalejássemos",
@@ -14568,6 +14988,13 @@
         "number": "plural"
       },
       {
+        "form": "badanar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "badanardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -14587,6 +15014,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "badanar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "badanado",
@@ -14601,6 +15035,13 @@
         "number": "plural"
       },
       {
+        "form": "badanar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "badanardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -14620,6 +15061,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "badanar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "badanássemos",
@@ -15273,6 +15721,13 @@
         "number": "plural"
       },
       {
+        "form": "bafar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "bafardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -15292,6 +15747,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "bafar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "bafado",
@@ -15306,6 +15768,13 @@
         "number": "plural"
       },
       {
+        "form": "bafar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "bafardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -15325,6 +15794,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "bafar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "bafássemos",
@@ -15886,6 +16362,13 @@
         "number": "plural"
       },
       {
+        "form": "bafejar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "bafejardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -15905,6 +16388,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "bafejar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "bafejado",
@@ -15919,6 +16409,13 @@
         "number": "plural"
       },
       {
+        "form": "bafejar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "bafejardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -15938,6 +16435,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "bafejar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "bafejássemos",
@@ -16750,6 +17254,13 @@
         "number": "plural"
       },
       {
+        "form": "baforar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "baforardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -16769,6 +17280,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "baforar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "baforado",
@@ -16783,6 +17301,13 @@
         "number": "plural"
       },
       {
+        "form": "baforar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "baforardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -16802,6 +17327,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "baforar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "baforássemos",
@@ -17926,6 +18458,13 @@
         "number": "plural"
       },
       {
+        "form": "bagar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "bagardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -17945,6 +18484,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "bagar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "bagado",
@@ -17959,6 +18505,13 @@
         "number": "plural"
       },
       {
+        "form": "bagar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "bagardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -17978,6 +18531,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "bagar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "bagássemos",
@@ -19373,6 +19933,13 @@
         "number": "plural"
       },
       {
+        "form": "bagunçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "bagunçardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -19392,6 +19959,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "bagunçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "bagunçado",
@@ -19406,6 +19980,13 @@
         "number": "plural"
       },
       {
+        "form": "bagunçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "bagunçardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -19425,6 +20006,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "bagunçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "bagunçássemos",
@@ -20279,6 +20867,13 @@
         "number": "plural"
       },
       {
+        "form": "bailar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "bailardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -20298,6 +20893,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "bailar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "bailado",
@@ -20312,6 +20914,13 @@
         "number": "plural"
       },
       {
+        "form": "bailar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "bailardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -20331,6 +20940,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "bailar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "bailássemos",
@@ -20860,6 +21476,13 @@
         "number": "plural"
       },
       {
+        "form": "bailarinar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "bailarinardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -20879,6 +21502,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "bailarinar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "bailarinado",
@@ -20893,6 +21523,13 @@
         "number": "plural"
       },
       {
+        "form": "bailarinar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "bailarinardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -20912,6 +21549,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "bailarinar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "bailarinássemos",
@@ -21825,6 +22469,13 @@
         "number": "plural"
       },
       {
+        "form": "bainhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "bainhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -21844,6 +22495,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "bainhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "bainhado",
@@ -21858,6 +22516,13 @@
         "number": "plural"
       },
       {
+        "form": "bainhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "bainhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -21877,6 +22542,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "bainhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "bainhássemos",
@@ -23322,6 +23994,13 @@
         "number": "plural"
       },
       {
+        "form": "baixar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "baixardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -23341,6 +24020,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "baixar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "baixado",
@@ -23355,6 +24041,13 @@
         "number": "plural"
       },
       {
+        "form": "baixar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "baixardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -23374,6 +24067,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "baixar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "baixássemos",
@@ -25132,6 +25832,13 @@
         "number": "plural"
       },
       {
+        "form": "bajular",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "bajulardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -25151,6 +25858,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "bajular",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "bajulado",
@@ -25165,6 +25879,13 @@
         "number": "plural"
       },
       {
+        "form": "bajular",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "bajulardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -25184,6 +25905,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "bajular",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "bajulássemos",
@@ -26428,6 +27156,13 @@
         "number": "plural"
       },
       {
+        "form": "balancear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "balanceardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -26447,6 +27182,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "balancear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "balanceado",
@@ -26461,6 +27203,13 @@
         "number": "plural"
       },
       {
+        "form": "balancear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "balanceardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -26480,6 +27229,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "balancear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "balanceássemos",
@@ -27495,6 +28251,13 @@
         "number": "plural"
       },
       {
+        "form": "balançar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "balançardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -27514,6 +28277,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "balançar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "balançado",
@@ -27528,6 +28298,13 @@
         "number": "plural"
       },
       {
+        "form": "balançar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "balançardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -27547,6 +28324,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "balançar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "balançássemos",
@@ -28152,6 +28936,13 @@
         "number": "plural"
       },
       {
+        "form": "balar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "balardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -28171,6 +28962,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "balar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "balado",
@@ -28185,6 +28983,13 @@
         "number": "plural"
       },
       {
+        "form": "balar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "balardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -28204,6 +29009,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "balar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "balássemos",
@@ -28962,6 +29774,13 @@
         "number": "plural"
       },
       {
+        "form": "balbuciar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "balbuciardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -28981,6 +29800,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "balbuciar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "balbuciado",
@@ -28995,6 +29821,13 @@
         "number": "plural"
       },
       {
+        "form": "balbuciar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "balbuciardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -29014,6 +29847,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "balbuciar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "balbuciássemos",
@@ -29611,6 +30451,13 @@
         "number": "plural"
       },
       {
+        "form": "balburdiar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "balburdiardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -29630,6 +30477,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "balburdiar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "balburdiado",
@@ -29644,6 +30498,13 @@
         "number": "plural"
       },
       {
+        "form": "balburdiar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "balburdiardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -29663,6 +30524,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "balburdiar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "balburdiássemos",
@@ -30593,6 +31461,13 @@
         "number": "plural"
       },
       {
+        "form": "baldar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "baldardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -30612,6 +31487,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "baldar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "baldado",
@@ -30626,6 +31508,13 @@
         "number": "plural"
       },
       {
+        "form": "baldar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "baldardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -30645,6 +31534,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "baldar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "baldássemos",
@@ -31410,6 +32306,13 @@
         "number": "plural"
       },
       {
+        "form": "baldear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "baldeardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -31429,6 +32332,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "baldear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "baldeado",
@@ -31443,6 +32353,13 @@
         "number": "plural"
       },
       {
+        "form": "baldear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "baldeardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -31462,6 +32379,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "baldear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "baldeássemos",
@@ -32380,6 +33304,13 @@
         "number": "plural"
       },
       {
+        "form": "baldrocar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "baldrocardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -32399,6 +33330,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "baldrocar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "baldrocado",
@@ -32413,6 +33351,13 @@
         "number": "plural"
       },
       {
+        "form": "baldrocar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "baldrocardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -32432,6 +33377,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "baldrocar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "baldrocássemos",
@@ -33095,6 +34047,13 @@
         "number": "plural"
       },
       {
+        "form": "balear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "baleardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -33114,6 +34073,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "balear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "baleado",
@@ -33128,6 +34094,13 @@
         "number": "plural"
       },
       {
+        "form": "balear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "baleardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -33147,6 +34120,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "balear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "baleássemos",
@@ -34246,6 +35226,13 @@
         "number": "plural"
       },
       {
+        "form": "balir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "balirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -34265,6 +35252,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "balir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "balido",
@@ -34279,6 +35273,13 @@
         "number": "plural"
       },
       {
+        "form": "balir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "balirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -34298,6 +35299,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "balir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "balíssemos",
@@ -35087,6 +36095,13 @@
         "number": "plural"
       },
       {
+        "form": "balizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "balizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -35106,6 +36121,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "balizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "balizado",
@@ -35120,6 +36142,13 @@
         "number": "plural"
       },
       {
+        "form": "balizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "balizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -35139,6 +36168,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "balizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "balizássemos",
@@ -35686,6 +36722,13 @@
         "number": "plural"
       },
       {
+        "form": "balnear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "balneardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -35705,6 +36748,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "balnear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "balneado",
@@ -35719,6 +36769,13 @@
         "number": "plural"
       },
       {
+        "form": "balnear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "balneardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -35738,6 +36795,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "balnear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "balneássemos",
@@ -36646,6 +37710,13 @@
         "number": "plural"
       },
       {
+        "form": "baloiçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "baloiçardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -36665,6 +37736,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "baloiçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "baloiçado",
@@ -36679,6 +37757,13 @@
         "number": "plural"
       },
       {
+        "form": "baloiçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "baloiçardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -36698,6 +37783,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "baloiçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "baloiçássemos",
@@ -37358,6 +38450,13 @@
         "number": "plural"
       },
       {
+        "form": "balouçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "balouçardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -37377,6 +38476,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "balouçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "balouçado",
@@ -37391,6 +38497,13 @@
         "number": "plural"
       },
       {
+        "form": "balouçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "balouçardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -37410,6 +38523,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "balouçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "balouçássemos",
@@ -38098,6 +39218,13 @@
         "number": "plural"
       },
       {
+        "form": "balsamar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "balsamardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -38117,6 +39244,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "balsamar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "balsamado",
@@ -38131,6 +39265,13 @@
         "number": "plural"
       },
       {
+        "form": "balsamar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "balsamardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -38150,6 +39291,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "balsamar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "balsamássemos",
@@ -38620,6 +39768,13 @@
         "number": "plural"
       },
       {
+        "form": "balsamizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "balsamizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -38639,6 +39794,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "balsamizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "balsamizado",
@@ -38653,6 +39815,13 @@
         "number": "plural"
       },
       {
+        "form": "balsamizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "balsamizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -38672,6 +39841,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "balsamizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "balsamizássemos",
@@ -40092,6 +41268,13 @@
         "number": "plural"
       },
       {
+        "form": "bambalear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "bambaleardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -40111,6 +41294,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "bambalear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "bambaleado",
@@ -40125,6 +41315,13 @@
         "number": "plural"
       },
       {
+        "form": "bambalear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "bambaleardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -40144,6 +41341,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "bambalear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "bambaleássemos",
@@ -40615,6 +41819,13 @@
         "number": "plural"
       },
       {
+        "form": "bambar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "bambardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -40634,6 +41845,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "bambar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "bambado",
@@ -40648,6 +41866,13 @@
         "number": "plural"
       },
       {
+        "form": "bambar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "bambardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -40667,6 +41892,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "bambar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "bambássemos",
@@ -41130,6 +42362,13 @@
         "number": "plural"
       },
       {
+        "form": "bambear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "bambeardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -41149,6 +42388,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "bambear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "bambeado",
@@ -41163,6 +42409,13 @@
         "number": "plural"
       },
       {
+        "form": "bambear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "bambeardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -41182,6 +42435,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "bambear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "bambeássemos",
@@ -41677,6 +42937,13 @@
         "number": "plural"
       },
       {
+        "form": "bambinar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "bambinardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -41696,6 +42963,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "bambinar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "bambinado",
@@ -41710,6 +42984,13 @@
         "number": "plural"
       },
       {
+        "form": "bambinar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "bambinardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -41729,6 +43010,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "bambinar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "bambinássemos",
@@ -42365,6 +43653,13 @@
         "number": "plural"
       },
       {
+        "form": "bambolear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "bamboleardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -42384,6 +43679,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "bambolear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "bamboleado",
@@ -42398,6 +43700,13 @@
         "number": "plural"
       },
       {
+        "form": "bambolear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "bamboleardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -42417,6 +43726,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "bambolear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "bamboleássemos",
@@ -43184,6 +44500,13 @@
         "number": "plural"
       },
       {
+        "form": "banalizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "banalizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -43203,6 +44526,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "banalizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "banalizado",
@@ -43217,6 +44547,13 @@
         "number": "plural"
       },
       {
+        "form": "banalizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "banalizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -43236,6 +44573,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "banalizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "banalizássemos",
@@ -44456,6 +45800,13 @@
         "number": "plural"
       },
       {
+        "form": "bancar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "bancardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -44475,6 +45826,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "bancar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "bancado",
@@ -44489,6 +45847,13 @@
         "number": "plural"
       },
       {
+        "form": "bancar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "bancardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -44508,6 +45873,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "bancar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "bancássemos",
@@ -45908,6 +47280,13 @@
         "number": "plural"
       },
       {
+        "form": "bandar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "bandardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -45927,6 +47306,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "bandar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "bandado",
@@ -45941,6 +47327,13 @@
         "number": "plural"
       },
       {
+        "form": "bandar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "bandardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -45960,6 +47353,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "bandar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "bandássemos",
@@ -46421,6 +47821,13 @@
         "number": "plural"
       },
       {
+        "form": "bandarilhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "bandarilhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -46440,6 +47847,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "bandarilhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "bandarilhado",
@@ -46454,6 +47868,13 @@
         "number": "plural"
       },
       {
+        "form": "bandarilhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "bandarilhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -46473,6 +47894,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "bandarilhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "bandarilhássemos",
@@ -46958,6 +48386,13 @@
         "number": "plural"
       },
       {
+        "form": "bandear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "bandeardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -46977,6 +48412,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "bandear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "bandeado",
@@ -46991,6 +48433,13 @@
         "number": "plural"
       },
       {
+        "form": "bandear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "bandeardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -47010,6 +48459,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "bandear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "bandeássemos",
@@ -48057,6 +49513,13 @@
         "number": "plural"
       },
       {
+        "form": "bandeirar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "bandeirardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -48076,6 +49539,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "bandeirar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "bandeirado",
@@ -48090,6 +49560,13 @@
         "number": "plural"
       },
       {
+        "form": "bandeirar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "bandeirardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -48109,6 +49586,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "bandeirar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "bandeirássemos",
@@ -48856,6 +50340,13 @@
         "number": "plural"
       },
       {
+        "form": "bandejar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "bandejardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -48875,6 +50366,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "bandejar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "bandejado",
@@ -48889,6 +50387,13 @@
         "number": "plural"
       },
       {
+        "form": "bandejar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "bandejardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -48908,6 +50413,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "bandejar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "bandejássemos",
@@ -50355,6 +51867,13 @@
         "number": "plural"
       },
       {
+        "form": "bandolear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "bandoleardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -50374,6 +51893,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "bandolear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "bandoleado",
@@ -50388,6 +51914,13 @@
         "number": "plural"
       },
       {
+        "form": "bandolear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "bandoleardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -50407,6 +51940,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "bandolear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "bandoleássemos",
@@ -51565,6 +53105,13 @@
         "number": "plural"
       },
       {
+        "form": "banhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "banhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -51584,6 +53131,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "banhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "banhado",
@@ -51598,6 +53152,13 @@
         "number": "plural"
       },
       {
+        "form": "banhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "banhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -51617,6 +53178,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "banhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "banhássemos",
@@ -52905,6 +54473,13 @@
         "number": "plural"
       },
       {
+        "form": "banir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "banirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -52924,6 +54499,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "banir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "banido",
@@ -52938,6 +54520,13 @@
         "number": "plural"
       },
       {
+        "form": "banir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "banirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -52957,6 +54546,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "banir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "baníssemos",
@@ -53718,6 +55314,13 @@
         "number": "plural"
       },
       {
+        "form": "banquetear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "banqueteardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -53737,6 +55340,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "banquetear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "banqueteado",
@@ -53751,6 +55361,13 @@
         "number": "plural"
       },
       {
+        "form": "banquetear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "banqueteardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -53770,6 +55387,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "banquetear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "banqueteássemos",
@@ -54629,6 +56253,13 @@
         "number": "plural"
       },
       {
+        "form": "banzar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "banzardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -54648,6 +56279,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "banzar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "banzado",
@@ -54662,6 +56300,13 @@
         "number": "plural"
       },
       {
+        "form": "banzar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "banzardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -54681,6 +56326,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "banzar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "banzássemos",
@@ -55440,6 +57092,13 @@
         "number": "plural"
       },
       {
+        "form": "baquear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "baqueardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -55459,6 +57118,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "baquear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "baqueado",
@@ -55473,6 +57139,13 @@
         "number": "plural"
       },
       {
+        "form": "baquear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "baqueardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -55492,6 +57165,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "baquear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "baqueássemos",
@@ -56365,6 +58045,13 @@
         "number": "plural"
       },
       {
+        "form": "barafustar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "barafustardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -56384,6 +58071,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "barafustar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "barafustado",
@@ -56398,6 +58092,13 @@
         "number": "plural"
       },
       {
+        "form": "barafustar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "barafustardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -56417,6 +58118,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "barafustar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "barafustássemos",
@@ -57118,6 +58826,13 @@
         "number": "plural"
       },
       {
+        "form": "baralhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "baralhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -57137,6 +58852,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "baralhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "baralhado",
@@ -57151,6 +58873,13 @@
         "number": "plural"
       },
       {
+        "form": "baralhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "baralhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -57170,6 +58899,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "baralhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "baralhássemos",
@@ -57902,6 +59638,13 @@
         "number": "plural"
       },
       {
+        "form": "baratar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "baratardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -57921,6 +59664,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "baratar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "baratado",
@@ -57935,6 +59685,13 @@
         "number": "plural"
       },
       {
+        "form": "baratar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "baratardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -57954,6 +59711,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "baratar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "baratássemos",
@@ -58509,6 +60273,13 @@
         "number": "plural"
       },
       {
+        "form": "baratear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "barateardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -58528,6 +60299,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "baratear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "barateado",
@@ -58542,6 +60320,13 @@
         "number": "plural"
       },
       {
+        "form": "baratear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "barateardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -58561,6 +60346,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "baratear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "barateássemos",
@@ -59768,6 +61560,13 @@
         "number": "plural"
       },
       {
+        "form": "barbar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "barbardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -59787,6 +61586,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "barbar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "barbado",
@@ -59801,6 +61607,13 @@
         "number": "plural"
       },
       {
+        "form": "barbar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "barbardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -59820,6 +61633,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "barbar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "barbássemos",
@@ -60695,6 +62515,13 @@
         "number": "plural"
       },
       {
+        "form": "barbarizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "barbarizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -60714,6 +62541,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "barbarizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "barbarizado",
@@ -60728,6 +62562,13 @@
         "number": "plural"
       },
       {
+        "form": "barbarizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "barbarizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -60747,6 +62588,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "barbarizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "barbarizássemos",
@@ -61431,6 +63279,13 @@
         "number": "plural"
       },
       {
+        "form": "barbear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "barbeardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -61450,6 +63305,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "barbear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "barbeado",
@@ -61464,6 +63326,13 @@
         "number": "plural"
       },
       {
+        "form": "barbear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "barbeardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -61483,6 +63352,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "barbear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "barbeássemos",
@@ -62962,6 +64838,13 @@
         "number": "plural"
       },
       {
+        "form": "bardar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "bardardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -62981,6 +64864,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "bardar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "bardado",
@@ -62995,6 +64885,13 @@
         "number": "plural"
       },
       {
+        "form": "bardar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "bardardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -63014,6 +64911,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "bardar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "bardássemos",
@@ -63651,6 +65555,13 @@
         "number": "plural"
       },
       {
+        "form": "barlaventear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "barlaventeardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -63670,6 +65581,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "barlaventear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "barlaventeado",
@@ -63684,6 +65602,13 @@
         "number": "plural"
       },
       {
+        "form": "barlaventear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "barlaventeardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -63703,6 +65628,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "barlaventear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "barlaventeássemos",
@@ -64175,6 +66107,13 @@
         "number": "plural"
       },
       {
+        "form": "barlaventejar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "barlaventejardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -64194,6 +66133,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "barlaventejar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "barlaventejado",
@@ -64208,6 +66154,13 @@
         "number": "plural"
       },
       {
+        "form": "barlaventejar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "barlaventejardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -64227,6 +66180,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "barlaventejar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "barlaventejássemos",

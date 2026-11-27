@@ -499,6 +499,13 @@
         "number": "plural"
       },
       {
+        "form": "petrificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "petrificardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -518,6 +525,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "petrificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "petrificado",
@@ -532,6 +546,13 @@
         "number": "plural"
       },
       {
+        "form": "petrificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "petrificardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -551,6 +572,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "petrificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "petrificássemos",
@@ -2215,6 +2243,13 @@
         "number": "plural"
       },
       {
+        "form": "peçonhentar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "peçonhentardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -2234,6 +2269,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "peçonhentar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "peçonhentado",
@@ -2248,6 +2290,13 @@
         "number": "plural"
       },
       {
+        "form": "peçonhentar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "peçonhentardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -2267,6 +2316,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "peçonhentar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "peçonhentássemos",
@@ -3425,6 +3481,13 @@
         "number": "plural"
       },
       {
+        "form": "pianizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pianizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -3444,6 +3507,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pianizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pianizado",
@@ -3458,6 +3528,13 @@
         "number": "plural"
       },
       {
+        "form": "pianizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pianizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -3477,6 +3554,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pianizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pianizássemos",
@@ -4277,6 +4361,13 @@
         "number": "plural"
       },
       {
+        "form": "piar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "piardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -4296,6 +4387,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "piar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "piado",
@@ -4310,6 +4408,13 @@
         "number": "plural"
       },
       {
+        "form": "piar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "piardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -4329,6 +4434,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "piar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "piássemos",
@@ -5979,6 +6091,13 @@
         "number": "plural"
       },
       {
+        "form": "picar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "picardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -5998,6 +6117,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "picar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "picado",
@@ -6012,6 +6138,13 @@
         "number": "plural"
       },
       {
+        "form": "picar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "picardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -6031,6 +6164,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "picar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "picássemos",
@@ -6883,6 +7023,13 @@
         "number": "plural"
       },
       {
+        "form": "pichar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pichardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -6902,6 +7049,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pichar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pichado",
@@ -6916,6 +7070,13 @@
         "number": "plural"
       },
       {
+        "form": "pichar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pichardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -6935,6 +7096,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pichar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pichássemos",
@@ -8117,6 +8285,13 @@
         "number": "plural"
       },
       {
+        "form": "picotar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "picotardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -8136,6 +8311,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "picotar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "picotado",
@@ -8150,6 +8332,13 @@
         "number": "plural"
       },
       {
+        "form": "picotar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "picotardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -8169,6 +8358,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "picotar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "picotássemos",
@@ -9232,6 +9428,13 @@
         "number": "plural"
       },
       {
+        "form": "pigarrear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pigarreardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -9251,6 +9454,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pigarrear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pigarreado",
@@ -9265,6 +9475,13 @@
         "number": "plural"
       },
       {
+        "form": "pigarrear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pigarreardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -9284,6 +9501,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pigarrear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pigarreássemos",
@@ -9933,6 +10157,13 @@
         "number": "plural"
       },
       {
+        "form": "pigmentar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pigmentardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -9952,6 +10183,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pigmentar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pigmentado",
@@ -9966,6 +10204,13 @@
         "number": "plural"
       },
       {
+        "form": "pigmentar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pigmentardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -9985,6 +10230,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pigmentar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pigmentássemos",
@@ -11090,6 +11342,13 @@
         "number": "plural"
       },
       {
+        "form": "pilar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pilardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -11109,6 +11368,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pilar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pilado",
@@ -11123,6 +11389,13 @@
         "number": "plural"
       },
       {
+        "form": "pilar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pilardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -11142,6 +11415,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pilar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pilássemos",
@@ -12193,6 +12473,13 @@
         "number": "plural"
       },
       {
+        "form": "pilhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pilhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -12212,6 +12499,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pilhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pilhado",
@@ -12226,6 +12520,13 @@
         "number": "plural"
       },
       {
+        "form": "pilhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pilhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -12245,6 +12546,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pilhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pilhássemos",
@@ -13438,6 +13746,13 @@
         "number": "plural"
       },
       {
+        "form": "pilotar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pilotardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -13457,6 +13772,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pilotar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pilotado",
@@ -13471,6 +13793,13 @@
         "number": "plural"
       },
       {
+        "form": "pilotar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pilotardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -13490,6 +13819,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pilotar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pilotássemos",
@@ -15119,6 +15455,13 @@
         "number": "plural"
       },
       {
+        "form": "pimpar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pimpardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -15138,6 +15481,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pimpar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pimpado",
@@ -15152,6 +15502,13 @@
         "number": "plural"
       },
       {
+        "form": "pimpar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pimpardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -15171,6 +15528,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pimpar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pimpássemos",
@@ -15734,6 +16098,13 @@
         "number": "plural"
       },
       {
+        "form": "pimponar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pimponardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -15753,6 +16124,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pimponar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pimponado",
@@ -15767,6 +16145,13 @@
         "number": "plural"
       },
       {
+        "form": "pimponar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pimponardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -15786,6 +16171,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pimponar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pimponássemos",
@@ -16584,6 +16976,13 @@
         "number": "plural"
       },
       {
+        "form": "pincelar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pincelardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -16603,6 +17002,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pincelar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pincelado",
@@ -16617,6 +17023,13 @@
         "number": "plural"
       },
       {
+        "form": "pincelar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pincelardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -16636,6 +17049,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pincelar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pincelássemos",
@@ -17288,6 +17708,13 @@
         "number": "plural"
       },
       {
+        "form": "pinchar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pinchardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -17307,6 +17734,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pinchar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pinchado",
@@ -17321,6 +17755,13 @@
         "number": "plural"
       },
       {
+        "form": "pinchar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pinchardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -17340,6 +17781,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pinchar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pinchássemos",
@@ -18656,6 +19104,13 @@
         "number": "plural"
       },
       {
+        "form": "pingar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pingardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -18675,6 +19130,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pingar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pingado",
@@ -18689,6 +19151,13 @@
         "number": "plural"
       },
       {
+        "form": "pingar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pingardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -18708,6 +19177,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pingar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pingássemos",
@@ -20779,6 +21255,13 @@
         "number": "plural"
       },
       {
+        "form": "pinocar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pinocardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -20798,6 +21281,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pinocar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pinocado",
@@ -20812,6 +21302,13 @@
         "number": "plural"
       },
       {
+        "form": "pinocar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pinocardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -20831,6 +21328,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pinocar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pinocássemos",
@@ -21292,6 +21796,13 @@
         "number": "plural"
       },
       {
+        "form": "pinoquear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pinoqueardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -21311,6 +21822,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pinoquear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pinoqueado",
@@ -21325,6 +21843,13 @@
         "number": "plural"
       },
       {
+        "form": "pinoquear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pinoqueardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -21344,6 +21869,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pinoquear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pinoqueássemos",
@@ -21841,6 +22373,13 @@
         "number": "plural"
       },
       {
+        "form": "pinotear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pinoteardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -21860,6 +22399,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pinotear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pinoteado",
@@ -21874,6 +22420,13 @@
         "number": "plural"
       },
       {
+        "form": "pinotear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pinoteardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -21893,6 +22446,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pinotear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pinoteássemos",
@@ -23271,6 +23831,13 @@
         "number": "plural"
       },
       {
+        "form": "pintalgar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pintalgardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -23290,6 +23857,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pintalgar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pintalgado",
@@ -23304,6 +23878,13 @@
         "number": "plural"
       },
       {
+        "form": "pintalgar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pintalgardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -23323,6 +23904,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pintalgar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pintalgássemos",
@@ -23865,6 +24453,13 @@
         "number": "plural"
       },
       {
+        "form": "pintar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pintardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -23884,6 +24479,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pintar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pintado",
@@ -23898,6 +24500,13 @@
         "number": "plural"
       },
       {
+        "form": "pintar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pintardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -23917,6 +24526,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pintar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pintássemos",
@@ -25078,6 +25694,13 @@
         "number": "plural"
       },
       {
+        "form": "pinçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pinçardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -25097,6 +25720,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pinçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pinçado",
@@ -25111,6 +25741,13 @@
         "number": "plural"
       },
       {
+        "form": "pinçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pinçardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -25130,6 +25767,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pinçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pinçássemos",
@@ -26727,6 +27371,13 @@
         "number": "plural"
       },
       {
+        "form": "piorar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "piorardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -26746,6 +27397,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "piorar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "piorado",
@@ -26760,6 +27418,13 @@
         "number": "plural"
       },
       {
+        "form": "piorar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "piorardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -26779,6 +27444,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "piorar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "piorássemos",
@@ -27535,6 +28207,13 @@
         "number": "plural"
       },
       {
+        "form": "pipar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pipardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -27554,6 +28233,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pipar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pipado",
@@ -27568,6 +28254,13 @@
         "number": "plural"
       },
       {
+        "form": "pipar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pipardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -27587,6 +28280,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pipar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pipássemos",
@@ -28051,6 +28751,13 @@
         "number": "plural"
       },
       {
+        "form": "piparotar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "piparotardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -28070,6 +28777,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "piparotar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "piparotado",
@@ -28084,6 +28798,13 @@
         "number": "plural"
       },
       {
+        "form": "piparotar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "piparotardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -28103,6 +28824,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "piparotar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "piparotássemos",
@@ -28984,6 +29712,13 @@
         "number": "plural"
       },
       {
+        "form": "pipocar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pipocardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -29003,6 +29738,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pipocar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pipocado",
@@ -29017,6 +29759,13 @@
         "number": "plural"
       },
       {
+        "form": "pipocar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pipocardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -29036,6 +29785,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pipocar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pipocássemos",
@@ -30349,6 +31105,13 @@
         "number": "plural"
       },
       {
+        "form": "pirar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pirardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -30368,6 +31131,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pirar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pirado",
@@ -30382,6 +31152,13 @@
         "number": "plural"
       },
       {
+        "form": "pirar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pirardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -30401,6 +31178,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pirar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pirássemos",
@@ -31228,6 +32012,13 @@
         "number": "plural"
       },
       {
+        "form": "piratear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pirateardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -31247,6 +32038,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "piratear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pirateado",
@@ -31261,6 +32059,13 @@
         "number": "plural"
       },
       {
+        "form": "piratear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pirateardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -31280,6 +32085,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "piratear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pirateássemos",
@@ -32781,6 +33593,13 @@
         "number": "plural"
       },
       {
+        "form": "pirotecnizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pirotecnizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -32800,6 +33619,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pirotecnizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pirotecnizado",
@@ -32814,6 +33640,13 @@
         "number": "plural"
       },
       {
+        "form": "pirotecnizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pirotecnizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -32833,6 +33666,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pirotecnizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pirotecnizássemos",
@@ -33479,6 +34319,13 @@
         "number": "plural"
       },
       {
+        "form": "piruetar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "piruetardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -33498,6 +34345,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "piruetar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "piruetado",
@@ -33512,6 +34366,13 @@
         "number": "plural"
       },
       {
+        "form": "piruetar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "piruetardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -33531,6 +34392,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "piruetar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "piruetássemos",
@@ -34611,6 +35479,13 @@
         "number": "plural"
       },
       {
+        "form": "pisar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pisardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -34630,6 +35505,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pisar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pisado",
@@ -34644,6 +35526,13 @@
         "number": "plural"
       },
       {
+        "form": "pisar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pisardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -34663,6 +35552,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pisar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pisássemos",
@@ -35497,6 +36393,13 @@
         "number": "plural"
       },
       {
+        "form": "piscar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "piscardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -35516,6 +36419,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "piscar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "piscado",
@@ -35530,6 +36440,13 @@
         "number": "plural"
       },
       {
+        "form": "piscar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "piscardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -35549,6 +36466,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "piscar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "piscássemos",
@@ -36588,6 +37512,13 @@
         "number": "plural"
       },
       {
+        "form": "pisgar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pisgardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -36607,6 +37538,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pisgar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pisgado",
@@ -36621,6 +37559,13 @@
         "number": "plural"
       },
       {
+        "form": "pisgar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pisgardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -36640,6 +37585,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pisgar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pisgássemos",
@@ -37319,6 +38271,13 @@
         "number": "plural"
       },
       {
+        "form": "pisotear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pisoteardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -37338,6 +38297,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pisotear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pisoteado",
@@ -37352,6 +38318,13 @@
         "number": "plural"
       },
       {
+        "form": "pisotear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pisoteardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -37371,6 +38344,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pisotear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pisoteássemos",
@@ -40538,6 +41518,13 @@
         "number": "plural"
       },
       {
+        "form": "plagiar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "plagiardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -40557,6 +41544,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "plagiar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "plagiado",
@@ -40571,6 +41565,13 @@
         "number": "plural"
       },
       {
+        "form": "plagiar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "plagiardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -40590,6 +41591,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "plagiar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "plagiássemos",
@@ -41247,6 +42255,13 @@
         "number": "plural"
       },
       {
+        "form": "plainar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "plainardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -41266,6 +42281,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "plainar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "plainado",
@@ -41280,6 +42302,13 @@
         "number": "plural"
       },
       {
+        "form": "plainar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "plainardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -41299,6 +42328,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "plainar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "plainássemos",
@@ -42428,6 +43464,13 @@
         "number": "plural"
       },
       {
+        "form": "planar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "planardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -42447,6 +43490,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "planar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "planado",
@@ -42461,6 +43511,13 @@
         "number": "plural"
       },
       {
+        "form": "planar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "planardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -42480,6 +43537,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "planar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "planássemos",
@@ -43123,6 +44187,13 @@
         "number": "plural"
       },
       {
+        "form": "planear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "planeardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -43142,6 +44213,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "planear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "planeado",
@@ -43156,6 +44234,13 @@
         "number": "plural"
       },
       {
+        "form": "planear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "planeardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -43175,6 +44260,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "planear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "planeássemos",
@@ -44010,6 +45102,13 @@
         "number": "plural"
       },
       {
+        "form": "planificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "planificardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -44029,6 +45128,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "planificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "planificado",
@@ -44043,6 +45149,13 @@
         "number": "plural"
       },
       {
+        "form": "planificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "planificardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -44062,6 +45175,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "planificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "planificássemos",
@@ -45120,6 +46240,13 @@
         "number": "plural"
       },
       {
+        "form": "plantar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "plantardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -45139,6 +46266,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "plantar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "plantado",
@@ -45153,6 +46287,13 @@
         "number": "plural"
       },
       {
+        "form": "plantar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "plantardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -45172,6 +46313,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "plantar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "plantássemos",
@@ -45814,6 +46962,13 @@
         "number": "plural"
       },
       {
+        "form": "plantear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "planteardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -45833,6 +46988,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "plantear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "planteado",
@@ -45847,6 +47009,13 @@
         "number": "plural"
       },
       {
+        "form": "plantear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "planteardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -45866,6 +47035,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "plantear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "planteássemos",
@@ -46920,6 +48096,13 @@
         "number": "plural"
       },
       {
+        "form": "plasmar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "plasmardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -46939,6 +48122,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "plasmar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "plasmado",
@@ -46953,6 +48143,13 @@
         "number": "plural"
       },
       {
+        "form": "plasmar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "plasmardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -46972,6 +48169,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "plasmar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "plasmássemos",
@@ -47471,6 +48675,13 @@
         "number": "plural"
       },
       {
+        "form": "plasticizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "plasticizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -47490,6 +48701,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "plasticizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "plasticizado",
@@ -47504,6 +48722,13 @@
         "number": "plural"
       },
       {
+        "form": "plasticizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "plasticizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -47523,6 +48748,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "plasticizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "plasticizássemos",
@@ -48107,6 +49339,13 @@
         "number": "plural"
       },
       {
+        "form": "plastificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "plastificardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -48126,6 +49365,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "plastificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "plastificado",
@@ -48140,6 +49386,13 @@
         "number": "plural"
       },
       {
+        "form": "plastificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "plastificardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -48159,6 +49412,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "plastificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "plastificássemos",
@@ -49140,6 +50400,13 @@
         "number": "plural"
       },
       {
+        "form": "platinar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "platinardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -49159,6 +50426,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "platinar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "platinado",
@@ -49173,6 +50447,13 @@
         "number": "plural"
       },
       {
+        "form": "platinar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "platinardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -49192,6 +50473,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "platinar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "platinássemos",
@@ -50153,6 +51441,13 @@
         "number": "plural"
       },
       {
+        "form": "plebeizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "plebeizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -50172,6 +51467,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "plebeizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "plebeizado",
@@ -50186,6 +51488,13 @@
         "number": "plural"
       },
       {
+        "form": "plebeizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "plebeizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -50205,6 +51514,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "plebeizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "plebeizássemos",
@@ -50833,6 +52149,13 @@
         "number": "plural"
       },
       {
+        "form": "plebiscitar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "plebiscitardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -50852,6 +52175,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "plebiscitar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "plebiscitado",
@@ -50866,6 +52196,13 @@
         "number": "plural"
       },
       {
+        "form": "plebiscitar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "plebiscitardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -50885,6 +52222,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "plebiscitar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "plebiscitássemos",
@@ -51542,6 +52886,13 @@
         "number": "plural"
       },
       {
+        "form": "pleitear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pleiteardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -51561,6 +52912,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pleitear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pleiteado",
@@ -51575,6 +52933,13 @@
         "number": "plural"
       },
       {
+        "form": "pleitear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pleiteardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -51594,6 +52959,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pleitear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pleiteássemos",
@@ -52930,6 +54302,13 @@
         "number": "plural"
       },
       {
+        "form": "plicar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "plicardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -52949,6 +54328,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "plicar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "plicado",
@@ -52963,6 +54349,13 @@
         "number": "plural"
       },
       {
+        "form": "plicar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "plicardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -52982,6 +54375,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "plicar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "plicássemos",
@@ -53969,6 +55369,13 @@
         "number": "plural"
       },
       {
+        "form": "pluralizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pluralizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -53988,6 +55395,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pluralizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pluralizado",
@@ -54002,6 +55416,13 @@
         "number": "plural"
       },
       {
+        "form": "pluralizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pluralizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -54021,6 +55442,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pluralizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pluralizássemos",

@@ -396,6 +396,13 @@
         "number": "plural"
       },
       {
+        "form": "certificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "certificardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -415,6 +422,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "certificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "certificado",
@@ -429,6 +443,13 @@
         "number": "plural"
       },
       {
+        "form": "certificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "certificardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -448,6 +469,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "certificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "certificássemos",
@@ -1813,6 +1841,13 @@
         "number": "plural"
       },
       {
+        "form": "cerzir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cerzirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -1832,6 +1867,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cerzir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cerzido",
@@ -1846,6 +1888,13 @@
         "number": "plural"
       },
       {
+        "form": "cerzir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cerzirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -1865,6 +1914,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cerzir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cerzíssemos",
@@ -2622,6 +2678,13 @@
         "number": "plural"
       },
       {
+        "form": "cessar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cessardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -2641,6 +2704,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cessar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cessado",
@@ -2655,6 +2725,13 @@
         "number": "plural"
       },
       {
+        "form": "cessar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cessardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -2674,6 +2751,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cessar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cessássemos",
@@ -3786,6 +3870,13 @@
         "number": "plural"
       },
       {
+        "form": "cesurar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cesurardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -3805,6 +3896,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cesurar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cesurado",
@@ -3819,6 +3917,13 @@
         "number": "plural"
       },
       {
+        "form": "cesurar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cesurardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -3838,6 +3943,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cesurar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cesurássemos",
@@ -5332,6 +5444,13 @@
         "number": "plural"
       },
       {
+        "form": "chacinar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chacinardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -5351,6 +5470,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chacinar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chacinado",
@@ -5365,6 +5491,13 @@
         "number": "plural"
       },
       {
+        "form": "chacinar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chacinardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -5384,6 +5517,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chacinar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chacinássemos",
@@ -5875,6 +6015,13 @@
         "number": "plural"
       },
       {
+        "form": "chacoalhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chacoalhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -5894,6 +6041,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chacoalhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chacoalhado",
@@ -5908,6 +6062,13 @@
         "number": "plural"
       },
       {
+        "form": "chacoalhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chacoalhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -5927,6 +6088,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chacoalhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chacoalhássemos",
@@ -6515,6 +6683,13 @@
         "number": "plural"
       },
       {
+        "form": "chacotear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chacoteardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -6534,6 +6709,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chacotear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chacoteado",
@@ -6548,6 +6730,13 @@
         "number": "plural"
       },
       {
+        "form": "chacotear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chacoteardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -6567,6 +6756,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chacotear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chacoteássemos",
@@ -7203,6 +7399,13 @@
         "number": "plural"
       },
       {
+        "form": "chafurdar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chafurdardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -7222,6 +7425,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chafurdar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chafurdado",
@@ -7236,6 +7446,13 @@
         "number": "plural"
       },
       {
+        "form": "chafurdar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chafurdardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -7255,6 +7472,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chafurdar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chafurdássemos",
@@ -8090,6 +8314,13 @@
         "number": "plural"
       },
       {
+        "form": "chagar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chagardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -8109,6 +8340,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chagar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chagado",
@@ -8123,6 +8361,13 @@
         "number": "plural"
       },
       {
+        "form": "chagar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chagardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -8142,6 +8387,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chagar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chagássemos",
@@ -8630,6 +8882,13 @@
         "number": "plural"
       },
       {
+        "form": "chalacear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chalaceardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -8649,6 +8908,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chalacear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chalaceado",
@@ -8663,6 +8929,13 @@
         "number": "plural"
       },
       {
+        "form": "chalacear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chalaceardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -8682,6 +8955,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chalacear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chalaceássemos",
@@ -9288,6 +9568,13 @@
         "number": "plural"
       },
       {
+        "form": "chalaçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chalaçardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -9307,6 +9594,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chalaçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chalaçado",
@@ -9321,6 +9615,13 @@
         "number": "plural"
       },
       {
+        "form": "chalaçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chalaçardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -9340,6 +9641,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chalaçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chalaçássemos",
@@ -10018,6 +10326,13 @@
         "number": "plural"
       },
       {
+        "form": "chalrear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chalreardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -10037,6 +10352,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chalrear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chalreado",
@@ -10051,6 +10373,13 @@
         "number": "plural"
       },
       {
+        "form": "chalrear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chalreardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -10070,6 +10399,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chalrear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chalreássemos",
@@ -11630,6 +11966,13 @@
         "number": "plural"
       },
       {
+        "form": "chamar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chamardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -11649,6 +11992,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chamar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chamado",
@@ -11663,6 +12013,13 @@
         "number": "plural"
       },
       {
+        "form": "chamar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chamardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -11682,6 +12039,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chamar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chamássemos",
@@ -12259,6 +12623,13 @@
         "number": "plural"
       },
       {
+        "form": "chamejar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chamejardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -12278,6 +12649,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chamejar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chamejado",
@@ -12292,6 +12670,13 @@
         "number": "plural"
       },
       {
+        "form": "chamejar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chamejardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -12311,6 +12696,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chamejar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chamejássemos",
@@ -13157,6 +13549,13 @@
         "number": "plural"
       },
       {
+        "form": "champanhizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "champanhizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -13176,6 +13575,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "champanhizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "champanhizado",
@@ -13190,6 +13596,13 @@
         "number": "plural"
       },
       {
+        "form": "champanhizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "champanhizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -13209,6 +13622,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "champanhizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "champanhizássemos",
@@ -13874,6 +14294,13 @@
         "number": "plural"
       },
       {
+        "form": "chamuscar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chamuscardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -13893,6 +14320,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chamuscar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chamuscado",
@@ -13907,6 +14341,13 @@
         "number": "plural"
       },
       {
+        "form": "chamuscar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chamuscardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -13926,6 +14367,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chamuscar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chamuscássemos",
@@ -14793,6 +15241,13 @@
         "number": "plural"
       },
       {
+        "form": "chancelar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chancelardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -14812,6 +15267,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chancelar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chancelado",
@@ -14826,6 +15288,13 @@
         "number": "plural"
       },
       {
+        "form": "chancelar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chancelardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -14845,6 +15314,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chancelar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chancelássemos",
@@ -15641,6 +16117,13 @@
         "number": "plural"
       },
       {
+        "form": "chanfrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chanfrardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -15660,6 +16143,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chanfrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chanfrado",
@@ -15674,6 +16164,13 @@
         "number": "plural"
       },
       {
+        "form": "chanfrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chanfrardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -15693,6 +16190,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chanfrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chanfrássemos",
@@ -16273,6 +16777,13 @@
         "number": "plural"
       },
       {
+        "form": "chantagear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chantageardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -16292,6 +16803,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chantagear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chantageado",
@@ -16306,6 +16824,13 @@
         "number": "plural"
       },
       {
+        "form": "chantagear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chantageardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -16325,6 +16850,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chantagear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chantageássemos",
@@ -16896,6 +17428,13 @@
         "number": "plural"
       },
       {
+        "form": "chantajar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chantajardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -16915,6 +17454,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chantajar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chantajado",
@@ -16929,6 +17475,13 @@
         "number": "plural"
       },
       {
+        "form": "chantajar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chantajardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -16948,6 +17501,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chantajar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chantajássemos",
@@ -18269,6 +18829,13 @@
         "number": "plural"
       },
       {
+        "form": "chapar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chapardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -18288,6 +18855,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chapar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chapado",
@@ -18302,6 +18876,13 @@
         "number": "plural"
       },
       {
+        "form": "chapar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chapardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -18321,6 +18902,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chapar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chapássemos",
@@ -18966,6 +19554,13 @@
         "number": "plural"
       },
       {
+        "form": "chapear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chapeardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -18985,6 +19580,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chapear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chapeado",
@@ -18999,6 +19601,13 @@
         "number": "plural"
       },
       {
+        "form": "chapear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chapeardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -19018,6 +19627,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chapear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chapeássemos",
@@ -19630,6 +20246,13 @@
         "number": "plural"
       },
       {
+        "form": "chapinar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chapinardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -19649,6 +20272,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chapinar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chapinado",
@@ -19663,6 +20293,13 @@
         "number": "plural"
       },
       {
+        "form": "chapinar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chapinardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -19682,6 +20319,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chapinar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chapinássemos",
@@ -20288,6 +20932,13 @@
         "number": "plural"
       },
       {
+        "form": "chapinhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chapinhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -20307,6 +20958,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chapinhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chapinhado",
@@ -20321,6 +20979,13 @@
         "number": "plural"
       },
       {
+        "form": "chapinhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chapinhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -20340,6 +21005,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chapinhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chapinhássemos",
@@ -20794,6 +21466,13 @@
         "number": "plural"
       },
       {
+        "form": "chapiscar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chapiscardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -20813,6 +21492,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chapiscar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chapiscado",
@@ -20827,6 +21513,13 @@
         "number": "plural"
       },
       {
+        "form": "chapiscar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chapiscardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -20846,6 +21539,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chapiscar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chapiscássemos",
@@ -21345,6 +22045,13 @@
         "number": "plural"
       },
       {
+        "form": "chapiçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chapiçardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -21364,6 +22071,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chapiçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chapiçado",
@@ -21378,6 +22092,13 @@
         "number": "plural"
       },
       {
+        "form": "chapiçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chapiçardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -21397,6 +22118,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chapiçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chapiçássemos",
@@ -22426,6 +23154,13 @@
         "number": "plural"
       },
       {
+        "form": "charlatanear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "charlataneardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -22445,6 +23180,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "charlatanear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "charlataneado",
@@ -22459,6 +23201,13 @@
         "number": "plural"
       },
       {
+        "form": "charlatanear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "charlataneardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -22478,6 +23227,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "charlatanear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "charlataneássemos",
@@ -23547,6 +24303,13 @@
         "number": "plural"
       },
       {
+        "form": "charquear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "charqueardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -23566,6 +24329,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "charquear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "charqueado",
@@ -23580,6 +24350,13 @@
         "number": "plural"
       },
       {
+        "form": "charquear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "charqueardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -23599,6 +24376,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "charquear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "charqueássemos",
@@ -24324,6 +25108,13 @@
         "number": "plural"
       },
       {
+        "form": "charruar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "charruardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -24343,6 +25134,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "charruar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "charruado",
@@ -24357,6 +25155,13 @@
         "number": "plural"
       },
       {
+        "form": "charruar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "charruardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -24376,6 +25181,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "charruar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "charruássemos",
@@ -25377,6 +26189,13 @@
         "number": "plural"
       },
       {
+        "form": "chatear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chateardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -25396,6 +26215,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chatear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chateado",
@@ -25410,6 +26236,13 @@
         "number": "plural"
       },
       {
+        "form": "chatear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chateardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -25429,6 +26262,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chatear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chateássemos",
@@ -27279,6 +28119,13 @@
         "number": "plural"
       },
       {
+        "form": "checar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "checardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -27298,6 +28145,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "checar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "checado",
@@ -27312,6 +28166,13 @@
         "number": "plural"
       },
       {
+        "form": "checar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "checardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -27331,6 +28192,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "checar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "checássemos",
@@ -28727,6 +29595,13 @@
         "number": "plural"
       },
       {
+        "form": "chefiar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chefiardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -28746,6 +29621,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chefiar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chefiado",
@@ -28760,6 +29642,13 @@
         "number": "plural"
       },
       {
+        "form": "chefiar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chefiardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -28779,6 +29668,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chefiar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chefiássemos",
@@ -29965,6 +30861,13 @@
         "number": "plural"
       },
       {
+        "form": "chegar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chegardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -29984,6 +30887,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chegar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chegado",
@@ -29998,6 +30908,13 @@
         "number": "plural"
       },
       {
+        "form": "chegar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chegardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -30017,6 +30934,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chegar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chegássemos",
@@ -31130,6 +32054,13 @@
         "number": "plural"
       },
       {
+        "form": "cheirar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cheirardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -31149,6 +32080,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cheirar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cheirado",
@@ -31163,6 +32101,13 @@
         "number": "plural"
       },
       {
+        "form": "cheirar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cheirardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -31182,6 +32127,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cheirar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cheirássemos",
@@ -32599,6 +33551,13 @@
         "number": "plural"
       },
       {
+        "form": "chiar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chiardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -32618,6 +33577,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chiar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chiado",
@@ -32632,6 +33598,13 @@
         "number": "plural"
       },
       {
+        "form": "chiar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chiardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -32651,6 +33624,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chiar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chiássemos",
@@ -33163,6 +34143,13 @@
         "number": "plural"
       },
       {
+        "form": "chibar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chibardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -33182,6 +34169,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chibar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chibado",
@@ -33196,6 +34190,13 @@
         "number": "plural"
       },
       {
+        "form": "chibar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chibardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -33215,6 +34216,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chibar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chibássemos",
@@ -33910,6 +34918,13 @@
         "number": "plural"
       },
       {
+        "form": "chibatar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chibatardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -33929,6 +34944,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chibatar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chibatado",
@@ -33943,6 +34965,13 @@
         "number": "plural"
       },
       {
+        "form": "chibatar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chibatardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -33962,6 +34991,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chibatar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chibatássemos",
@@ -35239,6 +36275,13 @@
         "number": "plural"
       },
       {
+        "form": "chicotear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chicoteardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -35258,6 +36301,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chicotear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chicoteado",
@@ -35272,6 +36322,13 @@
         "number": "plural"
       },
       {
+        "form": "chicotear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chicoteardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -35291,6 +36348,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chicotear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chicoteássemos",
@@ -35840,6 +36904,13 @@
         "number": "plural"
       },
       {
+        "form": "chifrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chifrardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -35859,6 +36930,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chifrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chifrado",
@@ -35873,6 +36951,13 @@
         "number": "plural"
       },
       {
+        "form": "chifrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chifrardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -35892,6 +36977,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chifrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chifrássemos",
@@ -36463,6 +37555,13 @@
         "number": "plural"
       },
       {
+        "form": "chilar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chilardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -36482,6 +37581,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chilar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chilado",
@@ -36496,6 +37602,13 @@
         "number": "plural"
       },
       {
+        "form": "chilar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chilardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -36515,6 +37628,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chilar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chilássemos",
@@ -37078,6 +38198,13 @@
         "number": "plural"
       },
       {
+        "form": "chilrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chilrardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -37097,6 +38224,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chilrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chilrado",
@@ -37111,6 +38245,13 @@
         "number": "plural"
       },
       {
+        "form": "chilrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chilrardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -37130,6 +38271,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chilrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chilrássemos",
@@ -37614,6 +38762,13 @@
         "number": "plural"
       },
       {
+        "form": "chilrear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chilreardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -37633,6 +38788,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chilrear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chilreado",
@@ -37647,6 +38809,13 @@
         "number": "plural"
       },
       {
+        "form": "chilrear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chilreardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -37666,6 +38835,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chilrear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chilreássemos",
@@ -38541,6 +39717,13 @@
         "number": "plural"
       },
       {
+        "form": "chincalhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chincalhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -38560,6 +39743,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chincalhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chincalhado",
@@ -38574,6 +39764,13 @@
         "number": "plural"
       },
       {
+        "form": "chincalhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chincalhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -38593,6 +39790,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chincalhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chincalhássemos",
@@ -39051,6 +40255,13 @@
         "number": "plural"
       },
       {
+        "form": "chincar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chincardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -39070,6 +40281,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chincar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chincado",
@@ -39084,6 +40302,13 @@
         "number": "plural"
       },
       {
+        "form": "chincar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chincardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -39103,6 +40328,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chincar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chincássemos",
@@ -40053,6 +41285,13 @@
         "number": "plural"
       },
       {
+        "form": "chinfrinar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chinfrinardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -40072,6 +41311,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chinfrinar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chinfrinado",
@@ -40086,6 +41332,13 @@
         "number": "plural"
       },
       {
+        "form": "chinfrinar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chinfrinardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -40105,6 +41358,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chinfrinar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chinfrinássemos",
@@ -41380,6 +42640,13 @@
         "number": "plural"
       },
       {
+        "form": "chirriar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chirriardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -41399,6 +42666,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chirriar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chirriado",
@@ -41413,6 +42687,13 @@
         "number": "plural"
       },
       {
+        "form": "chirriar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chirriardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -41432,6 +42713,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chirriar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chirriássemos",
@@ -42116,6 +43404,13 @@
         "number": "plural"
       },
       {
+        "form": "chispar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chispardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -42135,6 +43430,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chispar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chispado",
@@ -42149,6 +43451,13 @@
         "number": "plural"
       },
       {
+        "form": "chispar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chispardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -42168,6 +43477,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chispar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chispássemos",
@@ -42952,6 +44268,13 @@
         "number": "plural"
       },
       {
+        "form": "chitar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chitardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -42971,6 +44294,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chitar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chitado",
@@ -42985,6 +44315,13 @@
         "number": "plural"
       },
       {
+        "form": "chitar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chitardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -43004,6 +44341,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chitar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chitássemos",
@@ -44060,6 +45404,13 @@
         "number": "plural"
       },
       {
+        "form": "chocalhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chocalhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -44079,6 +45430,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chocalhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chocalhado",
@@ -44093,6 +45451,13 @@
         "number": "plural"
       },
       {
+        "form": "chocalhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chocalhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -44112,6 +45477,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chocalhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chocalhássemos",
@@ -45011,6 +46383,13 @@
         "number": "plural"
       },
       {
+        "form": "chocar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chocardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -45030,6 +46409,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chocar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chocado",
@@ -45044,6 +46430,13 @@
         "number": "plural"
       },
       {
+        "form": "chocar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chocardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -45063,6 +46456,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chocar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chocássemos",
@@ -45784,6 +47184,13 @@
         "number": "plural"
       },
       {
+        "form": "chochar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chochardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -45803,6 +47210,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chochar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chochado",
@@ -45817,6 +47231,13 @@
         "number": "plural"
       },
       {
+        "form": "chochar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chochardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -45836,6 +47257,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chochar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chochássemos",
@@ -46947,6 +48375,13 @@
         "number": "plural"
       },
       {
+        "form": "choer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "choerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -46966,6 +48401,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "choer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "choido",
@@ -46980,6 +48422,13 @@
         "number": "plural"
       },
       {
+        "form": "choer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "choerdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -46999,6 +48448,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "choer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "choêssemos",
@@ -47611,6 +49067,13 @@
         "number": "plural"
       },
       {
+        "form": "chofrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chofrardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -47630,6 +49093,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chofrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chofrado",
@@ -47644,6 +49114,13 @@
         "number": "plural"
       },
       {
+        "form": "chofrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chofrardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -47663,6 +49140,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chofrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chofrássemos",
@@ -49116,6 +50600,13 @@
         "number": "plural"
       },
       {
+        "form": "choramingar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "choramingardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -49135,6 +50626,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "choramingar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "choramingado",
@@ -49149,6 +50647,13 @@
         "number": "plural"
       },
       {
+        "form": "choramingar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "choramingardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -49168,6 +50673,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "choramingar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "choramingássemos",
@@ -49750,6 +51262,13 @@
         "number": "plural"
       },
       {
+        "form": "chorar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chorardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -49769,6 +51288,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chorar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chorado",
@@ -49783,6 +51309,13 @@
         "number": "plural"
       },
       {
+        "form": "chorar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chorardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -49802,6 +51335,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chorar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chorássemos",
@@ -50719,6 +52259,13 @@
         "number": "plural"
       },
       {
+        "form": "chorriscar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chorriscardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -50738,6 +52285,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chorriscar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chorriscado",
@@ -50752,6 +52306,13 @@
         "number": "plural"
       },
       {
+        "form": "chorriscar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chorriscardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -50771,6 +52332,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chorriscar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chorriscássemos",
@@ -52564,6 +54132,13 @@
         "number": "plural"
       },
       {
+        "form": "chuchar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chuchardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -52583,6 +54158,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chuchar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chuchado",
@@ -52597,6 +54179,13 @@
         "number": "plural"
       },
       {
+        "form": "chuchar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chuchardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -52616,6 +54205,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chuchar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chuchássemos",
@@ -53387,6 +54983,13 @@
         "number": "plural"
       },
       {
+        "form": "chuchurrear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chuchurreardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -53406,6 +55009,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chuchurrear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chuchurreado",
@@ -53420,6 +55030,13 @@
         "number": "plural"
       },
       {
+        "form": "chuchurrear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chuchurreardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -53439,6 +55056,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chuchurrear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chuchurreássemos",
@@ -53900,6 +55524,13 @@
         "number": "plural"
       },
       {
+        "form": "chuclear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chucleardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -53919,6 +55550,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chuclear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chucleado",
@@ -53933,6 +55571,13 @@
         "number": "plural"
       },
       {
+        "form": "chuclear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chucleardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -53952,6 +55597,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chuclear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chucleássemos",
@@ -54911,6 +56563,13 @@
         "number": "plural"
       },
       {
+        "form": "chumaçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chumaçardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -54930,6 +56589,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chumaçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chumaçado",
@@ -54944,6 +56610,13 @@
         "number": "plural"
       },
       {
+        "form": "chumaçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chumaçardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -54963,6 +56636,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chumaçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chumaçássemos",
@@ -56112,6 +57792,13 @@
         "number": "plural"
       },
       {
+        "form": "chumbar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chumbardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -56131,6 +57818,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chumbar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chumbado",
@@ -56145,6 +57839,13 @@
         "number": "plural"
       },
       {
+        "form": "chumbar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chumbardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -56164,6 +57865,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chumbar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chumbássemos",
@@ -57399,6 +59107,13 @@
         "number": "plural"
       },
       {
+        "form": "chupar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chupardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -57418,6 +59133,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chupar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chupado",
@@ -57432,6 +59154,13 @@
         "number": "plural"
       },
       {
+        "form": "chupar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chupardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -57451,6 +59180,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chupar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chupássemos",
@@ -58569,6 +60305,13 @@
         "number": "plural"
       },
       {
+        "form": "chutar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chutardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -58588,6 +60331,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chutar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chutado",
@@ -58602,6 +60352,13 @@
         "number": "plural"
       },
       {
+        "form": "chutar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chutardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -58621,6 +60378,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chutar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chutássemos",
@@ -59672,6 +61436,13 @@
         "number": "plural"
       },
       {
+        "form": "chuvinhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chuvinhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -59691,6 +61462,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chuvinhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chuvinhado",
@@ -59705,6 +61483,13 @@
         "number": "plural"
       },
       {
+        "form": "chuvinhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chuvinhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -59724,6 +61509,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chuvinhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chuvinhássemos",
@@ -60236,6 +62028,13 @@
         "number": "plural"
       },
       {
+        "form": "chuviscar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chuviscardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -60255,6 +62054,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chuviscar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chuviscado",
@@ -60269,6 +62075,13 @@
         "number": "plural"
       },
       {
+        "form": "chuviscar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chuviscardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -60288,6 +62101,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chuviscar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chuviscássemos",
@@ -60940,6 +62760,13 @@
         "number": "plural"
       },
       {
+        "form": "chuçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chuçardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -60959,6 +62786,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chuçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chuçado",
@@ -60973,6 +62807,13 @@
         "number": "plural"
       },
       {
+        "form": "chuçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "chuçardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -60992,6 +62833,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "chuçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "chuçássemos",
@@ -62361,6 +64209,13 @@
         "number": "plural"
       },
       {
+        "form": "ciar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ciardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -62380,6 +64235,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ciar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ciado",
@@ -62394,6 +64256,13 @@
         "number": "plural"
       },
       {
+        "form": "ciar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ciardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -62413,6 +64282,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ciar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ciássemos",
@@ -63454,6 +65330,13 @@
         "number": "plural"
       },
       {
+        "form": "cicatrizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cicatrizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -63473,6 +65356,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cicatrizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cicatrizado",
@@ -63487,6 +65377,13 @@
         "number": "plural"
       },
       {
+        "form": "cicatrizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cicatrizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -63506,6 +65403,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cicatrizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cicatrizássemos",

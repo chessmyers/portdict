@@ -382,6 +382,13 @@
         "number": "plural"
       },
       {
+        "form": "mandrionar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mandrionardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -401,6 +408,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "mandrionar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mandrionado",
@@ -415,6 +429,13 @@
         "number": "plural"
       },
       {
+        "form": "mandrionar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mandrionardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -434,6 +455,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "mandrionar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mandrionássemos",
@@ -1085,6 +1113,13 @@
         "number": "plural"
       },
       {
+        "form": "manducar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "manducardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -1104,6 +1139,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "manducar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "manducado",
@@ -1118,6 +1160,13 @@
         "number": "plural"
       },
       {
+        "form": "manducar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "manducardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -1137,6 +1186,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "manducar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "manducássemos",
@@ -1976,6 +2032,13 @@
         "number": "plural"
       },
       {
+        "form": "maneirar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "maneirardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -1995,6 +2058,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "maneirar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "maneirado",
@@ -2009,6 +2079,13 @@
         "number": "plural"
       },
       {
+        "form": "maneirar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "maneirardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -2028,6 +2105,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "maneirar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "maneirássemos",
@@ -2824,6 +2908,13 @@
         "number": "plural"
       },
       {
+        "form": "manejar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "manejardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -2843,6 +2934,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "manejar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "manejado",
@@ -2857,6 +2955,13 @@
         "number": "plural"
       },
       {
+        "form": "manejar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "manejardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -2876,6 +2981,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "manejar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "manejássemos",
@@ -3860,6 +3972,13 @@
         "number": "plural"
       },
       {
+        "form": "mangar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mangardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -3879,6 +3998,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "mangar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mangado",
@@ -3893,6 +4019,13 @@
         "number": "plural"
       },
       {
+        "form": "mangar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mangardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -3912,6 +4045,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "mangar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mangássemos",
@@ -4663,6 +4803,13 @@
         "number": "plural"
       },
       {
+        "form": "manguear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mangueardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -4682,6 +4829,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "manguear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mangueado",
@@ -4696,6 +4850,13 @@
         "number": "plural"
       },
       {
+        "form": "manguear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mangueardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -4715,6 +4876,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "manguear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mangueássemos",
@@ -6505,6 +6673,13 @@
         "number": "plural"
       },
       {
+        "form": "manifestar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "manifestardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -6524,6 +6699,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "manifestar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "manifestado",
@@ -6538,6 +6720,13 @@
         "number": "plural"
       },
       {
+        "form": "manifestar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "manifestardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -6557,6 +6746,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "manifestar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "manifestássemos",
@@ -7932,6 +8128,13 @@
         "number": "plural"
       },
       {
+        "form": "manipular",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "manipulardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -7951,6 +8154,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "manipular",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "manipulado",
@@ -7965,6 +8175,13 @@
         "number": "plural"
       },
       {
+        "form": "manipular",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "manipulardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -7984,6 +8201,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "manipular",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "manipulássemos",
@@ -8649,6 +8873,13 @@
         "number": "plural"
       },
       {
+        "form": "manir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "manirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -8668,6 +8899,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "manir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "manido",
@@ -8682,6 +8920,13 @@
         "number": "plural"
       },
       {
+        "form": "manir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "manirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -8701,6 +8946,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "manir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "maníssemos",
@@ -9236,6 +9488,13 @@
         "number": "plural"
       },
       {
+        "form": "manivelar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "manivelardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -9255,6 +9514,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "manivelar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "manivelado",
@@ -9269,6 +9535,13 @@
         "number": "plural"
       },
       {
+        "form": "manivelar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "manivelardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -9288,6 +9561,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "manivelar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "manivelássemos",
@@ -10131,6 +10411,13 @@
         "number": "plural"
       },
       {
+        "form": "manjar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "manjardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -10150,6 +10437,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "manjar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "manjado",
@@ -10164,6 +10458,13 @@
         "number": "plural"
       },
       {
+        "form": "manjar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "manjardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -10183,6 +10484,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "manjar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "manjássemos",
@@ -11269,6 +11577,13 @@
         "number": "plural"
       },
       {
+        "form": "manobrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "manobrardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -11288,6 +11603,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "manobrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "manobrado",
@@ -11302,6 +11624,13 @@
         "number": "plural"
       },
       {
+        "form": "manobrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "manobrardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -11321,6 +11650,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "manobrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "manobrássemos",
@@ -12076,6 +12412,13 @@
         "number": "plural"
       },
       {
+        "form": "manquejar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "manquejardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -12095,6 +12438,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "manquejar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "manquejado",
@@ -12109,6 +12459,13 @@
         "number": "plural"
       },
       {
+        "form": "manquejar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "manquejardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -12128,6 +12485,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "manquejar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "manquejássemos",
@@ -12582,6 +12946,13 @@
         "number": "plural"
       },
       {
+        "form": "manquetear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "manqueteardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -12601,6 +12972,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "manquetear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "manqueteado",
@@ -12615,6 +12993,13 @@
         "number": "plural"
       },
       {
+        "form": "manquetear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "manqueteardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -12634,6 +13019,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "manquetear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "manqueteássemos",
@@ -13102,6 +13494,13 @@
         "number": "plural"
       },
       {
+        "form": "manquitar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "manquitardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -13121,6 +13520,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "manquitar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "manquitado",
@@ -13135,6 +13541,13 @@
         "number": "plural"
       },
       {
+        "form": "manquitar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "manquitardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -13154,6 +13567,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "manquitar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "manquitássemos",
@@ -14715,6 +15135,13 @@
         "number": "plural"
       },
       {
+        "form": "mantar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mantardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -14734,6 +15161,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "mantar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mantado",
@@ -14748,6 +15182,13 @@
         "number": "plural"
       },
       {
+        "form": "mantar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mantardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -14767,6 +15208,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "mantar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mantássemos",
@@ -15416,6 +15864,13 @@
         "number": "plural"
       },
       {
+        "form": "manter",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "manterdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -15437,6 +15892,13 @@
         "number": "plural"
       },
       {
+        "form": "manter",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
+      },
+      {
         "form": "mantido",
         "mood": "participle",
         "tense": "past"
@@ -15447,6 +15909,13 @@
         "tense": "future",
         "person": "first",
         "number": "plural"
+      },
+      {
+        "form": "mantiver",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
       },
       {
         "form": "mantiverdes",
@@ -15468,6 +15937,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "mantiver",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mantivéssemos",
@@ -17184,6 +17660,13 @@
         "number": "plural"
       },
       {
+        "form": "manufaturar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "manufaturardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -17203,6 +17686,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "manufaturar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "manufaturado",
@@ -17217,6 +17707,13 @@
         "number": "plural"
       },
       {
+        "form": "manufaturar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "manufaturardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -17236,6 +17733,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "manufaturar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "manufaturássemos",
@@ -17693,6 +18197,13 @@
         "number": "plural"
       },
       {
+        "form": "manuscrever",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "manuscreverdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -17712,6 +18223,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "manuscrever",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "manuscrito",
@@ -17726,6 +18244,13 @@
         "number": "plural"
       },
       {
+        "form": "manuscrever",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "manuscreverdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -17745,6 +18270,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "manuscrever",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "manuscrevêssemos",
@@ -18412,6 +18944,13 @@
         "number": "plural"
       },
       {
+        "form": "manusear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "manuseardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -18431,6 +18970,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "manusear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "manuseado",
@@ -18445,6 +18991,13 @@
         "number": "plural"
       },
       {
+        "form": "manusear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "manuseardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -18464,6 +19017,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "manusear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "manuseássemos",
@@ -19429,6 +19989,13 @@
         "number": "plural"
       },
       {
+        "form": "maometanizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "maometanizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -19448,6 +20015,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "maometanizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "maometanizado",
@@ -19462,6 +20036,13 @@
         "number": "plural"
       },
       {
+        "form": "maometanizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "maometanizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -19481,6 +20062,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "maometanizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "maometanizássemos",
@@ -20337,6 +20925,13 @@
         "number": "plural"
       },
       {
+        "form": "mapear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mapeardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -20356,6 +20951,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "mapear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mapeado",
@@ -20370,6 +20972,13 @@
         "number": "plural"
       },
       {
+        "form": "mapear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mapeardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -20389,6 +20998,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "mapear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mapeássemos",
@@ -20949,6 +21565,13 @@
         "number": "plural"
       },
       {
+        "form": "maquiar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "maquiardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -20968,6 +21591,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "maquiar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "maquiado",
@@ -20982,6 +21612,13 @@
         "number": "plural"
       },
       {
+        "form": "maquiar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "maquiardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -21001,6 +21638,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "maquiar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "maquiássemos",
@@ -21465,6 +22109,13 @@
         "number": "plural"
       },
       {
+        "form": "maquiavelizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "maquiavelizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -21484,6 +22135,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "maquiavelizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "maquiavelizado",
@@ -21498,6 +22156,13 @@
         "number": "plural"
       },
       {
+        "form": "maquiavelizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "maquiavelizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -21517,6 +22182,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "maquiavelizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "maquiavelizássemos",
@@ -22167,6 +22839,13 @@
         "number": "plural"
       },
       {
+        "form": "maquilhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "maquilhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -22186,6 +22865,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "maquilhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "maquilhado",
@@ -22200,6 +22886,13 @@
         "number": "plural"
       },
       {
+        "form": "maquilhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "maquilhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -22219,6 +22912,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "maquilhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "maquilhássemos",
@@ -23039,6 +23739,13 @@
         "number": "plural"
       },
       {
+        "form": "maquinar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "maquinardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -23058,6 +23765,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "maquinar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "maquinado",
@@ -23072,6 +23786,13 @@
         "number": "plural"
       },
       {
+        "form": "maquinar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "maquinardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -23091,6 +23812,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "maquinar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "maquinássemos",
@@ -24406,6 +25134,13 @@
         "number": "plural"
       },
       {
+        "form": "marar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "marardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -24425,6 +25160,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "marar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "marado",
@@ -24439,6 +25181,13 @@
         "number": "plural"
       },
       {
+        "form": "marar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "marardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -24458,6 +25207,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "marar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "marássemos",
@@ -24922,6 +25678,13 @@
         "number": "plural"
       },
       {
+        "form": "marasmar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "marasmardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -24941,6 +25704,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "marasmar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "marasmado",
@@ -24955,6 +25725,13 @@
         "number": "plural"
       },
       {
+        "form": "marasmar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "marasmardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -24974,6 +25751,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "marasmar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "marasmássemos",
@@ -25653,6 +26437,13 @@
         "number": "plural"
       },
       {
+        "form": "maratonar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "maratonardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -25672,6 +26463,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "maratonar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "maratonado",
@@ -25686,6 +26484,13 @@
         "number": "plural"
       },
       {
+        "form": "maratonar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "maratonardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -25705,6 +26510,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "maratonar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "maratonássemos",
@@ -26692,6 +27504,13 @@
         "number": "plural"
       },
       {
+        "form": "maravilhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "maravilhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -26711,6 +27530,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "maravilhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "maravilhado",
@@ -26725,6 +27551,13 @@
         "number": "plural"
       },
       {
+        "form": "maravilhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "maravilhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -26744,6 +27577,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "maravilhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "maravilhássemos",
@@ -28353,6 +29193,13 @@
         "number": "plural"
       },
       {
+        "form": "marcar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "marcardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -28372,6 +29219,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "marcar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "marcado",
@@ -28386,6 +29240,13 @@
         "number": "plural"
       },
       {
+        "form": "marcar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "marcardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -28405,6 +29266,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "marcar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "marcássemos",
@@ -29051,6 +29919,13 @@
         "number": "plural"
       },
       {
+        "form": "marceneirar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "marceneirardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -29070,6 +29945,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "marceneirar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "marceneirado",
@@ -29084,6 +29966,13 @@
         "number": "plural"
       },
       {
+        "form": "marceneirar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "marceneirardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -29103,6 +29992,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "marceneirar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "marceneirássemos",
@@ -30245,6 +31141,13 @@
         "number": "plural"
       },
       {
+        "form": "marchar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "marchardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -30264,6 +31167,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "marchar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "marchado",
@@ -30278,6 +31188,13 @@
         "number": "plural"
       },
       {
+        "form": "marchar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "marchardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -30297,6 +31214,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "marchar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "marchássemos",
@@ -31580,6 +32504,13 @@
         "number": "plural"
       },
       {
+        "form": "marear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mareardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -31599,6 +32530,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "marear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mareado",
@@ -31613,6 +32551,13 @@
         "number": "plural"
       },
       {
+        "form": "marear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mareardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -31632,6 +32577,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "marear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mareássemos",
@@ -32384,6 +33336,13 @@
         "number": "plural"
       },
       {
+        "form": "marejar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "marejardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -32403,6 +33362,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "marejar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "marejado",
@@ -32417,6 +33383,13 @@
         "number": "plural"
       },
       {
+        "form": "marejar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "marejardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -32436,6 +33409,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "marejar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "marejássemos",
@@ -33177,6 +34157,13 @@
         "number": "plural"
       },
       {
+        "form": "margar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "margardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -33196,6 +34183,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "margar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "margado",
@@ -33210,6 +34204,13 @@
         "number": "plural"
       },
       {
+        "form": "margar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "margardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -33229,6 +34230,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "margar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "margássemos",
@@ -34179,6 +35187,13 @@
         "number": "plural"
       },
       {
+        "form": "marginalizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "marginalizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -34198,6 +35213,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "marginalizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "marginalizado",
@@ -34212,6 +35234,13 @@
         "number": "plural"
       },
       {
+        "form": "marginalizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "marginalizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -34231,6 +35260,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "marginalizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "marginalizássemos",
@@ -34816,6 +35852,13 @@
         "number": "plural"
       },
       {
+        "form": "marginar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "marginardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -34835,6 +35878,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "marginar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "marginado",
@@ -34849,6 +35899,13 @@
         "number": "plural"
       },
       {
+        "form": "marginar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "marginardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -34868,6 +35925,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "marginar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "marginássemos",
@@ -36041,6 +37105,13 @@
         "number": "plural"
       },
       {
+        "form": "maridar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "maridardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -36060,6 +37131,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "maridar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "maridado",
@@ -36074,6 +37152,13 @@
         "number": "plural"
       },
       {
+        "form": "maridar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "maridardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -36093,6 +37178,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "maridar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "maridássemos",
@@ -36875,6 +37967,13 @@
         "number": "plural"
       },
       {
+        "form": "marimbar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "marimbardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -36894,6 +37993,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "marimbar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "marimbado",
@@ -36908,6 +38014,13 @@
         "number": "plural"
       },
       {
+        "form": "marimbar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "marimbardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -36927,6 +38040,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "marimbar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "marimbássemos",
@@ -37515,6 +38635,13 @@
         "number": "plural"
       },
       {
+        "form": "marinar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "marinardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -37534,6 +38661,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "marinar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "marinado",
@@ -37548,6 +38682,13 @@
         "number": "plural"
       },
       {
+        "form": "marinar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "marinardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -37567,6 +38708,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "marinar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "marinássemos",
@@ -38223,6 +39371,13 @@
         "number": "plural"
       },
       {
+        "form": "marinhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "marinhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -38242,6 +39397,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "marinhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "marinhado",
@@ -38256,6 +39418,13 @@
         "number": "plural"
       },
       {
+        "form": "marinhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "marinhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -38275,6 +39444,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "marinhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "marinhássemos",
@@ -39268,6 +40444,13 @@
         "number": "plural"
       },
       {
+        "form": "mariolar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mariolardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -39287,6 +40470,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "mariolar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mariolado",
@@ -39301,6 +40491,13 @@
         "number": "plural"
       },
       {
+        "form": "mariolar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mariolardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -39320,6 +40517,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "mariolar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mariolássemos",
@@ -39942,6 +41146,13 @@
         "description": null
       },
       {
+        "form": "mariscar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mariscardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -39964,6 +41175,13 @@
         "person": "third",
         "number": "plural",
         "description": null
+      },
+      {
+        "form": "mariscar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mariscado",
@@ -39982,6 +41200,13 @@
         "description": null
       },
       {
+        "form": "mariscar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mariscardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -40004,6 +41229,13 @@
         "person": "third",
         "number": "plural",
         "description": null
+      },
+      {
+        "form": "mariscar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mariscasse",
@@ -41286,6 +42518,13 @@
         "number": "plural"
       },
       {
+        "form": "marmelar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "marmelardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -41305,6 +42544,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "marmelar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "marmelado",
@@ -41319,6 +42565,13 @@
         "number": "plural"
       },
       {
+        "form": "marmelar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "marmelardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -41338,6 +42591,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "marmelar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "marmelássemos",
@@ -42209,6 +43469,13 @@
         "number": "plural"
       },
       {
+        "form": "marmorear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "marmoreardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -42228,6 +43495,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "marmorear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "marmoreado",
@@ -42242,6 +43516,13 @@
         "number": "plural"
       },
       {
+        "form": "marmorear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "marmoreardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -42261,6 +43542,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "marmorear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "marmoreássemos",
@@ -42818,6 +44106,13 @@
         "number": "plural"
       },
       {
+        "form": "marmorizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "marmorizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -42837,6 +44132,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "marmorizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "marmorizado",
@@ -42851,6 +44153,13 @@
         "number": "plural"
       },
       {
+        "form": "marmorizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "marmorizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -42870,6 +44179,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "marmorizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "marmorizássemos",
@@ -43597,6 +44913,13 @@
         "number": "plural"
       },
       {
+        "form": "marotear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "maroteardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -43616,6 +44939,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "marotear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "maroteado",
@@ -43630,6 +44960,13 @@
         "number": "plural"
       },
       {
+        "form": "marotear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "maroteardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -43649,6 +44986,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "marotear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "maroteássemos",
@@ -44463,6 +45807,13 @@
         "number": "plural"
       },
       {
+        "form": "marquetear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "marqueteardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -44482,6 +45833,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "marquetear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "marqueteado",
@@ -44496,6 +45854,13 @@
         "number": "plural"
       },
       {
+        "form": "marquetear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "marqueteardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -44515,6 +45880,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "marquetear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "marqueteássemos",
@@ -45527,6 +46899,13 @@
         "number": "plural"
       },
       {
+        "form": "marrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "marrardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -45546,6 +46925,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "marrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "marrado",
@@ -45560,6 +46946,13 @@
         "number": "plural"
       },
       {
+        "form": "marrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "marrardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -45579,6 +46972,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "marrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "marrássemos",
@@ -46394,6 +47794,13 @@
         "number": "plural"
       },
       {
+        "form": "marretar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "marretardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -46413,6 +47820,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "marretar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "marretado",
@@ -46427,6 +47841,13 @@
         "number": "plural"
       },
       {
+        "form": "marretar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "marretardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -46446,6 +47867,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "marretar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "marretássemos",
@@ -47643,6 +49071,13 @@
         "number": "plural"
       },
       {
+        "form": "martelar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "martelardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -47662,6 +49097,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "martelar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "martelado",
@@ -47676,6 +49118,13 @@
         "number": "plural"
       },
       {
+        "form": "martelar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "martelardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -47695,6 +49144,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "martelar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "martelássemos",
@@ -48186,6 +49642,13 @@
         "number": "plural"
       },
       {
+        "form": "martelejar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "martelejardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -48205,6 +49668,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "martelejar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "martelejado",
@@ -48219,6 +49689,13 @@
         "number": "plural"
       },
       {
+        "form": "martelejar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "martelejardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -48238,6 +49715,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "martelejar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "martelejássemos",
@@ -49026,6 +50510,13 @@
         "number": "plural"
       },
       {
+        "form": "martirizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "martirizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -49045,6 +50536,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "martirizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "martirizado",
@@ -49059,6 +50557,13 @@
         "number": "plural"
       },
       {
+        "form": "martirizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "martirizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -49078,6 +50583,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "martirizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "martirizássemos",
@@ -49737,6 +51249,13 @@
         "number": "plural"
       },
       {
+        "form": "marujar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "marujardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -49756,6 +51275,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "marujar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "marujado",
@@ -49770,6 +51296,13 @@
         "number": "plural"
       },
       {
+        "form": "marujar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "marujardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -49789,6 +51322,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "marujar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "marujássemos",
@@ -51074,6 +52614,13 @@
         "number": "plural"
       },
       {
+        "form": "mascar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mascardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -51093,6 +52640,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "mascar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mascado",
@@ -51107,6 +52661,13 @@
         "number": "plural"
       },
       {
+        "form": "mascar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mascardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -51126,6 +52687,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "mascar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mascássemos",
@@ -51816,6 +53384,13 @@
         "number": "plural"
       },
       {
+        "form": "mascarar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mascarardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -51835,6 +53410,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "mascarar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mascarado",
@@ -51849,6 +53431,13 @@
         "number": "plural"
       },
       {
+        "form": "mascarar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mascarardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -51868,6 +53457,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "mascarar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mascarássemos",
@@ -52583,6 +54179,13 @@
         "number": "plural"
       },
       {
+        "form": "masculinizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "masculinizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -52602,6 +54205,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "masculinizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "masculinizado",
@@ -52616,6 +54226,13 @@
         "number": "plural"
       },
       {
+        "form": "masculinizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "masculinizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -52635,6 +54252,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "masculinizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "masculinizássemos",
@@ -53863,6 +55487,13 @@
         "number": "plural"
       },
       {
+        "form": "massacrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "massacrardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -53882,6 +55513,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "massacrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "massacrado",
@@ -53896,6 +55534,13 @@
         "number": "plural"
       },
       {
+        "form": "massacrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "massacrardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -53915,6 +55560,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "massacrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "massacrássemos",
@@ -54437,6 +56089,13 @@
         "number": "plural"
       },
       {
+        "form": "massagear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "massageardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -54456,6 +56115,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "massagear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "massageado",
@@ -54470,6 +56136,13 @@
         "number": "plural"
       },
       {
+        "form": "massagear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "massageardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -54489,6 +56162,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "massagear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "massageássemos",
@@ -55039,6 +56719,13 @@
         "number": "plural"
       },
       {
+        "form": "massajar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "massajardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -55058,6 +56745,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "massajar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "massajado",
@@ -55072,6 +56766,13 @@
         "number": "plural"
       },
       {
+        "form": "massajar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "massajardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -55091,6 +56792,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "massajar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "massajássemos",
@@ -55692,6 +57400,13 @@
         "number": "plural"
       },
       {
+        "form": "massificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "massificardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -55711,6 +57426,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "massificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "massificado",
@@ -55725,6 +57447,13 @@
         "number": "plural"
       },
       {
+        "form": "massificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "massificardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -55744,6 +57473,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "massificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "massificássemos",
@@ -56699,6 +58435,13 @@
         "number": "plural"
       },
       {
+        "form": "mastigar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mastigardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -56718,6 +58461,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "mastigar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mastigado",
@@ -56732,6 +58482,13 @@
         "number": "plural"
       },
       {
+        "form": "mastigar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mastigardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -56751,6 +58508,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "mastigar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mastigássemos",
@@ -57428,6 +59192,13 @@
         "number": "plural"
       },
       {
+        "form": "mastrear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mastreardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -57447,6 +59218,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "mastrear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mastreado",
@@ -57461,6 +59239,13 @@
         "number": "plural"
       },
       {
+        "form": "mastrear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mastreardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -57480,6 +59265,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "mastrear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mastreássemos",
@@ -58202,6 +59994,13 @@
         "number": "plural"
       },
       {
+        "form": "masturbar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "masturbardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -58221,6 +60020,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "masturbar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "masturbado",
@@ -58235,6 +60041,13 @@
         "number": "plural"
       },
       {
+        "form": "masturbar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "masturbardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -58254,6 +60067,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "masturbar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "masturbássemos",
@@ -58756,6 +60576,13 @@
         "number": "plural"
       },
       {
+        "form": "mata-bichar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mata-bichardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -58775,6 +60602,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "mata-bichar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mata-bichado",
@@ -58789,6 +60623,13 @@
         "number": "plural"
       },
       {
+        "form": "mata-bichar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mata-bichardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -58808,6 +60649,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "mata-bichar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mata-bichássemos",
@@ -60321,6 +62169,13 @@
         "number": "plural"
       },
       {
+        "form": "matar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "matardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -60340,6 +62195,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "matar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "matado",
@@ -60359,6 +62221,13 @@
         "number": "plural"
       },
       {
+        "form": "matar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "matardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -60378,6 +62247,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "matar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "matássemos",
@@ -61054,6 +62930,13 @@
         "number": "plural"
       },
       {
+        "form": "matematizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "matematizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -61073,6 +62956,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "matematizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "matematizado",
@@ -61087,6 +62977,13 @@
         "number": "plural"
       },
       {
+        "form": "matematizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "matematizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -61106,6 +63003,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "matematizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "matematizássemos",
@@ -62294,6 +64198,13 @@
         "number": "plural"
       },
       {
+        "form": "materializar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "materializardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -62313,6 +64224,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "materializar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "materializado",
@@ -62327,6 +64245,13 @@
         "number": "plural"
       },
       {
+        "form": "materializar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "materializardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -62346,6 +64271,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "materializar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "materializássemos",
@@ -63554,6 +65486,13 @@
         "number": "plural"
       },
       {
+        "form": "matinar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "matinardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -63573,6 +65512,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "matinar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "matinado",
@@ -63587,6 +65533,13 @@
         "number": "plural"
       },
       {
+        "form": "matinar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "matinardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -63606,6 +65559,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "matinar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "matinássemos",
@@ -64322,6 +66282,13 @@
         "number": "plural"
       },
       {
+        "form": "matizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "matizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -64341,6 +66308,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "matizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "matizado",
@@ -64355,6 +66329,13 @@
         "number": "plural"
       },
       {
+        "form": "matizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "matizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -64374,6 +66355,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "matizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "matizássemos",

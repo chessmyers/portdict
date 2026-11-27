@@ -1154,6 +1154,13 @@
         "number": "plural"
       },
       {
+        "form": "pentear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "penteardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -1173,6 +1180,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pentear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "penteado",
@@ -1187,6 +1201,13 @@
         "number": "plural"
       },
       {
+        "form": "pentear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "penteardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -1206,6 +1227,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pentear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "penteássemos",
@@ -1923,6 +1951,13 @@
         "number": "plural"
       },
       {
+        "form": "penumbrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "penumbrardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -1942,6 +1977,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "penumbrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "penumbrado",
@@ -1956,6 +1998,13 @@
         "number": "plural"
       },
       {
+        "form": "penumbrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "penumbrardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -1975,6 +2024,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "penumbrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "penumbrássemos",
@@ -4317,6 +4373,13 @@
         "number": "plural"
       },
       {
+        "form": "peraltear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "peralteardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -4336,6 +4399,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "peraltear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "peralteado",
@@ -4350,6 +4420,13 @@
         "number": "plural"
       },
       {
+        "form": "peraltear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "peralteardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -4369,6 +4446,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "peraltear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "peralteássemos",
@@ -4907,6 +4991,13 @@
         "number": "plural"
       },
       {
+        "form": "perambular",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "perambulardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -4926,6 +5017,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "perambular",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "perambulado",
@@ -4940,6 +5038,13 @@
         "number": "plural"
       },
       {
+        "form": "perambular",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "perambulardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -4959,6 +5064,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "perambular",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "perambulássemos",
@@ -5690,6 +5802,13 @@
         "number": "plural"
       },
       {
+        "form": "perceber",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "perceberdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -5709,6 +5828,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "perceber",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "percebido",
@@ -5723,6 +5849,13 @@
         "number": "plural"
       },
       {
+        "form": "perceber",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "perceberdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -5742,6 +5875,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "perceber",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "percebêssemos",
@@ -6270,6 +6410,13 @@
         "number": "plural"
       },
       {
+        "form": "percecionar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "percecionardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -6289,6 +6436,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "percecionar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "percecionado",
@@ -6303,6 +6457,13 @@
         "number": "plural"
       },
       {
+        "form": "percecionar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "percecionardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -6322,6 +6483,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "percecionar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "percecionássemos",
@@ -7276,6 +7444,13 @@
         "number": "plural"
       },
       {
+        "form": "percorrer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "percorrerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -7295,6 +7470,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "percorrer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "percorrido",
@@ -7309,6 +7491,13 @@
         "number": "plural"
       },
       {
+        "form": "percorrer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "percorrerdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -7328,6 +7517,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "percorrer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "percorrêssemos",
@@ -8103,6 +8299,13 @@
         "number": "plural"
       },
       {
+        "form": "percutir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "percutirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -8122,6 +8325,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "percutir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "percutido",
@@ -8136,6 +8346,13 @@
         "number": "plural"
       },
       {
+        "form": "percutir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "percutirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -8155,6 +8372,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "percutir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "percutíssemos",
@@ -9103,6 +9327,13 @@
         "number": "plural"
       },
       {
+        "form": "perder",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "perderdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -9122,6 +9353,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "perder",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "perdido",
@@ -9136,6 +9374,13 @@
         "number": "plural"
       },
       {
+        "form": "perder",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "perderdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -9155,6 +9400,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "perder",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "perdêssemos",
@@ -10007,6 +10259,13 @@
         "number": "plural"
       },
       {
+        "form": "perdigotar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "perdigotardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -10026,6 +10285,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "perdigotar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "perdigotado",
@@ -10040,6 +10306,13 @@
         "number": "plural"
       },
       {
+        "form": "perdigotar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "perdigotardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -10059,6 +10332,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "perdigotar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "perdigotássemos",
@@ -11149,6 +11429,13 @@
         "number": "plural"
       },
       {
+        "form": "perdoar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "perdoardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -11168,6 +11455,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "perdoar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "perdoado",
@@ -11182,6 +11476,13 @@
         "number": "plural"
       },
       {
+        "form": "perdoar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "perdoardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -11201,6 +11502,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "perdoar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "perdoássemos",
@@ -11792,6 +12100,13 @@
         "number": "plural"
       },
       {
+        "form": "perdulariar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "perdulariardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -11811,6 +12126,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "perdulariar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "perdulariado",
@@ -11825,6 +12147,13 @@
         "number": "plural"
       },
       {
+        "form": "perdulariar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "perdulariardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -11844,6 +12173,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "perdulariar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "perdulariássemos",
@@ -12476,6 +12812,13 @@
         "number": "plural"
       },
       {
+        "form": "perdurar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "perdurardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -12495,6 +12838,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "perdurar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "perdurado",
@@ -12509,6 +12859,13 @@
         "number": "plural"
       },
       {
+        "form": "perdurar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "perdurardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -12528,6 +12885,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "perdurar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "perdurássemos",
@@ -13422,6 +13786,13 @@
         "number": "plural"
       },
       {
+        "form": "perecer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "perecerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -13441,6 +13812,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "perecer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "perecido",
@@ -13455,6 +13833,13 @@
         "number": "plural"
       },
       {
+        "form": "perecer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "perecerdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -13474,6 +13859,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "perecer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "perecêssemos",
@@ -14116,6 +14508,13 @@
         "number": "plural"
       },
       {
+        "form": "peregrinar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "peregrinardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -14135,6 +14534,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "peregrinar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "peregrinado",
@@ -14149,6 +14555,13 @@
         "number": "plural"
       },
       {
+        "form": "peregrinar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "peregrinardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -14168,6 +14581,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "peregrinar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "peregrinássemos",
@@ -15280,6 +15700,13 @@
         "number": "plural"
       },
       {
+        "form": "perfazer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "perfazerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -15301,6 +15728,13 @@
         "number": "plural"
       },
       {
+        "form": "perfazer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
+      },
+      {
         "form": "perfeito",
         "mood": "participle",
         "tense": "past"
@@ -15311,6 +15745,13 @@
         "tense": "future",
         "person": "first",
         "number": "plural"
+      },
+      {
+        "form": "perfizer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
       },
       {
         "form": "perfizerdes",
@@ -15332,6 +15773,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "perfizer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "perfizéssemos",
@@ -15896,6 +16344,13 @@
         "number": "plural"
       },
       {
+        "form": "perfectibilizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "perfectibilizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -15915,6 +16370,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "perfectibilizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "perfectibilizado",
@@ -15929,6 +16391,13 @@
         "number": "plural"
       },
       {
+        "form": "perfectibilizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "perfectibilizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -15948,6 +16417,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "perfectibilizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "perfectibilizássemos",
@@ -16969,6 +17445,13 @@
         "number": "plural"
       },
       {
+        "form": "perfetibilizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "perfetibilizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -16988,6 +17471,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "perfetibilizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "perfetibilizado",
@@ -17002,6 +17492,13 @@
         "number": "plural"
       },
       {
+        "form": "perfetibilizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "perfetibilizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -17021,6 +17518,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "perfetibilizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "perfetibilizássemos",
@@ -17707,6 +18211,13 @@
         "number": "plural"
       },
       {
+        "form": "perfilar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "perfilardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -17726,6 +18237,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "perfilar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "perfilado",
@@ -17740,6 +18258,13 @@
         "number": "plural"
       },
       {
+        "form": "perfilar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "perfilardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -17759,6 +18284,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "perfilar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "perfilássemos",
@@ -18364,6 +18896,13 @@
         "number": "plural"
       },
       {
+        "form": "perfilhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "perfilhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -18383,6 +18922,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "perfilhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "perfilhado",
@@ -18397,6 +18943,13 @@
         "number": "plural"
       },
       {
+        "form": "perfilhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "perfilhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -18416,6 +18969,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "perfilhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "perfilhássemos",
@@ -19147,6 +19707,13 @@
         "number": "plural"
       },
       {
+        "form": "perfumar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "perfumardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -19166,6 +19733,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "perfumar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "perfumado",
@@ -19180,6 +19754,13 @@
         "number": "plural"
       },
       {
+        "form": "perfumar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "perfumardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -19199,6 +19780,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "perfumar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "perfumássemos",
@@ -20163,6 +20751,13 @@
         "number": "plural"
       },
       {
+        "form": "perfurar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "perfurardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -20182,6 +20777,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "perfurar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "perfurado",
@@ -20196,6 +20798,13 @@
         "number": "plural"
       },
       {
+        "form": "perfurar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "perfurardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -20215,6 +20824,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "perfurar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "perfurássemos",
@@ -21090,6 +21706,13 @@
         "number": "plural"
       },
       {
+        "form": "perguntar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "perguntardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -21109,6 +21732,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "perguntar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "perguntado",
@@ -21123,6 +21753,13 @@
         "number": "plural"
       },
       {
+        "form": "perguntar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "perguntardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -21142,6 +21779,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "perguntar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "perguntássemos",
@@ -21779,6 +22423,13 @@
         "number": "plural"
       },
       {
+        "form": "periclitar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "periclitardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -21798,6 +22449,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "periclitar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "periclitado",
@@ -21812,6 +22470,13 @@
         "number": "plural"
       },
       {
+        "form": "periclitar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "periclitardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -21831,6 +22496,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "periclitar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "periclitássemos",
@@ -22494,6 +23166,13 @@
         "number": "plural"
       },
       {
+        "form": "perigar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "perigardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -22513,6 +23192,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "perigar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "perigado",
@@ -22527,6 +23213,13 @@
         "number": "plural"
       },
       {
+        "form": "perigar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "perigardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -22546,6 +23239,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "perigar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "perigássemos",
@@ -23368,6 +24068,13 @@
         "number": "plural"
       },
       {
+        "form": "periodizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "periodizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -23387,6 +24094,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "periodizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "periodizado",
@@ -23401,6 +24115,13 @@
         "number": "plural"
       },
       {
+        "form": "periodizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "periodizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -23420,6 +24141,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "periodizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "periodizássemos",
@@ -25110,6 +25838,13 @@
         "number": "plural"
       },
       {
+        "form": "perjurar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "perjurardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -25129,6 +25864,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "perjurar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "perjurado",
@@ -25143,6 +25885,13 @@
         "number": "plural"
       },
       {
+        "form": "perjurar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "perjurardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -25162,6 +25911,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "perjurar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "perjurássemos",
@@ -25705,6 +26461,13 @@
         "number": "plural"
       },
       {
+        "form": "permanecer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "permanecerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -25724,6 +26487,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "permanecer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "permanecido",
@@ -25738,6 +26508,13 @@
         "number": "plural"
       },
       {
+        "form": "permanecer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "permanecerdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -25757,6 +26534,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "permanecer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "permanecêssemos",
@@ -26480,6 +27264,13 @@
         "number": "plural"
       },
       {
+        "form": "permeabilizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "permeabilizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -26499,6 +27290,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "permeabilizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "permeabilizado",
@@ -26513,6 +27311,13 @@
         "number": "plural"
       },
       {
+        "form": "permeabilizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "permeabilizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -26532,6 +27337,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "permeabilizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "permeabilizássemos",
@@ -27128,6 +27940,13 @@
         "number": "plural"
       },
       {
+        "form": "permear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "permeardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -27147,6 +27966,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "permear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "permeado",
@@ -27161,6 +27987,13 @@
         "number": "plural"
       },
       {
+        "form": "permear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "permeardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -27180,6 +28013,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "permear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "permeássemos",
@@ -28457,6 +29297,13 @@
         "number": "plural"
       },
       {
+        "form": "permitir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "permitirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -28476,6 +29323,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "permitir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "permitido",
@@ -28490,6 +29344,13 @@
         "number": "plural"
       },
       {
+        "form": "permitir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "permitirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -28509,6 +29370,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "permitir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "permitíssemos",
@@ -29231,6 +30099,13 @@
         "number": "plural"
       },
       {
+        "form": "permutar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "permutardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -29250,6 +30125,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "permutar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "permutado",
@@ -29264,6 +30146,13 @@
         "number": "plural"
       },
       {
+        "form": "permutar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "permutardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -29283,6 +30172,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "permutar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "permutássemos",
@@ -30223,6 +31119,13 @@
         "number": "plural"
       },
       {
+        "form": "pernear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "perneardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -30242,6 +31145,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pernear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "perneado",
@@ -30256,6 +31166,13 @@
         "number": "plural"
       },
       {
+        "form": "pernear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "perneardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -30275,6 +31192,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pernear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "perneássemos",
@@ -31223,6 +32147,13 @@
         "number": "plural"
       },
       {
+        "form": "pernoitar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pernoitardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -31242,6 +32173,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pernoitar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pernoitado",
@@ -31256,6 +32194,13 @@
         "number": "plural"
       },
       {
+        "form": "pernoitar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pernoitardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -31275,6 +32220,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pernoitar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pernoitássemos",
@@ -31803,6 +32755,13 @@
         "number": "plural"
       },
       {
+        "form": "pernoutar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pernoutardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -31822,6 +32781,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pernoutar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pernoutado",
@@ -31836,6 +32802,13 @@
         "number": "plural"
       },
       {
+        "form": "pernoutar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pernoutardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -31855,6 +32828,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pernoutar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pernoutássemos",
@@ -32575,6 +33555,13 @@
         "number": "plural"
       },
       {
+        "form": "perorar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "perorardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -32594,6 +33581,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "perorar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "perorado",
@@ -32608,6 +33602,13 @@
         "number": "plural"
       },
       {
+        "form": "perorar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "perorardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -32627,6 +33628,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "perorar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "perorássemos",
@@ -33189,6 +34197,13 @@
         "number": "plural"
       },
       {
+        "form": "perpassar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "perpassardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -33208,6 +34223,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "perpassar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "perpassado",
@@ -33222,6 +34244,13 @@
         "number": "plural"
       },
       {
+        "form": "perpassar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "perpassardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -33241,6 +34270,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "perpassar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "perpassássemos",
@@ -34129,6 +35165,13 @@
         "number": "plural"
       },
       {
+        "form": "perpetrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "perpetrardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -34148,6 +35191,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "perpetrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "perpetrado",
@@ -34162,6 +35212,13 @@
         "number": "plural"
       },
       {
+        "form": "perpetrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "perpetrardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -34181,6 +35238,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "perpetrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "perpetrássemos",
@@ -34791,6 +35855,13 @@
         "number": "plural"
       },
       {
+        "form": "perpetuar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "perpetuardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -34810,6 +35881,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "perpetuar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "perpetuado",
@@ -34824,6 +35902,13 @@
         "number": "plural"
       },
       {
+        "form": "perpetuar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "perpetuardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -34843,6 +35928,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "perpetuar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "perpetuássemos",
@@ -36376,6 +37468,13 @@
         "number": "plural"
       },
       {
+        "form": "perscrutar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "perscrutardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -36395,6 +37494,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "perscrutar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "perscrutado",
@@ -36409,6 +37515,13 @@
         "number": "plural"
       },
       {
+        "form": "perscrutar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "perscrutardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -36428,6 +37541,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "perscrutar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "perscrutássemos",
@@ -37411,6 +38531,13 @@
         "number": "plural"
       },
       {
+        "form": "perseguir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "perseguirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -37430,6 +38557,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "perseguir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "perseguido",
@@ -37444,6 +38578,13 @@
         "number": "plural"
       },
       {
+        "form": "perseguir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "perseguirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -37463,6 +38604,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "perseguir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "perseguíssemos",
@@ -37964,6 +39112,13 @@
         "number": "plural"
       },
       {
+        "form": "persentir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "persentirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -37983,6 +39138,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "persentir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "persentido",
@@ -37997,6 +39159,13 @@
         "number": "plural"
       },
       {
+        "form": "persentir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "persentirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -38016,6 +39185,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "persentir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "persentíssemos",
@@ -38768,6 +39944,13 @@
         "number": "plural"
       },
       {
+        "form": "perseverar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "perseverardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -38787,6 +39970,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "perseverar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "perseverado",
@@ -38801,6 +39991,13 @@
         "number": "plural"
       },
       {
+        "form": "perseverar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "perseverardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -38820,6 +40017,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "perseverar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "perseverássemos",
@@ -39488,6 +40692,13 @@
         "number": "plural"
       },
       {
+        "form": "persignar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "persignardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -39507,6 +40718,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "persignar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "persignado",
@@ -39521,6 +40739,13 @@
         "number": "plural"
       },
       {
+        "form": "persignar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "persignardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -39540,6 +40765,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "persignar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "persignássemos",
@@ -40344,6 +41576,13 @@
         "number": "plural"
       },
       {
+        "form": "persistir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "persistirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -40363,6 +41602,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "persistir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "persistido",
@@ -40377,6 +41623,13 @@
         "number": "plural"
       },
       {
+        "form": "persistir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "persistirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -40396,6 +41649,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "persistir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "persistíssemos",
@@ -41447,6 +42707,13 @@
         "number": "plural"
       },
       {
+        "form": "personalizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "personalizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -41466,6 +42733,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "personalizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "personalizado",
@@ -41480,6 +42754,13 @@
         "number": "plural"
       },
       {
+        "form": "personalizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "personalizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -41499,6 +42780,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "personalizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "personalizássemos",
@@ -42194,6 +43482,13 @@
         "number": "plural"
       },
       {
+        "form": "personificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "personificardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -42213,6 +43508,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "personificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "personificado",
@@ -42227,6 +43529,13 @@
         "number": "plural"
       },
       {
+        "form": "personificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "personificardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -42246,6 +43555,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "personificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "personificássemos",
@@ -42921,6 +44237,13 @@
         "number": "plural"
       },
       {
+        "form": "perspetivar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "perspetivardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -42940,6 +44263,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "perspetivar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "perspetivado",
@@ -42954,6 +44284,13 @@
         "number": "plural"
       },
       {
+        "form": "perspetivar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "perspetivardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -42973,6 +44310,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "perspetivar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "perspetivássemos",
@@ -43793,6 +45137,13 @@
         "number": "plural"
       },
       {
+        "form": "persuadir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "persuadirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -43812,6 +45163,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "persuadir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "persuadido",
@@ -43826,6 +45184,13 @@
         "number": "plural"
       },
       {
+        "form": "persuadir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "persuadirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -43845,6 +45210,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "persuadir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "persuadíssemos",
@@ -44824,6 +46196,13 @@
         "number": "plural"
       },
       {
+        "form": "pertencer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pertencerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -44843,6 +46222,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pertencer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pertencido",
@@ -44857,6 +46243,13 @@
         "number": "plural"
       },
       {
+        "form": "pertencer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pertencerdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -44876,6 +46269,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pertencer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pertencêssemos",
@@ -46031,6 +47431,13 @@
         "number": "plural"
       },
       {
+        "form": "perturbar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "perturbardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -46050,6 +47457,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "perturbar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "perturbado",
@@ -46064,6 +47478,13 @@
         "number": "plural"
       },
       {
+        "form": "perturbar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "perturbardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -46083,6 +47504,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "perturbar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "perturbássemos",
@@ -47759,6 +49187,13 @@
         "number": "plural"
       },
       {
+        "form": "perverter",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "perverterdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -47778,6 +49213,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "perverter",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pervertido",
@@ -47792,6 +49234,13 @@
         "number": "plural"
       },
       {
+        "form": "perverter",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "perverterdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -47811,6 +49260,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "perverter",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pervertêssemos",
@@ -49508,6 +50964,13 @@
         "number": "plural"
       },
       {
+        "form": "pesar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pesardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -49527,6 +50990,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pesar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pesado",
@@ -49541,6 +51011,13 @@
         "number": "plural"
       },
       {
+        "form": "pesar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pesardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -49560,6 +51037,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pesar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pesássemos",
@@ -50775,6 +52259,13 @@
         "number": "plural"
       },
       {
+        "form": "pescar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pescardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -50794,6 +52285,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pescar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pescado",
@@ -50808,6 +52306,13 @@
         "number": "plural"
       },
       {
+        "form": "pescar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pescardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -50827,6 +52332,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pescar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pescássemos",
@@ -52128,6 +53640,13 @@
         "number": "plural"
       },
       {
+        "form": "pespegar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pespegardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -52147,6 +53666,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pespegar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pespegado",
@@ -52161,6 +53687,13 @@
         "number": "plural"
       },
       {
+        "form": "pespegar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pespegardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -52180,6 +53713,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pespegar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pespegássemos",
@@ -52645,6 +54185,13 @@
         "number": "plural"
       },
       {
+        "form": "pespontar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pespontardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -52664,6 +54211,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pespontar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pespontado",
@@ -52678,6 +54232,13 @@
         "number": "plural"
       },
       {
+        "form": "pespontar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pespontardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -52697,6 +54258,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pespontar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pespontássemos",
@@ -53185,6 +54753,13 @@
         "number": "plural"
       },
       {
+        "form": "pespontear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pesponteardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -53204,6 +54779,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pespontear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pesponteado",
@@ -53218,6 +54800,13 @@
         "number": "plural"
       },
       {
+        "form": "pespontear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pesponteardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -53237,6 +54826,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pespontear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pesponteássemos",
@@ -54240,6 +55836,13 @@
         "number": "plural"
       },
       {
+        "form": "pesquisar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pesquisardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -54259,6 +55862,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pesquisar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pesquisado",
@@ -54273,6 +55883,13 @@
         "number": "plural"
       },
       {
+        "form": "pesquisar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pesquisardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -54292,6 +55909,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pesquisar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pesquisássemos",
@@ -55521,6 +57145,13 @@
         "number": "plural"
       },
       {
+        "form": "pessoalizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pessoalizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -55540,6 +57171,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pessoalizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pessoalizado",
@@ -55554,6 +57192,13 @@
         "number": "plural"
       },
       {
+        "form": "pessoalizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pessoalizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -55573,6 +57218,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pessoalizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pessoalizássemos",
@@ -56208,6 +57860,13 @@
         "number": "plural"
       },
       {
+        "form": "pestanear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pestaneardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -56227,6 +57886,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pestanear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pestaneado",
@@ -56241,6 +57907,13 @@
         "number": "plural"
       },
       {
+        "form": "pestanear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pestaneardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -56260,6 +57933,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pestanear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pestaneássemos",
@@ -56776,6 +58456,13 @@
         "number": "plural"
       },
       {
+        "form": "pestanejar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pestanejardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -56795,6 +58482,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pestanejar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pestanejado",
@@ -56809,6 +58503,13 @@
         "number": "plural"
       },
       {
+        "form": "pestanejar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pestanejardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -56828,6 +58529,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pestanejar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pestanejássemos",
@@ -58151,6 +59859,13 @@
         "number": "plural"
       },
       {
+        "form": "petar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "petardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -58170,6 +59885,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "petar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "petado",
@@ -58184,6 +59906,13 @@
         "number": "plural"
       },
       {
+        "form": "petar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "petardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -58203,6 +59932,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "petar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "petássemos",
@@ -58777,6 +60513,13 @@
         "number": "plural"
       },
       {
+        "form": "peticionar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "peticionardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -58796,6 +60539,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "peticionar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "peticionado",
@@ -58810,6 +60560,13 @@
         "number": "plural"
       },
       {
+        "form": "peticionar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "peticionardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -58829,6 +60586,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "peticionar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "peticionássemos",
@@ -59472,6 +61236,13 @@
         "number": "plural"
       },
       {
+        "form": "petiscar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "petiscardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -59491,6 +61262,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "petiscar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "petiscado",
@@ -59505,6 +61283,13 @@
         "number": "plural"
       },
       {
+        "form": "petiscar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "petiscardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -59524,6 +61309,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "petiscar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "petiscássemos",

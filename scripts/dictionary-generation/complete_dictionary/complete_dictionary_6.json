@@ -477,6 +477,13 @@
         "number": "plural"
       },
       {
+        "form": "amadurecer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amadurecerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -496,6 +503,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amadurecer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amadurecido",
@@ -510,6 +524,13 @@
         "number": "plural"
       },
       {
+        "form": "amadurecer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amadurecerdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -529,6 +550,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amadurecer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amadurecêssemos",
@@ -1377,6 +1405,13 @@
         "number": "plural"
       },
       {
+        "form": "amainar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amainardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -1396,6 +1431,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amainar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amainado",
@@ -1410,6 +1452,13 @@
         "number": "plural"
       },
       {
+        "form": "amainar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amainardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -1429,6 +1478,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amainar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amainássemos",
@@ -1951,6 +2007,13 @@
         "number": "plural"
       },
       {
+        "form": "amalandrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amalandrardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -1970,6 +2033,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amalandrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amalandrado",
@@ -1984,6 +2054,13 @@
         "number": "plural"
       },
       {
+        "form": "amalandrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amalandrardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -2003,6 +2080,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amalandrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amalandrássemos",
@@ -2573,6 +2657,13 @@
         "number": "plural"
       },
       {
+        "form": "amaldiçoar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amaldiçoardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -2592,6 +2683,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amaldiçoar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amaldiçoado",
@@ -2606,6 +2704,13 @@
         "number": "plural"
       },
       {
+        "form": "amaldiçoar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amaldiçoardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -2625,6 +2730,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amaldiçoar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amaldiçoássemos",
@@ -3173,6 +3285,13 @@
         "number": "plural"
       },
       {
+        "form": "amalgamar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amalgamardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -3192,6 +3311,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amalgamar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amalgamado",
@@ -3206,6 +3332,13 @@
         "number": "plural"
       },
       {
+        "form": "amalgamar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amalgamardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -3225,6 +3358,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amalgamar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amalgamássemos",
@@ -3770,6 +3910,13 @@
         "number": "plural"
       },
       {
+        "form": "amalucar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amalucardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -3789,6 +3936,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amalucar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amalucado",
@@ -3803,6 +3957,13 @@
         "number": "plural"
       },
       {
+        "form": "amalucar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amalucardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -3822,6 +3983,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amalucar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amalucássemos",
@@ -4396,6 +4564,13 @@
         "number": "plural"
       },
       {
+        "form": "amamentar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amamentardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -4415,6 +4590,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amamentar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amamentado",
@@ -4429,6 +4611,13 @@
         "number": "plural"
       },
       {
+        "form": "amamentar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amamentardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -4448,6 +4637,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amamentar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amamentássemos",
@@ -5079,6 +5275,13 @@
         "number": "plural"
       },
       {
+        "form": "amancebar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amancebardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -5098,6 +5301,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amancebar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amancebado",
@@ -5112,6 +5322,13 @@
         "number": "plural"
       },
       {
+        "form": "amancebar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amancebardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -5131,6 +5348,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amancebar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amancebássemos",
@@ -5937,6 +6161,13 @@
         "number": "plural"
       },
       {
+        "form": "amanhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amanhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -5956,6 +6187,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amanhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amanhado",
@@ -5970,6 +6208,13 @@
         "number": "plural"
       },
       {
+        "form": "amanhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amanhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -5989,6 +6234,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amanhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amanhássemos",
@@ -6511,6 +6763,13 @@
         "number": "plural"
       },
       {
+        "form": "amanhecer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amanhecerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -6530,6 +6789,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amanhecer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amanhecido",
@@ -6544,6 +6810,13 @@
         "number": "plural"
       },
       {
+        "form": "amanhecer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amanhecerdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -6563,6 +6836,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amanhecer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amanhecêssemos",
@@ -7296,6 +7576,13 @@
         "number": "plural"
       },
       {
+        "form": "amansar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amansardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -7315,6 +7602,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amansar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amansado",
@@ -7329,6 +7623,13 @@
         "number": "plural"
       },
       {
+        "form": "amansar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amansardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -7348,6 +7649,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amansar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amansássemos",
@@ -7806,6 +8114,13 @@
         "number": "plural"
       },
       {
+        "form": "amantar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amantardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -7825,6 +8140,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amantar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amantado",
@@ -7839,6 +8161,13 @@
         "number": "plural"
       },
       {
+        "form": "amantar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amantardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -7858,6 +8187,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amantar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amantássemos",
@@ -8667,6 +9003,13 @@
         "number": "plural"
       },
       {
+        "form": "amanteigar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amanteigardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -8686,6 +9029,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amanteigar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amanteigado",
@@ -8700,6 +9050,13 @@
         "number": "plural"
       },
       {
+        "form": "amanteigar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amanteigardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -8719,6 +9076,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amanteigar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amanteigássemos",
@@ -9184,6 +9548,13 @@
         "number": "plural"
       },
       {
+        "form": "amantizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amantizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -9203,6 +9574,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amantizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amantizado",
@@ -9217,6 +9595,13 @@
         "number": "plural"
       },
       {
+        "form": "amantizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amantizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -9236,6 +9621,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amantizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amantizássemos",
@@ -9854,6 +10246,13 @@
         "number": "plural"
       },
       {
+        "form": "amar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -9873,6 +10272,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amado",
@@ -9887,6 +10293,13 @@
         "number": "plural"
       },
       {
+        "form": "amar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -9906,6 +10319,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amássemos",
@@ -10615,6 +11035,13 @@
         "number": "plural"
       },
       {
+        "form": "amarar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amarardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -10634,6 +11061,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amarar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amarado",
@@ -10648,6 +11082,13 @@
         "number": "plural"
       },
       {
+        "form": "amarar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amarardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -10667,6 +11108,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amarar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amarássemos",
@@ -11182,6 +11630,13 @@
         "number": "plural"
       },
       {
+        "form": "amarasmear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amarasmeardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -11201,6 +11656,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amarasmear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amarasmeado",
@@ -11215,6 +11677,13 @@
         "number": "plural"
       },
       {
+        "form": "amarasmear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amarasmeardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -11234,6 +11703,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amarasmear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amarasmeássemos",
@@ -11834,6 +12310,13 @@
         "number": "plural"
       },
       {
+        "form": "amarelar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amarelardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -11853,6 +12336,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amarelar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amarelado",
@@ -11867,6 +12357,13 @@
         "number": "plural"
       },
       {
+        "form": "amarelar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amarelardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -11886,6 +12383,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amarelar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amarelássemos",
@@ -12343,6 +12847,13 @@
         "number": "plural"
       },
       {
+        "form": "amarelecer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amarelecerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -12362,6 +12873,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amarelecer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amarelecido",
@@ -12376,6 +12894,13 @@
         "number": "plural"
       },
       {
+        "form": "amarelecer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amarelecerdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -12395,6 +12920,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amarelecer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amarelecêssemos",
@@ -13431,6 +13963,13 @@
         "number": "plural"
       },
       {
+        "form": "amarfanhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amarfanhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -13450,6 +13989,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amarfanhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amarfanhado",
@@ -13464,6 +14010,13 @@
         "number": "plural"
       },
       {
+        "form": "amarfanhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amarfanhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -13483,6 +14036,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amarfanhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amarfanhássemos",
@@ -14186,6 +14746,13 @@
         "number": "plural"
       },
       {
+        "form": "amargar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amargardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -14205,6 +14772,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amargar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amargado",
@@ -14219,6 +14793,13 @@
         "number": "plural"
       },
       {
+        "form": "amargar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amargardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -14238,6 +14819,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amargar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amargássemos",
@@ -15278,6 +15866,13 @@
         "number": "plural"
       },
       {
+        "form": "amargurar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amargurardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -15297,6 +15892,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amargurar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amargurado",
@@ -15311,6 +15913,13 @@
         "number": "plural"
       },
       {
+        "form": "amargurar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amargurardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -15330,6 +15939,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amargurar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amargurássemos",
@@ -15806,6 +16422,13 @@
         "number": "plural"
       },
       {
+        "form": "amaricar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amaricardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -15825,6 +16448,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amaricar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amaricado",
@@ -15839,6 +16469,13 @@
         "number": "plural"
       },
       {
+        "form": "amaricar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amaricardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -15858,6 +16495,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amaricar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amaricássemos",
@@ -16313,6 +16957,13 @@
         "number": "plural"
       },
       {
+        "form": "amariçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amariçardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -16332,6 +16983,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amariçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amariçado",
@@ -16346,6 +17004,13 @@
         "number": "plural"
       },
       {
+        "form": "amariçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amariçardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -16365,6 +17030,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amariçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amariçássemos",
@@ -17428,6 +18100,13 @@
         "number": "plural"
       },
       {
+        "form": "amarrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amarrardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -17447,6 +18126,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amarrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amarrado",
@@ -17461,6 +18147,13 @@
         "number": "plural"
       },
       {
+        "form": "amarrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amarrardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -17480,6 +18173,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amarrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amarrássemos",
@@ -18201,6 +18901,13 @@
         "number": "plural"
       },
       {
+        "form": "amarrotar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amarrotardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -18220,6 +18927,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amarrotar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amarrotado",
@@ -18234,6 +18948,13 @@
         "number": "plural"
       },
       {
+        "form": "amarrotar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amarrotardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -18253,6 +18974,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amarrotar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amarrotássemos",
@@ -18889,6 +19617,13 @@
         "number": "plural"
       },
       {
+        "form": "amartelar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amartelardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -18908,6 +19643,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amartelar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amartelado",
@@ -18922,6 +19664,13 @@
         "number": "plural"
       },
       {
+        "form": "amartelar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amartelardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -18941,6 +19690,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amartelar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amartelássemos",
@@ -19399,6 +20155,13 @@
         "number": "plural"
       },
       {
+        "form": "amarujar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amarujardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -19418,6 +20181,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amarujar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amarujado",
@@ -19432,6 +20202,13 @@
         "number": "plural"
       },
       {
+        "form": "amarujar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amarujardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -19451,6 +20228,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amarujar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amarujássemos",
@@ -20243,6 +21027,13 @@
         "number": "plural"
       },
       {
+        "form": "amassar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amassardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -20262,6 +21053,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amassar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amassado",
@@ -20276,6 +21074,13 @@
         "number": "plural"
       },
       {
+        "form": "amassar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amassardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -20295,6 +21100,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amassar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amassássemos",
@@ -20871,6 +21683,13 @@
         "number": "plural"
       },
       {
+        "form": "amazelar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amazelardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -20890,6 +21709,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amazelar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amazelado",
@@ -20904,6 +21730,13 @@
         "number": "plural"
       },
       {
+        "form": "amazelar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amazelardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -20923,6 +21756,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amazelar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amazelássemos",
@@ -21793,6 +22633,13 @@
         "number": "plural"
       },
       {
+        "form": "ambicionar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ambicionardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -21812,6 +22659,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ambicionar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ambicionado",
@@ -21826,6 +22680,13 @@
         "number": "plural"
       },
       {
+        "form": "ambicionar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ambicionardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -21845,6 +22706,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ambicionar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ambicionássemos",
@@ -22799,6 +23667,13 @@
         "number": "plural"
       },
       {
+        "form": "ambientar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ambientardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -22818,6 +23693,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ambientar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ambientado",
@@ -22832,6 +23714,13 @@
         "number": "plural"
       },
       {
+        "form": "ambientar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ambientardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -22851,6 +23740,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ambientar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ambientássemos",
@@ -23759,6 +24655,13 @@
         "number": "plural"
       },
       {
+        "form": "ambrear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ambreardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -23778,6 +24681,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ambrear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ambreado",
@@ -23792,6 +24702,13 @@
         "number": "plural"
       },
       {
+        "form": "ambrear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ambreardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -23811,6 +24728,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ambrear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ambreássemos",
@@ -25075,6 +25999,13 @@
         "number": "plural"
       },
       {
+        "form": "amealhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amealhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -25094,6 +26025,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amealhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amealhado",
@@ -25108,6 +26046,13 @@
         "number": "plural"
       },
       {
+        "form": "amealhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amealhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -25127,6 +26072,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amealhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amealhássemos",
@@ -25603,6 +26555,13 @@
         "number": "plural"
       },
       {
+        "form": "amear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ameardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -25622,6 +26581,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ameado",
@@ -25636,6 +26602,13 @@
         "number": "plural"
       },
       {
+        "form": "amear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ameardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -25655,6 +26628,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ameássemos",
@@ -26653,6 +27633,13 @@
         "number": "plural"
       },
       {
+        "form": "ameaçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ameaçardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -26672,6 +27659,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ameaçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ameaçado",
@@ -26686,6 +27680,13 @@
         "number": "plural"
       },
       {
+        "form": "ameaçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ameaçardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -26705,6 +27706,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ameaçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ameaçássemos",
@@ -27241,6 +28249,13 @@
         "number": "plural"
       },
       {
+        "form": "amedalhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amedalhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -27260,6 +28275,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amedalhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amedalhado",
@@ -27274,6 +28296,13 @@
         "number": "plural"
       },
       {
+        "form": "amedalhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amedalhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -27293,6 +28322,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amedalhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amedalhássemos",
@@ -27896,6 +28932,13 @@
         "number": "plural"
       },
       {
+        "form": "amedrontar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amedrontardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -27915,6 +28958,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amedrontar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amedrontado",
@@ -27929,6 +28979,13 @@
         "number": "plural"
       },
       {
+        "form": "amedrontar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amedrontardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -27948,6 +29005,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amedrontar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amedrontássemos",
@@ -28567,6 +29631,13 @@
         "number": "plural"
       },
       {
+        "form": "ameigar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ameigardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -28586,6 +29657,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ameigar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ameigado",
@@ -28600,6 +29678,13 @@
         "number": "plural"
       },
       {
+        "form": "ameigar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ameigardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -28619,6 +29704,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ameigar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ameigássemos",
@@ -29199,6 +30291,13 @@
         "number": "plural"
       },
       {
+        "form": "ameijoar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ameijoardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -29218,6 +30317,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ameijoar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ameijoado",
@@ -29232,6 +30338,13 @@
         "number": "plural"
       },
       {
+        "form": "ameijoar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ameijoardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -29251,6 +30364,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ameijoar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ameijoássemos",
@@ -29986,6 +31106,13 @@
         "number": "plural"
       },
       {
+        "form": "amelaçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amelaçardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -30005,6 +31132,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amelaçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amelaçado",
@@ -30019,6 +31153,13 @@
         "number": "plural"
       },
       {
+        "form": "amelaçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amelaçardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -30038,6 +31179,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amelaçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amelaçássemos",
@@ -30787,6 +31935,13 @@
         "number": "plural"
       },
       {
+        "form": "ameninar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ameninardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -30806,6 +31961,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ameninar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ameninado",
@@ -30820,6 +31982,13 @@
         "number": "plural"
       },
       {
+        "form": "ameninar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ameninardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -30839,6 +32008,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ameninar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ameninássemos",
@@ -31477,6 +32653,13 @@
         "number": "plural"
       },
       {
+        "form": "amenizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amenizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -31496,6 +32679,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amenizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amenizado",
@@ -31510,6 +32700,13 @@
         "number": "plural"
       },
       {
+        "form": "amenizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amenizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -31529,6 +32726,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amenizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amenizássemos",
@@ -32382,6 +33586,13 @@
         "number": "plural"
       },
       {
+        "form": "americanizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "americanizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -32401,6 +33612,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "americanizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "americanizado",
@@ -32415,6 +33633,13 @@
         "number": "plural"
       },
       {
+        "form": "americanizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "americanizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -32434,6 +33659,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "americanizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "americanizássemos",
@@ -33275,6 +34507,13 @@
         "number": "plural"
       },
       {
+        "form": "amesquinhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amesquinhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -33294,6 +34533,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amesquinhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amesquinhado",
@@ -33308,6 +34554,13 @@
         "number": "plural"
       },
       {
+        "form": "amesquinhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amesquinhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -33327,6 +34580,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amesquinhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amesquinhássemos",
@@ -33963,6 +35223,13 @@
         "number": "plural"
       },
       {
+        "form": "amestrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amestrardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -33982,6 +35249,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amestrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amestrado",
@@ -33996,6 +35270,13 @@
         "number": "plural"
       },
       {
+        "form": "amestrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amestrardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -34015,6 +35296,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amestrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amestrássemos",
@@ -34872,6 +36160,13 @@
         "number": "plural"
       },
       {
+        "form": "amigar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amigardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -34891,6 +36186,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amigar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amigado",
@@ -34905,6 +36207,13 @@
         "number": "plural"
       },
       {
+        "form": "amigar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amigardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -34924,6 +36233,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amigar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amigássemos",
@@ -36488,6 +37804,13 @@
         "number": "plural"
       },
       {
+        "form": "amimar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amimardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -36507,6 +37830,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amimar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amimado",
@@ -36521,6 +37851,13 @@
         "number": "plural"
       },
       {
+        "form": "amimar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amimardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -36540,6 +37877,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amimar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amimássemos",
@@ -37301,6 +38645,13 @@
         "number": "plural"
       },
       {
+        "form": "amiudar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amiudardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -37320,6 +38671,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amiudar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amiudado",
@@ -37334,6 +38692,13 @@
         "number": "plural"
       },
       {
+        "form": "amiudar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amiudardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -37353,6 +38718,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amiudar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amiudássemos",
@@ -38175,6 +39547,13 @@
         "number": "plural"
       },
       {
+        "form": "amnistiar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amnistiardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -38194,6 +39573,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amnistiar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amnistiado",
@@ -38208,6 +39594,13 @@
         "number": "plural"
       },
       {
+        "form": "amnistiar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amnistiardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -38227,6 +39620,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amnistiar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amnistiássemos",
@@ -38909,6 +40309,13 @@
         "number": "plural"
       },
       {
+        "form": "amoedar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amoedardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -38928,6 +40335,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amoedar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amoedado",
@@ -38942,6 +40356,13 @@
         "number": "plural"
       },
       {
+        "form": "amoedar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amoedardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -38961,6 +40382,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amoedar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amoedássemos",
@@ -39602,6 +41030,13 @@
         "number": "plural"
       },
       {
+        "form": "amofinar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amofinardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -39621,6 +41056,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amofinar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amofinado",
@@ -39635,6 +41077,13 @@
         "number": "plural"
       },
       {
+        "form": "amofinar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amofinardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -39654,6 +41103,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amofinar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amofinássemos",
@@ -40118,6 +41574,13 @@
         "number": "plural"
       },
       {
+        "form": "amoirar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amoirardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -40137,6 +41600,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amoirar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amoirado",
@@ -40151,6 +41621,13 @@
         "number": "plural"
       },
       {
+        "form": "amoirar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amoirardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -40170,6 +41647,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amoirar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amoirássemos",
@@ -40743,6 +42227,13 @@
         "number": "plural"
       },
       {
+        "form": "amoitar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amoitardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -40762,6 +42253,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amoitar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amoitado",
@@ -40776,6 +42274,13 @@
         "number": "plural"
       },
       {
+        "form": "amoitar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amoitardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -40795,6 +42300,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amoitar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amoitássemos",
@@ -41274,6 +42786,13 @@
         "number": "plural"
       },
       {
+        "form": "amojar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amojardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -41293,6 +42812,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amojar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amojado",
@@ -41307,6 +42833,13 @@
         "number": "plural"
       },
       {
+        "form": "amojar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amojardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -41326,6 +42859,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amojar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amojássemos",
@@ -42220,6 +43760,13 @@
         "number": "plural"
       },
       {
+        "form": "amolar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amolardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -42239,6 +43786,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amolar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amolado",
@@ -42253,6 +43807,13 @@
         "number": "plural"
       },
       {
+        "form": "amolar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amolardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -42272,6 +43833,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amolar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amolássemos",
@@ -42940,6 +44508,13 @@
         "number": "plural"
       },
       {
+        "form": "amoldar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amoldardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -42959,6 +44534,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amoldar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amoldado",
@@ -42973,6 +44555,13 @@
         "number": "plural"
       },
       {
+        "form": "amoldar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amoldardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -42992,6 +44581,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amoldar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amoldássemos",
@@ -43509,6 +45105,13 @@
         "number": "plural"
       },
       {
+        "form": "amolecar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amolecardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -43528,6 +45131,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amolecar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amolecado",
@@ -43542,6 +45152,13 @@
         "number": "plural"
       },
       {
+        "form": "amolecar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amolecardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -43561,6 +45178,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amolecar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amolecássemos",
@@ -44122,6 +45746,13 @@
         "number": "plural"
       },
       {
+        "form": "amolecer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amolecerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -44141,6 +45772,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amolecer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amolecido",
@@ -44155,6 +45793,13 @@
         "number": "plural"
       },
       {
+        "form": "amolecer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amolecerdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -44174,6 +45819,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amolecer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amolecêssemos",
@@ -44834,6 +46486,13 @@
         "number": "plural"
       },
       {
+        "form": "amolengar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amolengardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -44853,6 +46512,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amolengar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amolengado",
@@ -44867,6 +46533,13 @@
         "number": "plural"
       },
       {
+        "form": "amolengar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amolengardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -44886,6 +46559,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amolengar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amolengássemos",
@@ -45381,6 +47061,13 @@
         "number": "plural"
       },
       {
+        "form": "amolentar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amolentardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -45400,6 +47087,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amolentar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amolentado",
@@ -45414,6 +47108,13 @@
         "number": "plural"
       },
       {
+        "form": "amolentar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amolentardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -45433,6 +47134,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amolentar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amolentássemos",
@@ -46240,6 +47948,13 @@
         "number": "plural"
       },
       {
+        "form": "amolgar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amolgardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -46259,6 +47974,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amolgar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amolgado",
@@ -46273,6 +47995,13 @@
         "number": "plural"
       },
       {
+        "form": "amolgar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amolgardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -46292,6 +48021,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amolgar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amolgássemos",
@@ -46867,6 +48603,13 @@
         "number": "plural"
       },
       {
+        "form": "amontanhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amontanhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -46886,6 +48629,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amontanhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amontanhado",
@@ -46900,6 +48650,13 @@
         "number": "plural"
       },
       {
+        "form": "amontanhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amontanhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -46919,6 +48676,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amontanhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amontanhássemos",
@@ -47545,6 +49309,13 @@
         "number": "plural"
       },
       {
+        "form": "amontar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amontardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -47564,6 +49335,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amontar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amontado",
@@ -47578,6 +49356,13 @@
         "number": "plural"
       },
       {
+        "form": "amontar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amontardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -47597,6 +49382,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amontar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amontássemos",
@@ -48227,6 +50019,13 @@
         "number": "plural"
       },
       {
+        "form": "amontoar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amontoardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -48246,6 +50045,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amontoar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amontoado",
@@ -48260,6 +50066,13 @@
         "number": "plural"
       },
       {
+        "form": "amontoar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amontoardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -48279,6 +50092,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amontoar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amontoássemos",
@@ -49359,6 +51179,13 @@
         "number": "plural"
       },
       {
+        "form": "amoralizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amoralizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -49378,6 +51205,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amoralizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amoralizado",
@@ -49392,6 +51226,13 @@
         "number": "plural"
       },
       {
+        "form": "amoralizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amoralizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -49411,6 +51252,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amoralizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amoralizássemos",
@@ -49905,6 +51753,13 @@
         "number": "plural"
       },
       {
+        "form": "amorar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amorardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -49924,6 +51779,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amorar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amorado",
@@ -49938,6 +51800,13 @@
         "number": "plural"
       },
       {
+        "form": "amorar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amorardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -49957,6 +51826,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amorar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amorássemos",
@@ -50588,6 +52464,13 @@
         "number": "plural"
       },
       {
+        "form": "amordaçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amordaçardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -50607,6 +52490,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amordaçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amordaçado",
@@ -50621,6 +52511,13 @@
         "number": "plural"
       },
       {
+        "form": "amordaçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amordaçardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -50640,6 +52537,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amordaçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amordaçássemos",
@@ -51231,6 +53135,13 @@
         "number": "plural"
       },
       {
+        "form": "amorenar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amorenardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -51250,6 +53161,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amorenar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amorenado",
@@ -51264,6 +53182,13 @@
         "number": "plural"
       },
       {
+        "form": "amorenar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amorenardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -51283,6 +53208,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amorenar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amorenássemos",
@@ -51973,6 +53905,13 @@
         "number": "plural"
       },
       {
+        "form": "amornar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amornardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -51992,6 +53931,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amornar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amornado",
@@ -52006,6 +53952,13 @@
         "number": "plural"
       },
       {
+        "form": "amornar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amornardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -52025,6 +53978,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amornar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amornássemos",
@@ -52788,6 +54748,13 @@
         "number": "plural"
       },
       {
+        "form": "amorrinhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amorrinhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -52807,6 +54774,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amorrinhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amorrinhado",
@@ -52821,6 +54795,13 @@
         "number": "plural"
       },
       {
+        "form": "amorrinhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amorrinhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -52840,6 +54821,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amorrinhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amorrinhássemos",
@@ -53425,6 +55413,13 @@
         "number": "plural"
       },
       {
+        "form": "amortalhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amortalhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -53444,6 +55439,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amortalhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amortalhado",
@@ -53458,6 +55460,13 @@
         "number": "plural"
       },
       {
+        "form": "amortalhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amortalhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -53477,6 +55486,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amortalhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amortalhássemos",
@@ -54036,6 +56052,13 @@
         "number": "plural"
       },
       {
+        "form": "amortecer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amortecerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -54055,6 +56078,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amortecer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amortecido",
@@ -54069,6 +56099,13 @@
         "number": "plural"
       },
       {
+        "form": "amortecer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amortecerdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -54088,6 +56125,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amortecer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amortecêssemos",
@@ -54779,6 +56823,13 @@
         "number": "plural"
       },
       {
+        "form": "amortizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amortizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -54798,6 +56849,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amortizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amortizado",
@@ -54812,6 +56870,13 @@
         "number": "plural"
       },
       {
+        "form": "amortizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amortizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -54831,6 +56896,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amortizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amortizássemos",
@@ -55365,6 +57437,13 @@
         "number": "plural"
       },
       {
+        "form": "amortiçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amortiçardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -55384,6 +57463,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amortiçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amortiçado",
@@ -55398,6 +57484,13 @@
         "number": "plural"
       },
       {
+        "form": "amortiçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amortiçardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -55417,6 +57510,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amortiçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amortiçássemos",
@@ -56015,6 +58115,13 @@
         "number": "plural"
       },
       {
+        "form": "amossar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amossardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -56034,6 +58141,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amossar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amossado",
@@ -56048,6 +58162,13 @@
         "number": "plural"
       },
       {
+        "form": "amossar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amossardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -56067,6 +58188,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amossar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amossássemos",
@@ -56885,6 +59013,13 @@
         "number": "plural"
       },
       {
+        "form": "amostrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amostrardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -56904,6 +59039,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amostrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amostrado",
@@ -56918,6 +59060,13 @@
         "number": "plural"
       },
       {
+        "form": "amostrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amostrardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -56937,6 +59086,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amostrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amostrássemos",
@@ -57519,6 +59675,13 @@
         "number": "plural"
       },
       {
+        "form": "amotinar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amotinardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -57538,6 +59701,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amotinar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amotinado",
@@ -57552,6 +59722,13 @@
         "number": "plural"
       },
       {
+        "form": "amotinar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amotinardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -57571,6 +59748,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amotinar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amotinássemos",
@@ -58106,6 +60290,13 @@
         "number": "plural"
       },
       {
+        "form": "amoucar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amoucardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -58125,6 +60316,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amoucar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amoucado",
@@ -58139,6 +60337,13 @@
         "number": "plural"
       },
       {
+        "form": "amoucar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amoucardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -58158,6 +60363,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amoucar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amoucássemos",
@@ -58626,6 +60838,13 @@
         "number": "plural"
       },
       {
+        "form": "amourar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amourardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -58645,6 +60864,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amourar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amourado",
@@ -58659,6 +60885,13 @@
         "number": "plural"
       },
       {
+        "form": "amourar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amourardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -58678,6 +60911,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amourar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amourássemos",
@@ -59136,6 +61376,13 @@
         "number": "plural"
       },
       {
+        "form": "amouriscar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amouriscardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -59155,6 +61402,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amouriscar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amouriscado",
@@ -59169,6 +61423,13 @@
         "number": "plural"
       },
       {
+        "form": "amouriscar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amouriscardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -59188,6 +61449,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amouriscar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amouriscássemos",
@@ -59738,6 +62006,13 @@
         "number": "plural"
       },
       {
+        "form": "amover",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amoverdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -59757,6 +62032,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amover",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amovido",
@@ -59771,6 +62053,13 @@
         "number": "plural"
       },
       {
+        "form": "amover",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amoverdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -59790,6 +62079,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amover",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amovêssemos",
@@ -60733,6 +63029,13 @@
         "number": "plural"
       },
       {
+        "form": "amparar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amparardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -60752,6 +63055,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amparar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amparado",
@@ -60766,6 +63076,13 @@
         "number": "plural"
       },
       {
+        "form": "amparar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amparardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -60785,6 +63102,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amparar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amparássemos",
@@ -61443,6 +63767,13 @@
         "number": "plural"
       },
       {
+        "form": "ampear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ampeardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -61462,6 +63793,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ampear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ampeado",
@@ -61476,6 +63814,13 @@
         "number": "plural"
       },
       {
+        "form": "ampear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ampeardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -61495,6 +63840,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ampear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ampeássemos",
@@ -62264,6 +64616,13 @@
         "number": "plural"
       },
       {
+        "form": "ampliar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ampliardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -62283,6 +64642,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ampliar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ampliado",
@@ -62297,6 +64663,13 @@
         "number": "plural"
       },
       {
+        "form": "ampliar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ampliardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -62316,6 +64689,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ampliar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ampliássemos",
@@ -63056,6 +65436,13 @@
         "number": "plural"
       },
       {
+        "form": "amplificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amplificardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -63075,6 +65462,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amplificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amplificado",
@@ -63089,6 +65483,13 @@
         "number": "plural"
       },
       {
+        "form": "amplificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amplificardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -63108,6 +65509,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amplificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amplificássemos",
@@ -64077,6 +66485,13 @@
         "number": "plural"
       },
       {
+        "form": "amputar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amputardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -64096,6 +66511,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amputar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amputado",
@@ -64110,6 +66532,13 @@
         "number": "plural"
       },
       {
+        "form": "amputar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amputardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -64129,6 +66558,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amputar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amputássemos",
@@ -64890,6 +67326,13 @@
         "number": "plural"
       },
       {
+        "form": "amuar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amuardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -64909,6 +67352,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amuar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amuado",
@@ -64923,6 +67373,13 @@
         "number": "plural"
       },
       {
+        "form": "amuar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amuardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -64942,6 +67399,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amuar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amuássemos",
@@ -65474,6 +67938,13 @@
         "number": "plural"
       },
       {
+        "form": "amulherar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amulherardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -65493,6 +67964,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amulherar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amulherado",
@@ -65507,6 +67985,13 @@
         "number": "plural"
       },
       {
+        "form": "amulherar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amulherardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -65526,6 +68011,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amulherar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amulherássemos",
@@ -65987,6 +68479,13 @@
         "number": "plural"
       },
       {
+        "form": "amumiar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amumiardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -66006,6 +68505,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amumiar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amumiado",
@@ -66020,6 +68526,13 @@
         "number": "plural"
       },
       {
+        "form": "amumiar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amumiardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -66039,6 +68552,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amumiar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amumiássemos",
@@ -66635,6 +69155,13 @@
         "number": "plural"
       },
       {
+        "form": "amuralhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amuralhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -66654,6 +69181,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amuralhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amuralhado",
@@ -66668,6 +69202,13 @@
         "number": "plural"
       },
       {
+        "form": "amuralhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amuralhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -66687,6 +69228,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amuralhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amuralhássemos",
@@ -67166,6 +69714,13 @@
         "number": "plural"
       },
       {
+        "form": "amurar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amurardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -67185,6 +69740,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amurar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amurado",
@@ -67199,6 +69761,13 @@
         "number": "plural"
       },
       {
+        "form": "amurar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "amurardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -67218,6 +69787,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "amurar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "amurássemos",
@@ -68698,6 +71274,13 @@
         "number": "plural"
       },
       {
+        "form": "anacronizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "anacronizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -68717,6 +71300,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "anacronizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "anacronizado",
@@ -68731,6 +71321,13 @@
         "number": "plural"
       },
       {
+        "form": "anacronizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "anacronizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -68750,6 +71347,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "anacronizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "anacronizássemos",
@@ -69587,6 +72191,13 @@
         "number": "plural"
       },
       {
+        "form": "anafar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "anafardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -69606,6 +72217,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "anafar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "anafado",
@@ -69620,6 +72238,13 @@
         "number": "plural"
       },
       {
+        "form": "anafar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "anafardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -69639,6 +72264,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "anafar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "anafássemos",
@@ -71276,6 +73908,13 @@
         "number": "plural"
       },
       {
+        "form": "analisar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "analisardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -71295,6 +73934,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "analisar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "analisado",
@@ -71309,6 +73955,13 @@
         "number": "plural"
       },
       {
+        "form": "analisar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "analisardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -71328,6 +73981,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "analisar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "analisássemos",
@@ -72748,6 +75408,13 @@
         "number": "plural"
       },
       {
+        "form": "anarquizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "anarquizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -72767,6 +75434,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "anarquizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "anarquizado",
@@ -72781,6 +75455,13 @@
         "number": "plural"
       },
       {
+        "form": "anarquizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "anarquizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -72800,6 +75481,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "anarquizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "anarquizássemos",
@@ -73392,6 +76080,13 @@
         "number": "plural"
       },
       {
+        "form": "anatar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "anatardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -73411,6 +76106,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "anatar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "anatado",
@@ -73425,6 +76127,13 @@
         "number": "plural"
       },
       {
+        "form": "anatar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "anatardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -73444,6 +76153,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "anatar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "anatássemos",
@@ -73967,6 +76683,13 @@
         "number": "plural"
       },
       {
+        "form": "anatomizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "anatomizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -73986,6 +76709,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "anatomizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "anatomizado",
@@ -74000,6 +76730,13 @@
         "number": "plural"
       },
       {
+        "form": "anatomizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "anatomizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -74019,6 +76756,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "anatomizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "anatomizássemos",
@@ -74775,6 +77519,13 @@
         "number": "plural"
       },
       {
+        "form": "anavalhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "anavalhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -74794,6 +77545,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "anavalhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "anavalhado",
@@ -74808,6 +77566,13 @@
         "number": "plural"
       },
       {
+        "form": "anavalhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "anavalhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -74827,6 +77592,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "anavalhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "anavalhássemos",
@@ -75633,6 +78405,13 @@
         "number": "plural"
       },
       {
+        "form": "ancinhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ancinhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -75652,6 +78431,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ancinhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ancinhado",
@@ -75666,6 +78452,13 @@
         "number": "plural"
       },
       {
+        "form": "ancinhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ancinhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -75685,6 +78478,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ancinhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ancinhássemos",
@@ -76734,6 +79534,13 @@
         "number": "plural"
       },
       {
+        "form": "ancorar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ancorardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -76753,6 +79560,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ancorar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ancorado",
@@ -76767,6 +79581,13 @@
         "number": "plural"
       },
       {
+        "form": "ancorar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ancorardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -76786,6 +79607,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ancorar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ancorássemos",

@@ -1287,6 +1287,13 @@
         "number": "plural"
       },
       {
+        "form": "mesclar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mesclardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -1306,6 +1313,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "mesclar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mesclado",
@@ -1320,6 +1334,13 @@
         "number": "plural"
       },
       {
+        "form": "mesclar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mesclardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -1339,6 +1360,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "mesclar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mesclássemos",
@@ -2614,6 +2642,13 @@
         "description": "third person plural preterite indicative"
       },
       {
+        "form": "mesquinhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mesquinhares",
         "mood": "infinitive",
         "tense": "personal",
@@ -2646,12 +2681,26 @@
         "description": "personal infinitive third person plural"
       },
       {
+        "form": "mesquinhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
+      },
+      {
         "form": "mesquinhado",
         "mood": "participle",
         "tense": "past",
         "person": null,
         "number": null,
         "description": "past participle"
+      },
+      {
+        "form": "mesquinhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
       },
       {
         "form": "mesquinhares",
@@ -2684,6 +2733,13 @@
         "person": "third",
         "number": "plural",
         "description": "future subjunctive third person plural"
+      },
+      {
+        "form": "mesquinhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mesquinhasse",
@@ -3636,6 +3692,13 @@
         "number": "plural"
       },
       {
+        "form": "messar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "messardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -3655,6 +3718,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "messar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "messado",
@@ -3669,6 +3739,13 @@
         "number": "plural"
       },
       {
+        "form": "messar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "messardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -3688,6 +3765,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "messar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "messássemos",
@@ -4371,6 +4455,13 @@
         "number": "plural"
       },
       {
+        "form": "mestiçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mestiçardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -4390,6 +4481,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "mestiçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mestiçado",
@@ -4404,6 +4502,13 @@
         "number": "plural"
       },
       {
+        "form": "mestiçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mestiçardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -4423,6 +4528,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "mestiçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mestiçássemos",
@@ -5393,6 +5505,13 @@
         "number": "plural"
       },
       {
+        "form": "mestrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mestrardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -5412,6 +5531,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "mestrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mestrado",
@@ -5426,6 +5552,13 @@
         "number": "plural"
       },
       {
+        "form": "mestrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mestrardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -5445,6 +5578,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "mestrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mestrássemos",
@@ -6348,6 +6488,13 @@
         "number": "plural"
       },
       {
+        "form": "mestrear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mestreardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -6367,6 +6514,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "mestrear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mestreado",
@@ -6381,6 +6535,13 @@
         "number": "plural"
       },
       {
+        "form": "mestrear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mestreardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -6400,6 +6561,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "mestrear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mestreássemos",
@@ -7044,6 +7212,13 @@
         "number": "plural"
       },
       {
+        "form": "mesurar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mesurardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -7063,6 +7238,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "mesurar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mesurado",
@@ -7077,6 +7259,13 @@
         "number": "plural"
       },
       {
+        "form": "mesurar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mesurardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -7096,6 +7285,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "mesurar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mesurássemos",
@@ -8118,6 +8314,13 @@
         "number": "plural"
       },
       {
+        "form": "metafisicar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "metafisicardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -8137,6 +8340,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "metafisicar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "metafisicado",
@@ -8151,6 +8361,13 @@
         "number": "plural"
       },
       {
+        "form": "metafisicar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "metafisicardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -8170,6 +8387,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "metafisicar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "metafisicássemos",
@@ -8727,6 +8951,13 @@
         "number": "plural"
       },
       {
+        "form": "metaforizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "metaforizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -8746,6 +8977,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "metaforizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "metaforizado",
@@ -8760,6 +8998,13 @@
         "number": "plural"
       },
       {
+        "form": "metaforizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "metaforizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -8779,6 +9024,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "metaforizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "metaforizássemos",
@@ -9684,6 +9936,13 @@
         "number": "plural"
       },
       {
+        "form": "metalizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "metalizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -9703,6 +9962,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "metalizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "metalizado",
@@ -9717,6 +9983,13 @@
         "number": "plural"
       },
       {
+        "form": "metalizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "metalizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -9736,6 +10009,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "metalizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "metalizássemos",
@@ -10770,6 +11050,13 @@
         "number": "plural"
       },
       {
+        "form": "metamorfosear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "metamorfoseardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -10789,6 +11076,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "metamorfosear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "metamorfoseado",
@@ -10803,6 +11097,13 @@
         "number": "plural"
       },
       {
+        "form": "metamorfosear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "metamorfoseardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -10822,6 +11123,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "metamorfosear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "metamorfoseássemos",
@@ -11645,6 +11953,13 @@
         "number": "plural"
       },
       {
+        "form": "meteorizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "meteorizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -11664,6 +11979,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "meteorizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "meteorizado",
@@ -11678,6 +12000,13 @@
         "number": "plural"
       },
       {
+        "form": "meteorizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "meteorizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -11697,6 +12026,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "meteorizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "meteorizássemos",
@@ -12608,6 +12944,13 @@
         "number": "plural"
       },
       {
+        "form": "meter",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "meterdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -12627,6 +12970,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "meter",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "metido",
@@ -12641,6 +12991,13 @@
         "number": "plural"
       },
       {
+        "form": "meter",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "meterdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -12660,6 +13017,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "meter",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "metêssemos",
@@ -13936,6 +14300,13 @@
         "number": "plural"
       },
       {
+        "form": "metodizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "metodizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -13955,6 +14326,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "metodizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "metodizado",
@@ -13969,6 +14347,13 @@
         "number": "plural"
       },
       {
+        "form": "metodizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "metodizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -13988,6 +14373,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "metodizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "metodizássemos",
@@ -15056,6 +15448,13 @@
         "number": "plural"
       },
       {
+        "form": "metralhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "metralhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -15075,6 +15474,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "metralhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "metralhado",
@@ -15089,6 +15495,13 @@
         "number": "plural"
       },
       {
+        "form": "metralhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "metralhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -15108,6 +15521,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "metralhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "metralhássemos",
@@ -15569,6 +15989,13 @@
         "number": "plural"
       },
       {
+        "form": "metrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "metrardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -15588,6 +16015,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "metrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "metrado",
@@ -15602,6 +16036,13 @@
         "number": "plural"
       },
       {
+        "form": "metrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "metrardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -15621,6 +16062,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "metrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "metrássemos",
@@ -17393,6 +17841,13 @@
         "number": "plural"
       },
       {
+        "form": "mexer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mexerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -17412,6 +17867,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "mexer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mexido",
@@ -17426,6 +17888,13 @@
         "number": "plural"
       },
       {
+        "form": "mexer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mexerdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -17445,6 +17914,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "mexer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mexêssemos",
@@ -17973,6 +18449,13 @@
         "number": "plural"
       },
       {
+        "form": "mexericar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mexericardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -17992,6 +18475,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "mexericar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mexericado",
@@ -18006,6 +18496,13 @@
         "number": "plural"
       },
       {
+        "form": "mexericar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mexericardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -18025,6 +18522,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "mexericar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mexericássemos",
@@ -18949,6 +19453,13 @@
         "number": "plural"
       },
       {
+        "form": "mexir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mexirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -18968,6 +19479,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "mexir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mexido",
@@ -18982,6 +19500,13 @@
         "number": "plural"
       },
       {
+        "form": "mexir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mexirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -19001,6 +19526,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "mexir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mexíssemos",
@@ -19581,6 +20113,13 @@
         "number": "plural"
       },
       {
+        "form": "mezinhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mezinhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -19600,6 +20139,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "mezinhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mezinhado",
@@ -19614,6 +20160,13 @@
         "number": "plural"
       },
       {
+        "form": "mezinhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mezinhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -19633,6 +20186,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "mezinhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mezinhássemos",
@@ -20487,6 +21047,13 @@
         "number": "plural"
       },
       {
+        "form": "miar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "miardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -20506,6 +21073,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "miar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "miado",
@@ -20520,6 +21094,13 @@
         "number": "plural"
       },
       {
+        "form": "miar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "miardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -20539,6 +21120,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "miar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "miássemos",
@@ -21415,6 +22003,13 @@
         "number": "plural"
       },
       {
+        "form": "micar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "micardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -21434,6 +22029,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "micar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "micado",
@@ -21448,6 +22050,13 @@
         "number": "plural"
       },
       {
+        "form": "micar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "micardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -21467,6 +22076,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "micar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "micássemos",
@@ -22936,6 +23552,13 @@
         "number": "plural"
       },
       {
+        "form": "microgravar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "microgravardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -22955,6 +23578,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "microgravar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "microgravado",
@@ -22969,6 +23599,13 @@
         "number": "plural"
       },
       {
+        "form": "microgravar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "microgravardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -22988,6 +23625,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "microgravar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "microgravássemos",
@@ -24574,6 +25218,13 @@
         "number": "plural"
       },
       {
+        "form": "migar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "migardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -24593,6 +25244,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "migar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "migado",
@@ -24607,6 +25265,13 @@
         "number": "plural"
       },
       {
+        "form": "migar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "migardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -24626,6 +25291,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "migar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "migássemos",
@@ -25219,6 +25891,13 @@
         "number": "plural"
       },
       {
+        "form": "migrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "migrardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -25238,6 +25917,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "migrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "migrado",
@@ -25252,6 +25938,13 @@
         "number": "plural"
       },
       {
+        "form": "migrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "migrardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -25271,6 +25964,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "migrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "migrássemos",
@@ -26017,6 +26717,13 @@
         "number": "plural"
       },
       {
+        "form": "mijar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mijardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -26036,6 +26743,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "mijar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mijado",
@@ -26050,6 +26764,13 @@
         "number": "plural"
       },
       {
+        "form": "mijar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mijardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -26069,6 +26790,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "mijar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mijássemos",
@@ -28549,6 +29277,13 @@
         "number": "plural"
       },
       {
+        "form": "militar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "militardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -28568,6 +29303,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "militar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "militado",
@@ -28582,6 +29324,13 @@
         "number": "plural"
       },
       {
+        "form": "militar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "militardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -28601,6 +29350,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "militar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "militássemos",
@@ -29059,6 +29815,13 @@
         "number": "plural"
       },
       {
+        "form": "militarizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "militarizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -29078,6 +29841,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "militarizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "militarizado",
@@ -29092,6 +29862,13 @@
         "number": "plural"
       },
       {
+        "form": "militarizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "militarizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -29111,6 +29888,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "militarizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "militarizássemos",
@@ -30710,6 +31494,13 @@
         "number": "plural"
       },
       {
+        "form": "mimar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mimardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -30729,6 +31520,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "mimar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mimado",
@@ -30743,6 +31541,13 @@
         "number": "plural"
       },
       {
+        "form": "mimar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mimardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -30762,6 +31567,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "mimar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mimássemos",
@@ -31335,6 +32147,13 @@
         "number": "plural"
       },
       {
+        "form": "mimetizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mimetizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -31354,6 +32173,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "mimetizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mimetizado",
@@ -31368,6 +32194,13 @@
         "number": "plural"
       },
       {
+        "form": "mimetizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mimetizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -31387,6 +32220,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "mimetizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mimetizássemos",
@@ -31871,6 +32711,13 @@
         "number": "plural"
       },
       {
+        "form": "mimir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mimirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -31890,6 +32737,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "mimir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mimido",
@@ -31904,6 +32758,13 @@
         "number": "plural"
       },
       {
+        "form": "mimir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mimirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -31923,6 +32784,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "mimir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mimíssemos",
@@ -32665,6 +33533,13 @@
         "number": "plural"
       },
       {
+        "form": "mimosear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mimoseardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -32684,6 +33559,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "mimosear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mimoseado",
@@ -32698,6 +33580,13 @@
         "number": "plural"
       },
       {
+        "form": "mimosear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mimoseardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -32717,6 +33606,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "mimosear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mimoseássemos",
@@ -33985,6 +34881,13 @@
         "number": "plural"
       },
       {
+        "form": "minar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "minardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -34004,6 +34907,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "minar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "minado",
@@ -34018,6 +34928,13 @@
         "number": "plural"
       },
       {
+        "form": "minar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "minardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -34037,6 +34954,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "minar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "minássemos",
@@ -35089,6 +36013,13 @@
         "number": "plural"
       },
       {
+        "form": "mineralizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mineralizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -35108,6 +36039,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "mineralizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mineralizado",
@@ -35122,6 +36060,13 @@
         "number": "plural"
       },
       {
+        "form": "mineralizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mineralizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -35141,6 +36086,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "mineralizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mineralizássemos",
@@ -35699,6 +36651,13 @@
         "number": "plural"
       },
       {
+        "form": "minerar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "minerardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -35718,6 +36677,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "minerar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "minerado",
@@ -35732,6 +36698,13 @@
         "number": "plural"
       },
       {
+        "form": "minerar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "minerardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -35751,6 +36724,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "minerar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "minerássemos",
@@ -36363,6 +37343,13 @@
         "number": "plural"
       },
       {
+        "form": "mingar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mingardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -36382,6 +37369,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "mingar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mingado",
@@ -36396,6 +37390,13 @@
         "number": "plural"
       },
       {
+        "form": "mingar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mingardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -36415,6 +37416,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "mingar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mingássemos",
@@ -37117,6 +38125,13 @@
         "number": "plural"
       },
       {
+        "form": "minguar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "minguardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -37136,6 +38151,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "minguar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "minguado",
@@ -37150,6 +38172,13 @@
         "number": "plural"
       },
       {
+        "form": "minguar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "minguardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -37169,6 +38198,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "minguar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "minguássemos",
@@ -38187,6 +39223,13 @@
         "number": "plural"
       },
       {
+        "form": "miniaturar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "miniaturardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -38206,6 +39249,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "miniaturar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "miniaturado",
@@ -38220,6 +39270,13 @@
         "number": "plural"
       },
       {
+        "form": "miniaturar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "miniaturardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -38239,6 +39296,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "miniaturar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "miniaturássemos",
@@ -39082,6 +40146,13 @@
         "number": "plural"
       },
       {
+        "form": "minimizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "minimizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -39101,6 +40172,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "minimizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "minimizado",
@@ -39115,6 +40193,13 @@
         "number": "plural"
       },
       {
+        "form": "minimizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "minimizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -39134,6 +40219,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "minimizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "minimizássemos",
@@ -39881,6 +40973,13 @@
         "number": "plural"
       },
       {
+        "form": "ministrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ministrardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -39900,6 +40999,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ministrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ministrado",
@@ -39914,6 +41020,13 @@
         "number": "plural"
       },
       {
+        "form": "ministrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ministrardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -39933,6 +41046,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ministrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ministrássemos",
@@ -40826,6 +41946,13 @@
         "number": "plural"
       },
       {
+        "form": "minorar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "minorardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -40845,6 +41972,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "minorar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "minorado",
@@ -40859,6 +41993,13 @@
         "number": "plural"
       },
       {
+        "form": "minorar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "minorardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -40878,6 +42019,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "minorar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "minorássemos",
@@ -41572,6 +42720,13 @@
         "number": "plural"
       },
       {
+        "form": "minotaurizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "minotaurizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -41591,6 +42746,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "minotaurizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "minotaurizado",
@@ -41605,6 +42767,13 @@
         "number": "plural"
       },
       {
+        "form": "minotaurizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "minotaurizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -41624,6 +42793,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "minotaurizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "minotaurizássemos",
@@ -42299,6 +43475,13 @@
         "number": "plural"
       },
       {
+        "form": "minutar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "minutardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -42318,6 +43501,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "minutar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "minutado",
@@ -42332,6 +43522,13 @@
         "number": "plural"
       },
       {
+        "form": "minutar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "minutardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -42351,6 +43548,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "minutar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "minutássemos",
@@ -43772,6 +44976,13 @@
         "number": "plural"
       },
       {
+        "form": "miquear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "miqueardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -43791,6 +45002,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "miquear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "miqueado",
@@ -43805,6 +45023,13 @@
         "number": "plural"
       },
       {
+        "form": "miquear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "miqueardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -43824,6 +45049,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "miquear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "miqueássemos",
@@ -44663,6 +45895,13 @@
         "number": "plural"
       },
       {
+        "form": "miracular",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "miraculardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -44682,6 +45921,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "miracular",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "miraculado",
@@ -44696,6 +45942,13 @@
         "number": "plural"
       },
       {
+        "form": "miracular",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "miraculardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -44715,6 +45968,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "miracular",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "miraculássemos",
@@ -46073,6 +47333,13 @@
         "number": "plural"
       },
       {
+        "form": "mirar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mirardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -46092,6 +47359,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "mirar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mirado",
@@ -46106,6 +47380,13 @@
         "number": "plural"
       },
       {
+        "form": "mirar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mirardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -46125,6 +47406,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "mirar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mirássemos",
@@ -46851,6 +48139,13 @@
         "number": "plural"
       },
       {
+        "form": "mirrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mirrardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -46870,6 +48165,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "mirrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mirrado",
@@ -46884,6 +48186,13 @@
         "number": "plural"
       },
       {
+        "form": "mirrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mirrardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -46903,6 +48212,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "mirrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mirrássemos",
@@ -48141,6 +49457,13 @@
         "number": "plural"
       },
       {
+        "form": "miserar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "miserardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -48160,6 +49483,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "miserar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "miserado",
@@ -48174,6 +49504,13 @@
         "number": "plural"
       },
       {
+        "form": "miserar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "miserardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -48193,6 +49530,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "miserar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "miserássemos",
@@ -49381,6 +50725,13 @@
         "number": "plural"
       },
       {
+        "form": "missar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "missardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -49400,6 +50751,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "missar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "missado",
@@ -49414,6 +50772,13 @@
         "number": "plural"
       },
       {
+        "form": "missar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "missardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -49433,6 +50798,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "missar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "missássemos",
@@ -49941,6 +51313,13 @@
         "number": "plural"
       },
       {
+        "form": "missionar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "missionardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -49960,6 +51339,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "missionar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "missionado",
@@ -49974,6 +51360,13 @@
         "number": "plural"
       },
       {
+        "form": "missionar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "missionardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -49993,6 +51386,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "missionar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "missionássemos",
@@ -51329,6 +52729,13 @@
         "number": "plural"
       },
       {
+        "form": "mistificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mistificardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -51348,6 +52755,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "mistificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mistificado",
@@ -51362,6 +52776,13 @@
         "number": "plural"
       },
       {
+        "form": "mistificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "mistificardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -51381,6 +52802,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "mistificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "mistificássemos",
@@ -52526,6 +53954,13 @@
         "number": "plural"
       },
       {
+        "form": "misturar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "misturardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -52545,6 +53980,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "misturar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "misturado",
@@ -52559,6 +54001,13 @@
         "number": "plural"
       },
       {
+        "form": "misturar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "misturardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -52578,6 +54027,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "misturar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "misturássemos",

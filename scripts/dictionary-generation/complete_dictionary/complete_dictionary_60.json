@@ -1026,6 +1026,13 @@
         "number": "plural"
       },
       {
+        "form": "lavar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lavardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -1045,6 +1052,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lavar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lavado",
@@ -1059,6 +1073,13 @@
         "number": "plural"
       },
       {
+        "form": "lavar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lavardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -1078,6 +1099,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lavar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lavássemos",
@@ -1883,6 +1911,13 @@
         "number": "plural"
       },
       {
+        "form": "lavourar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lavourardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -1902,6 +1937,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lavourar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lavourado",
@@ -1916,6 +1958,13 @@
         "number": "plural"
       },
       {
+        "form": "lavourar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lavourardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -1935,6 +1984,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lavourar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lavourássemos",
@@ -3190,6 +3246,13 @@
         "number": "plural"
       },
       {
+        "form": "lavrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lavrardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -3209,6 +3272,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lavrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lavrado",
@@ -3223,6 +3293,13 @@
         "number": "plural"
       },
       {
+        "form": "lavrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lavrardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -3242,6 +3319,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lavrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lavrássemos",
@@ -4079,6 +4163,13 @@
         "number": "plural"
       },
       {
+        "form": "laçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "laçardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -4098,6 +4189,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "laçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "laçado",
@@ -4112,6 +4210,13 @@
         "number": "plural"
       },
       {
+        "form": "laçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "laçardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -4131,6 +4236,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "laçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "laçássemos",
@@ -5003,6 +5115,13 @@
         "number": "plural"
       },
       {
+        "form": "lealdar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lealdardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -5022,6 +5141,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lealdar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lealdado",
@@ -5036,6 +5162,13 @@
         "number": "plural"
       },
       {
+        "form": "lealdar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lealdardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -5055,6 +5188,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lealdar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lealdássemos",
@@ -5898,6 +6038,13 @@
         "number": "plural"
       },
       {
+        "form": "lecionar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lecionardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -5917,6 +6064,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lecionar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lecionado",
@@ -5931,6 +6085,13 @@
         "number": "plural"
       },
       {
+        "form": "lecionar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lecionardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -5950,6 +6111,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lecionar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lecionássemos",
@@ -7420,6 +7588,13 @@
         "number": "plural"
       },
       {
+        "form": "legalizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "legalizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -7439,6 +7614,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "legalizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "legalizado",
@@ -7453,6 +7635,13 @@
         "number": "plural"
       },
       {
+        "form": "legalizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "legalizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -7472,6 +7661,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "legalizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "legalizássemos",
@@ -8008,6 +8204,13 @@
         "number": "plural"
       },
       {
+        "form": "legar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "legardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -8027,6 +8230,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "legar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "legado",
@@ -8041,6 +8251,13 @@
         "number": "plural"
       },
       {
+        "form": "legar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "legardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -8060,6 +8277,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "legar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "legássemos",
@@ -8738,6 +8962,13 @@
         "number": "plural"
       },
       {
+        "form": "legendar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "legendardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -8757,6 +8988,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "legendar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "legendado",
@@ -8771,6 +9009,13 @@
         "number": "plural"
       },
       {
+        "form": "legendar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "legendardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -8790,6 +9035,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "legendar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "legendássemos",
@@ -9612,6 +9864,13 @@
         "number": "plural"
       },
       {
+        "form": "legislar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "legislardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -9631,6 +9890,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "legislar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "legislado",
@@ -9645,6 +9911,13 @@
         "number": "plural"
       },
       {
+        "form": "legislar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "legislardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -9664,6 +9937,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "legislar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "legislássemos",
@@ -10707,6 +10987,13 @@
         "number": "plural"
       },
       {
+        "form": "legitimar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "legitimardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -10726,6 +11013,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "legitimar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "legitimado",
@@ -10740,6 +11034,13 @@
         "number": "plural"
       },
       {
+        "form": "legitimar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "legitimardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -10759,6 +11060,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "legitimar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "legitimássemos",
@@ -12172,6 +12480,13 @@
         "number": "plural"
       },
       {
+        "form": "leigar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "leigardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -12191,6 +12506,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "leigar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "leigado",
@@ -12205,6 +12527,13 @@
         "number": "plural"
       },
       {
+        "form": "leigar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "leigardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -12224,6 +12553,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "leigar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "leigássemos",
@@ -12977,6 +13313,13 @@
         "number": "plural"
       },
       {
+        "form": "leiloar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "leiloardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -12996,6 +13339,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "leiloar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "leiloado",
@@ -13010,6 +13360,13 @@
         "number": "plural"
       },
       {
+        "form": "leiloar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "leiloardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -13029,6 +13386,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "leiloar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "leiloássemos",
@@ -13834,6 +14198,13 @@
         "number": "plural"
       },
       {
+        "form": "leitar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "leitardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -13853,6 +14224,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "leitar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "leitado",
@@ -13867,6 +14245,13 @@
         "number": "plural"
       },
       {
+        "form": "leitar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "leitardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -13886,6 +14271,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "leitar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "leitássemos",
@@ -15925,6 +16317,13 @@
         "number": "plural"
       },
       {
+        "form": "lembrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lembrardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -15944,6 +16343,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lembrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lembrado",
@@ -15958,6 +16364,13 @@
         "number": "plural"
       },
       {
+        "form": "lembrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lembrardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -15977,6 +16390,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lembrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lembrássemos",
@@ -17092,6 +17512,13 @@
         "number": "plural"
       },
       {
+        "form": "lengalengar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lengalengardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -17111,6 +17538,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lengalengar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lengalengado",
@@ -17125,6 +17559,13 @@
         "number": "plural"
       },
       {
+        "form": "lengalengar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lengalengardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -17144,6 +17585,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lengalengar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lengalengássemos",
@@ -17815,6 +18263,13 @@
         "number": "plural"
       },
       {
+        "form": "lenhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lenhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -17834,6 +18289,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lenhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lenhado",
@@ -17848,6 +18310,13 @@
         "number": "plural"
       },
       {
+        "form": "lenhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lenhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -17867,6 +18336,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lenhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lenhássemos",
@@ -18662,6 +19138,13 @@
         "number": "plural"
       },
       {
+        "form": "lentar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lentardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -18681,6 +19164,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lentar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lentado",
@@ -18695,6 +19185,13 @@
         "number": "plural"
       },
       {
+        "form": "lentar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lentardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -18714,6 +19211,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lentar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lentássemos",
@@ -19388,6 +19892,13 @@
         "number": "plural"
       },
       {
+        "form": "lentejoular",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lentejoulardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -19407,6 +19918,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lentejoular",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lentejoulado",
@@ -19421,6 +19939,13 @@
         "number": "plural"
       },
       {
+        "form": "lentejoular",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lentejoulardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -19440,6 +19965,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lentejoular",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lentejoulássemos",
@@ -21773,6 +22305,13 @@
         "number": "plural"
       },
       {
+        "form": "ler",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -21792,6 +22331,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ler",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lido",
@@ -21806,6 +22352,13 @@
         "number": "plural"
       },
       {
+        "form": "ler",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lerdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -21825,6 +22378,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ler",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lêssemos",
@@ -22320,6 +22880,13 @@
         "number": "plural"
       },
       {
+        "form": "leriar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "leriardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -22339,6 +22906,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "leriar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "leriado",
@@ -22353,6 +22927,13 @@
         "number": "plural"
       },
       {
+        "form": "leriar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "leriardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -22372,6 +22953,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "leriar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "leriássemos",
@@ -23156,6 +23744,13 @@
         "number": "plural"
       },
       {
+        "form": "lesar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lesardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -23175,6 +23770,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lesar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lesado",
@@ -23189,6 +23791,13 @@
         "number": "plural"
       },
       {
+        "form": "lesar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lesardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -23208,6 +23817,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lesar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lesássemos",
@@ -23901,6 +24517,13 @@
         "number": "plural"
       },
       {
+        "form": "lesionar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lesionardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -23920,6 +24543,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lesionar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lesionado",
@@ -23934,6 +24564,13 @@
         "number": "plural"
       },
       {
+        "form": "lesionar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lesionardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -23953,6 +24590,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lesionar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lesionássemos",
@@ -24663,6 +25307,13 @@
         "number": "plural"
       },
       {
+        "form": "lesmar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lesmardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -24682,6 +25333,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lesmar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lesmado",
@@ -24696,6 +25354,13 @@
         "number": "plural"
       },
       {
+        "form": "lesmar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lesmardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -24715,6 +25380,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lesmar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lesmássemos",
@@ -26039,6 +26711,13 @@
         "number": "plural"
       },
       {
+        "form": "letargiar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "letargiardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -26058,6 +26737,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "letargiar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "letargiado",
@@ -26072,6 +26758,13 @@
         "number": "plural"
       },
       {
+        "form": "letargiar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "letargiardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -26091,6 +26784,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "letargiar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "letargiássemos",
@@ -28682,6 +29382,13 @@
         "number": "plural"
       },
       {
+        "form": "levantar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "levantardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -28701,6 +29408,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "levantar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "levantado",
@@ -28715,6 +29429,13 @@
         "number": "plural"
       },
       {
+        "form": "levantar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "levantardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -28734,6 +29455,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "levantar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "levantássemos",
@@ -29451,6 +30179,13 @@
         "number": "plural"
       },
       {
+        "form": "levar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "levardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -29470,6 +30205,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "levar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "levado",
@@ -29484,6 +30226,13 @@
         "number": "plural"
       },
       {
+        "form": "levar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "levardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -29503,6 +30252,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "levar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "levássemos",
@@ -30552,6 +31308,13 @@
         "number": "plural"
       },
       {
+        "form": "levedar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "levedardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -30571,6 +31334,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "levedar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "levedado",
@@ -30585,6 +31355,13 @@
         "number": "plural"
       },
       {
+        "form": "levedar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "levedardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -30604,6 +31381,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "levedar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "levedássemos",
@@ -31932,6 +32716,13 @@
         "number": "plural"
       },
       {
+        "form": "levitar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "levitardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -31951,6 +32742,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "levitar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "levitado",
@@ -31965,6 +32763,13 @@
         "number": "plural"
       },
       {
+        "form": "levitar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "levitardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -31984,6 +32789,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "levitar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "levitássemos",
@@ -32674,6 +33486,13 @@
         "number": "plural"
       },
       {
+        "form": "lexicografar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lexicografardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -32693,6 +33512,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lexicografar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lexicografado",
@@ -32707,6 +33533,13 @@
         "number": "plural"
       },
       {
+        "form": "lexicografar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lexicografardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -32726,6 +33559,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lexicografar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lexicografássemos",
@@ -34371,6 +35211,13 @@
         "number": "plural"
       },
       {
+        "form": "liar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "liardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -34390,6 +35237,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "liar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "liado",
@@ -34404,6 +35258,13 @@
         "number": "plural"
       },
       {
+        "form": "liar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "liardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -34423,6 +35284,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "liar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "liássemos",
@@ -36052,6 +36920,13 @@
         "number": "plural"
       },
       {
+        "form": "liberalizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "liberalizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -36071,6 +36946,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "liberalizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "liberalizado",
@@ -36085,6 +36967,13 @@
         "number": "plural"
       },
       {
+        "form": "liberalizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "liberalizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -36104,6 +36993,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "liberalizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "liberalizássemos",
@@ -36791,6 +37687,13 @@
         "number": "plural"
       },
       {
+        "form": "liberar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "liberardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -36810,6 +37713,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "liberar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "liberado",
@@ -36824,6 +37734,13 @@
         "number": "plural"
       },
       {
+        "form": "liberar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "liberardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -36843,6 +37760,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "liberar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "liberássemos",
@@ -38003,6 +38927,13 @@
         "number": "plural"
       },
       {
+        "form": "libertar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "libertardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -38022,6 +38953,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "libertar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "libertado",
@@ -38036,6 +38974,13 @@
         "number": "plural"
       },
       {
+        "form": "libertar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "libertardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -38055,6 +39000,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "libertar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "libertássemos",
@@ -39726,6 +40678,13 @@
         "number": "plural"
       },
       {
+        "form": "librar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "librardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -39745,6 +40704,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "librar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "librado",
@@ -39759,6 +40725,13 @@
         "number": "plural"
       },
       {
+        "form": "librar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "librardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -39778,6 +40751,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "librar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "librássemos",
@@ -40809,6 +41789,13 @@
         "number": "plural"
       },
       {
+        "form": "licenciar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "licenciardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -40828,6 +41815,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "licenciar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "licenciado",
@@ -40842,6 +41836,13 @@
         "number": "plural"
       },
       {
+        "form": "licenciar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "licenciardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -40861,6 +41862,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "licenciar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "licenciássemos",
@@ -42081,6 +43089,13 @@
         "number": "plural"
       },
       {
+        "form": "licitar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "licitardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -42100,6 +43115,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "licitar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "licitado",
@@ -42114,6 +43136,13 @@
         "number": "plural"
       },
       {
+        "form": "licitar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "licitardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -42133,6 +43162,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "licitar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "licitássemos",
@@ -43166,6 +44202,13 @@
         "number": "plural"
       },
       {
+        "form": "lidar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lidardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -43185,6 +44228,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lidar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lidado",
@@ -43199,6 +44249,13 @@
         "number": "plural"
       },
       {
+        "form": "lidar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lidardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -43218,6 +44275,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lidar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lidássemos",
@@ -43976,6 +45040,13 @@
         "number": "plural"
       },
       {
+        "form": "liderar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "liderardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -43995,6 +45066,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "liderar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "liderado",
@@ -44009,6 +45087,13 @@
         "number": "plural"
       },
       {
+        "form": "liderar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "liderardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -44028,6 +45113,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "liderar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "liderássemos",
@@ -45323,6 +46415,13 @@
         "number": "plural"
       },
       {
+        "form": "ligar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ligardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -45342,6 +46441,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ligar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ligado",
@@ -45356,6 +46462,13 @@
         "number": "plural"
       },
       {
+        "form": "ligar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ligardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -45375,6 +46488,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ligar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ligássemos",
@@ -46968,6 +48088,13 @@
         "number": "plural"
       },
       {
+        "form": "limar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "limardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -46987,6 +48114,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "limar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "limado",
@@ -47001,6 +48135,13 @@
         "number": "plural"
       },
       {
+        "form": "limar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "limardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -47020,6 +48161,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "limar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "limássemos",
@@ -48375,6 +49523,13 @@
         "number": "plural"
       },
       {
+        "form": "limitar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "limitardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -48394,6 +49549,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "limitar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "limitado",
@@ -48408,6 +49570,13 @@
         "number": "plural"
       },
       {
+        "form": "limitar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "limitardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -48427,6 +49596,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "limitar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "limitássemos",
@@ -50091,6 +51267,13 @@
         "number": "plural"
       },
       {
+        "form": "limpar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "limpardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -50110,6 +51293,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "limpar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "limpado",
@@ -50124,6 +51314,13 @@
         "number": "plural"
       },
       {
+        "form": "limpar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "limpardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -50143,6 +51340,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "limpar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "limpássemos",
@@ -51701,6 +52905,13 @@
         "number": "plural"
       },
       {
+        "form": "linchar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "linchardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -51720,6 +52931,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "linchar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "linchado",
@@ -51734,6 +52952,13 @@
         "number": "plural"
       },
       {
+        "form": "linchar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "linchardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -51753,6 +52978,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "linchar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "linchássemos",
@@ -52993,6 +54225,13 @@
         "number": "plural"
       },
       {
+        "form": "linearizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "linearizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -53012,6 +54251,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "linearizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "linearizado",
@@ -53026,6 +54272,13 @@
         "number": "plural"
       },
       {
+        "form": "linearizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "linearizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -53045,6 +54298,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "linearizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "linearizássemos",

@@ -376,6 +376,13 @@
         "number": "plural"
       },
       {
+        "form": "entijolar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entijolardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -395,6 +402,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entijolar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entijolado",
@@ -409,6 +423,13 @@
         "number": "plural"
       },
       {
+        "form": "entijolar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entijolardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -428,6 +449,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entijolar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entijolássemos",
@@ -1043,6 +1071,13 @@
         "number": "plural"
       },
       {
+        "form": "entoar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entoardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -1062,6 +1097,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entoar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entoado",
@@ -1076,6 +1118,13 @@
         "number": "plural"
       },
       {
+        "form": "entoar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entoardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -1095,6 +1144,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entoar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entoássemos",
@@ -1801,6 +1857,13 @@
         "number": "plural"
       },
       {
+        "form": "entontar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entontardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -1820,6 +1883,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entontar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entontado",
@@ -1834,6 +1904,13 @@
         "number": "plural"
       },
       {
+        "form": "entontar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entontardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -1853,6 +1930,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entontar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entontássemos",
@@ -2337,6 +2421,13 @@
         "number": "plural"
       },
       {
+        "form": "entontecer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entontecerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -2356,6 +2447,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entontecer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entontecido",
@@ -2370,6 +2468,13 @@
         "number": "plural"
       },
       {
+        "form": "entontecer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entontecerdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -2389,6 +2494,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entontecer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entontecêssemos",
@@ -3282,6 +3394,13 @@
         "number": "plural"
       },
       {
+        "form": "entornar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entornardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -3301,6 +3420,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entornar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entornado",
@@ -3315,6 +3441,13 @@
         "number": "plural"
       },
       {
+        "form": "entornar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entornardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -3334,6 +3467,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entornar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entornássemos",
@@ -4042,6 +4182,13 @@
         "number": "plural"
       },
       {
+        "form": "entorpecer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entorpecerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -4061,6 +4208,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entorpecer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entorpecido",
@@ -4075,6 +4229,13 @@
         "number": "plural"
       },
       {
+        "form": "entorpecer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entorpecerdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -4094,6 +4255,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entorpecer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entorpecêssemos",
@@ -4999,6 +5167,13 @@
         "number": "plural"
       },
       {
+        "form": "entortar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entortardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -5018,6 +5193,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entortar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entortado",
@@ -5032,6 +5214,13 @@
         "number": "plural"
       },
       {
+        "form": "entortar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entortardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -5051,6 +5240,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entortar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entortássemos",
@@ -5529,6 +5725,13 @@
         "number": "plural"
       },
       {
+        "form": "entouçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entouçardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -5548,6 +5751,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entouçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entouçado",
@@ -5562,6 +5772,13 @@
         "number": "plural"
       },
       {
+        "form": "entouçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entouçardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -5581,6 +5798,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entouçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entouçássemos",
@@ -6989,6 +7213,13 @@
         "number": "plural"
       },
       {
+        "form": "entranhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entranhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -7008,6 +7239,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entranhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entranhado",
@@ -7022,6 +7260,13 @@
         "number": "plural"
       },
       {
+        "form": "entranhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entranhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -7041,6 +7286,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entranhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entranhássemos",
@@ -7577,6 +7829,13 @@
         "number": "plural"
       },
       {
+        "form": "entrançar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entrançardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -7596,6 +7855,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entrançar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entrançado",
@@ -7610,6 +7876,13 @@
         "number": "plural"
       },
       {
+        "form": "entrançar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entrançardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -7629,6 +7902,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entrançar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entrançássemos",
@@ -8088,6 +8368,13 @@
         "number": "plural"
       },
       {
+        "form": "entrapar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entrapardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -8107,6 +8394,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entrapar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entrapado",
@@ -8121,6 +8415,13 @@
         "number": "plural"
       },
       {
+        "form": "entrapar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entrapardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -8140,6 +8441,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entrapar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entrapássemos",
@@ -8658,6 +8966,13 @@
         "number": "plural"
       },
       {
+        "form": "entrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entrardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -8677,6 +8992,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entrado",
@@ -8691,6 +9013,13 @@
         "number": "plural"
       },
       {
+        "form": "entrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entrardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -8710,6 +9039,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entrássemos",
@@ -9292,6 +9628,13 @@
         "number": "plural"
       },
       {
+        "form": "entravar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entravardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -9311,6 +9654,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entravar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entravado",
@@ -9325,6 +9675,13 @@
         "number": "plural"
       },
       {
+        "form": "entravar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entravardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -9344,6 +9701,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entravar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entravássemos",
@@ -10068,6 +10432,13 @@
         "number": "plural"
       },
       {
+        "form": "entreabrir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entreabrirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -10087,6 +10458,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entreabrir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entreabrido",
@@ -10101,6 +10479,13 @@
         "number": "plural"
       },
       {
+        "form": "entreabrir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entreabrirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -10120,6 +10505,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entreabrir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entreabríssemos",
@@ -10582,6 +10974,13 @@
         "number": "plural"
       },
       {
+        "form": "entredizer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entredizerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -10603,6 +11002,13 @@
         "number": "plural"
       },
       {
+        "form": "entredizer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
+      },
+      {
         "form": "entredito",
         "mood": "participle",
         "tense": "past"
@@ -10613,6 +11019,13 @@
         "tense": "future",
         "person": "first",
         "number": "plural"
+      },
+      {
+        "form": "entredisser",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
       },
       {
         "form": "entredisserdes",
@@ -10634,6 +11047,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entredisser",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entredisséssemos",
@@ -11090,6 +11510,13 @@
         "number": "plural"
       },
       {
+        "form": "entrefazer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entrefazerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -11111,6 +11538,13 @@
         "number": "plural"
       },
       {
+        "form": "entrefazer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
+      },
+      {
         "form": "entrefeito",
         "mood": "participle",
         "tense": "past"
@@ -11121,6 +11555,13 @@
         "tense": "future",
         "person": "first",
         "number": "plural"
+      },
+      {
+        "form": "entrefizer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
       },
       {
         "form": "entrefizerdes",
@@ -11142,6 +11583,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entrefizer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entrefizéssemos",
@@ -12003,6 +12451,13 @@
         "number": "plural"
       },
       {
+        "form": "entregar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entregardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -12022,6 +12477,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entregar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entregado",
@@ -12036,6 +12498,13 @@
         "number": "plural"
       },
       {
+        "form": "entregar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entregardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -12055,6 +12524,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entregar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entregássemos",
@@ -12892,6 +13368,13 @@
         "number": "plural"
       },
       {
+        "form": "entrelaçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entrelaçardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -12911,6 +13394,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entrelaçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entrelaçado",
@@ -12925,6 +13415,13 @@
         "number": "plural"
       },
       {
+        "form": "entrelaçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entrelaçardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -12944,6 +13441,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entrelaçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entrelaçássemos",
@@ -13409,6 +13913,13 @@
         "number": "plural"
       },
       {
+        "form": "entrelinhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entrelinhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -13428,6 +13939,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entrelinhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entrelinhado",
@@ -13442,6 +13960,13 @@
         "number": "plural"
       },
       {
+        "form": "entrelinhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entrelinhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -13461,6 +13986,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entrelinhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entrelinhássemos",
@@ -14045,6 +14577,13 @@
         "number": "plural"
       },
       {
+        "form": "entremear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entremeardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -14064,6 +14603,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entremear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entremeado",
@@ -14078,6 +14624,13 @@
         "number": "plural"
       },
       {
+        "form": "entremear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entremeardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -14097,6 +14650,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entremear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entremeássemos",
@@ -14640,6 +15200,13 @@
         "number": "plural"
       },
       {
+        "form": "entreolhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entreolhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -14659,6 +15226,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entreolhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entreolhado",
@@ -14673,6 +15247,13 @@
         "number": "plural"
       },
       {
+        "form": "entreolhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entreolhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -14692,6 +15273,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entreolhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entreolhássemos",
@@ -15153,6 +15741,13 @@
         "number": "plural"
       },
       {
+        "form": "entreouvir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entreouvirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -15172,6 +15767,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entreouvir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entreouvido",
@@ -15186,6 +15788,13 @@
         "number": "plural"
       },
       {
+        "form": "entreouvir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entreouvirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -15205,6 +15814,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entreouvir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entreouvíssemos",
@@ -15667,6 +16283,13 @@
         "number": "plural"
       },
       {
+        "form": "entrepor",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entrepordes",
         "mood": "infinitive",
         "tense": "personal",
@@ -15688,6 +16311,13 @@
         "number": "plural"
       },
       {
+        "form": "entrepor",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
+      },
+      {
         "form": "entreposto",
         "mood": "participle",
         "tense": "past"
@@ -15698,6 +16328,13 @@
         "tense": "future",
         "person": "first",
         "number": "plural"
+      },
+      {
+        "form": "entrepuser",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
       },
       {
         "form": "entrepuserdes",
@@ -15719,6 +16356,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entrepuser",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entrepuséssemos",
@@ -16181,6 +16825,13 @@
         "number": "plural"
       },
       {
+        "form": "entrequerer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entrequererdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -16200,6 +16851,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entrequerer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entrequerido",
@@ -16214,6 +16872,13 @@
         "number": "plural"
       },
       {
+        "form": "entrequerer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entrequererdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -16233,6 +16898,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entrequerer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entrequerêssemos",
@@ -17004,6 +17676,13 @@
         "number": "plural"
       },
       {
+        "form": "entreter",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entreterdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -17025,6 +17704,13 @@
         "number": "plural"
       },
       {
+        "form": "entreter",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
+      },
+      {
         "form": "entretido",
         "mood": "participle",
         "tense": "past"
@@ -17035,6 +17721,13 @@
         "tense": "future",
         "person": "first",
         "number": "plural"
+      },
+      {
+        "form": "entretiver",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
       },
       {
         "form": "entretiverdes",
@@ -17056,6 +17749,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entretiver",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entretivéssemos",
@@ -17815,6 +18515,13 @@
         "number": "plural"
       },
       {
+        "form": "entrevar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entrevardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -17834,6 +18541,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entrevar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entrevado",
@@ -17848,6 +18562,13 @@
         "number": "plural"
       },
       {
+        "form": "entrevar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entrevardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -17867,6 +18588,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entrevar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entrevássemos",
@@ -18330,6 +19058,13 @@
         "number": "plural"
       },
       {
+        "form": "entrever",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entreverdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -18351,6 +19086,13 @@
         "number": "plural"
       },
       {
+        "form": "entrever",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
+      },
+      {
         "form": "entrevisto",
         "mood": "participle",
         "tense": "past"
@@ -18361,6 +19103,13 @@
         "tense": "future",
         "person": "first",
         "number": "plural"
+      },
+      {
+        "form": "entrevir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
       },
       {
         "form": "entrevirdes",
@@ -18382,6 +19131,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entrevir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entrevíssemos",
@@ -18847,6 +19603,13 @@
         "number": "plural"
       },
       {
+        "form": "entreverar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entreverardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -18866,6 +19629,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entreverar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entreverado",
@@ -18880,6 +19650,13 @@
         "number": "plural"
       },
       {
+        "form": "entreverar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entreverardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -18899,6 +19676,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entreverar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entreverássemos",
@@ -19356,6 +20140,13 @@
         "number": "plural"
       },
       {
+        "form": "entrevir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entrevirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -19377,6 +20168,13 @@
         "number": "plural"
       },
       {
+        "form": "entrevir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
+      },
+      {
         "form": "entrevindo",
         "mood": "participle",
         "tense": "past"
@@ -19387,6 +20185,13 @@
         "tense": "future",
         "person": "first",
         "number": "plural"
+      },
+      {
+        "form": "entrevier",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
       },
       {
         "form": "entrevierdes",
@@ -19408,6 +20213,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entrevier",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entreviéssemos",
@@ -20003,6 +20815,13 @@
         "number": "plural"
       },
       {
+        "form": "entrevistar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entrevistardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -20022,6 +20841,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entrevistar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entrevistado",
@@ -20036,6 +20862,13 @@
         "number": "plural"
       },
       {
+        "form": "entrevistar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entrevistardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -20055,6 +20888,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entrevistar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entrevistássemos",
@@ -20668,6 +21508,13 @@
         "number": "plural"
       },
       {
+        "form": "entrincheirar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entrincheirardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -20687,6 +21534,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entrincheirar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entrincheirado",
@@ -20701,6 +21555,13 @@
         "number": "plural"
       },
       {
+        "form": "entrincheirar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entrincheirardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -20720,6 +21581,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entrincheirar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entrincheirássemos",
@@ -21231,6 +22099,13 @@
         "number": "plural"
       },
       {
+        "form": "entristecer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entristecerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -21250,6 +22125,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entristecer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entristecido",
@@ -21264,6 +22146,13 @@
         "number": "plural"
       },
       {
+        "form": "entristecer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entristecerdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -21283,6 +22172,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entristecer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entristecêssemos",
@@ -22044,6 +22940,13 @@
         "number": "plural"
       },
       {
+        "form": "entroncar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entroncardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -22063,6 +22966,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entroncar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entroncado",
@@ -22077,6 +22987,13 @@
         "number": "plural"
       },
       {
+        "form": "entroncar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entroncardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -22096,6 +23013,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entroncar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entroncássemos",
@@ -22661,6 +23585,13 @@
         "number": "plural"
       },
       {
+        "form": "entronizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entronizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -22680,6 +23611,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entronizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entronizado",
@@ -22694,6 +23632,13 @@
         "number": "plural"
       },
       {
+        "form": "entronizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entronizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -22713,6 +23658,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entronizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entronizássemos",
@@ -23294,6 +24246,13 @@
         "number": "plural"
       },
       {
+        "form": "entrosar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entrosardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -23313,6 +24272,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entrosar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entrosado",
@@ -23327,6 +24293,13 @@
         "number": "plural"
       },
       {
+        "form": "entrosar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entrosardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -23346,6 +24319,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entrosar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entrosássemos",
@@ -23828,6 +24808,13 @@
         "number": "plural"
       },
       {
+        "form": "entrudar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entrudardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -23847,6 +24834,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entrudar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entrudado",
@@ -23861,6 +24855,13 @@
         "number": "plural"
       },
       {
+        "form": "entrudar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entrudardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -23880,6 +24881,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entrudar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entrudássemos",
@@ -24725,6 +25733,13 @@
         "number": "plural"
       },
       {
+        "form": "entulhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entulhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -24744,6 +25759,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entulhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entulhado",
@@ -24758,6 +25780,13 @@
         "number": "plural"
       },
       {
+        "form": "entulhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entulhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -24777,6 +25806,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entulhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entulhássemos",
@@ -25512,6 +26548,13 @@
         "number": "plural"
       },
       {
+        "form": "entupir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entupirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -25531,6 +26574,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entupir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entupido",
@@ -25545,6 +26595,13 @@
         "number": "plural"
       },
       {
+        "form": "entupir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entupirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -25564,6 +26621,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entupir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entupíssemos",
@@ -26062,6 +27126,13 @@
         "number": "plural"
       },
       {
+        "form": "enturvar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "enturvardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -26081,6 +27152,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "enturvar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "enturvado",
@@ -26095,6 +27173,13 @@
         "number": "plural"
       },
       {
+        "form": "enturvar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "enturvardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -26114,6 +27199,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "enturvar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "enturvássemos",
@@ -26566,6 +27658,13 @@
         "number": "plural"
       },
       {
+        "form": "enturvecer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "enturvecerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -26585,6 +27684,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "enturvecer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "enturvecido",
@@ -26599,6 +27705,13 @@
         "number": "plural"
       },
       {
+        "form": "enturvecer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "enturvecerdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -26618,6 +27731,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "enturvecer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "enturvecêssemos",
@@ -27273,6 +28393,13 @@
         "number": "plural"
       },
       {
+        "form": "entusiasmar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entusiasmardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -27292,6 +28419,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entusiasmar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entusiasmado",
@@ -27306,6 +28440,13 @@
         "number": "plural"
       },
       {
+        "form": "entusiasmar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "entusiasmardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -27325,6 +28466,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "entusiasmar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "entusiasmássemos",
@@ -28165,6 +29313,13 @@
         "number": "plural"
       },
       {
+        "form": "enublar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "enublardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -28184,6 +29339,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "enublar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "enublado",
@@ -28198,6 +29360,13 @@
         "number": "plural"
       },
       {
+        "form": "enublar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "enublardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -28217,6 +29386,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "enublar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "enublássemos",
@@ -28817,6 +29993,13 @@
         "number": "plural"
       },
       {
+        "form": "enumerar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "enumerardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -28836,6 +30019,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "enumerar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "enumerado",
@@ -28850,6 +30040,13 @@
         "number": "plural"
       },
       {
+        "form": "enumerar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "enumerardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -28869,6 +30066,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "enumerar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "enumerássemos",
@@ -29625,6 +30829,13 @@
         "number": "plural"
       },
       {
+        "form": "enunciar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "enunciardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -29644,6 +30855,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "enunciar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "enunciado",
@@ -29658,6 +30876,13 @@
         "number": "plural"
       },
       {
+        "form": "enunciar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "enunciardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -29677,6 +30902,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "enunciar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "enunciássemos",
@@ -30212,6 +31444,13 @@
         "number": "plural"
       },
       {
+        "form": "envaidar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "envaidardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -30231,6 +31470,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "envaidar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "envaidado",
@@ -30245,6 +31491,13 @@
         "number": "plural"
       },
       {
+        "form": "envaidar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "envaidardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -30264,6 +31517,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "envaidar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "envaidássemos",
@@ -30727,6 +31987,13 @@
         "number": "plural"
       },
       {
+        "form": "envaidecer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "envaidecerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -30746,6 +32013,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "envaidecer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "envaidecido",
@@ -30760,6 +32034,13 @@
         "number": "plural"
       },
       {
+        "form": "envaidecer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "envaidecerdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -30779,6 +32060,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "envaidecer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "envaidecêssemos",
@@ -31323,6 +32611,13 @@
         "number": "plural"
       },
       {
+        "form": "envasilhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "envasilhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -31342,6 +32637,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "envasilhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "envasilhado",
@@ -31356,6 +32658,13 @@
         "number": "plural"
       },
       {
+        "form": "envasilhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "envasilhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -31375,6 +32684,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "envasilhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "envasilhássemos",
@@ -31833,6 +33149,13 @@
         "number": "plural"
       },
       {
+        "form": "envelhacar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "envelhacardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -31852,6 +33175,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "envelhacar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "envelhacado",
@@ -31866,6 +33196,13 @@
         "number": "plural"
       },
       {
+        "form": "envelhacar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "envelhacardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -31885,6 +33222,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "envelhacar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "envelhacássemos",
@@ -32345,6 +33689,13 @@
         "number": "plural"
       },
       {
+        "form": "envelhecer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "envelhecerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -32364,6 +33715,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "envelhecer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "envelhecido",
@@ -32378,6 +33736,13 @@
         "number": "plural"
       },
       {
+        "form": "envelhecer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "envelhecerdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -32397,6 +33762,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "envelhecer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "envelhecêssemos",
@@ -33254,6 +34626,13 @@
         "number": "plural"
       },
       {
+        "form": "envenenar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "envenenardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -33273,6 +34652,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "envenenar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "envenenado",
@@ -33287,6 +34673,13 @@
         "number": "plural"
       },
       {
+        "form": "envenenar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "envenenardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -33306,6 +34699,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "envenenar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "envenenássemos",
@@ -33770,6 +35170,13 @@
         "number": "plural"
       },
       {
+        "form": "enveredar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "enveredardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -33789,6 +35196,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "enveredar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "enveredado",
@@ -33803,6 +35217,13 @@
         "number": "plural"
       },
       {
+        "form": "enveredar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "enveredardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -33822,6 +35243,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "enveredar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "enveredássemos",
@@ -34588,6 +36016,13 @@
         "number": "plural"
       },
       {
+        "form": "envergar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "envergardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -34607,6 +36042,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "envergar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "envergado",
@@ -34621,6 +36063,13 @@
         "number": "plural"
       },
       {
+        "form": "envergar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "envergardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -34640,6 +36089,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "envergar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "envergássemos",
@@ -35376,6 +36832,13 @@
         "number": "plural"
       },
       {
+        "form": "envergonhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "envergonhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -35395,6 +36858,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "envergonhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "envergonhado",
@@ -35409,6 +36879,13 @@
         "number": "plural"
       },
       {
+        "form": "envergonhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "envergonhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -35428,6 +36905,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "envergonhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "envergonhássemos",
@@ -35919,6 +37403,13 @@
         "number": "plural"
       },
       {
+        "form": "envernizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "envernizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -35938,6 +37429,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "envernizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "envernizado",
@@ -35952,6 +37450,13 @@
         "number": "plural"
       },
       {
+        "form": "envernizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "envernizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -35971,6 +37476,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "envernizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "envernizássemos",
@@ -36429,6 +37941,13 @@
         "number": "plural"
       },
       {
+        "form": "envesgar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "envesgardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -36448,6 +37967,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "envesgar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "envesgado",
@@ -36462,6 +37988,13 @@
         "number": "plural"
       },
       {
+        "form": "envesgar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "envesgardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -36481,6 +38014,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "envesgar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "envesgássemos",
@@ -37119,6 +38659,13 @@
         "number": "plural"
       },
       {
+        "form": "enviar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "enviardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -37138,6 +38685,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "enviar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "enviado",
@@ -37152,6 +38706,13 @@
         "number": "plural"
       },
       {
+        "form": "enviar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "enviardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -37171,6 +38732,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "enviar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "enviássemos",
@@ -37748,6 +39316,13 @@
         "number": "plural"
       },
       {
+        "form": "envidar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "envidardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -37767,6 +39342,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "envidar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "envidado",
@@ -37781,6 +39363,13 @@
         "number": "plural"
       },
       {
+        "form": "envidar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "envidardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -37800,6 +39389,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "envidar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "envidássemos",
@@ -38496,6 +40092,13 @@
         "number": "plural"
       },
       {
+        "form": "envidraçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "envidraçardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -38515,6 +40118,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "envidraçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "envidraçado",
@@ -38529,6 +40139,13 @@
         "number": "plural"
       },
       {
+        "form": "envidraçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "envidraçardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -38548,6 +40165,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "envidraçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "envidraçássemos",
@@ -39214,6 +40838,13 @@
         "number": "plural"
       },
       {
+        "form": "enviesar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "enviesardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -39233,6 +40864,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "enviesar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "enviesado",
@@ -39247,6 +40885,13 @@
         "number": "plural"
       },
       {
+        "form": "enviesar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "enviesardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -39266,6 +40911,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "enviesar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "enviesássemos",
@@ -39817,6 +41469,13 @@
         "number": "plural"
       },
       {
+        "form": "envinagrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "envinagrardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -39836,6 +41495,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "envinagrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "envinagrado",
@@ -39850,6 +41516,13 @@
         "number": "plural"
       },
       {
+        "form": "envinagrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "envinagrardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -39869,6 +41542,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "envinagrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "envinagrássemos",
@@ -40342,6 +42022,13 @@
         "number": "plural"
       },
       {
+        "form": "enviuvar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "enviuvardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -40361,6 +42048,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "enviuvar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "enviuvado",
@@ -40375,6 +42069,13 @@
         "number": "plural"
       },
       {
+        "form": "enviuvar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "enviuvardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -40394,6 +42095,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "enviuvar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "enviuvássemos",
@@ -41541,6 +43249,13 @@
         "number": "plural"
       },
       {
+        "form": "envolver",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "envolverdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -41560,6 +43275,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "envolver",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "envolvido",
@@ -41574,6 +43296,13 @@
         "number": "plural"
       },
       {
+        "form": "envolver",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "envolverdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -41593,6 +43322,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "envolver",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "envolvêssemos",
@@ -42609,6 +44345,13 @@
         "number": "plural"
       },
       {
+        "form": "enxadar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "enxadardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -42628,6 +44371,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "enxadar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "enxadado",
@@ -42642,6 +44392,13 @@
         "number": "plural"
       },
       {
+        "form": "enxadar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "enxadardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -42661,6 +44418,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "enxadar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "enxadássemos",
@@ -43230,6 +44994,13 @@
         "number": "plural"
       },
       {
+        "form": "enxaguar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "enxaguardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -43249,6 +45020,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "enxaguar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "enxaguado",
@@ -43263,6 +45041,13 @@
         "number": "plural"
       },
       {
+        "form": "enxaguar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "enxaguardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -43282,6 +45067,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "enxaguar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "enxaguássemos",
@@ -43737,6 +45529,13 @@
         "number": "plural"
       },
       {
+        "form": "enxaladear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "enxaladeardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -43756,6 +45555,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "enxaladear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "enxaladeado",
@@ -43770,6 +45576,13 @@
         "number": "plural"
       },
       {
+        "form": "enxaladear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "enxaladeardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -43789,6 +45602,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "enxaladear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "enxaladeássemos",
@@ -44351,6 +46171,13 @@
         "number": "plural"
       },
       {
+        "form": "enxamear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "enxameardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -44370,6 +46197,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "enxamear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "enxameado",
@@ -44384,6 +46218,13 @@
         "number": "plural"
       },
       {
+        "form": "enxamear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "enxameardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -44403,6 +46244,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "enxamear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "enxameássemos",
@@ -44971,6 +46819,13 @@
         "number": "plural"
       },
       {
+        "form": "enxaropar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "enxaropardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -44990,6 +46845,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "enxaropar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "enxaropado",
@@ -45004,6 +46866,13 @@
         "number": "plural"
       },
       {
+        "form": "enxaropar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "enxaropardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -45023,6 +46892,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "enxaropar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "enxaropássemos",
@@ -45663,6 +47539,13 @@
         "number": "plural"
       },
       {
+        "form": "enxergar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "enxergardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -45682,6 +47565,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "enxergar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "enxergado",
@@ -45696,6 +47586,13 @@
         "number": "plural"
       },
       {
+        "form": "enxergar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "enxergardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -45715,6 +47612,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "enxergar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "enxergássemos",
@@ -46343,6 +48247,13 @@
         "number": "plural"
       },
       {
+        "form": "enxerir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "enxerirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -46362,6 +48273,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "enxerir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "enxerido",
@@ -46376,6 +48294,13 @@
         "number": "plural"
       },
       {
+        "form": "enxerir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "enxerirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -46395,6 +48320,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "enxerir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "enxeríssemos",
@@ -46935,6 +48867,13 @@
         "number": "plural"
       },
       {
+        "form": "enxertar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "enxertardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -46954,6 +48893,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "enxertar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "enxertado",
@@ -46968,6 +48914,13 @@
         "number": "plural"
       },
       {
+        "form": "enxertar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "enxertardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -46987,6 +48940,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "enxertar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "enxertássemos",
@@ -47796,6 +49756,13 @@
         "number": "plural"
       },
       {
+        "form": "enxotar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "enxotardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -47815,6 +49782,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "enxotar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "enxotado",
@@ -47829,6 +49803,13 @@
         "number": "plural"
       },
       {
+        "form": "enxotar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "enxotardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -47848,6 +49829,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "enxotar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "enxotássemos",
@@ -48483,6 +50471,13 @@
         "number": "plural"
       },
       {
+        "form": "enxovalhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "enxovalhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -48502,6 +50497,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "enxovalhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "enxovalhado",
@@ -48516,6 +50518,13 @@
         "number": "plural"
       },
       {
+        "form": "enxovalhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "enxovalhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -48535,6 +50544,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "enxovalhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "enxovalhássemos",
@@ -49149,6 +51165,13 @@
         "number": "plural"
       },
       {
+        "form": "enxugar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "enxugardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -49168,6 +51191,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "enxugar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "enxugado",
@@ -49182,6 +51212,13 @@
         "number": "plural"
       },
       {
+        "form": "enxugar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "enxugardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -49201,6 +51238,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "enxugar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "enxugássemos",
@@ -49767,6 +51811,13 @@
         "number": "plural"
       },
       {
+        "form": "enxurrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "enxurrardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -49786,6 +51837,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "enxurrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "enxurrado",
@@ -49800,6 +51858,13 @@
         "number": "plural"
       },
       {
+        "form": "enxurrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "enxurrardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -49819,6 +51884,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "enxurrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "enxurrássemos",
@@ -51287,6 +53359,13 @@
         "number": "plural"
       },
       {
+        "form": "epidemiar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "epidemiardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -51306,6 +53385,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "epidemiar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "epidemiado",
@@ -51320,6 +53406,13 @@
         "number": "plural"
       },
       {
+        "form": "epidemiar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "epidemiardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -51339,6 +53432,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "epidemiar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "epidemiássemos",
@@ -52219,6 +54319,13 @@
         "number": "plural"
       },
       {
+        "form": "epigrafar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "epigrafardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -52238,6 +54345,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "epigrafar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "epigrafado",
@@ -52252,6 +54366,13 @@
         "number": "plural"
       },
       {
+        "form": "epigrafar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "epigrafardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -52271,6 +54392,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "epigrafar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "epigrafássemos",
@@ -52937,6 +55065,13 @@
         "number": "plural"
       },
       {
+        "form": "epilogar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "epilogardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -52956,6 +55091,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "epilogar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "epilogado",
@@ -52970,6 +55112,13 @@
         "number": "plural"
       },
       {
+        "form": "epilogar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "epilogardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -52989,6 +55138,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "epilogar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "epilogássemos",
@@ -54770,6 +56926,13 @@
         "number": "plural"
       },
       {
+        "form": "equacionar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "equacionardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -54789,6 +56952,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "equacionar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "equacionado",
@@ -54803,6 +56973,13 @@
         "number": "plural"
       },
       {
+        "form": "equacionar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "equacionardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -54822,6 +56999,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "equacionar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "equacionássemos",
@@ -55946,6 +58130,13 @@
         "number": "plural"
       },
       {
+        "form": "equidistar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "equidistardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -55965,6 +58156,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "equidistar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "equidistado",
@@ -55979,6 +58177,13 @@
         "number": "plural"
       },
       {
+        "form": "equidistar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "equidistardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -55998,6 +58203,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "equidistar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "equidistássemos",
@@ -56779,6 +58991,13 @@
         "number": "plural"
       },
       {
+        "form": "equilibrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "equilibrardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -56798,6 +59017,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "equilibrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "equilibrado",
@@ -56812,6 +59038,13 @@
         "number": "plural"
       },
       {
+        "form": "equilibrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "equilibrardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -56831,6 +59064,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "equilibrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "equilibrássemos",
@@ -58357,6 +60597,13 @@
         "number": "plural"
       },
       {
+        "form": "equipar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "equipardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -58376,6 +60623,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "equipar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "equipado",
@@ -58390,6 +60644,13 @@
         "number": "plural"
       },
       {
+        "form": "equipar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "equipardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -58409,6 +60670,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "equipar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "equipássemos",
@@ -58955,6 +61223,13 @@
         "number": "plural"
       },
       {
+        "form": "equiparar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "equiparardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -58974,6 +61249,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "equiparar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "equiparado",
@@ -58988,6 +61270,13 @@
         "number": "plural"
       },
       {
+        "form": "equiparar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "equiparardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -59007,6 +61296,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "equiparar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "equiparássemos",
@@ -59953,6 +62249,13 @@
         "number": "plural"
       },
       {
+        "form": "equivaler",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "equivalerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -59972,6 +62275,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "equivaler",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "equivalido",
@@ -59986,6 +62296,13 @@
         "number": "plural"
       },
       {
+        "form": "equivaler",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "equivalerdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -60005,6 +62322,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "equivaler",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "equivalêssemos",
@@ -60662,6 +62986,13 @@
         "number": "plural"
       },
       {
+        "form": "equivocar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "equivocardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -60681,6 +63012,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "equivocar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "equivocado",
@@ -60695,6 +63033,13 @@
         "number": "plural"
       },
       {
+        "form": "equivocar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "equivocardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -60714,6 +63059,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "equivocar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "equivocássemos",
@@ -61694,6 +64046,13 @@
         "number": "plural"
       },
       {
+        "form": "erar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "erardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -61713,6 +64072,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "erar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "erado",
@@ -61727,6 +64093,13 @@
         "number": "plural"
       },
       {
+        "form": "erar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "erardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -61746,6 +64119,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "erar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "erássemos",
@@ -62980,6 +65360,13 @@
         "number": "plural"
       },
       {
+        "form": "erguer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "erguerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -62999,6 +65386,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "erguer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "erguido",
@@ -63013,6 +65407,13 @@
         "number": "plural"
       },
       {
+        "form": "erguer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "erguerdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -63032,6 +65433,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "erguer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "erguêssemos",
@@ -63787,6 +66195,13 @@
         "number": "plural"
       },
       {
+        "form": "erigir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "erigirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -63806,6 +66221,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "erigir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "erigido",
@@ -63820,6 +66242,13 @@
         "number": "plural"
       },
       {
+        "form": "erigir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "erigirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -63839,6 +66268,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "erigir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "erigíssemos",
@@ -64451,6 +66887,13 @@
         "number": "plural"
       },
       {
+        "form": "eriçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "eriçardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -64470,6 +66913,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "eriçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "eriçado",
@@ -64484,6 +66934,13 @@
         "number": "plural"
       },
       {
+        "form": "eriçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "eriçardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -64503,6 +66960,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "eriçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "eriçássemos",
@@ -65651,6 +68115,13 @@
         "number": "plural"
       },
       {
+        "form": "erradicar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "erradicardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -65670,6 +68141,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "erradicar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "erradicado",
@@ -65684,6 +68162,13 @@
         "number": "plural"
       },
       {
+        "form": "erradicar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "erradicardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -65703,6 +68188,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "erradicar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "erradicássemos",
@@ -66592,6 +69084,13 @@
         "number": "plural"
       },
       {
+        "form": "errar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "errardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -66611,6 +69110,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "errar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "errado",
@@ -66625,6 +69131,13 @@
         "number": "plural"
       },
       {
+        "form": "errar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "errardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -66644,6 +69157,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "errar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "errássemos",
@@ -67216,6 +69736,13 @@
         "number": "plural"
       },
       {
+        "form": "erriçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "erriçardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -67235,6 +69762,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "erriçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "erriçado",
@@ -67249,6 +69783,13 @@
         "number": "plural"
       },
       {
+        "form": "erriçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "erriçardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -67268,6 +69809,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "erriçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "erriçássemos",
@@ -68182,6 +70730,13 @@
         "number": "plural"
       },
       {
+        "form": "erubescer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "erubescerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -68201,6 +70756,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "erubescer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "erubescido",
@@ -68215,6 +70777,13 @@
         "number": "plural"
       },
       {
+        "form": "erubescer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "erubescerdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -68234,6 +70803,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "erubescer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "erubescêssemos",
@@ -69312,6 +71888,13 @@
         "number": "plural"
       },
       {
+        "form": "ervar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ervardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -69331,6 +71914,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ervar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ervado",
@@ -69345,6 +71935,13 @@
         "number": "plural"
       },
       {
+        "form": "ervar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ervardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -69364,6 +71961,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ervar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ervássemos",
@@ -70321,6 +72925,13 @@
         "number": "plural"
       },
       {
+        "form": "esbaforir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "esbaforirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -70340,6 +72951,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "esbaforir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "esbaforido",
@@ -70354,6 +72972,13 @@
         "number": "plural"
       },
       {
+        "form": "esbaforir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "esbaforirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -70373,6 +72998,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "esbaforir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "esbaforíssemos",
@@ -71103,6 +73735,13 @@
         "number": "plural"
       },
       {
+        "form": "esbanjar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "esbanjardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -71122,6 +73761,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "esbanjar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "esbanjado",
@@ -71136,6 +73782,13 @@
         "number": "plural"
       },
       {
+        "form": "esbanjar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "esbanjardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -71155,6 +73808,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "esbanjar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "esbanjássemos",
@@ -71727,6 +74387,13 @@
         "number": "plural"
       },
       {
+        "form": "esbarrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "esbarrardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -71746,6 +74413,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "esbarrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "esbarrado",
@@ -71760,6 +74434,13 @@
         "number": "plural"
       },
       {
+        "form": "esbarrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "esbarrardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -71779,6 +74460,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "esbarrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "esbarrássemos",
@@ -72269,6 +74957,13 @@
         "number": "plural"
       },
       {
+        "form": "esbater",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "esbaterdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -72288,6 +74983,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "esbater",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "esbatido",
@@ -72302,6 +75004,13 @@
         "number": "plural"
       },
       {
+        "form": "esbater",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "esbaterdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -72321,6 +75030,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "esbater",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "esbatêssemos",
@@ -72788,6 +75504,13 @@
         "number": "plural"
       },
       {
+        "form": "esbeltar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "esbeltardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -72807,6 +75530,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "esbeltar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "esbeltado",
@@ -72821,6 +75551,13 @@
         "number": "plural"
       },
       {
+        "form": "esbeltar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "esbeltardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -72840,6 +75577,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "esbeltar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "esbeltássemos",
@@ -73630,6 +76374,13 @@
         "number": "plural"
       },
       {
+        "form": "esbofetear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "esbofeteardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -73649,6 +76400,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "esbofetear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "esbofeteado",
@@ -73663,6 +76421,13 @@
         "number": "plural"
       },
       {
+        "form": "esbofetear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "esbofeteardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -73682,6 +76447,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "esbofetear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "esbofeteássemos",
@@ -74134,6 +76906,13 @@
         "number": "plural"
       },
       {
+        "form": "esbombardear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "esbombardeardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -74153,6 +76932,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "esbombardear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "esbombardeado",
@@ -74167,6 +76953,13 @@
         "number": "plural"
       },
       {
+        "form": "esbombardear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "esbombardeardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -74186,6 +76979,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "esbombardear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "esbombardeássemos",
@@ -74654,6 +77454,13 @@
         "number": "plural"
       },
       {
+        "form": "esbordar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "esbordardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -74673,6 +77480,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "esbordar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "esbordado",
@@ -74687,6 +77501,13 @@
         "number": "plural"
       },
       {
+        "form": "esbordar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "esbordardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -74706,6 +77527,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "esbordar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "esbordássemos",
@@ -75270,6 +78098,13 @@
         "number": "plural"
       },
       {
+        "form": "esboroar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "esboroardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -75289,6 +78124,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "esboroar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "esboroado",
@@ -75303,6 +78145,13 @@
         "number": "plural"
       },
       {
+        "form": "esboroar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "esboroardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -75322,6 +78171,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "esboroar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "esboroássemos",
@@ -75862,6 +78718,13 @@
         "number": "plural"
       },
       {
+        "form": "esborrachar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "esborrachardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -75881,6 +78744,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "esborrachar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "esborrachado",
@@ -75895,6 +78765,13 @@
         "number": "plural"
       },
       {
+        "form": "esborrachar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "esborrachardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -75914,6 +78791,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "esborrachar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "esborrachássemos",
@@ -76381,6 +79265,13 @@
         "number": "plural"
       },
       {
+        "form": "esborratar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "esborratardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -76400,6 +79291,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "esborratar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "esborratado",
@@ -76414,6 +79312,13 @@
         "number": "plural"
       },
       {
+        "form": "esborratar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "esborratardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -76433,6 +79338,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "esborratar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "esborratássemos",
@@ -77026,6 +79938,13 @@
         "number": "plural"
       },
       {
+        "form": "esboçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "esboçardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -77045,6 +79964,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "esboçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "esboçado",
@@ -77059,6 +79985,13 @@
         "number": "plural"
       },
       {
+        "form": "esboçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "esboçardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -77078,6 +80011,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "esboçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "esboçássemos",
@@ -77599,6 +80539,13 @@
         "number": "plural"
       },
       {
+        "form": "esbracejar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "esbracejardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -77618,6 +80565,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "esbracejar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "esbracejado",
@@ -77632,6 +80586,13 @@
         "number": "plural"
       },
       {
+        "form": "esbracejar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "esbracejardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -77651,6 +80612,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "esbracejar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "esbracejássemos",
@@ -78206,6 +81174,13 @@
         "number": "plural"
       },
       {
+        "form": "esbranquiçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "esbranquiçardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -78225,6 +81200,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "esbranquiçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "esbranquiçado",
@@ -78239,6 +81221,13 @@
         "number": "plural"
       },
       {
+        "form": "esbranquiçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "esbranquiçardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -78258,6 +81247,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "esbranquiçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "esbranquiçássemos",
@@ -78920,6 +81916,13 @@
         "number": "plural"
       },
       {
+        "form": "esbugalhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "esbugalhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -78939,6 +81942,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "esbugalhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "esbugalhado",
@@ -78953,6 +81963,13 @@
         "number": "plural"
       },
       {
+        "form": "esbugalhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "esbugalhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -78972,6 +81989,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "esbugalhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "esbugalhássemos",
@@ -79544,6 +82568,13 @@
         "number": "plural"
       },
       {
+        "form": "esburacar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "esburacardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -79563,6 +82594,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "esburacar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "esburacado",
@@ -79577,6 +82615,13 @@
         "number": "plural"
       },
       {
+        "form": "esburacar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "esburacardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -79596,6 +82641,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "esburacar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "esburacássemos",
@@ -80332,6 +83384,13 @@
         "number": "plural"
       },
       {
+        "form": "escacar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "escacardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -80351,6 +83410,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "escacar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "escacado",
@@ -80365,6 +83431,13 @@
         "number": "plural"
       },
       {
+        "form": "escacar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "escacardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -80384,6 +83457,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "escacar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "escacássemos",
@@ -80963,6 +84043,13 @@
         "number": "plural"
       },
       {
+        "form": "escachar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "escachardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -80982,6 +84069,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "escachar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "escachado",
@@ -80996,6 +84090,13 @@
         "number": "plural"
       },
       {
+        "form": "escachar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "escachardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -81015,6 +84116,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "escachar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "escachássemos",
@@ -81502,6 +84610,13 @@
         "number": "plural"
       },
       {
+        "form": "escachouçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "escachouçardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -81521,6 +84636,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "escachouçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "escachouçado",
@@ -81535,6 +84657,13 @@
         "number": "plural"
       },
       {
+        "form": "escachouçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "escachouçardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -81554,6 +84683,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "escachouçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "escachouçássemos",

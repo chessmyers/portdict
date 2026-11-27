@@ -490,6 +490,13 @@
         "number": "plural"
       },
       {
+        "form": "extinguir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "extinguirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -509,6 +516,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "extinguir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "extinguido",
@@ -523,6 +537,13 @@
         "number": "plural"
       },
       {
+        "form": "extinguir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "extinguirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -542,6 +563,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "extinguir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "extinguíssemos",
@@ -1364,6 +1392,13 @@
         "number": "plural"
       },
       {
+        "form": "extirpar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "extirpardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -1383,6 +1418,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "extirpar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "extirpado",
@@ -1397,6 +1439,13 @@
         "number": "plural"
       },
       {
+        "form": "extirpar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "extirpardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -1416,6 +1465,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "extirpar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "extirpássemos",
@@ -1966,6 +2022,13 @@
         "number": "plural"
       },
       {
+        "form": "extorquir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "extorquirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -1985,6 +2048,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "extorquir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "extorquido",
@@ -1999,6 +2069,13 @@
         "number": "plural"
       },
       {
+        "form": "extorquir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "extorquirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -2018,6 +2095,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "extorquir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "extorquíssemos",
@@ -2818,6 +2902,13 @@
         "number": "plural"
       },
       {
+        "form": "extraditar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "extraditardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -2837,6 +2928,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "extraditar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "extraditado",
@@ -2851,6 +2949,13 @@
         "number": "plural"
       },
       {
+        "form": "extraditar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "extraditardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -2870,6 +2975,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "extraditar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "extraditássemos",
@@ -3507,6 +3619,13 @@
         "number": "plural"
       },
       {
+        "form": "extrair",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "extrairdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -3526,6 +3645,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "extrair",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "extraído",
@@ -3540,6 +3666,13 @@
         "number": "plural"
       },
       {
+        "form": "extrair",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "extrairdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -3559,6 +3692,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "extrair",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "extraíssemos",
@@ -4492,6 +4632,13 @@
         "number": "plural"
       },
       {
+        "form": "extrapolar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "extrapolardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -4511,6 +4658,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "extrapolar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "extrapolado",
@@ -4525,6 +4679,13 @@
         "number": "plural"
       },
       {
+        "form": "extrapolar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "extrapolardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -4544,6 +4705,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "extrapolar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "extrapolássemos",
@@ -5005,6 +5173,13 @@
         "number": "plural"
       },
       {
+        "form": "extrapor",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "extrapordes",
         "mood": "infinitive",
         "tense": "personal",
@@ -5026,6 +5201,13 @@
         "number": "plural"
       },
       {
+        "form": "extrapor",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
+      },
+      {
         "form": "extraposto",
         "mood": "participle",
         "tense": "past"
@@ -5036,6 +5218,13 @@
         "tense": "future",
         "person": "first",
         "number": "plural"
+      },
+      {
+        "form": "extrapuser",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
       },
       {
         "form": "extrapuserdes",
@@ -5057,6 +5246,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "extrapuser",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "extrapuséssemos",
@@ -5524,6 +5720,13 @@
         "number": "plural"
       },
       {
+        "form": "extratar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "extratardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -5543,6 +5746,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "extratar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "extratado",
@@ -5557,6 +5767,13 @@
         "number": "plural"
       },
       {
+        "form": "extratar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "extratardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -5576,6 +5793,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "extratar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "extratássemos",
@@ -6228,6 +6452,13 @@
         "number": "plural"
       },
       {
+        "form": "extravaganciar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "extravaganciardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -6247,6 +6478,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "extravaganciar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "extravaganciado",
@@ -6261,6 +6499,13 @@
         "number": "plural"
       },
       {
+        "form": "extravaganciar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "extravaganciardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -6280,6 +6525,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "extravaganciar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "extravaganciássemos",
@@ -7061,6 +7313,13 @@
         "number": "plural"
       },
       {
+        "form": "extravasar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "extravasardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -7080,6 +7339,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "extravasar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "extravasado",
@@ -7094,6 +7360,13 @@
         "number": "plural"
       },
       {
+        "form": "extravasar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "extravasardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -7113,6 +7386,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "extravasar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "extravasássemos",
@@ -7719,6 +7999,13 @@
         "number": "plural"
       },
       {
+        "form": "extraviar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "extraviardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -7738,6 +8025,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "extraviar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "extraviado",
@@ -7752,6 +8046,13 @@
         "number": "plural"
       },
       {
+        "form": "extraviar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "extraviardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -7771,6 +8072,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "extraviar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "extraviássemos",
@@ -8884,6 +9192,13 @@
         "number": "plural"
       },
       {
+        "form": "extremar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "extremardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -8903,6 +9218,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "extremar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "extremado",
@@ -8917,6 +9239,13 @@
         "number": "plural"
       },
       {
+        "form": "extremar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "extremardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -8936,6 +9265,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "extremar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "extremássemos",
@@ -10174,6 +10510,13 @@
         "number": "plural"
       },
       {
+        "form": "extrudir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "extrudirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -10193,6 +10536,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "extrudir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "extrudido",
@@ -10207,6 +10557,13 @@
         "number": "plural"
       },
       {
+        "form": "extrudir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "extrudirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -10226,6 +10583,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "extrudir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "extrudíssemos",
@@ -10970,6 +11334,13 @@
         "number": "plural"
       },
       {
+        "form": "exuberar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "exuberardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -10989,6 +11360,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "exuberar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "exuberado",
@@ -11003,6 +11381,13 @@
         "number": "plural"
       },
       {
+        "form": "exuberar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "exuberardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -11022,6 +11407,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "exuberar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "exuberássemos",
@@ -11490,6 +11882,13 @@
         "number": "plural"
       },
       {
+        "form": "exular",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "exulardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -11509,6 +11908,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "exular",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "exulado",
@@ -11523,6 +11929,13 @@
         "number": "plural"
       },
       {
+        "form": "exular",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "exulardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -11542,6 +11955,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "exular",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "exulássemos",
@@ -12012,6 +12432,13 @@
         "number": "plural"
       },
       {
+        "form": "exultar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "exultardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -12031,6 +12458,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "exultar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "exultado",
@@ -12045,6 +12479,13 @@
         "number": "plural"
       },
       {
+        "form": "exultar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "exultardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -12064,6 +12505,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "exultar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "exultássemos",
@@ -12675,6 +13123,13 @@
         "number": "plural"
       },
       {
+        "form": "exumar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "exumardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -12694,6 +13149,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "exumar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "exumado",
@@ -12708,6 +13170,13 @@
         "number": "plural"
       },
       {
+        "form": "exumar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "exumardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -12727,6 +13196,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "exumar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "exumássemos",
@@ -14274,6 +14750,13 @@
         "number": "plural"
       },
       {
+        "form": "fabricar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "fabricardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -14293,6 +14776,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "fabricar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "fabricado",
@@ -14307,6 +14797,13 @@
         "number": "plural"
       },
       {
+        "form": "fabricar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "fabricardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -14326,6 +14823,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "fabricar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "fabricássemos",
@@ -15226,6 +15730,13 @@
         "number": "plural"
       },
       {
+        "form": "fac-similar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "fac-similardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -15245,6 +15756,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "fac-similar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "fac-similado",
@@ -15259,6 +15777,13 @@
         "number": "plural"
       },
       {
+        "form": "fac-similar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "fac-similardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -15278,6 +15803,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "fac-similar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "fac-similássemos",
@@ -16075,6 +16607,13 @@
         "number": "plural"
       },
       {
+        "form": "faccionar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "faccionardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -16094,6 +16633,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "faccionar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "faccionado",
@@ -16108,6 +16654,13 @@
         "number": "plural"
       },
       {
+        "form": "faccionar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "faccionardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -16127,6 +16680,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "faccionar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "faccionássemos",
@@ -16986,6 +17546,13 @@
         "number": "plural"
       },
       {
+        "form": "facetar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "facetardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -17005,6 +17572,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "facetar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "facetado",
@@ -17019,6 +17593,13 @@
         "number": "plural"
       },
       {
+        "form": "facetar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "facetardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -17038,6 +17619,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "facetar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "facetássemos",
@@ -18076,6 +18664,13 @@
         "number": "plural"
       },
       {
+        "form": "facilitar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "facilitardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -18095,6 +18690,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "facilitar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "facilitado",
@@ -18109,6 +18711,13 @@
         "number": "plural"
       },
       {
+        "form": "facilitar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "facilitardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -18128,6 +18737,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "facilitar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "facilitássemos",
@@ -19479,6 +20095,13 @@
         "number": "plural"
       },
       {
+        "form": "facultar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "facultardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -19498,6 +20121,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "facultar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "facultado",
@@ -19512,6 +20142,13 @@
         "number": "plural"
       },
       {
+        "form": "facultar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "facultardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -19531,6 +20168,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "facultar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "facultássemos",
@@ -20461,6 +21105,13 @@
         "number": "plural"
       },
       {
+        "form": "fadar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "fadardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -20480,6 +21131,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "fadar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "fadado",
@@ -20494,6 +21152,13 @@
         "number": "plural"
       },
       {
+        "form": "fadar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "fadardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -20513,6 +21178,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "fadar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "fadássemos",
@@ -21301,6 +21973,13 @@
         "number": "plural"
       },
       {
+        "form": "fadigar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "fadigardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -21320,6 +21999,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "fadigar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "fadigado",
@@ -21334,6 +22020,13 @@
         "number": "plural"
       },
       {
+        "form": "fadigar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "fadigardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -21353,6 +22046,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "fadigar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "fadigássemos",
@@ -22231,6 +22931,13 @@
         "number": "plural"
       },
       {
+        "form": "fagulhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "fagulhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -22250,6 +22957,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "fagulhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "fagulhado",
@@ -22264,6 +22978,13 @@
         "number": "plural"
       },
       {
+        "form": "fagulhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "fagulhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -22283,6 +23004,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "fagulhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "fagulhássemos",
@@ -23246,6 +23974,13 @@
         "number": "plural"
       },
       {
+        "form": "faiar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "faiardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -23265,6 +24000,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "faiar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "faiado",
@@ -23279,6 +24021,13 @@
         "number": "plural"
       },
       {
+        "form": "faiar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "faiardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -23298,6 +24047,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "faiar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "faiássemos",
@@ -23926,6 +24682,13 @@
         "number": "plural"
       },
       {
+        "form": "faiscar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "faiscardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -23945,6 +24708,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "faiscar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "faiscado",
@@ -23959,6 +24729,13 @@
         "number": "plural"
       },
       {
+        "form": "faiscar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "faiscardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -23978,6 +24755,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "faiscar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "faiscássemos",
@@ -24636,6 +25420,13 @@
         "number": "plural"
       },
       {
+        "form": "faixar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "faixardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -24655,6 +25446,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "faixar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "faixado",
@@ -24669,6 +25467,13 @@
         "number": "plural"
       },
       {
+        "form": "faixar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "faixardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -24688,6 +25493,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "faixar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "faixássemos",
@@ -26482,6 +27294,13 @@
         "number": "plural"
       },
       {
+        "form": "falar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "falardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -26501,6 +27320,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "falar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "falado",
@@ -26515,6 +27341,13 @@
         "number": "plural"
       },
       {
+        "form": "falar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "falardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -26534,6 +27367,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "falar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "falássemos",
@@ -27177,6 +28017,13 @@
         "number": "plural"
       },
       {
+        "form": "falcatruar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "falcatruardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -27196,6 +28043,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "falcatruar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "falcatruado",
@@ -27210,6 +28064,13 @@
         "number": "plural"
       },
       {
+        "form": "falcatruar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "falcatruardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -27229,6 +28090,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "falcatruar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "falcatruássemos",
@@ -27696,6 +28564,13 @@
         "number": "plural"
       },
       {
+        "form": "falcoar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "falcoardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -27715,6 +28590,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "falcoar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "falcoado",
@@ -27729,6 +28611,13 @@
         "number": "plural"
       },
       {
+        "form": "falcoar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "falcoardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -27748,6 +28637,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "falcoar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "falcoássemos",
@@ -28433,6 +29329,13 @@
         "number": "plural"
       },
       {
+        "form": "falecer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "falecerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -28452,6 +29355,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "falecer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "falecido",
@@ -28466,6 +29376,13 @@
         "number": "plural"
       },
       {
+        "form": "falecer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "falecerdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -28485,6 +29402,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "falecer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "falecêssemos",
@@ -29783,6 +30707,13 @@
         "number": "plural"
       },
       {
+        "form": "falhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "falhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -29802,6 +30733,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "falhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "falhado",
@@ -29816,6 +30754,13 @@
         "number": "plural"
       },
       {
+        "form": "falhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "falhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -29835,6 +30780,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "falhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "falhássemos",
@@ -30730,6 +31682,13 @@
         "number": "plural"
       },
       {
+        "form": "falir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "falirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -30749,6 +31708,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "falir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "falido",
@@ -30763,6 +31729,13 @@
         "number": "plural"
       },
       {
+        "form": "falir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "falirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -30782,6 +31755,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "falir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "falíssemos",
@@ -31414,6 +32394,13 @@
         "number": "plural"
       },
       {
+        "form": "falquear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "falqueardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -31433,6 +32420,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "falquear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "falqueado",
@@ -31447,6 +32441,13 @@
         "number": "plural"
       },
       {
+        "form": "falquear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "falqueardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -31466,6 +32467,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "falquear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "falqueássemos",
@@ -32117,6 +33125,13 @@
         "number": "plural"
       },
       {
+        "form": "falsar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "falsardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -32136,6 +33151,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "falsar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "falsado",
@@ -32150,6 +33172,13 @@
         "number": "plural"
       },
       {
+        "form": "falsar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "falsardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -32169,6 +33198,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "falsar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "falsássemos",
@@ -32846,6 +33882,13 @@
         "number": "plural"
       },
       {
+        "form": "falsear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "falseardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -32865,6 +33908,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "falsear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "falseado",
@@ -32879,6 +33929,13 @@
         "number": "plural"
       },
       {
+        "form": "falsear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "falseardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -32898,6 +33955,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "falsear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "falseássemos",
@@ -33803,6 +34867,13 @@
         "number": "plural"
       },
       {
+        "form": "falsificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "falsificardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -33822,6 +34893,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "falsificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "falsificado",
@@ -33836,6 +34914,13 @@
         "number": "plural"
       },
       {
+        "form": "falsificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "falsificardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -33855,6 +34940,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "falsificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "falsificássemos",
@@ -35018,6 +36110,13 @@
         "number": "plural"
       },
       {
+        "form": "faltar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "faltardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -35037,6 +36136,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "faltar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "faltado",
@@ -35051,6 +36157,13 @@
         "number": "plural"
       },
       {
+        "form": "faltar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "faltardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -35070,6 +36183,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "faltar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "faltássemos",
@@ -36815,6 +37935,13 @@
         "number": "plural"
       },
       {
+        "form": "familiarizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "familiarizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -36834,6 +37961,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "familiarizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "familiarizado",
@@ -36848,6 +37982,13 @@
         "number": "plural"
       },
       {
+        "form": "familiarizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "familiarizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -36867,6 +38008,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "familiarizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "familiarizássemos",
@@ -38114,6 +39262,13 @@
         "number": "plural"
       },
       {
+        "form": "fanar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "fanardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -38133,6 +39288,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "fanar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "fanado",
@@ -38147,6 +39309,13 @@
         "number": "plural"
       },
       {
+        "form": "fanar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "fanardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -38166,6 +39335,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "fanar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "fanássemos",
@@ -38739,6 +39915,13 @@
         "number": "plural"
       },
       {
+        "form": "fanatizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "fanatizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -38758,6 +39941,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "fanatizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "fanatizado",
@@ -38772,6 +39962,13 @@
         "number": "plural"
       },
       {
+        "form": "fanatizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "fanatizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -38791,6 +39988,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "fanatizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "fanatizássemos",
@@ -39540,6 +40744,13 @@
         "number": "plural"
       },
       {
+        "form": "fandanguear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "fandangueardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -39559,6 +40770,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "fandanguear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "fandangueado",
@@ -39573,6 +40791,13 @@
         "number": "plural"
       },
       {
+        "form": "fandanguear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "fandangueardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -39592,6 +40817,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "fandanguear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "fandangueássemos",
@@ -40210,6 +41442,13 @@
         "number": "plural"
       },
       {
+        "form": "fanfar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "fanfardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -40229,6 +41468,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "fanfar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "fanfado",
@@ -40243,6 +41489,13 @@
         "number": "plural"
       },
       {
+        "form": "fanfar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "fanfardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -40262,6 +41515,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "fanfar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "fanfássemos",
@@ -40812,6 +42072,13 @@
         "number": "plural"
       },
       {
+        "form": "fanfarrear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "fanfarreardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -40831,6 +42098,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "fanfarrear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "fanfarreado",
@@ -40845,6 +42119,13 @@
         "number": "plural"
       },
       {
+        "form": "fanfarrear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "fanfarreardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -40864,6 +42145,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "fanfarrear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "fanfarreássemos",
@@ -41494,6 +42782,13 @@
         "number": "plural"
       },
       {
+        "form": "fanfarronar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "fanfarronardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -41513,6 +42808,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "fanfarronar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "fanfarronado",
@@ -41527,6 +42829,13 @@
         "number": "plural"
       },
       {
+        "form": "fanfarronar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "fanfarronardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -41546,6 +42855,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "fanfarronar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "fanfarronássemos",
@@ -42386,6 +43702,13 @@
         "description": null
       },
       {
+        "form": "fanicar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "fanicardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -42408,6 +43731,13 @@
         "person": "third",
         "number": "plural",
         "description": null
+      },
+      {
+        "form": "fanicar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "fanicado",
@@ -42426,6 +43756,13 @@
         "description": null
       },
       {
+        "form": "fanicar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "fanicardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -42448,6 +43785,13 @@
         "person": "third",
         "number": "plural",
         "description": null
+      },
+      {
+        "form": "fanicar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "fanicasse",
@@ -43402,6 +44746,13 @@
         "number": "plural"
       },
       {
+        "form": "fantasiar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "fantasiardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -43421,6 +44772,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "fantasiar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "fantasiado",
@@ -43435,6 +44793,13 @@
         "number": "plural"
       },
       {
+        "form": "fantasiar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "fantasiardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -43454,6 +44819,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "fantasiar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "fantasiássemos",
@@ -44000,6 +45372,13 @@
         "number": "plural"
       },
       {
+        "form": "fantasmagorizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "fantasmagorizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -44019,6 +45398,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "fantasmagorizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "fantasmagorizado",
@@ -44033,6 +45419,13 @@
         "number": "plural"
       },
       {
+        "form": "fantasmagorizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "fantasmagorizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -44052,6 +45445,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "fantasmagorizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "fantasmagorizássemos",
@@ -44759,6 +46159,13 @@
         "number": "plural"
       },
       {
+        "form": "fantochar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "fantochardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -44778,6 +46185,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "fantochar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "fantochado",
@@ -44792,6 +46206,13 @@
         "number": "plural"
       },
       {
+        "form": "fantochar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "fantochardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -44811,6 +46232,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "fantochar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "fantochássemos",
@@ -45972,6 +47400,13 @@
         "number": "plural"
       },
       {
+        "form": "fardar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "fardardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -45991,6 +47426,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "fardar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "fardado",
@@ -46005,6 +47447,13 @@
         "number": "plural"
       },
       {
+        "form": "fardar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "fardardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -46024,6 +47473,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "fardar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "fardássemos",
@@ -46704,6 +48160,13 @@
         "number": "plural"
       },
       {
+        "form": "farejar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "farejardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -46723,6 +48186,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "farejar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "farejado",
@@ -46737,6 +48207,13 @@
         "number": "plural"
       },
       {
+        "form": "farejar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "farejardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -46756,6 +48233,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "farejar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "farejássemos",
@@ -49289,6 +50773,13 @@
         "number": "plural"
       },
       {
+        "form": "farolizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "farolizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -49308,6 +50799,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "farolizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "farolizado",
@@ -49322,6 +50820,13 @@
         "number": "plural"
       },
       {
+        "form": "farolizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "farolizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -49341,6 +50846,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "farolizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "farolizássemos",
@@ -50039,6 +51551,13 @@
         "number": "plural"
       },
       {
+        "form": "farpar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "farpardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -50058,6 +51577,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "farpar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "farpado",
@@ -50072,6 +51598,13 @@
         "number": "plural"
       },
       {
+        "form": "farpar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "farpardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -50091,6 +51624,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "farpar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "farpássemos",
@@ -50651,6 +52191,13 @@
         "number": "plural"
       },
       {
+        "form": "farpear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "farpeardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -50670,6 +52217,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "farpear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "farpeado",
@@ -50684,6 +52238,13 @@
         "number": "plural"
       },
       {
+        "form": "farpear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "farpeardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -50703,6 +52264,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "farpear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "farpeássemos",
@@ -51473,6 +53041,13 @@
         "number": "plural"
       },
       {
+        "form": "farrapar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "farrapardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -51492,6 +53067,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "farrapar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "farrapado",
@@ -51506,6 +53088,13 @@
         "number": "plural"
       },
       {
+        "form": "farrapar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "farrapardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -51525,6 +53114,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "farrapar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "farrapássemos",
@@ -52272,6 +53868,13 @@
         "number": "plural"
       },
       {
+        "form": "farrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "farrardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -52291,6 +53894,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "farrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "farrado",
@@ -52305,6 +53915,13 @@
         "number": "plural"
       },
       {
+        "form": "farrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "farrardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -52324,6 +53941,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "farrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "farrássemos",
@@ -52784,6 +54408,13 @@
         "number": "plural"
       },
       {
+        "form": "farrear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "farreardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -52803,6 +54434,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "farrear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "farreado",
@@ -52817,6 +54455,13 @@
         "number": "plural"
       },
       {
+        "form": "farrear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "farreardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -52836,6 +54481,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "farrear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "farreássemos",
@@ -53877,6 +55529,13 @@
         "number": "plural"
       },
       {
+        "form": "fartar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "fartardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -53896,6 +55555,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "fartar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "fartado",
@@ -53910,6 +55576,13 @@
         "number": "plural"
       },
       {
+        "form": "fartar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "fartardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -53929,6 +55602,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "fartar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "fartássemos",
@@ -54920,6 +56600,13 @@
         "number": "plural"
       },
       {
+        "form": "fascinar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "fascinardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -54939,6 +56626,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "fascinar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "fascinado",
@@ -54953,6 +56647,13 @@
         "number": "plural"
       },
       {
+        "form": "fascinar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "fascinardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -54972,6 +56673,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "fascinar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "fascinássemos",
@@ -56189,6 +57897,13 @@
         "number": "plural"
       },
       {
+        "form": "fasear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "faseardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -56208,6 +57923,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "fasear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "faseado",
@@ -56222,6 +57944,13 @@
         "number": "plural"
       },
       {
+        "form": "fasear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "faseardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -56241,6 +57970,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "fasear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "faseássemos",
@@ -56873,6 +58609,13 @@
         "number": "plural"
       },
       {
+        "form": "fasquiar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "fasquiardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -56892,6 +58635,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "fasquiar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "fasquiado",
@@ -56906,6 +58656,13 @@
         "number": "plural"
       },
       {
+        "form": "fasquiar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "fasquiardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -56925,6 +58682,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "fasquiar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "fasquiássemos",
@@ -58323,6 +60087,13 @@
         "number": "plural"
       },
       {
+        "form": "fatiar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "fatiardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -58342,6 +60113,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "fatiar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "fatiado",
@@ -58356,6 +60134,13 @@
         "number": "plural"
       },
       {
+        "form": "fatiar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "fatiardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -58375,6 +60160,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "fatiar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "fatiássemos",
@@ -59525,6 +61317,13 @@
         "number": "plural"
       },
       {
+        "form": "fatigar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "fatigardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -59544,6 +61343,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "fatigar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "fatigado",
@@ -59558,6 +61364,13 @@
         "number": "plural"
       },
       {
+        "form": "fatigar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "fatigardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -59577,6 +61390,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "fatigar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "fatigássemos",
@@ -60577,6 +62397,13 @@
         "number": "plural"
       },
       {
+        "form": "fatorar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "fatorardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -60596,6 +62423,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "fatorar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "fatorado",
@@ -60610,6 +62444,13 @@
         "number": "plural"
       },
       {
+        "form": "fatorar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "fatorardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -60629,6 +62470,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "fatorar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "fatorássemos",
@@ -61157,6 +63005,13 @@
         "number": "plural"
       },
       {
+        "form": "fatorizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "fatorizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -61176,6 +63031,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "fatorizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "fatorizado",
@@ -61190,6 +63052,13 @@
         "number": "plural"
       },
       {
+        "form": "fatorizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "fatorizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -61209,6 +63078,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "fatorizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "fatorizássemos",
@@ -61819,6 +63695,13 @@
         "number": "plural"
       },
       {
+        "form": "faturar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "faturardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -61838,6 +63721,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "faturar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "faturado",
@@ -61852,6 +63742,13 @@
         "number": "plural"
       },
       {
+        "form": "faturar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "faturardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -61871,6 +63768,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "faturar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "faturássemos",
@@ -63668,6 +65572,13 @@
         "number": "plural"
       },
       {
+        "form": "favorecer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "favorecerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -63687,6 +65598,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "favorecer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "favorecido",
@@ -63701,6 +65619,13 @@
         "number": "plural"
       },
       {
+        "form": "favorecer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "favorecerdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -63720,6 +65645,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "favorecer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "favorecêssemos",

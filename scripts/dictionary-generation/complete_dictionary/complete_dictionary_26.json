@@ -385,6 +385,13 @@
         "number": "plural"
       },
       {
+        "form": "contiguar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contiguardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -404,6 +411,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contiguar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contiguado",
@@ -418,6 +432,13 @@
         "number": "plural"
       },
       {
+        "form": "contiguar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contiguardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -437,6 +458,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contiguar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contiguássemos",
@@ -1260,6 +1288,13 @@
         "number": "plural"
       },
       {
+        "form": "contingenciar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contingenciardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -1279,6 +1314,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contingenciar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contingenciado",
@@ -1293,6 +1335,13 @@
         "number": "plural"
       },
       {
+        "form": "contingenciar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contingenciardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -1312,6 +1361,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contingenciar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contingenciássemos",
@@ -2441,6 +2497,13 @@
         "number": "plural"
       },
       {
+        "form": "continuar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "continuardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -2460,6 +2523,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "continuar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "continuado",
@@ -2474,6 +2544,13 @@
         "number": "plural"
       },
       {
+        "form": "continuar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "continuardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -2493,6 +2570,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "continuar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "continuássemos",
@@ -3523,6 +3607,13 @@
         "number": "plural"
       },
       {
+        "form": "contorcer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contorcerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -3542,6 +3633,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contorcer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contorcido",
@@ -3556,6 +3654,13 @@
         "number": "plural"
       },
       {
+        "form": "contorcer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contorcerdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -3575,6 +3680,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contorcer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contorcêssemos",
@@ -4143,6 +4255,13 @@
         "number": "plural"
       },
       {
+        "form": "contorcionar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contorcionardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -4162,6 +4281,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contorcionar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contorcionado",
@@ -4176,6 +4302,13 @@
         "number": "plural"
       },
       {
+        "form": "contorcionar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contorcionardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -4195,6 +4328,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contorcionar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contorcionássemos",
@@ -4992,6 +5132,13 @@
         "number": "plural"
       },
       {
+        "form": "contornar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contornardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -5011,6 +5158,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contornar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contornado",
@@ -5025,6 +5179,13 @@
         "number": "plural"
       },
       {
+        "form": "contornar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contornardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -5044,6 +5205,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contornar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contornássemos",
@@ -5656,6 +5824,13 @@
         "number": "plural"
       },
       {
+        "form": "contornear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contorneardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -5675,6 +5850,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contornear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contorneado",
@@ -5689,6 +5871,13 @@
         "number": "plural"
       },
       {
+        "form": "contornear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contorneardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -5708,6 +5897,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contornear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contorneássemos",
@@ -6443,6 +6639,13 @@
         "number": "plural"
       },
       {
+        "form": "contra-atacar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contra-atacardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -6462,6 +6665,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contra-atacar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contra-atacado",
@@ -6476,6 +6686,13 @@
         "number": "plural"
       },
       {
+        "form": "contra-atacar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contra-atacardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -6495,6 +6712,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contra-atacar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contra-atacássemos",
@@ -7440,6 +7664,13 @@
         "number": "plural"
       },
       {
+        "form": "contrabalançar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contrabalançardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -7459,6 +7690,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contrabalançar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contrabalançado",
@@ -7473,6 +7711,13 @@
         "number": "plural"
       },
       {
+        "form": "contrabalançar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contrabalançardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -7492,6 +7737,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contrabalançar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contrabalançássemos",
@@ -8014,6 +8266,13 @@
         "number": "plural"
       },
       {
+        "form": "contrabandear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contrabandeardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -8033,6 +8292,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contrabandear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contrabandeado",
@@ -8047,6 +8313,13 @@
         "number": "plural"
       },
       {
+        "form": "contrabandear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contrabandeardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -8066,6 +8339,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contrabandear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contrabandeássemos",
@@ -8684,6 +8964,13 @@
         "number": "plural"
       },
       {
+        "form": "contrabater",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contrabaterdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -8703,6 +8990,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contrabater",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contrabatido",
@@ -8717,6 +9011,13 @@
         "number": "plural"
       },
       {
+        "form": "contrabater",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contrabaterdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -8736,6 +9037,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contrabater",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contrabatêssemos",
@@ -9261,6 +9569,13 @@
         "number": "plural"
       },
       {
+        "form": "contracenar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contracenardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -9280,6 +9595,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contracenar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contracenado",
@@ -9294,6 +9616,13 @@
         "number": "plural"
       },
       {
+        "form": "contracenar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contracenardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -9313,6 +9642,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contracenar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contracenássemos",
@@ -9774,6 +10110,13 @@
         "number": "plural"
       },
       {
+        "form": "contracunhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contracunhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -9793,6 +10136,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contracunhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contracunhado",
@@ -9807,6 +10157,13 @@
         "number": "plural"
       },
       {
+        "form": "contracunhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contracunhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -9826,6 +10183,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contracunhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contracunhássemos",
@@ -10290,6 +10654,13 @@
         "number": "plural"
       },
       {
+        "form": "contradeclarar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contradeclarardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -10309,6 +10680,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contradeclarar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contradeclarado",
@@ -10323,6 +10701,13 @@
         "number": "plural"
       },
       {
+        "form": "contradeclarar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contradeclarardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -10342,6 +10727,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contradeclarar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contradeclarássemos",
@@ -10835,6 +11227,13 @@
         "number": "plural"
       },
       {
+        "form": "contraditar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contraditardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -10854,6 +11253,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contraditar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contraditado",
@@ -10868,6 +11274,13 @@
         "number": "plural"
       },
       {
+        "form": "contraditar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contraditardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -10887,6 +11300,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contraditar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contraditássemos",
@@ -11723,6 +12143,13 @@
         "number": "plural"
       },
       {
+        "form": "contradizer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contradizerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -11744,6 +12171,13 @@
         "number": "plural"
       },
       {
+        "form": "contradizer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
+      },
+      {
         "form": "contradito",
         "mood": "participle",
         "tense": "past"
@@ -11754,6 +12188,13 @@
         "tense": "future",
         "person": "first",
         "number": "plural"
+      },
+      {
+        "form": "contradisser",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
       },
       {
         "form": "contradisserdes",
@@ -11775,6 +12216,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contradisser",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contradisséssemos",
@@ -12446,6 +12894,13 @@
         "number": "plural"
       },
       {
+        "form": "contrafazer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contrafazerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -12467,6 +12922,13 @@
         "number": "plural"
       },
       {
+        "form": "contrafazer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
+      },
+      {
         "form": "contrafeito",
         "mood": "participle",
         "tense": "past"
@@ -12477,6 +12939,13 @@
         "tense": "future",
         "person": "first",
         "number": "plural"
+      },
+      {
+        "form": "contrafizer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
       },
       {
         "form": "contrafizerdes",
@@ -12498,6 +12967,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contrafizer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contrafizéssemos",
@@ -13118,6 +13594,13 @@
         "number": "plural"
       },
       {
+        "form": "contrafortar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contrafortardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -13137,6 +13620,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contrafortar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contrafortado",
@@ -13151,6 +13641,13 @@
         "number": "plural"
       },
       {
+        "form": "contrafortar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contrafortardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -13170,6 +13667,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contrafortar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contrafortássemos",
@@ -13878,6 +14382,13 @@
         "number": "plural"
       },
       {
+        "form": "contraindicar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contraindicardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -13897,6 +14408,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contraindicar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contraindicado",
@@ -13911,6 +14429,13 @@
         "number": "plural"
       },
       {
+        "form": "contraindicar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contraindicardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -13930,6 +14455,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contraindicar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contraindicássemos",
@@ -14468,6 +15000,13 @@
         "number": "plural"
       },
       {
+        "form": "contrair",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contrairdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -14487,6 +15026,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contrair",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contraído",
@@ -14501,6 +15047,13 @@
         "number": "plural"
       },
       {
+        "form": "contrair",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contrairdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -14520,6 +15073,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contrair",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contraíssemos",
@@ -15172,6 +15732,13 @@
         "number": "plural"
       },
       {
+        "form": "contramandar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contramandardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -15191,6 +15758,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contramandar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contramandado",
@@ -15205,6 +15779,13 @@
         "number": "plural"
       },
       {
+        "form": "contramandar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contramandardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -15224,6 +15805,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contramandar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contramandássemos",
@@ -15685,6 +16273,13 @@
         "number": "plural"
       },
       {
+        "form": "contramanobrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contramanobrardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -15704,6 +16299,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contramanobrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contramanobrado",
@@ -15718,6 +16320,13 @@
         "number": "plural"
       },
       {
+        "form": "contramanobrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contramanobrardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -15737,6 +16346,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contramanobrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contramanobrássemos",
@@ -16222,6 +16838,13 @@
         "number": "plural"
       },
       {
+        "form": "contramarcar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contramarcardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -16241,6 +16864,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contramarcar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contramarcado",
@@ -16255,6 +16885,13 @@
         "number": "plural"
       },
       {
+        "form": "contramarcar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contramarcardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -16274,6 +16911,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contramarcar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contramarcássemos",
@@ -16741,6 +17385,13 @@
         "number": "plural"
       },
       {
+        "form": "contramarchar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contramarchardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -16760,6 +17411,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contramarchar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contramarchado",
@@ -16774,6 +17432,13 @@
         "number": "plural"
       },
       {
+        "form": "contramarchar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contramarchardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -16793,6 +17458,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contramarchar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contramarchássemos",
@@ -17325,6 +17997,13 @@
         "number": "plural"
       },
       {
+        "form": "contramurar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contramurardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -17344,6 +18023,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contramurar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contramurado",
@@ -17358,6 +18044,13 @@
         "number": "plural"
       },
       {
+        "form": "contramurar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contramurardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -17377,6 +18070,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contramurar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contramurássemos",
@@ -17841,6 +18541,13 @@
         "number": "plural"
       },
       {
+        "form": "contraordenar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contraordenardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -17860,6 +18567,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contraordenar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contraordenado",
@@ -17874,6 +18588,13 @@
         "number": "plural"
       },
       {
+        "form": "contraordenar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contraordenardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -17893,6 +18614,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contraordenar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contraordenássemos",
@@ -18515,6 +19243,13 @@
         "number": "plural"
       },
       {
+        "form": "contrapesar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contrapesardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -18534,6 +19269,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contrapesar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contrapesado",
@@ -18548,6 +19290,13 @@
         "number": "plural"
       },
       {
+        "form": "contrapesar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contrapesardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -18567,6 +19316,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contrapesar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contrapesássemos",
@@ -19019,6 +19775,13 @@
         "number": "plural"
       },
       {
+        "form": "contraplacar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contraplacardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -19038,6 +19801,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contraplacar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contraplacado",
@@ -19052,6 +19822,13 @@
         "number": "plural"
       },
       {
+        "form": "contraplacar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contraplacardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -19071,6 +19848,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contraplacar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contraplacássemos",
@@ -19555,6 +20339,13 @@
         "number": "plural"
       },
       {
+        "form": "contrapontear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contraponteardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -19574,6 +20365,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contrapontear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contraponteado",
@@ -19588,6 +20386,13 @@
         "number": "plural"
       },
       {
+        "form": "contrapontear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contraponteardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -19607,6 +20412,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contrapontear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contraponteássemos",
@@ -20181,6 +20993,13 @@
         "number": "plural"
       },
       {
+        "form": "contrapor",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contrapordes",
         "mood": "infinitive",
         "tense": "personal",
@@ -20202,6 +21021,13 @@
         "number": "plural"
       },
       {
+        "form": "contrapor",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
+      },
+      {
         "form": "contraposto",
         "mood": "participle",
         "tense": "past"
@@ -20212,6 +21038,13 @@
         "tense": "future",
         "person": "first",
         "number": "plural"
+      },
+      {
+        "form": "contrapuser",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
       },
       {
         "form": "contrapuserdes",
@@ -20233,6 +21066,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contrapuser",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contrapuséssemos",
@@ -20855,6 +21695,13 @@
         "number": "plural"
       },
       {
+        "form": "contraproduzir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contraproduzirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -20874,6 +21721,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contraproduzir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contraproduzido",
@@ -20888,6 +21742,13 @@
         "number": "plural"
       },
       {
+        "form": "contraproduzir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contraproduzirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -20907,6 +21768,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contraproduzir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contraproduzíssemos",
@@ -21369,6 +22237,13 @@
         "number": "plural"
       },
       {
+        "form": "contrapropor",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contrapropordes",
         "mood": "infinitive",
         "tense": "personal",
@@ -21388,6 +22263,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contrapropor",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contraproposto",
@@ -21902,6 +22784,13 @@
         "number": "plural"
       },
       {
+        "form": "contraprovar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contraprovardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -21921,6 +22810,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contraprovar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contraprovado",
@@ -21935,6 +22831,13 @@
         "number": "plural"
       },
       {
+        "form": "contraprovar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contraprovardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -21954,6 +22857,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contraprovar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contraprovássemos",
@@ -22643,6 +23553,13 @@
         "number": "plural"
       },
       {
+        "form": "contrariar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contrariardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -22662,6 +23579,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contrariar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contrariado",
@@ -22676,6 +23600,13 @@
         "number": "plural"
       },
       {
+        "form": "contrariar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contrariardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -22695,6 +23626,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contrariar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contrariássemos",
@@ -23681,6 +24619,13 @@
         "number": "plural"
       },
       {
+        "form": "contrastar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contrastardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -23700,6 +24645,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contrastar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contrastado",
@@ -23714,6 +24666,13 @@
         "number": "plural"
       },
       {
+        "form": "contrastar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contrastardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -23733,6 +24692,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contrastar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contrastássemos",
@@ -24295,6 +25261,13 @@
         "number": "plural"
       },
       {
+        "form": "contrastear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contrasteardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -24314,6 +25287,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contrastear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contrasteado",
@@ -24328,6 +25308,13 @@
         "number": "plural"
       },
       {
+        "form": "contrastear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contrasteardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -24347,6 +25334,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contrastear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contrasteássemos",
@@ -25090,6 +26084,13 @@
         "number": "plural"
       },
       {
+        "form": "contratar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contratardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -25109,6 +26110,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contratar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contratado",
@@ -25123,6 +26131,13 @@
         "number": "plural"
       },
       {
+        "form": "contratar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contratardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -25142,6 +26157,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contratar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contratássemos",
@@ -25931,6 +26953,13 @@
         "number": "plural"
       },
       {
+        "form": "contratestemunhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contratestemunhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -25950,6 +26979,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contratestemunhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contratestemunhado",
@@ -25964,6 +27000,13 @@
         "number": "plural"
       },
       {
+        "form": "contratestemunhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contratestemunhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -25983,6 +27026,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contratestemunhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contratestemunhássemos",
@@ -26689,6 +27739,13 @@
         "number": "plural"
       },
       {
+        "form": "contratualizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contratualizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -26708,6 +27765,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contratualizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contratualizado",
@@ -26722,6 +27786,13 @@
         "number": "plural"
       },
       {
+        "form": "contratualizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contratualizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -26741,6 +27812,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contratualizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contratualizássemos",
@@ -27421,6 +28499,13 @@
         "number": "plural"
       },
       {
+        "form": "contraverter",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contraverterdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -27440,6 +28525,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contraverter",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contravertido",
@@ -27454,6 +28546,13 @@
         "number": "plural"
       },
       {
+        "form": "contraverter",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contraverterdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -27473,6 +28572,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contraverter",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contravertêssemos",
@@ -27965,6 +29071,13 @@
         "number": "plural"
       },
       {
+        "form": "contravir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contravirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -27984,6 +29097,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contravir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contravindo",
@@ -29058,6 +30178,13 @@
         "number": "plural"
       },
       {
+        "form": "contribuir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contribuirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -29077,6 +30204,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contribuir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contribuído",
@@ -29091,6 +30225,13 @@
         "number": "plural"
       },
       {
+        "form": "contribuir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contribuirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -29110,6 +30251,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contribuir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contribuíssemos",
@@ -29945,6 +31093,13 @@
         "number": "plural"
       },
       {
+        "form": "contristar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contristardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -29964,6 +31119,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contristar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contristado",
@@ -29978,6 +31140,13 @@
         "number": "plural"
       },
       {
+        "form": "contristar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contristardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -29997,6 +31166,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contristar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contristássemos",
@@ -31099,6 +32275,13 @@
         "number": "plural"
       },
       {
+        "form": "controlar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "controlardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -31118,6 +32301,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "controlar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "controlado",
@@ -31132,6 +32322,13 @@
         "number": "plural"
       },
       {
+        "form": "controlar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "controlardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -31151,6 +32348,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "controlar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "controlássemos",
@@ -32064,6 +33268,13 @@
         "number": "plural"
       },
       {
+        "form": "controverter",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "controverterdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -32083,6 +33294,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "controverter",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "controvertido",
@@ -32097,6 +33315,13 @@
         "number": "plural"
       },
       {
+        "form": "controverter",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "controverterdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -32116,6 +33341,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "controverter",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "controvertêssemos",
@@ -33305,6 +34537,13 @@
         "number": "plural"
       },
       {
+        "form": "contundir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contundirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -33324,6 +34563,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contundir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contundido",
@@ -33338,6 +34584,13 @@
         "number": "plural"
       },
       {
+        "form": "contundir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "contundirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -33357,6 +34610,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "contundir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "contundíssemos",
@@ -34014,6 +35274,13 @@
         "number": "plural"
       },
       {
+        "form": "conturbar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "conturbardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -34033,6 +35300,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "conturbar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "conturbado",
@@ -34047,6 +35321,13 @@
         "number": "plural"
       },
       {
+        "form": "conturbar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "conturbardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -34066,6 +35347,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "conturbar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "conturbássemos",
@@ -35242,6 +36530,13 @@
         "number": "plural"
       },
       {
+        "form": "convalescer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "convalescerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -35261,6 +36556,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "convalescer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "convalescido",
@@ -35275,6 +36577,13 @@
         "number": "plural"
       },
       {
+        "form": "convalescer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "convalescerdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -35294,6 +36603,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "convalescer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "convalescêssemos",
@@ -35793,6 +37109,13 @@
         "number": "plural"
       },
       {
+        "form": "convencer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "convencerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -35812,6 +37135,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "convencer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "convencido",
@@ -35826,6 +37156,13 @@
         "number": "plural"
       },
       {
+        "form": "convencer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "convencerdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -35845,6 +37182,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "convencer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "convencêssemos",
@@ -36731,6 +38075,13 @@
         "number": "plural"
       },
       {
+        "form": "convencionar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "convencionardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -36750,6 +38101,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "convencionar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "convencionado",
@@ -36764,6 +38122,13 @@
         "number": "plural"
       },
       {
+        "form": "convencionar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "convencionardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -36783,6 +38148,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "convencionar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "convencionássemos",
@@ -37813,6 +39185,13 @@
         "number": "plural"
       },
       {
+        "form": "convergir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "convergirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -37832,6 +39211,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "convergir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "convergido",
@@ -37846,6 +39232,13 @@
         "number": "plural"
       },
       {
+        "form": "convergir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "convergirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -37865,6 +39258,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "convergir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "convergíssemos",
@@ -38851,6 +40251,13 @@
         "number": "plural"
       },
       {
+        "form": "conversar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "conversardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -38870,6 +40277,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "conversar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "conversado",
@@ -38884,6 +40298,13 @@
         "number": "plural"
       },
       {
+        "form": "conversar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "conversardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -38903,6 +40324,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "conversar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "conversássemos",
@@ -40018,6 +41446,13 @@
         "number": "plural"
       },
       {
+        "form": "converter",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "converterdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -40037,6 +41472,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "converter",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "convertido",
@@ -40051,6 +41493,13 @@
         "number": "plural"
       },
       {
+        "form": "converter",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "converterdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -40070,6 +41519,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "converter",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "convertêssemos",
@@ -41292,6 +42748,13 @@
         "number": "plural"
       },
       {
+        "form": "convidar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "convidardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -41311,6 +42774,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "convidar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "convidado",
@@ -41325,6 +42795,13 @@
         "number": "plural"
       },
       {
+        "form": "convidar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "convidardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -41344,6 +42821,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "convidar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "convidássemos",
@@ -42156,6 +43640,13 @@
         "number": "plural"
       },
       {
+        "form": "convir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "convirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -42177,6 +43668,13 @@
         "number": "plural"
       },
       {
+        "form": "convir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
+      },
+      {
         "form": "convindo",
         "mood": "participle",
         "tense": "past"
@@ -42187,6 +43685,13 @@
         "tense": "future",
         "person": "first",
         "number": "plural"
+      },
+      {
+        "form": "convier",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
       },
       {
         "form": "convierdes",
@@ -42208,6 +43713,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "convier",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "conviéssemos",
@@ -42884,6 +44396,13 @@
         "number": "plural"
       },
       {
+        "form": "conviver",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "conviverdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -42903,6 +44422,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "conviver",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "convivido",
@@ -42917,6 +44443,13 @@
         "number": "plural"
       },
       {
+        "form": "conviver",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "conviverdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -42936,6 +44469,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "conviver",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "convivêssemos",
@@ -43590,6 +45130,13 @@
         "number": "plural"
       },
       {
+        "form": "convocar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "convocardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -43609,6 +45156,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "convocar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "convocado",
@@ -43623,6 +45177,13 @@
         "number": "plural"
       },
       {
+        "form": "convocar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "convocardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -43642,6 +45203,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "convocar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "convocássemos",
@@ -44191,6 +45759,13 @@
         "number": "plural"
       },
       {
+        "form": "convolver",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "convolverdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -44210,6 +45785,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "convolver",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "convolvido",
@@ -44224,6 +45806,13 @@
         "number": "plural"
       },
       {
+        "form": "convolver",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "convolverdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -44243,6 +45832,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "convolver",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "convolvêssemos",
@@ -44743,6 +46339,13 @@
         "number": "plural"
       },
       {
+        "form": "convulsar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "convulsardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -44762,6 +46365,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "convulsar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "convulsado",
@@ -44776,6 +46386,13 @@
         "number": "plural"
       },
       {
+        "form": "convulsar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "convulsardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -44795,6 +46412,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "convulsar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "convulsássemos",
@@ -45370,6 +46994,13 @@
         "number": "plural"
       },
       {
+        "form": "convulsionar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "convulsionardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -45389,6 +47020,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "convulsionar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "convulsionado",
@@ -45403,6 +47041,13 @@
         "number": "plural"
       },
       {
+        "form": "convulsionar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "convulsionardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -45422,6 +47067,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "convulsionar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "convulsionássemos",
@@ -46311,6 +47963,13 @@
         "number": "plural"
       },
       {
+        "form": "coobrigar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "coobrigardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -46330,6 +47989,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "coobrigar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "coobrigado",
@@ -46344,6 +48010,13 @@
         "number": "plural"
       },
       {
+        "form": "coobrigar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "coobrigardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -46363,6 +48036,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "coobrigar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "coobrigássemos",
@@ -47074,6 +48754,13 @@
         "number": "plural"
       },
       {
+        "form": "cooperar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cooperardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -47093,6 +48780,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cooperar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cooperado",
@@ -47107,6 +48801,13 @@
         "number": "plural"
       },
       {
+        "form": "cooperar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cooperardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -47126,6 +48827,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cooperar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cooperássemos",
@@ -47886,6 +49594,13 @@
         "number": "plural"
       },
       {
+        "form": "cooptar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cooptardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -47905,6 +49620,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cooptar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cooptado",
@@ -47919,6 +49641,13 @@
         "number": "plural"
       },
       {
+        "form": "cooptar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cooptardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -47938,6 +49667,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cooptar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cooptássemos",
@@ -48763,6 +50499,13 @@
         "number": "plural"
       },
       {
+        "form": "coordenar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "coordenardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -48782,6 +50525,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "coordenar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "coordenado",
@@ -48796,6 +50546,13 @@
         "number": "plural"
       },
       {
+        "form": "coordenar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "coordenardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -48815,6 +50572,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "coordenar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "coordenássemos",
@@ -49817,6 +51581,13 @@
         "number": "plural"
       },
       {
+        "form": "copar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "copardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -49836,6 +51607,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "copar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "copado",
@@ -49850,6 +51628,13 @@
         "number": "plural"
       },
       {
+        "form": "copar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "copardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -49869,6 +51654,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "copar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "copássemos",
@@ -50333,6 +52125,13 @@
         "number": "plural"
       },
       {
+        "form": "coparticipar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "coparticipardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -50352,6 +52151,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "coparticipar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "coparticipado",
@@ -50366,6 +52172,13 @@
         "number": "plural"
       },
       {
+        "form": "coparticipar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "coparticipardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -50385,6 +52198,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "coparticipar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "coparticipássemos",
@@ -51426,6 +53246,13 @@
         "number": "plural"
       },
       {
+        "form": "copiar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "copiardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -51445,6 +53272,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "copiar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "copiado",
@@ -51459,6 +53293,13 @@
         "number": "plural"
       },
       {
+        "form": "copiar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "copiardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -51478,6 +53319,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "copiar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "copiássemos",
@@ -53109,6 +54957,13 @@
         "number": "plural"
       },
       {
+        "form": "copular",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "copulardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -53128,6 +54983,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "copular",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "copulado",
@@ -53142,6 +55004,13 @@
         "number": "plural"
       },
       {
+        "form": "copular",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "copulardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -53161,6 +55030,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "copular",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "copulássemos",
@@ -55367,6 +57243,13 @@
         "number": "plural"
       },
       {
+        "form": "corar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "corardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -55386,6 +57269,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "corar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "corado",
@@ -55400,6 +57290,13 @@
         "number": "plural"
       },
       {
+        "form": "corar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "corardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -55419,6 +57316,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "corar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "corássemos",
@@ -56425,6 +58329,13 @@
         "number": "plural"
       },
       {
+        "form": "corcovar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "corcovardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -56444,6 +58355,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "corcovar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "corcovado",
@@ -56458,6 +58376,13 @@
         "number": "plural"
       },
       {
+        "form": "corcovar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "corcovardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -56477,6 +58402,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "corcovar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "corcovássemos",
@@ -56934,6 +58866,13 @@
         "number": "plural"
       },
       {
+        "form": "corcovear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "corcoveardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -56953,6 +58892,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "corcovear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "corcoveado",
@@ -56967,6 +58913,13 @@
         "number": "plural"
       },
       {
+        "form": "corcovear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "corcoveardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -56986,6 +58939,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "corcovear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "corcoveássemos",
@@ -57990,6 +59950,13 @@
         "number": "plural"
       },
       {
+        "form": "cordear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cordeardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -58009,6 +59976,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cordear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cordeado",
@@ -58023,6 +59997,13 @@
         "number": "plural"
       },
       {
+        "form": "cordear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cordeardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -58042,6 +60023,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cordear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cordeássemos",
@@ -59434,6 +61422,13 @@
         "number": "plural"
       },
       {
+        "form": "cordoar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cordoardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -59453,6 +61448,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cordoar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cordoado",
@@ -59467,6 +61469,13 @@
         "number": "plural"
       },
       {
+        "form": "cordoar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cordoardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -59486,6 +61495,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cordoar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cordoássemos",
@@ -60359,6 +62375,13 @@
         "number": "plural"
       },
       {
+        "form": "coreografar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "coreografardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -60378,6 +62401,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "coreografar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "coreografado",
@@ -60392,6 +62422,13 @@
         "number": "plural"
       },
       {
+        "form": "coreografar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "coreografardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -60411,6 +62448,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "coreografar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "coreografássemos",
@@ -61192,6 +63236,13 @@
         "number": "plural"
       },
       {
+        "form": "coriscar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "coriscardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -61211,6 +63262,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "coriscar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "coriscado",
@@ -61225,6 +63283,13 @@
         "number": "plural"
       },
       {
+        "form": "coriscar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "coriscardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -61244,6 +63309,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "coriscar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "coriscássemos",
@@ -62233,6 +64305,13 @@
         "number": "plural"
       },
       {
+        "form": "cornear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "corneardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -62252,6 +64331,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cornear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "corneado",
@@ -62266,6 +64352,13 @@
         "number": "plural"
       },
       {
+        "form": "cornear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "corneardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -62285,6 +64378,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cornear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "corneássemos",
@@ -62862,6 +64962,13 @@
         "number": "plural"
       },
       {
+        "form": "cornetar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cornetardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -62881,6 +64988,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cornetar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cornetado",
@@ -62895,6 +65009,13 @@
         "number": "plural"
       },
       {
+        "form": "cornetar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cornetardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -62914,6 +65035,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cornetar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cornetássemos",
@@ -63372,6 +65500,13 @@
         "number": "plural"
       },
       {
+        "form": "cornetear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "corneteardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -63391,6 +65526,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cornetear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "corneteado",
@@ -63405,6 +65547,13 @@
         "number": "plural"
       },
       {
+        "form": "cornetear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "corneteardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -63424,6 +65573,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cornetear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "corneteássemos",
@@ -64197,6 +66353,13 @@
         "number": "plural"
       },
       {
+        "form": "cornificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cornificardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -64216,6 +66379,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cornificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cornificado",
@@ -64230,6 +66400,13 @@
         "number": "plural"
       },
       {
+        "form": "cornificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cornificardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -64249,6 +66426,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cornificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cornificássemos",
@@ -64971,6 +67155,13 @@
         "number": "plural"
       },
       {
+        "form": "cornudar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cornudardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -64990,6 +67181,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cornudar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cornudado",
@@ -65004,6 +67202,13 @@
         "number": "plural"
       },
       {
+        "form": "cornudar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cornudardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -65023,6 +67228,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cornudar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cornudássemos",
@@ -66655,6 +68867,13 @@
         "number": "plural"
       },
       {
+        "form": "coroar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "coroardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -66674,6 +68893,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "coroar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "coroado",
@@ -66688,6 +68914,13 @@
         "number": "plural"
       },
       {
+        "form": "coroar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "coroardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -66707,6 +68940,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "coroar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "coroássemos",
@@ -68148,6 +70388,13 @@
         "number": "plural"
       },
       {
+        "form": "corporalizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "corporalizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -68167,6 +70414,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "corporalizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "corporalizado",
@@ -68181,6 +70435,13 @@
         "number": "plural"
       },
       {
+        "form": "corporalizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "corporalizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -68200,6 +70461,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "corporalizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "corporalizássemos",

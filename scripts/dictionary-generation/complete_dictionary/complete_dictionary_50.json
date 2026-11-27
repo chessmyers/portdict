@@ -404,6 +404,13 @@
         "number": "plural"
       },
       {
+        "form": "gazear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gazeardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -423,6 +430,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gazear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "gazeado",
@@ -437,6 +451,13 @@
         "number": "plural"
       },
       {
+        "form": "gazear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gazeardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -456,6 +477,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gazear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "gazeássemos",
@@ -1118,6 +1146,13 @@
         "number": "plural"
       },
       {
+        "form": "gazetear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gazeteardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -1137,6 +1172,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gazetear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "gazeteado",
@@ -1151,6 +1193,13 @@
         "number": "plural"
       },
       {
+        "form": "gazetear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gazeteardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -1170,6 +1219,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gazetear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "gazeteássemos",
@@ -2112,6 +2168,14 @@
         "number": "plural"
       },
       {
+        "form": "",
+        "isDefective": true,
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "geardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -2131,6 +2195,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "geado",
@@ -2145,6 +2216,14 @@
         "number": "plural"
       },
       {
+        "form": "",
+        "isDefective": true,
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "geardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -2164,6 +2243,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "geássemos",
@@ -3362,6 +3448,13 @@
         "number": "plural"
       },
       {
+        "form": "gelar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gelardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -3381,6 +3474,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gelar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "gelado",
@@ -3395,6 +3495,13 @@
         "number": "plural"
       },
       {
+        "form": "gelar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gelardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -3414,6 +3521,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gelar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "gelássemos",
@@ -3940,6 +4054,13 @@
         "number": "plural"
       },
       {
+        "form": "gelatinizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gelatinizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -3959,6 +4080,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gelatinizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "gelatinizado",
@@ -3973,6 +4101,13 @@
         "number": "plural"
       },
       {
+        "form": "gelatinizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gelatinizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -3992,6 +4127,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gelatinizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "gelatinizássemos",
@@ -4820,6 +4962,13 @@
         "number": "plural"
       },
       {
+        "form": "gelificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gelificardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -4839,6 +4988,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gelificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "gelificado",
@@ -4853,6 +5009,13 @@
         "number": "plural"
       },
       {
+        "form": "gelificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gelificardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -4872,6 +5035,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gelificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "gelificássemos",
@@ -5689,6 +5859,13 @@
         "number": "plural"
       },
       {
+        "form": "gemar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gemardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -5708,6 +5885,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gemar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "gemado",
@@ -5722,6 +5906,13 @@
         "number": "plural"
       },
       {
+        "form": "gemar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gemardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -5741,6 +5932,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gemar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "gemássemos",
@@ -6195,6 +6393,13 @@
         "number": "plural"
       },
       {
+        "form": "gemear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gemeardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -6214,6 +6419,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gemear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "gemeado",
@@ -6228,6 +6440,13 @@
         "number": "plural"
       },
       {
+        "form": "gemear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gemeardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -6247,6 +6466,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gemear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "gemeássemos",
@@ -6786,6 +7012,13 @@
         "number": "plural"
       },
       {
+        "form": "gemer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gemerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -6805,6 +7038,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gemer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "gemido",
@@ -6819,6 +7059,13 @@
         "number": "plural"
       },
       {
+        "form": "gemer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gemerdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -6838,6 +7085,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gemer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "gemêssemos",
@@ -7302,6 +7556,13 @@
         "number": "plural"
       },
       {
+        "form": "gemiar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gemiardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -7321,6 +7582,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gemiar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "gemiado",
@@ -7335,6 +7603,13 @@
         "number": "plural"
       },
       {
+        "form": "gemiar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gemiardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -7354,6 +7629,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gemiar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "gemiássemos",
@@ -8129,6 +8411,13 @@
         "number": "plural"
       },
       {
+        "form": "geminar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "geminardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -8148,6 +8437,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "geminar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "geminado",
@@ -8162,6 +8458,13 @@
         "number": "plural"
       },
       {
+        "form": "geminar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "geminardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -8181,6 +8484,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "geminar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "geminássemos",
@@ -9469,6 +9779,13 @@
         "number": "plural"
       },
       {
+        "form": "generalizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "generalizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -9488,6 +9805,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "generalizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "generalizado",
@@ -9502,6 +9826,13 @@
         "number": "plural"
       },
       {
+        "form": "generalizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "generalizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -9521,6 +9852,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "generalizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "generalizássemos",
@@ -11278,6 +11616,13 @@
         "number": "plural"
       },
       {
+        "form": "genrear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "genreardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -11297,6 +11642,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "genrear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "genreado",
@@ -11311,6 +11663,13 @@
         "number": "plural"
       },
       {
+        "form": "genrear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "genreardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -11330,6 +11689,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "genrear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "genreássemos",
@@ -12559,6 +12925,13 @@
         "number": "plural"
       },
       {
+        "form": "gentilizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gentilizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -12578,6 +12951,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gentilizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "gentilizado",
@@ -12592,6 +12972,13 @@
         "number": "plural"
       },
       {
+        "form": "gentilizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gentilizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -12611,6 +12998,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gentilizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "gentilizássemos",
@@ -14961,6 +15355,13 @@
         "number": "plural"
       },
       {
+        "form": "georreferenciar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "georreferenciardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -14980,6 +15381,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "georreferenciar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "georreferenciado",
@@ -14994,6 +15402,13 @@
         "number": "plural"
       },
       {
+        "form": "georreferenciar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "georreferenciardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -15013,6 +15428,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "georreferenciar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "georreferenciássemos",
@@ -16070,6 +16492,13 @@
         "number": "plural"
       },
       {
+        "form": "gerar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gerardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -16089,6 +16518,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gerar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "gerado",
@@ -16103,6 +16539,13 @@
         "number": "plural"
       },
       {
+        "form": "gerar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gerardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -16122,6 +16565,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gerar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "gerássemos",
@@ -17086,6 +17536,13 @@
         "number": "plural"
       },
       {
+        "form": "gerir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gerirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -17105,6 +17562,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gerir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "gerido",
@@ -17119,6 +17583,13 @@
         "number": "plural"
       },
       {
+        "form": "gerir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gerirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -17138,6 +17609,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gerir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "geríssemos",
@@ -17709,6 +18187,13 @@
         "number": "plural"
       },
       {
+        "form": "germanizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "germanizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -17728,6 +18213,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "germanizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "germanizado",
@@ -17742,6 +18234,13 @@
         "number": "plural"
       },
       {
+        "form": "germanizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "germanizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -17761,6 +18260,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "germanizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "germanizássemos",
@@ -18563,6 +19069,13 @@
         "number": "plural"
       },
       {
+        "form": "germinar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "germinardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -18582,6 +19095,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "germinar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "germinado",
@@ -18596,6 +19116,13 @@
         "number": "plural"
       },
       {
+        "form": "germinar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "germinardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -18615,6 +19142,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "germinar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "germinássemos",
@@ -19823,6 +20357,13 @@
         "description": "nós"
       },
       {
+        "form": "gessar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gessardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -19845,6 +20386,13 @@
         "person": "third",
         "number": "plural",
         "description": "eles/elas/vocês"
+      },
+      {
+        "form": "gessar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "gessado",
@@ -19863,6 +20411,13 @@
         "description": "nós"
       },
       {
+        "form": "gessar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gessardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -19885,6 +20440,13 @@
         "person": "third",
         "number": "plural",
         "description": "eles/elas/vocês"
+      },
+      {
+        "form": "gessar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "gessasse",
@@ -20621,6 +21183,13 @@
         "number": "plural"
       },
       {
+        "form": "gestar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gestardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -20640,6 +21209,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gestar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "gestado",
@@ -20654,6 +21230,13 @@
         "number": "plural"
       },
       {
+        "form": "gestar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gestardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -20673,6 +21256,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gestar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "gestássemos",
@@ -21320,6 +21910,13 @@
         "number": "plural"
       },
       {
+        "form": "gesticular",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gesticulardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -21339,6 +21936,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gesticular",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "gesticulado",
@@ -21353,6 +21957,13 @@
         "number": "plural"
       },
       {
+        "form": "gesticular",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gesticulardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -21372,6 +21983,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gesticular",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "gesticulássemos",
@@ -22728,6 +23346,13 @@
         "number": "plural"
       },
       {
+        "form": "gigantear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "giganteardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -22747,6 +23372,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gigantear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "giganteado",
@@ -22761,6 +23393,13 @@
         "number": "plural"
       },
       {
+        "form": "gigantear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "giganteardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -22780,6 +23419,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gigantear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "giganteássemos",
@@ -23493,6 +24139,13 @@
         "number": "plural"
       },
       {
+        "form": "gigantizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gigantizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -23512,6 +24165,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gigantizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "gigantizado",
@@ -23526,6 +24186,13 @@
         "number": "plural"
       },
       {
+        "form": "gigantizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gigantizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -23545,6 +24212,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gigantizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "gigantizássemos",
@@ -24566,6 +25240,13 @@
         "number": "plural"
       },
       {
+        "form": "ginetear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gineteardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -24585,6 +25266,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ginetear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "gineteado",
@@ -24599,6 +25287,13 @@
         "number": "plural"
       },
       {
+        "form": "ginetear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gineteardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -24618,6 +25313,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ginetear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "gineteássemos",
@@ -25501,6 +26203,13 @@
         "number": "plural"
       },
       {
+        "form": "gingar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gingardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -25520,6 +26229,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gingar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "gingado",
@@ -25534,6 +26250,13 @@
         "number": "plural"
       },
       {
+        "form": "gingar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gingardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -25553,6 +26276,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gingar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "gingássemos",
@@ -26918,6 +27648,13 @@
         "number": "plural"
       },
       {
+        "form": "girar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "girardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -26937,6 +27674,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "girar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "girado",
@@ -26951,6 +27695,13 @@
         "number": "plural"
       },
       {
+        "form": "girar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "girardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -26970,6 +27721,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "girar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "girássemos",
@@ -28489,6 +29247,13 @@
         "number": "plural"
       },
       {
+        "form": "gizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -28508,6 +29273,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "gizado",
@@ -28522,6 +29294,13 @@
         "number": "plural"
       },
       {
+        "form": "gizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -28541,6 +29320,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "gizássemos",
@@ -29243,6 +30029,13 @@
         "number": "plural"
       },
       {
+        "form": "glaciar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "glaciardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -29262,6 +30055,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "glaciar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "glaciado",
@@ -29276,6 +30076,13 @@
         "number": "plural"
       },
       {
+        "form": "glaciar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "glaciardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -29295,6 +30102,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "glaciar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "glaciássemos",
@@ -30011,6 +30825,13 @@
         "number": "plural"
       },
       {
+        "form": "gladiar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gladiardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -30030,6 +30851,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gladiar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "gladiado",
@@ -30044,6 +30872,13 @@
         "number": "plural"
       },
       {
+        "form": "gladiar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gladiardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -30063,6 +30898,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gladiar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "gladiássemos",
@@ -30970,6 +31812,13 @@
         "number": "plural"
       },
       {
+        "form": "glicerinar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "glicerinardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -30989,6 +31838,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "glicerinar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "glicerinado",
@@ -31003,6 +31859,13 @@
         "number": "plural"
       },
       {
+        "form": "glicerinar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "glicerinardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -31022,6 +31885,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "glicerinar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "glicerinássemos",
@@ -32025,6 +32895,13 @@
         "number": "plural"
       },
       {
+        "form": "globalizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "globalizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -32044,6 +32921,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "globalizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "globalizado",
@@ -32058,6 +32942,13 @@
         "number": "plural"
       },
       {
+        "form": "globalizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "globalizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -32077,6 +32968,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "globalizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "globalizássemos",
@@ -32873,6 +33771,13 @@
         "number": "plural"
       },
       {
+        "form": "gloriar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gloriardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -32892,6 +33797,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gloriar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "gloriado",
@@ -32906,6 +33818,13 @@
         "number": "plural"
       },
       {
+        "form": "gloriar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gloriardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -32925,6 +33844,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gloriar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "gloriássemos",
@@ -33539,6 +34465,13 @@
         "number": "plural"
       },
       {
+        "form": "glorificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "glorificardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -33558,6 +34491,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "glorificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "glorificado",
@@ -33572,6 +34512,13 @@
         "number": "plural"
       },
       {
+        "form": "glorificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "glorificardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -33591,6 +34538,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "glorificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "glorificássemos",
@@ -34552,6 +35506,13 @@
         "number": "plural"
       },
       {
+        "form": "glosar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "glosardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -34571,6 +35532,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "glosar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "glosado",
@@ -34585,6 +35553,13 @@
         "number": "plural"
       },
       {
+        "form": "glosar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "glosardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -34604,6 +35579,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "glosar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "glosássemos",
@@ -36787,6 +37769,13 @@
         "number": "plural"
       },
       {
+        "form": "goelar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "goelardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -36806,6 +37795,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "goelar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "goelado",
@@ -36820,6 +37816,13 @@
         "number": "plural"
       },
       {
+        "form": "goelar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "goelardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -36839,6 +37842,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "goelar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "goelássemos",
@@ -37927,6 +38937,13 @@
         "number": "plural"
       },
       {
+        "form": "golar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "golardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -37946,6 +38963,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "golar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "golado",
@@ -37960,6 +38984,13 @@
         "number": "plural"
       },
       {
+        "form": "golar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "golardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -37979,6 +39010,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "golar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "golássemos",
@@ -38685,6 +39723,13 @@
         "number": "plural"
       },
       {
+        "form": "golear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "goleardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -38704,6 +39749,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "golear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "goleado",
@@ -38718,6 +39770,13 @@
         "number": "plural"
       },
       {
+        "form": "golear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "goleardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -38737,6 +39796,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "golear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "goleássemos",
@@ -39202,6 +40268,13 @@
         "number": "plural"
       },
       {
+        "form": "golejar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "golejardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -39221,6 +40294,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "golejar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "golejado",
@@ -39235,6 +40315,13 @@
         "number": "plural"
       },
       {
+        "form": "golejar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "golejardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -39254,6 +40341,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "golejar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "golejássemos",
@@ -39877,6 +40971,13 @@
         "number": "plural"
       },
       {
+        "form": "golfar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "golfardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -39896,6 +40997,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "golfar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "golfado",
@@ -39910,6 +41018,13 @@
         "number": "plural"
       },
       {
+        "form": "golfar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "golfardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -39929,6 +41044,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "golfar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "golfássemos",
@@ -40425,6 +41547,13 @@
         "number": "plural"
       },
       {
+        "form": "golfejar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "golfejardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -40444,6 +41573,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "golfejar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "golfejado",
@@ -40458,6 +41594,13 @@
         "number": "plural"
       },
       {
+        "form": "golfejar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "golfejardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -40477,6 +41620,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "golfejar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "golfejássemos",
@@ -41587,6 +42737,13 @@
         "number": "plural"
       },
       {
+        "form": "golpear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "golpeardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -41606,6 +42763,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "golpear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "golpeado",
@@ -41620,6 +42784,13 @@
         "number": "plural"
       },
       {
+        "form": "golpear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "golpeardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -41639,6 +42810,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "golpear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "golpeássemos",
@@ -42455,6 +43633,13 @@
         "number": "plural"
       },
       {
+        "form": "gomar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gomardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -42474,6 +43659,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gomar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "gomado",
@@ -42488,6 +43680,13 @@
         "number": "plural"
       },
       {
+        "form": "gomar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gomardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -42507,6 +43706,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gomar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "gomássemos",
@@ -43066,6 +44272,13 @@
         "number": "plural"
       },
       {
+        "form": "gondolar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gondolardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -43085,6 +44298,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gondolar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "gondolado",
@@ -43099,6 +44319,13 @@
         "number": "plural"
       },
       {
+        "form": "gondolar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gondolardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -43118,6 +44345,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gondolar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "gondolássemos",
@@ -43920,6 +45154,13 @@
         "number": "plural"
       },
       {
+        "form": "googlear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "googleardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -43939,6 +45180,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "googlear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "googleado",
@@ -43953,6 +45201,13 @@
         "number": "plural"
       },
       {
+        "form": "googlear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "googleardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -43972,6 +45227,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "googlear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "googleássemos",
@@ -44498,6 +45760,13 @@
         "number": "plural"
       },
       {
+        "form": "gorar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gorardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -44517,6 +45786,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gorar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "gorado",
@@ -44531,6 +45807,13 @@
         "number": "plural"
       },
       {
+        "form": "gorar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gorardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -44550,6 +45833,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gorar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "gorássemos",
@@ -46160,6 +47450,13 @@
         "number": "plural"
       },
       {
+        "form": "gorgolar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gorgolardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -46179,6 +47476,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gorgolar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "gorgolado",
@@ -46193,6 +47497,13 @@
         "number": "plural"
       },
       {
+        "form": "gorgolar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gorgolardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -46212,6 +47523,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gorgolar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "gorgolássemos",
@@ -46691,6 +48009,13 @@
         "number": "plural"
       },
       {
+        "form": "gorgolejar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gorgolejardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -46710,6 +48035,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gorgolejar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "gorgolejado",
@@ -46724,6 +48056,13 @@
         "number": "plural"
       },
       {
+        "form": "gorgolejar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gorgolejardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -46743,6 +48082,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gorgolejar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "gorgolejássemos",
@@ -47361,6 +48707,13 @@
         "number": "plural"
       },
       {
+        "form": "gorjear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gorjeardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -47380,6 +48733,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gorjear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "gorjeado",
@@ -47394,6 +48754,13 @@
         "number": "plural"
       },
       {
+        "form": "gorjear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gorjeardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -47413,6 +48780,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gorjear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "gorjeássemos",
@@ -48498,6 +49872,13 @@
         "number": "plural"
       },
       {
+        "form": "gostar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gostardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -48517,6 +49898,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gostar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "gostado",
@@ -48531,6 +49919,13 @@
         "number": "plural"
       },
       {
+        "form": "gostar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gostardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -48550,6 +49945,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gostar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "gostássemos",
@@ -49628,6 +51030,13 @@
         "number": "plural"
       },
       {
+        "form": "gotear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "goteardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -49647,6 +51056,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gotear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "goteado",
@@ -49661,6 +51077,13 @@
         "number": "plural"
       },
       {
+        "form": "gotear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "goteardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -49680,6 +51103,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gotear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "goteássemos",
@@ -50359,6 +51789,13 @@
         "number": "plural"
       },
       {
+        "form": "gotejar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gotejardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -50378,6 +51815,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gotejar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "gotejado",
@@ -50392,6 +51836,13 @@
         "number": "plural"
       },
       {
+        "form": "gotejar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gotejardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -50411,6 +51862,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gotejar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "gotejássemos",
@@ -51310,6 +52768,13 @@
         "number": "plural"
       },
       {
+        "form": "governamentalizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "governamentalizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -51329,6 +52794,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "governamentalizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "governamentalizado",
@@ -51343,6 +52815,13 @@
         "number": "plural"
       },
       {
+        "form": "governamentalizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "governamentalizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -51362,6 +52841,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "governamentalizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "governamentalizássemos",
@@ -52165,6 +53651,13 @@
         "number": "plural"
       },
       {
+        "form": "governar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "governardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -52184,6 +53677,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "governar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "governado",
@@ -52198,6 +53698,13 @@
         "number": "plural"
       },
       {
+        "form": "governar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "governardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -52217,6 +53724,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "governar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "governássemos",
@@ -53350,6 +54864,13 @@
         "number": "plural"
       },
       {
+        "form": "gozar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gozardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -53369,6 +54890,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gozar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "gozado",
@@ -53383,6 +54911,13 @@
         "number": "plural"
       },
       {
+        "form": "gozar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gozardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -53402,6 +54937,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gozar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "gozássemos",
@@ -54174,6 +55716,13 @@
         "number": "plural"
       },
       {
+        "form": "gracejar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gracejardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -54193,6 +55742,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gracejar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "gracejado",
@@ -54207,6 +55763,13 @@
         "number": "plural"
       },
       {
+        "form": "gracejar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "gracejardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -54226,6 +55789,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "gracejar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "gracejássemos",

@@ -495,6 +495,13 @@
         "number": "plural"
       },
       {
+        "form": "infernar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "infernardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -514,6 +521,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "infernar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "infernado",
@@ -528,6 +542,13 @@
         "number": "plural"
       },
       {
+        "form": "infernar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "infernardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -547,6 +568,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "infernar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "infernássemos",
@@ -1038,6 +1066,13 @@
         "number": "plural"
       },
       {
+        "form": "infernizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "infernizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -1057,6 +1092,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "infernizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "infernizado",
@@ -1071,6 +1113,13 @@
         "number": "plural"
       },
       {
+        "form": "infernizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "infernizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -1090,6 +1139,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "infernizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "infernizássemos",
@@ -1721,6 +1777,13 @@
         "number": "plural"
       },
       {
+        "form": "infertilizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "infertilizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -1740,6 +1803,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "infertilizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "infertilizado",
@@ -1754,6 +1824,13 @@
         "number": "plural"
       },
       {
+        "form": "infertilizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "infertilizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -1773,6 +1850,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "infertilizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "infertilizássemos",
@@ -2470,6 +2554,13 @@
         "number": "plural"
       },
       {
+        "form": "infestar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "infestardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -2489,6 +2580,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "infestar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "infestado",
@@ -2503,6 +2601,13 @@
         "number": "plural"
       },
       {
+        "form": "infestar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "infestardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -2522,6 +2627,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "infestar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "infestássemos",
@@ -3204,6 +3316,13 @@
         "number": "plural"
       },
       {
+        "form": "infetar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "infetardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -3223,6 +3342,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "infetar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "infetado",
@@ -3237,6 +3363,13 @@
         "number": "plural"
       },
       {
+        "form": "infetar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "infetardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -3256,6 +3389,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "infetar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "infetássemos",
@@ -4334,6 +4474,13 @@
         "number": "plural"
       },
       {
+        "form": "infiltrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "infiltrardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -4353,6 +4500,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "infiltrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "infiltrado",
@@ -4367,6 +4521,13 @@
         "number": "plural"
       },
       {
+        "form": "infiltrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "infiltrardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -4386,6 +4547,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "infiltrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "infiltrássemos",
@@ -5441,6 +5609,13 @@
         "number": "plural"
       },
       {
+        "form": "inflacionar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "inflacionardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -5460,6 +5635,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "inflacionar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "inflacionado",
@@ -5474,6 +5656,13 @@
         "number": "plural"
       },
       {
+        "form": "inflacionar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "inflacionardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -5493,6 +5682,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "inflacionar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "inflacionássemos",
@@ -6331,6 +6527,13 @@
         "number": "plural"
       },
       {
+        "form": "inflamar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "inflamardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -6350,6 +6553,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "inflamar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "inflamado",
@@ -6364,6 +6574,13 @@
         "number": "plural"
       },
       {
+        "form": "inflamar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "inflamardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -6383,6 +6600,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "inflamar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "inflamássemos",
@@ -7145,6 +7369,13 @@
         "number": "plural"
       },
       {
+        "form": "infletir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "infletirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -7164,6 +7395,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "infletir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "infletido",
@@ -7178,6 +7416,13 @@
         "number": "plural"
       },
       {
+        "form": "infletir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "infletirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -7197,6 +7442,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "infletir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "infletíssemos",
@@ -8181,6 +8433,13 @@
         "number": "plural"
       },
       {
+        "form": "infligir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "infligirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -8200,6 +8459,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "infligir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "infligido",
@@ -8214,6 +8480,13 @@
         "number": "plural"
       },
       {
+        "form": "infligir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "infligirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -8233,6 +8506,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "infligir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "infligíssemos",
@@ -8836,6 +9116,13 @@
         "number": "plural"
       },
       {
+        "form": "influenciar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "influenciardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -8855,6 +9142,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "influenciar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "influenciado",
@@ -8869,6 +9163,13 @@
         "number": "plural"
       },
       {
+        "form": "influenciar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "influenciardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -8888,6 +9189,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "influenciar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "influenciássemos",
@@ -9610,6 +9918,13 @@
         "number": "plural"
       },
       {
+        "form": "influir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "influirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -9629,6 +9944,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "influir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "influído",
@@ -9643,6 +9965,13 @@
         "number": "plural"
       },
       {
+        "form": "influir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "influirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -9662,6 +9991,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "influir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "influíssemos",
@@ -10755,6 +11091,13 @@
         "number": "plural"
       },
       {
+        "form": "informar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "informardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -10774,6 +11117,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "informar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "informado",
@@ -10788,6 +11138,13 @@
         "number": "plural"
       },
       {
+        "form": "informar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "informardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -10807,6 +11164,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "informar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "informássemos",
@@ -11517,6 +11881,13 @@
         "number": "plural"
       },
       {
+        "form": "informatizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "informatizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -11536,6 +11907,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "informatizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "informatizado",
@@ -11550,6 +11928,13 @@
         "number": "plural"
       },
       {
+        "form": "informatizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "informatizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -11569,6 +11954,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "informatizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "informatizássemos",
@@ -12557,6 +12949,13 @@
         "number": "plural"
       },
       {
+        "form": "infortunar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "infortunardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -12576,6 +12975,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "infortunar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "infortunado",
@@ -12590,6 +12996,13 @@
         "number": "plural"
       },
       {
+        "form": "infortunar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "infortunardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -12609,6 +13022,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "infortunar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "infortunássemos",
@@ -13543,6 +13963,13 @@
         "number": "plural"
       },
       {
+        "form": "infringir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "infringirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -13562,6 +13989,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "infringir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "infringido",
@@ -13576,6 +14010,13 @@
         "number": "plural"
       },
       {
+        "form": "infringir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "infringirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -13595,6 +14036,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "infringir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "infringíssemos",
@@ -14375,6 +14823,13 @@
         "number": "plural"
       },
       {
+        "form": "infundir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "infundirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -14394,6 +14849,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "infundir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "infundido",
@@ -14408,6 +14870,13 @@
         "number": "plural"
       },
       {
+        "form": "infundir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "infundirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -14427,6 +14896,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "infundir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "infundíssemos",
@@ -15369,6 +15845,13 @@
         "number": "plural"
       },
       {
+        "form": "ingerir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ingerirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -15388,6 +15871,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ingerir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ingerido",
@@ -15402,6 +15892,13 @@
         "number": "plural"
       },
       {
+        "form": "ingerir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ingerirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -15421,6 +15918,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ingerir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ingeríssemos",
@@ -16105,6 +16609,13 @@
         "description": "first person plural personal infinitive"
       },
       {
+        "form": "inglesar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "inglesardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -16129,6 +16640,13 @@
         "description": "third person plural personal infinitive"
       },
       {
+        "form": "inglesar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
+      },
+      {
         "form": "inglesado",
         "mood": "participle",
         "tense": "past",
@@ -16143,6 +16661,13 @@
         "person": "first",
         "number": "plural",
         "description": "first person plural future subjunctive"
+      },
+      {
+        "form": "inglesar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
       },
       {
         "form": "inglesardes",
@@ -16167,6 +16692,13 @@
         "person": "third",
         "number": "plural",
         "description": "third person plural future subjunctive"
+      },
+      {
+        "form": "inglesar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "inglesasse",
@@ -17148,6 +17680,13 @@
         "number": "plural"
       },
       {
+        "form": "ingressar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ingressardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -17167,6 +17706,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ingressar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ingressado",
@@ -17181,6 +17727,13 @@
         "number": "plural"
       },
       {
+        "form": "ingressar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ingressardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -17200,6 +17753,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ingressar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ingressássemos",
@@ -18246,6 +18806,13 @@
         "number": "plural"
       },
       {
+        "form": "inibir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "inibirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -18265,6 +18832,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "inibir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "inibido",
@@ -18279,6 +18853,13 @@
         "number": "plural"
       },
       {
+        "form": "inibir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "inibirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -18298,6 +18879,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "inibir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "inibíssemos",
@@ -19309,6 +19897,13 @@
         "number": "plural"
       },
       {
+        "form": "inicializar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "inicializardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -19328,6 +19923,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "inicializar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "inicializado",
@@ -19342,6 +19944,13 @@
         "number": "plural"
       },
       {
+        "form": "inicializar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "inicializardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -19361,6 +19970,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "inicializar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "inicializássemos",
@@ -20263,6 +20879,13 @@
         "number": "plural"
       },
       {
+        "form": "iniciar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "iniciardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -20282,6 +20905,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "iniciar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "iniciado",
@@ -20296,6 +20926,13 @@
         "number": "plural"
       },
       {
+        "form": "iniciar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "iniciardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -20315,6 +20952,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "iniciar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "iniciássemos",
@@ -21518,6 +22162,13 @@
         "number": "plural"
       },
       {
+        "form": "inimizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "inimizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -21537,6 +22188,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "inimizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "inimizado",
@@ -21551,6 +22209,13 @@
         "number": "plural"
       },
       {
+        "form": "inimizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "inimizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -21570,6 +22235,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "inimizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "inimizássemos",
@@ -22622,6 +23294,13 @@
         "number": "plural"
       },
       {
+        "form": "injetar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "injetardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -22641,6 +23320,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "injetar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "injetado",
@@ -22655,6 +23341,13 @@
         "number": "plural"
       },
       {
+        "form": "injetar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "injetardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -22674,6 +23367,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "injetar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "injetássemos",
@@ -23573,6 +24273,13 @@
         "number": "plural"
       },
       {
+        "form": "injuriar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "injuriardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -23592,6 +24299,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "injuriar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "injuriado",
@@ -23606,6 +24320,13 @@
         "number": "plural"
       },
       {
+        "form": "injuriar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "injuriardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -23625,6 +24346,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "injuriar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "injuriássemos",
@@ -24305,6 +25033,13 @@
         "number": "plural"
       },
       {
+        "form": "injustificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "injustificardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -24324,6 +25059,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "injustificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "injustificado",
@@ -24338,6 +25080,13 @@
         "number": "plural"
       },
       {
+        "form": "injustificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "injustificardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -24357,6 +25106,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "injustificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "injustificássemos",
@@ -25027,6 +25783,13 @@
         "number": "plural"
       },
       {
+        "form": "injustiçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "injustiçardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -25046,6 +25809,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "injustiçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "injustiçado",
@@ -25060,6 +25830,13 @@
         "number": "plural"
       },
       {
+        "form": "injustiçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "injustiçardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -25079,6 +25856,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "injustiçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "injustiçássemos",
@@ -25964,6 +26748,13 @@
         "number": "plural"
       },
       {
+        "form": "inocentar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "inocentardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -25983,6 +26774,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "inocentar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "inocentado",
@@ -25997,6 +26795,13 @@
         "number": "plural"
       },
       {
+        "form": "inocentar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "inocentardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -26016,6 +26821,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "inocentar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "inocentássemos",
@@ -26836,6 +27648,13 @@
         "number": "plural"
       },
       {
+        "form": "inocular",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "inoculardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -26855,6 +27674,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "inocular",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "inoculado",
@@ -26869,6 +27695,13 @@
         "number": "plural"
       },
       {
+        "form": "inocular",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "inoculardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -26888,6 +27721,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "inocular",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "inoculássemos",
@@ -28520,6 +29360,13 @@
         "number": "plural"
       },
       {
+        "form": "inovar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "inovardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -28539,6 +29386,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "inovar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "inovado",
@@ -28553,6 +29407,13 @@
         "number": "plural"
       },
       {
+        "form": "inovar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "inovardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -28572,6 +29433,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "inovar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "inovássemos",
@@ -29476,6 +30344,13 @@
         "number": "plural"
       },
       {
+        "form": "inquietar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "inquietardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -29495,6 +30370,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "inquietar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "inquietado",
@@ -29509,6 +30391,13 @@
         "number": "plural"
       },
       {
+        "form": "inquietar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "inquietardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -29528,6 +30417,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "inquietar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "inquietássemos",
@@ -30641,6 +31537,13 @@
         "number": "plural"
       },
       {
+        "form": "inquinar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "inquinardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -30660,6 +31563,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "inquinar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "inquinado",
@@ -30674,6 +31584,13 @@
         "number": "plural"
       },
       {
+        "form": "inquinar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "inquinardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -30693,6 +31610,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "inquinar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "inquinássemos",
@@ -31247,6 +32171,13 @@
         "number": "plural"
       },
       {
+        "form": "inquirir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "inquirirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -31266,6 +32197,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "inquirir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "inquirido",
@@ -31280,6 +32218,13 @@
         "number": "plural"
       },
       {
+        "form": "inquirir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "inquirirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -31299,6 +32244,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "inquirir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "inquiríssemos",
@@ -32260,6 +33212,13 @@
         "number": "plural"
       },
       {
+        "form": "insalivar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "insalivardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -32279,6 +33238,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "insalivar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "insalivado",
@@ -32293,6 +33259,13 @@
         "number": "plural"
       },
       {
+        "form": "insalivar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "insalivardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -32312,6 +33285,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "insalivar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "insalivássemos",
@@ -33261,6 +34241,13 @@
         "number": "plural"
       },
       {
+        "form": "insatisfazer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "insatisfazerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -33282,6 +34269,13 @@
         "number": "plural"
       },
       {
+        "form": "insatisfazer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
+      },
+      {
         "form": "insatisfeito",
         "mood": "participle",
         "tense": "past"
@@ -33292,6 +34286,13 @@
         "tense": "future",
         "person": "first",
         "number": "plural"
+      },
+      {
+        "form": "insatisfizer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
       },
       {
         "form": "insatisfizerdes",
@@ -33313,6 +34314,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "insatisfizer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "insatisfizéssemos",
@@ -33997,6 +35005,13 @@
         "number": "plural"
       },
       {
+        "form": "inscrever",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "inscreverdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -34016,6 +35031,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "inscrever",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "inscrevido",
@@ -34030,6 +35052,13 @@
         "number": "plural"
       },
       {
+        "form": "inscrever",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "inscreverdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -34049,6 +35078,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "inscrever",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "inscrevêssemos",
@@ -34761,6 +35797,13 @@
         "number": "plural"
       },
       {
+        "form": "inseminar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "inseminardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -34780,6 +35823,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "inseminar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "inseminado",
@@ -34794,6 +35844,13 @@
         "number": "plural"
       },
       {
+        "form": "inseminar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "inseminardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -34813,6 +35870,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "inseminar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "inseminássemos",
@@ -35542,6 +36606,13 @@
         "number": "plural"
       },
       {
+        "form": "insensibilizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "insensibilizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -35561,6 +36632,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "insensibilizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "insensibilizado",
@@ -35575,6 +36653,13 @@
         "number": "plural"
       },
       {
+        "form": "insensibilizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "insensibilizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -35594,6 +36679,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "insensibilizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "insensibilizássemos",
@@ -36631,6 +37723,13 @@
         "number": "plural"
       },
       {
+        "form": "inserir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "inserirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -36650,6 +37749,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "inserir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "inserido",
@@ -36664,6 +37770,13 @@
         "number": "plural"
       },
       {
+        "form": "inserir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "inserirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -36683,6 +37796,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "inserir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "inseríssemos",
@@ -37452,6 +38572,13 @@
         "number": "plural"
       },
       {
+        "form": "insidiar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "insidiardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -37471,6 +38598,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "insidiar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "insidiado",
@@ -37485,6 +38619,13 @@
         "number": "plural"
       },
       {
+        "form": "insidiar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "insidiardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -37504,6 +38645,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "insidiar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "insidiássemos",
@@ -38627,6 +39775,13 @@
         "number": "plural"
       },
       {
+        "form": "insinuar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "insinuardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -38646,6 +39801,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "insinuar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "insinuado",
@@ -38660,6 +39822,13 @@
         "number": "plural"
       },
       {
+        "form": "insinuar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "insinuardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -38679,6 +39848,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "insinuar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "insinuássemos",
@@ -39315,6 +40491,13 @@
         "number": "plural"
       },
       {
+        "form": "insistir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "insistirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -39334,6 +40517,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "insistir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "insistido",
@@ -39348,6 +40538,13 @@
         "number": "plural"
       },
       {
+        "form": "insistir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "insistirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -39367,6 +40564,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "insistir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "insistíssemos",
@@ -40089,6 +41293,13 @@
         "number": "plural"
       },
       {
+        "form": "insolar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "insolardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -40108,6 +41319,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "insolar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "insolado",
@@ -40122,6 +41340,13 @@
         "number": "plural"
       },
       {
+        "form": "insolar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "insolardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -40141,6 +41366,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "insolar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "insolássemos",
@@ -41124,6 +42356,13 @@
         "number": "plural"
       },
       {
+        "form": "insonorizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "insonorizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -41143,6 +42382,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "insonorizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "insonorizado",
@@ -41157,6 +42403,13 @@
         "number": "plural"
       },
       {
+        "form": "insonorizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "insonorizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -41176,6 +42429,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "insonorizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "insonorizássemos",
@@ -41763,6 +43023,13 @@
         "number": "plural"
       },
       {
+        "form": "insossar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "insossardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -41782,6 +43049,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "insossar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "insossado",
@@ -41796,6 +43070,13 @@
         "number": "plural"
       },
       {
+        "form": "insossar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "insossardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -41815,6 +43096,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "insossar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "insossássemos",
@@ -42539,6 +43827,13 @@
         "number": "plural"
       },
       {
+        "form": "inspecionar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "inspecionardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -42558,6 +43853,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "inspecionar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "inspecionado",
@@ -42572,6 +43874,13 @@
         "number": "plural"
       },
       {
+        "form": "inspecionar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "inspecionardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -42591,6 +43900,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "inspecionar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "inspecionássemos",
@@ -43070,6 +44386,13 @@
         "number": "plural"
       },
       {
+        "form": "inspetar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "inspetardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -43089,6 +44412,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "inspetar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "inspetado",
@@ -43103,6 +44433,13 @@
         "number": "plural"
       },
       {
+        "form": "inspetar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "inspetardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -43122,6 +44459,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "inspetar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "inspetássemos",
@@ -44306,6 +45650,13 @@
         "number": "plural"
       },
       {
+        "form": "inspirar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "inspirardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -44325,6 +45676,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "inspirar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "inspirado",
@@ -44339,6 +45697,13 @@
         "number": "plural"
       },
       {
+        "form": "inspirar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "inspirardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -44358,6 +45723,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "inspirar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "inspirássemos",
@@ -45333,6 +46705,13 @@
         "number": "plural"
       },
       {
+        "form": "instalar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "instalardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -45352,6 +46731,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "instalar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "instalado",
@@ -45366,6 +46752,13 @@
         "number": "plural"
       },
       {
+        "form": "instalar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "instalardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -45385,6 +46778,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "instalar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "instalássemos",
@@ -45965,6 +47365,13 @@
         "number": "plural"
       },
       {
+        "form": "instanciar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "instanciardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -45984,6 +47391,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "instanciar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "instanciado",
@@ -45998,6 +47412,13 @@
         "number": "plural"
       },
       {
+        "form": "instanciar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "instanciardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -46017,6 +47438,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "instanciar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "instanciássemos",
@@ -46940,6 +48368,13 @@
         "number": "plural"
       },
       {
+        "form": "instar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "instardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -46959,6 +48394,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "instar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "instado",
@@ -46973,6 +48415,13 @@
         "number": "plural"
       },
       {
+        "form": "instar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "instardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -46992,6 +48441,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "instar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "instássemos",
@@ -47565,6 +49021,13 @@
         "number": "plural"
       },
       {
+        "form": "instaurar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "instaurardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -47584,6 +49047,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "instaurar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "instaurado",
@@ -47598,6 +49068,13 @@
         "number": "plural"
       },
       {
+        "form": "instaurar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "instaurardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -47617,6 +49094,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "instaurar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "instaurássemos",
@@ -48353,6 +49837,13 @@
         "number": "plural"
       },
       {
+        "form": "instigar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "instigardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -48372,6 +49863,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "instigar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "instigado",
@@ -48386,6 +49884,13 @@
         "number": "plural"
       },
       {
+        "form": "instigar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "instigardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -48405,6 +49910,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "instigar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "instigássemos",
@@ -48897,6 +50409,13 @@
         "number": "plural"
       },
       {
+        "form": "instilar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "instilardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -48916,6 +50435,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "instilar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "instilado",
@@ -48930,6 +50456,13 @@
         "number": "plural"
       },
       {
+        "form": "instilar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "instilardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -48949,6 +50482,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "instilar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "instilássemos",
@@ -49740,6 +51280,13 @@
         "number": "plural"
       },
       {
+        "form": "institucionalizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "institucionalizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -49759,6 +51306,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "institucionalizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "institucionalizado",
@@ -49773,6 +51327,13 @@
         "number": "plural"
       },
       {
+        "form": "institucionalizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "institucionalizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -49792,6 +51353,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "institucionalizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "institucionalizássemos",
@@ -50305,6 +51873,13 @@
         "number": "plural"
       },
       {
+        "form": "instituir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "instituirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -50324,6 +51899,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "instituir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "instituído",
@@ -50338,6 +51920,13 @@
         "number": "plural"
       },
       {
+        "form": "instituir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "instituirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -50357,6 +51946,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "instituir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "instituíssemos",
@@ -51420,6 +53016,13 @@
         "number": "plural"
       },
       {
+        "form": "instruir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "instruirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -51439,6 +53042,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "instruir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "instruído",
@@ -51453,6 +53063,13 @@
         "number": "plural"
       },
       {
+        "form": "instruir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "instruirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -51472,6 +53089,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "instruir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "instruíssemos",
@@ -52138,6 +53762,13 @@
         "number": "plural"
       },
       {
+        "form": "instrumentalizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "instrumentalizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -52157,6 +53788,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "instrumentalizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "instrumentalizado",
@@ -52171,6 +53809,13 @@
         "number": "plural"
       },
       {
+        "form": "instrumentalizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "instrumentalizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -52190,6 +53835,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "instrumentalizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "instrumentalizássemos",
@@ -52680,6 +54332,13 @@
         "number": "plural"
       },
       {
+        "form": "instrumentar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "instrumentardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -52699,6 +54358,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "instrumentar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "instrumentado",
@@ -52713,6 +54379,13 @@
         "number": "plural"
       },
       {
+        "form": "instrumentar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "instrumentardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -52732,6 +54405,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "instrumentar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "instrumentássemos",
@@ -54835,6 +56515,13 @@
         "number": "plural"
       },
       {
+        "form": "insubordinar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "insubordinardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -54854,6 +56541,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "insubordinar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "insubordinado",
@@ -54868,6 +56562,13 @@
         "number": "plural"
       },
       {
+        "form": "insubordinar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "insubordinardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -54887,6 +56588,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "insubordinar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "insubordinássemos",
@@ -55980,6 +57688,13 @@
         "number": "plural"
       },
       {
+        "form": "insuflar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "insuflardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -55999,6 +57714,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "insuflar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "insuflado",
@@ -56013,6 +57735,13 @@
         "number": "plural"
       },
       {
+        "form": "insuflar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "insuflardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -56032,6 +57761,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "insuflar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "insuflássemos",
@@ -56796,6 +58532,13 @@
         "number": "plural"
       },
       {
+        "form": "insular",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "insulardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -56815,6 +58558,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "insular",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "insulado",
@@ -56829,6 +58579,13 @@
         "number": "plural"
       },
       {
+        "form": "insular",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "insulardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -56848,6 +58605,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "insular",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "insulássemos",
@@ -57920,6 +59684,13 @@
         "number": "plural"
       },
       {
+        "form": "insultar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "insultardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -57939,6 +59710,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "insultar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "insultado",
@@ -57953,6 +59731,13 @@
         "number": "plural"
       },
       {
+        "form": "insultar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "insultardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -57972,6 +59757,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "insultar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "insultássemos",
@@ -58875,6 +60667,13 @@
         "number": "plural"
       },
       {
+        "form": "insurgir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "insurgirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -58894,6 +60693,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "insurgir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "insurgido",
@@ -58908,6 +60714,13 @@
         "number": "plural"
       },
       {
+        "form": "insurgir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "insurgirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -58927,6 +60740,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "insurgir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "insurgíssemos",
@@ -59422,6 +61242,13 @@
         "number": "plural"
       },
       {
+        "form": "insurrecionar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "insurrecionardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -59441,6 +61268,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "insurrecionar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "insurrecionado",
@@ -59455,6 +61289,13 @@
         "number": "plural"
       },
       {
+        "form": "insurrecionar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "insurrecionardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -59474,6 +61315,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "insurrecionar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "insurrecionássemos",

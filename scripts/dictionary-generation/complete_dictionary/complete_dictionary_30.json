@@ -905,6 +905,13 @@
         "number": "plural"
       },
       {
+        "form": "deliciar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "deliciardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -924,6 +931,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "deliciar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "deliciado",
@@ -938,6 +952,13 @@
         "number": "plural"
       },
       {
+        "form": "deliciar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "deliciardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -957,6 +978,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "deliciar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "deliciássemos",
@@ -1774,6 +1802,13 @@
         "number": "plural"
       },
       {
+        "form": "delimitar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "delimitardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -1793,6 +1828,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "delimitar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "delimitado",
@@ -1807,6 +1849,13 @@
         "number": "plural"
       },
       {
+        "form": "delimitar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "delimitardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -1826,6 +1875,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "delimitar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "delimitássemos",
@@ -2717,6 +2773,13 @@
         "number": "plural"
       },
       {
+        "form": "delinear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "delineardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -2736,6 +2799,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "delinear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "delineado",
@@ -2750,6 +2820,13 @@
         "number": "plural"
       },
       {
+        "form": "delinear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "delineardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -2769,6 +2846,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "delinear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "delineássemos",
@@ -3354,6 +3438,13 @@
         "number": "plural"
       },
       {
+        "form": "delinquir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "delinquirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -3373,6 +3464,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "delinquir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "delinquído",
@@ -3387,6 +3485,13 @@
         "number": "plural"
       },
       {
+        "form": "delinquir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "delinquirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -3406,6 +3511,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "delinquir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "delinquíssemos",
@@ -3968,6 +4080,13 @@
         "number": "plural"
       },
       {
+        "form": "delir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "delirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -3987,6 +4106,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "delir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "delido",
@@ -4001,6 +4127,13 @@
         "number": "plural"
       },
       {
+        "form": "delir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "delirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -4020,6 +4153,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "delir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "delíssemos",
@@ -4742,6 +4882,13 @@
         "number": "plural"
       },
       {
+        "form": "delirar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "delirardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -4761,6 +4908,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "delirar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "delirado",
@@ -4775,6 +4929,13 @@
         "number": "plural"
       },
       {
+        "form": "delirar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "delirardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -4794,6 +4955,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "delirar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "delirássemos",
@@ -5501,6 +5669,13 @@
         "number": "plural"
       },
       {
+        "form": "delongar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "delongardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -5520,6 +5695,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "delongar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "delongado",
@@ -5534,6 +5716,13 @@
         "number": "plural"
       },
       {
+        "form": "delongar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "delongardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -5553,6 +5742,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "delongar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "delongássemos",
@@ -7061,6 +7257,13 @@
         "number": "plural"
       },
       {
+        "form": "demandar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "demandardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -7080,6 +7283,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "demandar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "demandado",
@@ -7094,6 +7304,13 @@
         "number": "plural"
       },
       {
+        "form": "demandar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "demandardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -7113,6 +7330,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "demandar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "demandássemos",
@@ -7811,6 +8035,13 @@
         "number": "plural"
       },
       {
+        "form": "demarcar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "demarcardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -7830,6 +8061,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "demarcar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "demarcado",
@@ -7844,6 +8082,13 @@
         "number": "plural"
       },
       {
+        "form": "demarcar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "demarcardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -7863,6 +8108,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "demarcar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "demarcássemos",
@@ -8692,6 +8944,13 @@
         "number": "plural"
       },
       {
+        "form": "demasiar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "demasiardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -8711,6 +8970,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "demasiar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "demasiado",
@@ -8725,6 +8991,13 @@
         "number": "plural"
       },
       {
+        "form": "demasiar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "demasiardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -8744,6 +9017,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "demasiar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "demasiássemos",
@@ -9211,6 +9491,13 @@
         "number": "plural"
       },
       {
+        "form": "dementar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "dementardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -9230,6 +9517,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "dementar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "dementado",
@@ -9244,6 +9538,13 @@
         "number": "plural"
       },
       {
+        "form": "dementar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "dementardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -9263,6 +9564,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "dementar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "dementássemos",
@@ -9987,6 +10295,13 @@
         "number": "plural"
       },
       {
+        "form": "demitir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "demitirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -10006,6 +10321,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "demitir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "demitido",
@@ -10020,6 +10342,13 @@
         "number": "plural"
       },
       {
+        "form": "demitir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "demitirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -10039,6 +10368,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "demitir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "demitíssemos",
@@ -10859,6 +11195,13 @@
         "number": "plural"
       },
       {
+        "form": "democratizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "democratizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -10878,6 +11221,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "democratizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "democratizado",
@@ -10892,6 +11242,13 @@
         "number": "plural"
       },
       {
+        "form": "democratizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "democratizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -10911,6 +11268,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "democratizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "democratizássemos",
@@ -11431,6 +11795,13 @@
         "number": "plural"
       },
       {
+        "form": "demografar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "demografardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -11450,6 +11821,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "demografar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "demografado",
@@ -11464,6 +11842,13 @@
         "number": "plural"
       },
       {
+        "form": "demografar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "demografardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -11483,6 +11868,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "demografar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "demografássemos",
@@ -11999,6 +12391,13 @@
         "number": "plural"
       },
       {
+        "form": "demolhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "demolhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -12018,6 +12417,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "demolhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "demolhado",
@@ -12032,6 +12438,13 @@
         "number": "plural"
       },
       {
+        "form": "demolhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "demolhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -12051,6 +12464,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "demolhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "demolhássemos",
@@ -12607,6 +13027,13 @@
         "number": "plural"
       },
       {
+        "form": "demolir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "demolirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -12626,6 +13053,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "demolir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "demolido",
@@ -12640,6 +13074,13 @@
         "number": "plural"
       },
       {
+        "form": "demolir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "demolirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -12659,6 +13100,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "demolir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "demolíssemos",
@@ -13399,6 +13847,13 @@
         "number": "plural"
       },
       {
+        "form": "demonstrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "demonstrardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -13418,6 +13873,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "demonstrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "demonstrado",
@@ -13432,6 +13894,13 @@
         "number": "plural"
       },
       {
+        "form": "demonstrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "demonstrardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -13451,6 +13920,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "demonstrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "demonstrássemos",
@@ -14509,6 +14985,13 @@
         "number": "plural"
       },
       {
+        "form": "demorar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "demorardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -14528,6 +15011,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "demorar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "demorado",
@@ -14542,6 +15032,13 @@
         "number": "plural"
       },
       {
+        "form": "demorar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "demorardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -14561,6 +15058,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "demorar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "demorássemos",
@@ -15138,6 +15642,13 @@
         "number": "plural"
       },
       {
+        "form": "demover",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "demoverdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -15157,6 +15668,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "demover",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "demovido",
@@ -15171,6 +15689,13 @@
         "number": "plural"
       },
       {
+        "form": "demover",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "demoverdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -15190,6 +15715,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "demover",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "demovêssemos",
@@ -16281,6 +16813,13 @@
         "number": "plural"
       },
       {
+        "form": "denegar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "denegardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -16300,6 +16839,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "denegar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "denegado",
@@ -16314,6 +16860,13 @@
         "number": "plural"
       },
       {
+        "form": "denegar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "denegardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -16333,6 +16886,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "denegar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "denegássemos",
@@ -16976,6 +17536,13 @@
         "number": "plural"
       },
       {
+        "form": "denegrir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "denegrirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -16995,6 +17562,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "denegrir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "denegrido",
@@ -17009,6 +17583,13 @@
         "number": "plural"
       },
       {
+        "form": "denegrir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "denegrirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -17028,6 +17609,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "denegrir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "denegríssemos",
@@ -17846,6 +18434,13 @@
         "number": "plural"
       },
       {
+        "form": "denominar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "denominardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -17865,6 +18460,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "denominar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "denominado",
@@ -17879,6 +18481,13 @@
         "number": "plural"
       },
       {
+        "form": "denominar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "denominardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -17898,6 +18507,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "denominar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "denominássemos",
@@ -18596,6 +19212,13 @@
         "number": "plural"
       },
       {
+        "form": "denotar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "denotardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -18615,6 +19238,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "denotar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "denotado",
@@ -18629,6 +19259,13 @@
         "number": "plural"
       },
       {
+        "form": "denotar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "denotardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -18648,6 +19285,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "denotar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "denotássemos",
@@ -19915,6 +20559,13 @@
         "number": "plural"
       },
       {
+        "form": "dentar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "dentardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -19934,6 +20585,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "dentar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "dentado",
@@ -19948,6 +20606,13 @@
         "number": "plural"
       },
       {
+        "form": "dentar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "dentardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -19967,6 +20632,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "dentar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "dentássemos",
@@ -20934,6 +21606,13 @@
         "number": "plural"
       },
       {
+        "form": "denudar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "denudardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -20953,6 +21632,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "denudar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "denudado",
@@ -20967,6 +21653,13 @@
         "number": "plural"
       },
       {
+        "form": "denudar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "denudardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -20986,6 +21679,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "denudar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "denudássemos",
@@ -21585,6 +22285,13 @@
         "number": "plural"
       },
       {
+        "form": "denunciar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "denunciardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -21604,6 +22311,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "denunciar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "denunciado",
@@ -21618,6 +22332,13 @@
         "number": "plural"
       },
       {
+        "form": "denunciar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "denunciardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -21637,6 +22358,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "denunciar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "denunciássemos",
@@ -22361,6 +23089,13 @@
         "number": "plural"
       },
       {
+        "form": "deparar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "deparardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -22380,6 +23115,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "deparar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "deparado",
@@ -22394,6 +23136,13 @@
         "number": "plural"
       },
       {
+        "form": "deparar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "deparardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -22413,6 +23162,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "deparar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "deparássemos",
@@ -23265,6 +24021,13 @@
         "number": "plural"
       },
       {
+        "form": "depauperar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "depauperardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -23284,6 +24047,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "depauperar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "depauperado",
@@ -23298,6 +24068,13 @@
         "number": "plural"
       },
       {
+        "form": "depauperar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "depauperardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -23317,6 +24094,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "depauperar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "depauperássemos",
@@ -23981,6 +24765,13 @@
         "number": "plural"
       },
       {
+        "form": "depenar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "depenardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -24000,6 +24791,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "depenar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "depenado",
@@ -24014,6 +24812,13 @@
         "number": "plural"
       },
       {
+        "form": "depenar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "depenardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -24033,6 +24838,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "depenar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "depenássemos",
@@ -24736,6 +25548,13 @@
         "number": "plural"
       },
       {
+        "form": "depender",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "dependerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -24755,6 +25574,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "depender",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "dependido",
@@ -24769,6 +25595,13 @@
         "number": "plural"
       },
       {
+        "form": "depender",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "dependerdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -24788,6 +25621,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "depender",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "dependêssemos",
@@ -25408,6 +26248,13 @@
         "number": "plural"
       },
       {
+        "form": "dependurar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "dependurardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -25427,6 +26274,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "dependurar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "dependurado",
@@ -25441,6 +26295,13 @@
         "number": "plural"
       },
       {
+        "form": "dependurar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "dependurardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -25460,6 +26321,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "dependurar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "dependurássemos",
@@ -26118,6 +26986,13 @@
         "number": "plural"
       },
       {
+        "form": "depenicar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "depenicardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -26137,6 +27012,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "depenicar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "depenicado",
@@ -26151,6 +27033,13 @@
         "number": "plural"
       },
       {
+        "form": "depenicar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "depenicardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -26170,6 +27059,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "depenicar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "depenicássemos",
@@ -26738,6 +27634,13 @@
         "number": "plural"
       },
       {
+        "form": "depilar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "depilardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -26757,6 +27660,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "depilar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "depilado",
@@ -26771,6 +27681,13 @@
         "number": "plural"
       },
       {
+        "form": "depilar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "depilardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -26790,6 +27707,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "depilar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "depilássemos",
@@ -27439,6 +28363,13 @@
         "number": "plural"
       },
       {
+        "form": "deplorar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "deplorardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -27458,6 +28389,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "deplorar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "deplorado",
@@ -27472,6 +28410,13 @@
         "number": "plural"
       },
       {
+        "form": "deplorar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "deplorardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -27491,6 +28436,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "deplorar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "deplorássemos",
@@ -28274,6 +29226,13 @@
         "number": "plural"
       },
       {
+        "form": "depor",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "depordes",
         "mood": "infinitive",
         "tense": "personal",
@@ -28295,6 +29254,13 @@
         "number": "plural"
       },
       {
+        "form": "depor",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
+      },
+      {
         "form": "deposto",
         "mood": "participle",
         "tense": "past"
@@ -28305,6 +29271,13 @@
         "tense": "future",
         "person": "first",
         "number": "plural"
+      },
+      {
+        "form": "depuser",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
       },
       {
         "form": "depuserdes",
@@ -28326,6 +29299,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "depuser",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "depuséssemos",
@@ -28897,6 +29877,13 @@
         "number": "plural"
       },
       {
+        "form": "deportar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "deportardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -28916,6 +29903,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "deportar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "deportado",
@@ -28930,6 +29924,13 @@
         "number": "plural"
       },
       {
+        "form": "deportar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "deportardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -28949,6 +29950,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "deportar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "deportássemos",
@@ -29626,6 +30634,13 @@
         "number": "plural"
       },
       {
+        "form": "depositar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "depositardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -29645,6 +30660,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "depositar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "depositado",
@@ -29659,6 +30681,13 @@
         "number": "plural"
       },
       {
+        "form": "depositar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "depositardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -29678,6 +30707,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "depositar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "depositássemos",
@@ -30557,6 +31593,13 @@
         "number": "plural"
       },
       {
+        "form": "depravar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "depravardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -30576,6 +31619,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "depravar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "depravado",
@@ -30590,6 +31640,13 @@
         "number": "plural"
       },
       {
+        "form": "depravar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "depravardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -30609,6 +31666,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "depravar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "depravássemos",
@@ -31523,6 +32587,13 @@
         "number": "plural"
       },
       {
+        "form": "depreciar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "depreciardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -31542,6 +32613,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "depreciar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "depreciado",
@@ -31556,6 +32634,13 @@
         "number": "plural"
       },
       {
+        "form": "depreciar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "depreciardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -31575,6 +32660,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "depreciar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "depreciássemos",
@@ -32339,6 +33431,13 @@
         "number": "plural"
       },
       {
+        "form": "depredar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "depredardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -32358,6 +33457,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "depredar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "depredado",
@@ -32372,6 +33478,13 @@
         "number": "plural"
       },
       {
+        "form": "depredar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "depredardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -32391,6 +33504,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "depredar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "depredássemos",
@@ -32925,6 +34045,13 @@
         "number": "plural"
       },
       {
+        "form": "depreender",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "depreenderdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -32944,6 +34071,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "depreender",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "depreendido",
@@ -32958,6 +34092,13 @@
         "number": "plural"
       },
       {
+        "form": "depreender",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "depreenderdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -32977,6 +34118,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "depreender",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "depreendêssemos",
@@ -34050,6 +35198,13 @@
         "number": "plural"
       },
       {
+        "form": "deprimir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "deprimirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -34069,6 +35224,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "deprimir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "deprimido",
@@ -34083,6 +35245,13 @@
         "number": "plural"
       },
       {
+        "form": "deprimir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "deprimirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -34102,6 +35271,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "deprimir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "deprimíssemos",
@@ -34815,6 +35991,13 @@
         "number": "plural"
       },
       {
+        "form": "depurar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "depurardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -34834,6 +36017,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "depurar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "depurado",
@@ -34848,6 +36038,13 @@
         "number": "plural"
       },
       {
+        "form": "depurar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "depurardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -34867,6 +36064,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "depurar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "depurássemos",
@@ -35606,6 +36810,13 @@
         "number": "plural"
       },
       {
+        "form": "deputar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "deputardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -35625,6 +36836,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "deputar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "deputado",
@@ -35639,6 +36857,13 @@
         "number": "plural"
       },
       {
+        "form": "deputar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "deputardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -35658,6 +36883,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "deputar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "deputássemos",
@@ -36675,6 +37907,13 @@
         "number": "plural"
       },
       {
+        "form": "derivar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "derivardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -36694,6 +37933,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "derivar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "derivado",
@@ -36708,6 +37954,13 @@
         "number": "plural"
       },
       {
+        "form": "derivar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "derivardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -36727,6 +37980,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "derivar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "derivássemos",
@@ -38305,6 +39565,13 @@
         "number": "plural"
       },
       {
+        "form": "derramar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "derramardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -38324,6 +39591,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "derramar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "derramado",
@@ -38338,6 +39612,13 @@
         "number": "plural"
       },
       {
+        "form": "derramar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "derramardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -38357,6 +39638,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "derramar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "derramássemos",
@@ -38957,6 +40245,13 @@
         "number": "plural"
       },
       {
+        "form": "derrapar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "derrapardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -38976,6 +40271,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "derrapar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "derrapado",
@@ -38990,6 +40292,13 @@
         "number": "plural"
       },
       {
+        "form": "derrapar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "derrapardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -39009,6 +40318,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "derrapar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "derrapássemos",
@@ -39572,6 +40888,13 @@
         "number": "plural"
       },
       {
+        "form": "derrear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "derreardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -39591,6 +40914,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "derrear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "derreado",
@@ -39605,6 +40935,13 @@
         "number": "plural"
       },
       {
+        "form": "derrear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "derreardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -39624,6 +40961,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "derrear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "derreássemos",
@@ -40157,6 +41501,13 @@
         "number": "plural"
       },
       {
+        "form": "derreter",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "derreterdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -40176,6 +41527,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "derreter",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "derretido",
@@ -40190,6 +41548,13 @@
         "number": "plural"
       },
       {
+        "form": "derreter",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "derreterdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -40209,6 +41574,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "derreter",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "derretêssemos",
@@ -41226,6 +42598,13 @@
         "number": "plural"
       },
       {
+        "form": "derriçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "derriçardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -41245,6 +42624,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "derriçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "derriçado",
@@ -41259,6 +42645,13 @@
         "number": "plural"
       },
       {
+        "form": "derriçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "derriçardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -41278,6 +42671,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "derriçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "derriçássemos",
@@ -41964,6 +43364,13 @@
         "number": "plural"
       },
       {
+        "form": "derrocar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "derrocardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -41983,6 +43390,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "derrocar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "derrocado",
@@ -41997,6 +43411,13 @@
         "number": "plural"
       },
       {
+        "form": "derrocar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "derrocardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -42016,6 +43437,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "derrocar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "derrocássemos",
@@ -42559,6 +43987,13 @@
         "number": "plural"
       },
       {
+        "form": "derrogar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "derrogardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -42578,6 +44013,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "derrogar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "derrogado",
@@ -42592,6 +44034,13 @@
         "number": "plural"
       },
       {
+        "form": "derrogar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "derrogardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -42611,6 +44060,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "derrogar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "derrogássemos",
@@ -43712,6 +45168,13 @@
         "number": "plural"
       },
       {
+        "form": "derrotar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "derrotardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -43731,6 +45194,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "derrotar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "derrotado",
@@ -43745,6 +45215,13 @@
         "number": "plural"
       },
       {
+        "form": "derrotar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "derrotardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -43764,6 +45241,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "derrotar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "derrotássemos",
@@ -44678,6 +46162,13 @@
         "number": "plural"
       },
       {
+        "form": "derrubar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "derrubardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -44697,6 +46188,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "derrubar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "derrubado",
@@ -44711,6 +46209,13 @@
         "number": "plural"
       },
       {
+        "form": "derrubar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "derrubardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -44730,6 +46235,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "derrubar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "derrubássemos",
@@ -45219,6 +46731,13 @@
         "number": "plural"
       },
       {
+        "form": "derruir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "derruirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -45238,6 +46757,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "derruir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "derruído",
@@ -45252,6 +46778,13 @@
         "number": "plural"
       },
       {
+        "form": "derruir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "derruirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -45271,6 +46804,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "derruir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "derruíssemos",
@@ -45893,6 +47433,13 @@
         "number": "plural"
       },
       {
+        "form": "desabafar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desabafardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -45912,6 +47459,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desabafar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desabafado",
@@ -45926,6 +47480,13 @@
         "number": "plural"
       },
       {
+        "form": "desabafar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desabafardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -45945,6 +47506,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desabafar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desabafássemos",
@@ -46448,6 +48016,13 @@
         "number": "plural"
       },
       {
+        "form": "desabar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desabardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -46467,6 +48042,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desabar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desabado",
@@ -46481,6 +48063,13 @@
         "number": "plural"
       },
       {
+        "form": "desabar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desabardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -46500,6 +48089,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desabar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desabássemos",
@@ -47155,6 +48751,13 @@
         "number": "plural"
       },
       {
+        "form": "desabilitar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desabilitardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -47174,6 +48777,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desabilitar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desabilitado",
@@ -47188,6 +48798,13 @@
         "number": "plural"
       },
       {
+        "form": "desabilitar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desabilitardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -47207,6 +48824,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desabilitar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desabilitássemos",
@@ -47756,6 +49380,13 @@
         "number": "plural"
       },
       {
+        "form": "desabitar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desabitardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -47775,6 +49406,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desabitar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desabitado",
@@ -47789,6 +49427,13 @@
         "number": "plural"
       },
       {
+        "form": "desabitar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desabitardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -47808,6 +49453,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desabitar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desabitássemos",
@@ -48354,6 +50006,13 @@
         "number": "plural"
       },
       {
+        "form": "desabituar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desabituardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -48373,6 +50032,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desabituar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desabituado",
@@ -48387,6 +50053,13 @@
         "number": "plural"
       },
       {
+        "form": "desabituar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desabituardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -48406,6 +50079,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desabituar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desabituássemos",
@@ -48937,6 +50617,13 @@
         "number": "plural"
       },
       {
+        "form": "desabotoar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desabotoardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -48956,6 +50643,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desabotoar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desabotoado",
@@ -48970,6 +50664,13 @@
         "number": "plural"
       },
       {
+        "form": "desabotoar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desabotoardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -48989,6 +50690,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desabotoar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desabotoássemos",
@@ -49635,6 +51343,13 @@
         "number": "plural"
       },
       {
+        "form": "desabrigar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desabrigardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -49654,6 +51369,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desabrigar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desabrigado",
@@ -49668,6 +51390,13 @@
         "number": "plural"
       },
       {
+        "form": "desabrigar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desabrigardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -49687,6 +51416,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desabrigar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desabrigássemos",
@@ -50481,6 +52217,13 @@
         "number": "plural"
       },
       {
+        "form": "desabrochar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desabrochardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -50500,6 +52243,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desabrochar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desabrochado",
@@ -50514,6 +52264,13 @@
         "number": "plural"
       },
       {
+        "form": "desabrochar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desabrochardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -50533,6 +52290,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desabrochar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desabrochássemos",
@@ -51156,6 +52920,13 @@
         "number": "plural"
       },
       {
+        "form": "desacatar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desacatardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -51175,6 +52946,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desacatar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desacatado",
@@ -51189,6 +52967,13 @@
         "number": "plural"
       },
       {
+        "form": "desacatar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desacatardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -51208,6 +52993,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desacatar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desacatássemos",
@@ -51752,6 +53544,13 @@
         "number": "plural"
       },
       {
+        "form": "desacautelar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desacautelardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -51771,6 +53570,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desacautelar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desacautelado",
@@ -51785,6 +53591,13 @@
         "number": "plural"
       },
       {
+        "form": "desacautelar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desacautelardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -51804,6 +53617,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desacautelar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desacautelássemos",
@@ -52268,6 +54088,13 @@
         "number": "plural"
       },
       {
+        "form": "desacelerar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desacelerardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -52287,6 +54114,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desacelerar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desacelerado",
@@ -52301,6 +54135,13 @@
         "number": "plural"
       },
       {
+        "form": "desacelerar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desacelerardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -52320,6 +54161,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desacelerar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desacelerássemos",
@@ -52778,6 +54626,13 @@
         "number": "plural"
       },
       {
+        "form": "desacentuar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desacentuardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -52797,6 +54652,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desacentuar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desacentuado",
@@ -52811,6 +54673,13 @@
         "number": "plural"
       },
       {
+        "form": "desacentuar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desacentuardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -52830,6 +54699,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desacentuar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desacentuássemos",
@@ -53606,6 +55482,13 @@
         "number": "plural"
       },
       {
+        "form": "desacertar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desacertardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -53625,6 +55508,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desacertar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desacertado",
@@ -53639,6 +55529,13 @@
         "number": "plural"
       },
       {
+        "form": "desacertar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desacertardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -53658,6 +55555,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desacertar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desacertássemos",
@@ -54116,6 +56020,13 @@
         "number": "plural"
       },
       {
+        "form": "desachegar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desachegardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -54135,6 +56046,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desachegar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desachegado",
@@ -54149,6 +56067,13 @@
         "number": "plural"
       },
       {
+        "form": "desachegar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desachegardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -54168,6 +56093,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desachegar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desachegássemos",
@@ -54635,6 +56567,13 @@
         "number": "plural"
       },
       {
+        "form": "desaclimar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desaclimardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -54654,6 +56593,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desaclimar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desaclimado",
@@ -54668,6 +56614,13 @@
         "number": "plural"
       },
       {
+        "form": "desaclimar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desaclimardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -54687,6 +56640,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desaclimar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desaclimássemos",
@@ -55154,6 +57114,13 @@
         "number": "plural"
       },
       {
+        "form": "desaclimatar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desaclimatardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -55173,6 +57140,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desaclimatar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desaclimatado",
@@ -55187,6 +57161,13 @@
         "number": "plural"
       },
       {
+        "form": "desaclimatar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desaclimatardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -55206,6 +57187,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desaclimatar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desaclimatássemos",
@@ -55670,6 +57658,13 @@
         "number": "plural"
       },
       {
+        "form": "desacobardar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desacobardardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -55689,6 +57684,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desacobardar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desacobardado",
@@ -55703,6 +57705,13 @@
         "number": "plural"
       },
       {
+        "form": "desacobardar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desacobardardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -55722,6 +57731,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desacobardar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desacobardássemos",
@@ -56209,6 +58225,13 @@
         "number": "plural"
       },
       {
+        "form": "desacolher",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desacolherdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -56228,6 +58251,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desacolher",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desacolhido",
@@ -56242,6 +58272,13 @@
         "number": "plural"
       },
       {
+        "form": "desacolher",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desacolherdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -56261,6 +58298,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desacolher",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desacolhêssemos",
@@ -56860,6 +58904,13 @@
         "number": "plural"
       },
       {
+        "form": "desacomodar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desacomodardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -56879,6 +58930,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desacomodar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desacomodado",
@@ -56893,6 +58951,13 @@
         "number": "plural"
       },
       {
+        "form": "desacomodar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desacomodardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -56912,6 +58977,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desacomodar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desacomodássemos",
@@ -57485,6 +59557,13 @@
         "number": "plural"
       },
       {
+        "form": "desacompanhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desacompanhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -57504,6 +59583,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desacompanhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desacompanhado",
@@ -57518,6 +59604,13 @@
         "number": "plural"
       },
       {
+        "form": "desacompanhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desacompanhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -57537,6 +59630,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desacompanhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desacompanhássemos",
@@ -57995,6 +60095,13 @@
         "number": "plural"
       },
       {
+        "form": "desaconchegar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desaconchegardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -58014,6 +60121,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desaconchegar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desaconchegado",
@@ -58028,6 +60142,13 @@
         "number": "plural"
       },
       {
+        "form": "desaconchegar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desaconchegardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -58047,6 +60168,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desaconchegar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desaconchegássemos",
@@ -58593,6 +60721,13 @@
         "number": "plural"
       },
       {
+        "form": "desaconselhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desaconselhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -58612,6 +60747,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desaconselhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desaconselhado",
@@ -58626,6 +60768,13 @@
         "number": "plural"
       },
       {
+        "form": "desaconselhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desaconselhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -58645,6 +60794,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desaconselhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desaconselhássemos",
@@ -59228,6 +61384,13 @@
         "number": "plural"
       },
       {
+        "form": "desacordar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desacordardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -59247,6 +61410,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desacordar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desacordado",
@@ -59261,6 +61431,13 @@
         "number": "plural"
       },
       {
+        "form": "desacordar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desacordardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -59280,6 +61457,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desacordar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desacordássemos",
@@ -59842,6 +62026,13 @@
         "number": "plural"
       },
       {
+        "form": "desacorrentar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desacorrentardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -59861,6 +62052,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desacorrentar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desacorrentado",
@@ -59875,6 +62073,13 @@
         "number": "plural"
       },
       {
+        "form": "desacorrentar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desacorrentardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -59894,6 +62099,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desacorrentar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desacorrentássemos",
@@ -60361,6 +62573,13 @@
         "number": "plural"
       },
       {
+        "form": "desacostar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desacostardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -60380,6 +62599,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desacostar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desacostado",
@@ -60394,6 +62620,13 @@
         "number": "plural"
       },
       {
+        "form": "desacostar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desacostardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -60413,6 +62646,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desacostar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desacostássemos",
@@ -60983,6 +63223,13 @@
         "number": "plural"
       },
       {
+        "form": "desacostumar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desacostumardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -61002,6 +63249,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desacostumar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desacostumado",
@@ -61016,6 +63270,13 @@
         "number": "plural"
       },
       {
+        "form": "desacostumar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desacostumardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -61035,6 +63296,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desacostumar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desacostumássemos",
@@ -61557,6 +63825,13 @@
         "number": "plural"
       },
       {
+        "form": "desacoutar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desacoutardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -61576,6 +63851,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desacoutar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desacoutado",
@@ -61590,6 +63872,13 @@
         "number": "plural"
       },
       {
+        "form": "desacoutar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desacoutardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -61609,6 +63898,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desacoutar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desacoutássemos",
@@ -62173,6 +64469,13 @@
         "number": "plural"
       },
       {
+        "form": "desacreditar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desacreditardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -62192,6 +64495,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desacreditar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desacreditado",
@@ -62206,6 +64516,13 @@
         "number": "plural"
       },
       {
+        "form": "desacreditar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desacreditardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -62225,6 +64542,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desacreditar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desacreditássemos",
@@ -62760,6 +65084,13 @@
         "number": "plural"
       },
       {
+        "form": "desadaptar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desadaptardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -62779,6 +65110,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desadaptar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desadaptado",
@@ -62793,6 +65131,13 @@
         "number": "plural"
       },
       {
+        "form": "desadaptar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desadaptardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -62812,6 +65157,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desadaptar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desadaptássemos",
@@ -63384,6 +65736,13 @@
         "number": "plural"
       },
       {
+        "form": "desadequar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desadequardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -63403,6 +65762,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desadequar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desadequado",
@@ -63417,6 +65783,13 @@
         "number": "plural"
       },
       {
+        "form": "desadequar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desadequardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -63436,6 +65809,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desadequar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desadequássemos",
@@ -63945,6 +66325,13 @@
         "number": "plural"
       },
       {
+        "form": "desafazer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desafazerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -63966,6 +66353,13 @@
         "number": "plural"
       },
       {
+        "form": "desafazer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
+      },
+      {
         "form": "desafeito",
         "mood": "participle",
         "tense": "past"
@@ -63976,6 +66370,13 @@
         "tense": "future",
         "person": "first",
         "number": "plural"
+      },
+      {
+        "form": "desafizer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
       },
       {
         "form": "desafizerdes",
@@ -63997,6 +66398,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desafizer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desafizéssemos",
@@ -64658,6 +67066,13 @@
         "number": "plural"
       },
       {
+        "form": "desafeiçoar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desafeiçoardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -64677,6 +67092,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desafeiçoar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desafeiçoado",
@@ -64691,6 +67113,13 @@
         "number": "plural"
       },
       {
+        "form": "desafeiçoar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desafeiçoardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -64710,6 +67139,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desafeiçoar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desafeiçoássemos",
@@ -65212,6 +67648,13 @@
         "number": "plural"
       },
       {
+        "form": "desaferrolhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desaferrolhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -65231,6 +67674,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desaferrolhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desaferrolhado",
@@ -65245,6 +67695,13 @@
         "number": "plural"
       },
       {
+        "form": "desaferrolhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desaferrolhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -65264,6 +67721,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desaferrolhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desaferrolhássemos",
@@ -65757,6 +68221,13 @@
         "number": "plural"
       },
       {
+        "form": "desafetar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desafetardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -65776,6 +68247,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desafetar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desafetado",
@@ -65790,6 +68268,13 @@
         "number": "plural"
       },
       {
+        "form": "desafetar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desafetardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -65809,6 +68294,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desafetar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desafetássemos",
@@ -66686,6 +69178,13 @@
         "number": "plural"
       },
       {
+        "form": "desafiar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desafiardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -66705,6 +69204,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desafiar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desafiado",
@@ -66719,6 +69225,13 @@
         "number": "plural"
       },
       {
+        "form": "desafiar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desafiardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -66738,6 +69251,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desafiar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desafiássemos",
@@ -67423,6 +69943,13 @@
         "number": "plural"
       },
       {
+        "form": "desafinar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desafinardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -67442,6 +69969,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desafinar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desafinado",
@@ -67456,6 +69990,13 @@
         "number": "plural"
       },
       {
+        "form": "desafinar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desafinardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -67475,6 +70016,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desafinar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desafinássemos",
@@ -68350,6 +70898,13 @@
         "number": "plural"
       },
       {
+        "form": "desafogar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desafogardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -68369,6 +70924,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desafogar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desafogado",
@@ -68383,6 +70945,13 @@
         "number": "plural"
       },
       {
+        "form": "desafogar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desafogardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -68402,6 +70971,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desafogar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desafogássemos",
@@ -69159,6 +71735,13 @@
         "number": "plural"
       },
       {
+        "form": "desaforar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desaforardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -69178,6 +71761,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desaforar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desaforado",
@@ -69192,6 +71782,13 @@
         "number": "plural"
       },
       {
+        "form": "desaforar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desaforardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -69211,6 +71808,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desaforar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desaforássemos",
@@ -69833,6 +72437,13 @@
         "number": "plural"
       },
       {
+        "form": "desagastar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desagastardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -69852,6 +72463,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desagastar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desagastado",
@@ -69866,6 +72484,13 @@
         "number": "plural"
       },
       {
+        "form": "desagastar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desagastardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -69885,6 +72510,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desagastar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desagastássemos",
@@ -70352,6 +72984,13 @@
         "number": "plural"
       },
       {
+        "form": "desagoniar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desagoniardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -70371,6 +73010,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desagoniar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desagoniado",
@@ -70385,6 +73031,13 @@
         "number": "plural"
       },
       {
+        "form": "desagoniar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desagoniardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -70404,6 +73057,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desagoniar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desagoniássemos",
@@ -70974,6 +73634,13 @@
         "number": "plural"
       },
       {
+        "form": "desagradar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desagradardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -70993,6 +73660,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desagradar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desagradado",
@@ -71007,6 +73681,13 @@
         "number": "plural"
       },
       {
+        "form": "desagradar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desagradardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -71026,6 +73707,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desagradar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desagradássemos",
@@ -71541,6 +74229,13 @@
         "number": "plural"
       },
       {
+        "form": "desagradecer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desagradecerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -71560,6 +74255,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desagradecer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desagradecido",
@@ -71574,6 +74276,13 @@
         "number": "plural"
       },
       {
+        "form": "desagradecer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desagradecerdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -71593,6 +74302,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desagradecer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desagradecêssemos",
@@ -72493,6 +75209,13 @@
         "number": "plural"
       },
       {
+        "form": "desagravar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desagravardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -72512,6 +75235,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desagravar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desagravado",
@@ -72526,6 +75256,13 @@
         "number": "plural"
       },
       {
+        "form": "desagravar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desagravardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -72545,6 +75282,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desagravar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desagravássemos",
@@ -73182,6 +75926,13 @@
         "number": "plural"
       },
       {
+        "form": "desagregar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desagregardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -73201,6 +75952,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desagregar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desagregado",
@@ -73215,6 +75973,13 @@
         "number": "plural"
       },
       {
+        "form": "desagregar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desagregardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -73234,6 +75999,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desagregar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desagregássemos",
@@ -73808,6 +76580,13 @@
         "number": "plural"
       },
       {
+        "form": "desagrilhoar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desagrilhoardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -73827,6 +76606,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desagrilhoar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desagrilhoado",
@@ -73841,6 +76627,13 @@
         "number": "plural"
       },
       {
+        "form": "desagrilhoar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desagrilhoardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -73860,6 +76653,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desagrilhoar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desagrilhoássemos",
@@ -74384,6 +77184,13 @@
         "number": "plural"
       },
       {
+        "form": "desaguar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desaguardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -74403,6 +77210,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desaguar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desaguado",
@@ -74417,6 +77231,13 @@
         "number": "plural"
       },
       {
+        "form": "desaguar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desaguardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -74436,6 +77257,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desaguar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desaguássemos",
@@ -74932,6 +77760,13 @@
         "number": "plural"
       },
       {
+        "form": "desaguisar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desaguisardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -74951,6 +77786,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desaguisar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desaguisado",
@@ -74965,6 +77807,13 @@
         "number": "plural"
       },
       {
+        "form": "desaguisar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desaguisardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -74984,6 +77833,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desaguisar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desaguisássemos",
@@ -75451,6 +78307,13 @@
         "number": "plural"
       },
       {
+        "form": "desairar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desairardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -75470,6 +78333,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desairar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desairado",
@@ -75484,6 +78354,13 @@
         "number": "plural"
       },
       {
+        "form": "desairar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desairardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -75503,6 +78380,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desairar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desairássemos",
@@ -76347,6 +79231,13 @@
         "number": "plural"
       },
       {
+        "form": "desajeitar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desajeitardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -76366,6 +79257,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desajeitar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desajeitado",
@@ -76380,6 +79278,13 @@
         "number": "plural"
       },
       {
+        "form": "desajeitar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desajeitardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -76399,6 +79304,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desajeitar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desajeitássemos",
@@ -76933,6 +79845,13 @@
         "number": "plural"
       },
       {
+        "form": "desajuizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desajuizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -76952,6 +79871,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desajuizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desajuizado",
@@ -76966,6 +79892,13 @@
         "number": "plural"
       },
       {
+        "form": "desajuizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desajuizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -76985,6 +79918,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desajuizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desajuizássemos",
@@ -77674,6 +80614,13 @@
         "number": "plural"
       },
       {
+        "form": "desajustar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desajustardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -77693,6 +80640,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desajustar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desajustado",
@@ -77707,6 +80661,13 @@
         "number": "plural"
       },
       {
+        "form": "desajustar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desajustardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -77726,6 +80687,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desajustar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desajustássemos",
@@ -78350,6 +81318,13 @@
         "number": "plural"
       },
       {
+        "form": "desalentar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desalentardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -78369,6 +81344,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desalentar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desalentado",
@@ -78383,6 +81365,13 @@
         "number": "plural"
       },
       {
+        "form": "desalentar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desalentardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -78402,6 +81391,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desalentar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desalentássemos",
@@ -78937,6 +81933,13 @@
         "number": "plural"
       },
       {
+        "form": "desalfandegar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desalfandegardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -78956,6 +81959,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desalfandegar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desalfandegado",
@@ -78970,6 +81980,13 @@
         "number": "plural"
       },
       {
+        "form": "desalfandegar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desalfandegardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -78989,6 +82006,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desalfandegar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desalfandegássemos",
@@ -79461,6 +82485,13 @@
         "number": "plural"
       },
       {
+        "form": "desaliar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desaliardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -79480,6 +82511,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desaliar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desaliado",
@@ -79494,6 +82532,13 @@
         "number": "plural"
       },
       {
+        "form": "desaliar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desaliardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -79513,6 +82558,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desaliar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desaliássemos",
@@ -80095,6 +83147,13 @@
         "number": "plural"
       },
       {
+        "form": "desalinhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desalinhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -80114,6 +83173,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desalinhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desalinhado",
@@ -80128,6 +83194,13 @@
         "number": "plural"
       },
       {
+        "form": "desalinhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desalinhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -80147,6 +83220,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desalinhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desalinhássemos",
@@ -80611,6 +83691,13 @@
         "number": "plural"
       },
       {
+        "form": "desalinhavar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desalinhavardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -80630,6 +83717,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desalinhavar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desalinhavado",
@@ -80644,6 +83738,13 @@
         "number": "plural"
       },
       {
+        "form": "desalinhavar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desalinhavardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -80663,6 +83764,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desalinhavar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desalinhavássemos",
@@ -81336,6 +84444,13 @@
         "number": "plural"
       },
       {
+        "form": "desalmar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desalmardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -81355,6 +84470,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desalmar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desalmado",
@@ -81369,6 +84491,13 @@
         "number": "plural"
       },
       {
+        "form": "desalmar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desalmardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -81388,6 +84517,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desalmar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desalmássemos",
@@ -81957,6 +85093,13 @@
         "number": "plural"
       },
       {
+        "form": "desalojar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desalojardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -81976,6 +85119,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desalojar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desalojado",
@@ -81990,6 +85140,13 @@
         "number": "plural"
       },
       {
+        "form": "desalojar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desalojardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -82009,6 +85166,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desalojar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desalojássemos",
@@ -82500,6 +85664,13 @@
         "number": "plural"
       },
       {
+        "form": "desamarrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desamarrardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -82519,6 +85690,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desamarrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desamarrado",
@@ -82533,6 +85711,13 @@
         "number": "plural"
       },
       {
+        "form": "desamarrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desamarrardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -82552,6 +85737,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desamarrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desamarrássemos",
@@ -83016,6 +86208,13 @@
         "number": "plural"
       },
       {
+        "form": "desamarrotar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desamarrotardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -83035,6 +86234,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desamarrotar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desamarrotado",
@@ -83049,6 +86255,13 @@
         "number": "plural"
       },
       {
+        "form": "desamarrotar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desamarrotardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -83068,6 +86281,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desamarrotar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desamarrotássemos",
@@ -83519,6 +86739,13 @@
         "number": "plural"
       },
       {
+        "form": "desambiguar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desambiguardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -83538,6 +86765,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desambiguar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desambiguado",
@@ -83552,6 +86786,13 @@
         "number": "plural"
       },
       {
+        "form": "desambiguar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "desambiguardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -83571,6 +86812,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "desambiguar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "desambiguássemos",

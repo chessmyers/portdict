@@ -666,6 +666,13 @@
         "number": "plural"
       },
       {
+        "form": "saber",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "saberdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -687,6 +694,13 @@
         "number": "plural"
       },
       {
+        "form": "saber",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
+      },
+      {
         "form": "sabido",
         "mood": "participle",
         "tense": "past"
@@ -697,6 +711,13 @@
         "tense": "future",
         "person": "first",
         "number": "plural"
+      },
+      {
+        "form": "souber",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
       },
       {
         "form": "souberdes",
@@ -718,6 +739,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "souber",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "soubéssemos",
@@ -1239,6 +1267,13 @@
         "number": "plural"
       },
       {
+        "form": "sabichar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sabichardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -1258,6 +1293,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sabichar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sabichado",
@@ -1272,6 +1314,13 @@
         "number": "plural"
       },
       {
+        "form": "sabichar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sabichardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -1291,6 +1340,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sabichar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sabichássemos",
@@ -2233,6 +2289,13 @@
         "number": "plural"
       },
       {
+        "form": "sabonetar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sabonetardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -2252,6 +2315,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sabonetar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sabonetado",
@@ -2266,6 +2336,13 @@
         "number": "plural"
       },
       {
+        "form": "sabonetar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sabonetardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -2285,6 +2362,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sabonetar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sabonetássemos",
@@ -3185,6 +3269,13 @@
         "number": "plural"
       },
       {
+        "form": "saborear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "saboreardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -3204,6 +3295,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "saborear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "saboreado",
@@ -3218,6 +3316,13 @@
         "number": "plural"
       },
       {
+        "form": "saborear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "saboreardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -3237,6 +3342,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "saborear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "saboreássemos",
@@ -4027,6 +4139,13 @@
         "number": "plural"
       },
       {
+        "form": "sabotar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sabotardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -4046,6 +4165,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sabotar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sabotado",
@@ -4060,6 +4186,13 @@
         "number": "plural"
       },
       {
+        "form": "sabotar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sabotardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -4079,6 +4212,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sabotar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sabotássemos",
@@ -5869,6 +6009,13 @@
         "number": "plural"
       },
       {
+        "form": "sacanear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sacaneardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -5888,6 +6035,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sacanear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sacaneado",
@@ -5902,6 +6056,13 @@
         "number": "plural"
       },
       {
+        "form": "sacanear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sacaneardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -5921,6 +6082,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sacanear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sacaneássemos",
@@ -6503,6 +6671,13 @@
         "number": "plural"
       },
       {
+        "form": "sacar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sacardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -6522,6 +6697,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sacar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sacado",
@@ -6536,6 +6718,13 @@
         "number": "plural"
       },
       {
+        "form": "sacar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sacardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -6555,6 +6744,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sacar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sacássemos",
@@ -7475,6 +7671,13 @@
         "number": "plural"
       },
       {
+        "form": "sachar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sachardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -7494,6 +7697,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sachar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sachado",
@@ -7508,6 +7718,13 @@
         "number": "plural"
       },
       {
+        "form": "sachar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sachardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -7527,6 +7744,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sachar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sachássemos",
@@ -8038,6 +8262,13 @@
         "number": "plural"
       },
       {
+        "form": "sacholar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sacholardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -8057,6 +8288,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sacholar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sacholado",
@@ -8071,6 +8309,13 @@
         "number": "plural"
       },
       {
+        "form": "sacholar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sacholardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -8090,6 +8335,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sacholar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sacholássemos",
@@ -8663,6 +8915,13 @@
         "number": "plural"
       },
       {
+        "form": "saciar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "saciardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -8682,6 +8941,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "saciar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "saciado",
@@ -8696,6 +8962,13 @@
         "number": "plural"
       },
       {
+        "form": "saciar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "saciardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -8715,6 +8988,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "saciar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "saciássemos",
@@ -9745,6 +10025,13 @@
         "number": "plural"
       },
       {
+        "form": "sacralizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sacralizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -9764,6 +10051,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sacralizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sacralizado",
@@ -9778,6 +10072,13 @@
         "number": "plural"
       },
       {
+        "form": "sacralizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sacralizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -9797,6 +10098,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sacralizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sacralizássemos",
@@ -10490,6 +10798,13 @@
         "number": "plural"
       },
       {
+        "form": "sacramentar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sacramentardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -10509,6 +10824,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sacramentar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sacramentado",
@@ -10523,6 +10845,13 @@
         "number": "plural"
       },
       {
+        "form": "sacramentar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sacramentardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -10542,6 +10871,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sacramentar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sacramentássemos",
@@ -11378,6 +11714,13 @@
         "number": "plural"
       },
       {
+        "form": "sacrificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sacrificardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -11397,6 +11740,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sacrificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sacrificado",
@@ -11411,6 +11761,13 @@
         "number": "plural"
       },
       {
+        "form": "sacrificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sacrificardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -11430,6 +11787,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sacrificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sacrificássemos",
@@ -13191,6 +13555,13 @@
         "number": "plural"
       },
       {
+        "form": "sacudir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sacudirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -13210,6 +13581,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sacudir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sacudido",
@@ -13224,6 +13602,13 @@
         "number": "plural"
       },
       {
+        "form": "sacudir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sacudirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -13243,6 +13628,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sacudir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sacudíssemos",
@@ -14670,6 +15062,13 @@
         "number": "plural"
       },
       {
+        "form": "safar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "safardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -14689,6 +15088,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "safar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "safado",
@@ -14703,6 +15109,13 @@
         "number": "plural"
       },
       {
+        "form": "safar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "safardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -14722,6 +15135,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "safar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "safássemos",
@@ -16183,6 +16603,13 @@
         "number": "plural"
       },
       {
+        "form": "sagrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sagrardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -16202,6 +16629,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sagrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sagrado",
@@ -16216,6 +16650,13 @@
         "number": "plural"
       },
       {
+        "form": "sagrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sagrardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -16235,6 +16676,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sagrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sagrássemos",
@@ -17533,6 +17981,13 @@
         "number": "plural"
       },
       {
+        "form": "sair",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sairdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -17552,6 +18007,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sair",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "saído",
@@ -17566,6 +18028,13 @@
         "number": "plural"
       },
       {
+        "form": "sair",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sairdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -17585,6 +18054,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sair",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "saíssemos",
@@ -18835,6 +19311,13 @@
         "number": "plural"
       },
       {
+        "form": "salar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "salardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -18854,6 +19337,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "salar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "salado",
@@ -18868,6 +19358,13 @@
         "number": "plural"
       },
       {
+        "form": "salar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "salardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -18887,6 +19384,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "salar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "salássemos",
@@ -19445,6 +19949,13 @@
         "number": "plural"
       },
       {
+        "form": "saldar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "saldardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -19464,6 +19975,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "saldar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "saldado",
@@ -19478,6 +19996,13 @@
         "number": "plural"
       },
       {
+        "form": "saldar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "saldardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -19497,6 +20022,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "saldar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "saldássemos",
@@ -20949,6 +21481,13 @@
         "number": "plural"
       },
       {
+        "form": "salgar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "salgardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -20968,6 +21507,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "salgar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "salgado",
@@ -20982,6 +21528,13 @@
         "number": "plural"
       },
       {
+        "form": "salgar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "salgardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -21001,6 +21554,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "salgar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "salgássemos",
@@ -21672,6 +22232,13 @@
         "number": "plural"
       },
       {
+        "form": "salientar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "salientardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -21691,6 +22258,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "salientar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "salientado",
@@ -21705,6 +22279,13 @@
         "number": "plural"
       },
       {
+        "form": "salientar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "salientardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -21724,6 +22305,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "salientar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "salientássemos",
@@ -22276,6 +22864,13 @@
         "number": "plural"
       },
       {
+        "form": "salificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "salificardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -22295,6 +22890,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "salificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "salificado",
@@ -22309,6 +22911,13 @@
         "number": "plural"
       },
       {
+        "form": "salificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "salificardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -22328,6 +22937,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "salificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "salificássemos",
@@ -23180,6 +23796,13 @@
         "number": "plural"
       },
       {
+        "form": "salivar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "salivardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -23199,6 +23822,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "salivar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "salivado",
@@ -23213,6 +23843,13 @@
         "number": "plural"
       },
       {
+        "form": "salivar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "salivardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -23232,6 +23869,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "salivar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "salivássemos",
@@ -24672,6 +25316,13 @@
         "number": "plural"
       },
       {
+        "form": "salpicar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "salpicardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -24691,6 +25342,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "salpicar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "salpicado",
@@ -24705,6 +25363,13 @@
         "number": "plural"
       },
       {
+        "form": "salpicar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "salpicardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -24724,6 +25389,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "salpicar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "salpicássemos",
@@ -26122,6 +26794,13 @@
         "number": "plural"
       },
       {
+        "form": "saltar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "saltardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -26141,6 +26820,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "saltar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "saltado",
@@ -26155,6 +26841,13 @@
         "number": "plural"
       },
       {
+        "form": "saltar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "saltardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -26174,6 +26867,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "saltar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "saltássemos",
@@ -26626,6 +27326,13 @@
         "number": "plural"
       },
       {
+        "form": "saltaricar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "saltaricardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -26645,6 +27352,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "saltaricar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "saltaricado",
@@ -26659,6 +27373,13 @@
         "number": "plural"
       },
       {
+        "form": "saltaricar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "saltaricardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -26678,6 +27399,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "saltaricar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "saltaricássemos",
@@ -27148,6 +27876,13 @@
         "number": "plural"
       },
       {
+        "form": "saltarilhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "saltarilhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -27167,6 +27902,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "saltarilhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "saltarilhado",
@@ -27181,6 +27923,13 @@
         "number": "plural"
       },
       {
+        "form": "saltarilhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "saltarilhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -27200,6 +27949,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "saltarilhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "saltarilhássemos",
@@ -27944,6 +28700,13 @@
         "number": "plural"
       },
       {
+        "form": "saltear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "salteardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -27963,6 +28726,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "saltear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "salteado",
@@ -27977,6 +28747,13 @@
         "number": "plural"
       },
       {
+        "form": "saltear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "salteardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -27996,6 +28773,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "saltear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "salteássemos",
@@ -28603,6 +29387,13 @@
         "number": "plural"
       },
       {
+        "form": "saltitar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "saltitardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -28622,6 +29413,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "saltitar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "saltitado",
@@ -28636,6 +29434,13 @@
         "number": "plural"
       },
       {
+        "form": "saltitar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "saltitardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -28655,6 +29460,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "saltitar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "saltitássemos",
@@ -29571,6 +30383,13 @@
         "number": "plural"
       },
       {
+        "form": "salubrificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "salubrificardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -29590,6 +30409,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "salubrificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "salubrificado",
@@ -29604,6 +30430,13 @@
         "number": "plural"
       },
       {
+        "form": "salubrificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "salubrificardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -29623,6 +30456,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "salubrificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "salubrificássemos",
@@ -30224,6 +31064,13 @@
         "number": "plural"
       },
       {
+        "form": "saluçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "saluçardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -30243,6 +31090,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "saluçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "saluçado",
@@ -30257,6 +31111,13 @@
         "number": "plural"
       },
       {
+        "form": "saluçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "saluçardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -30276,6 +31137,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "saluçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "saluçássemos",
@@ -31661,6 +32529,13 @@
         "number": "plural"
       },
       {
+        "form": "salvaguardar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "salvaguardardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -31680,6 +32555,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "salvaguardar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "salvaguardado",
@@ -31694,6 +32576,13 @@
         "number": "plural"
       },
       {
+        "form": "salvaguardar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "salvaguardardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -31713,6 +32602,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "salvaguardar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "salvaguardássemos",
@@ -32415,6 +33311,13 @@
         "number": "plural"
       },
       {
+        "form": "salvar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "salvardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -32434,6 +33337,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "salvar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "salvado",
@@ -32448,6 +33358,13 @@
         "number": "plural"
       },
       {
+        "form": "salvar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "salvardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -32467,6 +33384,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "salvar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "salvássemos",
@@ -34010,6 +34934,13 @@
         "number": "plural"
       },
       {
+        "form": "sambar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sambardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -34029,6 +34960,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sambar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sambado",
@@ -34043,6 +34981,13 @@
         "number": "plural"
       },
       {
+        "form": "sambar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sambardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -34062,6 +35007,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sambar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sambássemos",
@@ -34597,6 +35549,13 @@
         "number": "plural"
       },
       {
+        "form": "samear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sameardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -34616,6 +35575,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "samear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sameado",
@@ -34630,6 +35596,13 @@
         "number": "plural"
       },
       {
+        "form": "samear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sameardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -34649,6 +35622,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "samear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sameássemos",
@@ -35165,6 +36145,13 @@
         "number": "plural"
       },
       {
+        "form": "samplear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sampleardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -35184,6 +36171,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "samplear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sampleado",
@@ -35198,6 +36192,13 @@
         "number": "plural"
       },
       {
+        "form": "samplear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sampleardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -35217,6 +36218,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "samplear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sampleássemos",
@@ -35907,6 +36915,13 @@
         "number": "plural"
       },
       {
+        "form": "sanar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sanardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -35926,6 +36941,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sanar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sanado",
@@ -35940,6 +36962,13 @@
         "number": "plural"
       },
       {
+        "form": "sanar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sanardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -35959,6 +36988,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sanar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sanássemos",
@@ -36423,6 +37459,13 @@
         "number": "plural"
       },
       {
+        "form": "sanatorizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sanatorizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -36442,6 +37485,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sanatorizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sanatorizado",
@@ -36456,6 +37506,13 @@
         "number": "plural"
       },
       {
+        "form": "sanatorizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sanatorizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -36475,6 +37532,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sanatorizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sanatorizássemos",
@@ -37216,6 +38280,13 @@
         "number": "plural"
       },
       {
+        "form": "sancionar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sancionardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -37235,6 +38306,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sancionar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sancionado",
@@ -37249,6 +38327,13 @@
         "number": "plural"
       },
       {
+        "form": "sancionar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sancionardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -37268,6 +38353,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sancionar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sancionássemos",
@@ -37737,6 +38829,13 @@
         "number": "plural"
       },
       {
+        "form": "sandar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sandardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -37756,6 +38855,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sandar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sandado",
@@ -37770,6 +38876,13 @@
         "number": "plural"
       },
       {
+        "form": "sandar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sandardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -37789,6 +38902,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sandar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sandássemos",
@@ -38932,6 +40052,13 @@
         "number": "plural"
       },
       {
+        "form": "sanear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "saneardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -38951,6 +40078,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sanear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "saneado",
@@ -38965,6 +40099,13 @@
         "number": "plural"
       },
       {
+        "form": "sanear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "saneardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -38984,6 +40125,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sanear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "saneássemos",
@@ -39699,6 +40847,13 @@
         "number": "plural"
       },
       {
+        "form": "sangrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sangrardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -39718,6 +40873,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sangrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sangrado",
@@ -39732,6 +40894,13 @@
         "number": "plural"
       },
       {
+        "form": "sangrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sangrardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -39751,6 +40920,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sangrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sangrássemos",
@@ -40585,6 +41761,13 @@
         "number": "plural"
       },
       {
+        "form": "sanguificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sanguificardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -40604,6 +41787,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sanguificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sanguificado",
@@ -40618,6 +41808,13 @@
         "number": "plural"
       },
       {
+        "form": "sanguificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sanguificardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -40637,6 +41834,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sanguificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sanguificássemos",
@@ -43067,6 +44271,13 @@
         "number": "plural"
       },
       {
+        "form": "santificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "santificardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -43086,6 +44297,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "santificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "santificado",
@@ -43100,6 +44318,13 @@
         "number": "plural"
       },
       {
+        "form": "santificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "santificardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -43119,6 +44344,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "santificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "santificássemos",
@@ -43614,6 +44846,13 @@
         "number": "plural"
       },
       {
+        "form": "santiguar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "santiguardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -43633,6 +44872,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "santiguar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "santiguado",
@@ -43647,6 +44893,13 @@
         "number": "plural"
       },
       {
+        "form": "santiguar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "santiguardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -43666,6 +44919,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "santiguar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "santiguássemos",
@@ -45599,6 +46859,13 @@
         "number": "plural"
       },
       {
+        "form": "sapatear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sapateardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -45618,6 +46885,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sapatear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sapateado",
@@ -45632,6 +46906,13 @@
         "number": "plural"
       },
       {
+        "form": "sapatear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sapateardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -45651,6 +46932,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sapatear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sapateássemos",
@@ -47192,6 +48480,13 @@
         "number": "plural"
       },
       {
+        "form": "saquear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "saqueardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -47211,6 +48506,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "saquear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "saqueado",
@@ -47225,6 +48527,13 @@
         "number": "plural"
       },
       {
+        "form": "saquear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "saqueardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -47244,6 +48553,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "saquear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "saqueássemos",
@@ -47912,6 +49228,13 @@
         "number": "plural"
       },
       {
+        "form": "saracotear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "saracoteardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -47931,6 +49254,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "saracotear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "saracoteado",
@@ -47945,6 +49275,13 @@
         "number": "plural"
       },
       {
+        "form": "saracotear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "saracoteardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -47964,6 +49301,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "saracotear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "saracoteássemos",
@@ -48880,6 +50224,13 @@
         "number": "plural"
       },
       {
+        "form": "saraivar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
+      },
+      {
         "form": "saraivado",
         "mood": "participle",
         "tense": "past"
@@ -48923,6 +50274,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "saraivar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "",
@@ -49576,6 +50934,13 @@
         "number": "plural"
       },
       {
+        "form": "sarapintar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sarapintardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -49595,6 +50960,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sarapintar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sarapintado",
@@ -49609,6 +50981,13 @@
         "number": "plural"
       },
       {
+        "form": "sarapintar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sarapintardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -49628,6 +51007,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sarapintar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sarapintássemos",
@@ -50092,6 +51478,13 @@
         "number": "plural"
       },
       {
+        "form": "sarar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sarardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -50111,6 +51504,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sarar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sarado",
@@ -50125,6 +51525,13 @@
         "number": "plural"
       },
       {
+        "form": "sarar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sarardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -50144,6 +51551,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sarar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sarássemos",
@@ -52244,6 +53658,13 @@
         "number": "plural"
       },
       {
+        "form": "sarilhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sarilhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -52263,6 +53684,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sarilhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sarilhado",
@@ -52277,6 +53705,13 @@
         "number": "plural"
       },
       {
+        "form": "sarilhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sarilhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -52296,6 +53731,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sarilhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sarilhássemos",
@@ -52913,6 +54355,13 @@
         "number": "plural"
       },
       {
+        "form": "sarjar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sarjardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -52932,6 +54381,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sarjar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sarjado",
@@ -52946,6 +54402,13 @@
         "number": "plural"
       },
       {
+        "form": "sarjar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sarjardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -52965,6 +54428,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sarjar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sarjássemos",
@@ -53702,6 +55172,13 @@
         "number": "plural"
       },
       {
+        "form": "sarnir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sarnirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -53721,6 +55198,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sarnir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sarnido",
@@ -53735,6 +55219,13 @@
         "number": "plural"
       },
       {
+        "form": "sarnir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sarnirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -53754,6 +55245,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sarnir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sarníssemos",
@@ -54271,6 +55769,13 @@
         "number": "plural"
       },
       {
+        "form": "sarrabiscar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sarrabiscardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -54290,6 +55795,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sarrabiscar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sarrabiscado",
@@ -54304,6 +55816,13 @@
         "number": "plural"
       },
       {
+        "form": "sarrabiscar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sarrabiscardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -54323,6 +55842,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sarrabiscar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sarrabiscássemos",
@@ -55111,6 +56637,13 @@
         "number": "plural"
       },
       {
+        "form": "sarrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sarrardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -55130,6 +56663,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sarrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sarrado",
@@ -55144,6 +56684,13 @@
         "number": "plural"
       },
       {
+        "form": "sarrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sarrardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -55163,6 +56710,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sarrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sarrássemos",
@@ -55876,6 +57430,13 @@
         "number": "plural"
       },
       {
+        "form": "satanizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "satanizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -55895,6 +57456,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "satanizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "satanizado",
@@ -55909,6 +57477,13 @@
         "number": "plural"
       },
       {
+        "form": "satanizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "satanizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -55928,6 +57503,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "satanizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "satanizássemos",
@@ -56514,6 +58096,13 @@
         "number": "plural"
       },
       {
+        "form": "satirizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "satirizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -56533,6 +58122,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "satirizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "satirizado",
@@ -56547,6 +58143,13 @@
         "number": "plural"
       },
       {
+        "form": "satirizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "satirizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -56566,6 +58169,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "satirizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "satirizássemos",
@@ -57308,6 +58918,13 @@
         "number": "plural"
       },
       {
+        "form": "satisfazer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "satisfazerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -57329,6 +58946,13 @@
         "number": "plural"
       },
       {
+        "form": "satisfazer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
+      },
+      {
         "form": "satisfeito",
         "mood": "participle",
         "tense": "past"
@@ -57339,6 +58963,13 @@
         "tense": "future",
         "person": "first",
         "number": "plural"
+      },
+      {
+        "form": "satisfizer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
       },
       {
         "form": "satisfizerdes",
@@ -57360,6 +58991,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "satisfizer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "satisfizéssemos",
@@ -58317,6 +59955,13 @@
         "number": "plural"
       },
       {
+        "form": "saturar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "saturardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -58336,6 +59981,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "saturar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "saturado",
@@ -58350,6 +60002,13 @@
         "number": "plural"
       },
       {
+        "form": "saturar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "saturardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -58369,6 +60028,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "saturar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "saturássemos",

@@ -1070,6 +1070,13 @@
         "number": "plural"
       },
       {
+        "form": "compilar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "compilardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -1089,6 +1096,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "compilar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "compilado",
@@ -1103,6 +1117,13 @@
         "number": "plural"
       },
       {
+        "form": "compilar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "compilardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -1122,6 +1143,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "compilar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "compilássemos",
@@ -1832,6 +1860,13 @@
         "number": "plural"
       },
       {
+        "form": "complanar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "complanardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -1851,6 +1886,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "complanar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "complanado",
@@ -1865,6 +1907,13 @@
         "number": "plural"
       },
       {
+        "form": "complanar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "complanardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -1884,6 +1933,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "complanar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "complanássemos",
@@ -2567,6 +2623,13 @@
         "number": "plural"
       },
       {
+        "form": "complementar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "complementardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -2586,6 +2649,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "complementar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "complementado",
@@ -2600,6 +2670,13 @@
         "number": "plural"
       },
       {
+        "form": "complementar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "complementardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -2619,6 +2696,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "complementar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "complementássemos",
@@ -3560,6 +3644,13 @@
         "number": "plural"
       },
       {
+        "form": "completar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "completardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -3579,6 +3670,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "completar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "completado",
@@ -3593,6 +3691,13 @@
         "number": "plural"
       },
       {
+        "form": "completar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "completardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -3612,6 +3717,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "completar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "completássemos",
@@ -4503,6 +4615,13 @@
         "number": "plural"
       },
       {
+        "form": "complexar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "complexardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -4522,6 +4641,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "complexar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "complexado",
@@ -4536,6 +4662,13 @@
         "number": "plural"
       },
       {
+        "form": "complexar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "complexardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -4555,6 +4688,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "complexar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "complexássemos",
@@ -5420,6 +5560,13 @@
         "number": "plural"
       },
       {
+        "form": "complicar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "complicardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -5439,6 +5586,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "complicar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "complicado",
@@ -5453,6 +5607,13 @@
         "number": "plural"
       },
       {
+        "form": "complicar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "complicardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -5472,6 +5633,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "complicar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "complicássemos",
@@ -6651,6 +6819,13 @@
         "number": "plural"
       },
       {
+        "form": "compor",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "compordes",
         "mood": "infinitive",
         "tense": "personal",
@@ -6672,6 +6847,13 @@
         "number": "plural"
       },
       {
+        "form": "compor",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
+      },
+      {
         "form": "composto",
         "mood": "participle",
         "tense": "past"
@@ -6682,6 +6864,13 @@
         "tense": "future",
         "person": "first",
         "number": "plural"
+      },
+      {
+        "form": "compuser",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
       },
       {
         "form": "compuserdes",
@@ -6703,6 +6892,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "compuser",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "compuséssemos",
@@ -7468,6 +7664,13 @@
         "number": "plural"
       },
       {
+        "form": "comportar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "comportardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -7487,6 +7690,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "comportar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "comportado",
@@ -7501,6 +7711,13 @@
         "number": "plural"
       },
       {
+        "form": "comportar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "comportardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -7520,6 +7737,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "comportar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "comportássemos",
@@ -9475,6 +9699,13 @@
         "number": "plural"
       },
       {
+        "form": "comprar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "comprardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -9494,6 +9725,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "comprar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "comprado",
@@ -9508,6 +9746,13 @@
         "number": "plural"
       },
       {
+        "form": "comprar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "comprardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -9527,6 +9772,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "comprar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "comprássemos",
@@ -10011,6 +10263,13 @@
         "number": "plural"
       },
       {
+        "form": "comprazer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "comprazerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -10032,6 +10291,13 @@
         "number": "plural"
       },
       {
+        "form": "comprazer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
+      },
+      {
         "form": "comprazido",
         "mood": "participle",
         "tense": "past"
@@ -10042,6 +10308,13 @@
         "tense": "future",
         "person": "first",
         "number": "plural"
+      },
+      {
+        "form": "comprouver",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
       },
       {
         "form": "comprouverdes",
@@ -10063,6 +10336,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "comprouver",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "comprouvéssemos",
@@ -10660,6 +10940,13 @@
         "number": "plural"
       },
       {
+        "form": "compreender",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "compreenderdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -10679,6 +10966,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "compreender",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "compreendido",
@@ -10693,6 +10987,13 @@
         "number": "plural"
       },
       {
+        "form": "compreender",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "compreenderdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -10712,6 +11013,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "compreender",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "compreendêssemos",
@@ -12432,6 +12740,13 @@
         "number": "plural"
       },
       {
+        "form": "comprimir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "comprimirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -12451,6 +12766,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "comprimir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "comprimido",
@@ -12465,6 +12787,13 @@
         "number": "plural"
       },
       {
+        "form": "comprimir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "comprimirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -12484,6 +12813,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "comprimir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "comprimíssemos",
@@ -12952,6 +13288,13 @@
         "number": "plural"
       },
       {
+        "form": "comprir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "comprirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -12971,6 +13314,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "comprir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "comprido",
@@ -12985,6 +13335,13 @@
         "number": "plural"
       },
       {
+        "form": "comprir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "comprirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -13004,6 +13361,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "comprir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "compríssemos",
@@ -13594,6 +13958,13 @@
         "number": "plural"
       },
       {
+        "form": "comprometer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "comprometerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -13613,6 +13984,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "comprometer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "comprometido",
@@ -13627,6 +14005,13 @@
         "number": "plural"
       },
       {
+        "form": "comprometer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "comprometerdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -13646,6 +14031,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "comprometer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "comprometêssemos",
@@ -14837,6 +15229,13 @@
         "number": "plural"
       },
       {
+        "form": "comprovar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "comprovardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -14856,6 +15255,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "comprovar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "comprovado",
@@ -14870,6 +15276,13 @@
         "number": "plural"
       },
       {
+        "form": "comprovar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "comprovardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -14889,6 +15302,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "comprovar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "comprovássemos",
@@ -15530,6 +15950,13 @@
         "number": "plural"
       },
       {
+        "form": "compulsar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "compulsardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -15549,6 +15976,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "compulsar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "compulsado",
@@ -15563,6 +15997,13 @@
         "number": "plural"
       },
       {
+        "form": "compulsar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "compulsardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -15582,6 +16023,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "compulsar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "compulsássemos",
@@ -16475,6 +16923,13 @@
         "number": "plural"
       },
       {
+        "form": "compungir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "compungirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -16494,6 +16949,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "compungir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "compungido",
@@ -16508,6 +16970,13 @@
         "number": "plural"
       },
       {
+        "form": "compungir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "compungirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -16527,6 +16996,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "compungir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "compungíssemos",
@@ -17358,6 +17834,13 @@
         "number": "plural"
       },
       {
+        "form": "computar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "computardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -17377,6 +17860,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "computar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "computado",
@@ -17391,6 +17881,13 @@
         "number": "plural"
       },
       {
+        "form": "computar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "computardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -17410,6 +17907,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "computar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "computássemos",
@@ -17966,6 +18470,13 @@
         "number": "plural"
       },
       {
+        "form": "computorizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "computorizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -17985,6 +18496,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "computorizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "computorizado",
@@ -17999,6 +18517,13 @@
         "number": "plural"
       },
       {
+        "form": "computorizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "computorizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -18018,6 +18543,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "computorizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "computorizássemos",
@@ -19370,6 +19902,13 @@
         "number": "plural"
       },
       {
+        "form": "comungar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "comungardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -19389,6 +19928,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "comungar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "comungado",
@@ -19403,6 +19949,13 @@
         "number": "plural"
       },
       {
+        "form": "comungar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "comungardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -19422,6 +19975,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "comungar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "comungássemos",
@@ -20422,6 +20982,13 @@
         "number": "plural"
       },
       {
+        "form": "comunicar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "comunicardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -20441,6 +21008,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "comunicar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "comunicado",
@@ -20455,6 +21029,13 @@
         "number": "plural"
       },
       {
+        "form": "comunicar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "comunicardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -20474,6 +21055,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "comunicar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "comunicássemos",
@@ -22264,6 +22852,13 @@
         "number": "plural"
       },
       {
+        "form": "comunitarizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "comunitarizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -22283,6 +22878,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "comunitarizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "comunitarizado",
@@ -22297,6 +22899,13 @@
         "number": "plural"
       },
       {
+        "form": "comunitarizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "comunitarizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -22316,6 +22925,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "comunitarizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "comunitarizássemos",
@@ -23148,6 +23764,13 @@
         "number": "plural"
       },
       {
+        "form": "comutar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "comutardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -23167,6 +23790,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "comutar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "comutado",
@@ -23181,6 +23811,13 @@
         "number": "plural"
       },
       {
+        "form": "comutar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "comutardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -23200,6 +23837,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "comutar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "comutássemos",
@@ -24445,6 +25089,13 @@
         "number": "plural"
       },
       {
+        "form": "concatenar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "concatenardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -24464,6 +25115,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "concatenar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "concatenado",
@@ -24478,6 +25136,13 @@
         "number": "plural"
       },
       {
+        "form": "concatenar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "concatenardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -24497,6 +25162,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "concatenar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "concatenássemos",
@@ -25187,6 +25859,13 @@
         "number": "plural"
       },
       {
+        "form": "conceber",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "conceberdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -25206,6 +25885,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "conceber",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "concebido",
@@ -25220,6 +25906,13 @@
         "number": "plural"
       },
       {
+        "form": "conceber",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "conceberdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -25239,6 +25932,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "conceber",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "concebêssemos",
@@ -25962,6 +26662,13 @@
         "number": "plural"
       },
       {
+        "form": "conceder",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "concederdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -25981,6 +26688,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "conceder",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "concedido",
@@ -25995,6 +26709,13 @@
         "number": "plural"
       },
       {
+        "form": "conceder",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "concederdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -26014,6 +26735,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "conceder",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "concedêssemos",
@@ -26819,6 +27547,13 @@
         "number": "plural"
       },
       {
+        "form": "conceituar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "conceituardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -26838,6 +27573,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "conceituar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "conceituado",
@@ -26852,6 +27594,13 @@
         "number": "plural"
       },
       {
+        "form": "conceituar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "conceituardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -26871,6 +27620,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "conceituar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "conceituássemos",
@@ -27362,6 +28118,13 @@
         "number": "plural"
       },
       {
+        "form": "concelebrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "concelebrardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -27381,6 +28144,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "concelebrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "concelebrado",
@@ -27395,6 +28165,13 @@
         "number": "plural"
       },
       {
+        "form": "concelebrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "concelebrardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -27414,6 +28191,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "concelebrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "concelebrássemos",
@@ -28311,6 +29095,13 @@
         "number": "plural"
       },
       {
+        "form": "concentrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "concentrardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -28330,6 +29121,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "concentrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "concentrado",
@@ -28344,6 +29142,13 @@
         "number": "plural"
       },
       {
+        "form": "concentrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "concentrardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -28363,6 +29168,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "concentrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "concentrássemos",
@@ -29093,6 +29905,13 @@
         "number": "plural"
       },
       {
+        "form": "conceptualizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "conceptualizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -29112,6 +29931,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "conceptualizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "conceptualizado",
@@ -29126,6 +29952,13 @@
         "number": "plural"
       },
       {
+        "form": "conceptualizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "conceptualizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -29145,6 +29978,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "conceptualizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "conceptualizássemos",
@@ -29752,6 +30592,13 @@
         "number": "plural"
       },
       {
+        "form": "concernir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "concernirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -29771,6 +30618,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "concernir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "concernido",
@@ -29785,6 +30639,13 @@
         "number": "plural"
       },
       {
+        "form": "concernir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "concernirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -29804,6 +30665,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "concernir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "concerníssemos",
@@ -30631,6 +31499,13 @@
         "number": "plural"
       },
       {
+        "form": "concertar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "concertardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -30650,6 +31525,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "concertar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "concertado",
@@ -30664,6 +31546,13 @@
         "number": "plural"
       },
       {
+        "form": "concertar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "concertardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -30683,6 +31572,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "concertar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "concertássemos",
@@ -31303,6 +32199,13 @@
         "number": "plural"
       },
       {
+        "form": "concessionar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "concessionardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -31322,6 +32225,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "concessionar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "concessionado",
@@ -31336,6 +32246,13 @@
         "number": "plural"
       },
       {
+        "form": "concessionar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "concessionardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -31355,6 +32272,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "concessionar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "concessionássemos",
@@ -32105,6 +33029,13 @@
         "number": "plural"
       },
       {
+        "form": "concetualizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "concetualizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -32124,6 +33055,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "concetualizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "concetualizado",
@@ -32138,6 +33076,13 @@
         "number": "plural"
       },
       {
+        "form": "concetualizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "concetualizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -32157,6 +33102,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "concetualizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "concetualizássemos",
@@ -33081,6 +34033,13 @@
         "number": "plural"
       },
       {
+        "form": "conchegar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "conchegardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -33100,6 +34059,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "conchegar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "conchegado",
@@ -33114,6 +34080,13 @@
         "number": "plural"
       },
       {
+        "form": "conchegar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "conchegardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -33133,6 +34106,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "conchegar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "conchegássemos",
@@ -34173,6 +35153,13 @@
         "number": "plural"
       },
       {
+        "form": "conciliar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "conciliardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -34192,6 +35179,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "conciliar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "conciliado",
@@ -34206,6 +35200,13 @@
         "number": "plural"
       },
       {
+        "form": "conciliar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "conciliardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -34225,6 +35226,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "conciliar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "conciliássemos",
@@ -35126,6 +36134,13 @@
         "number": "plural"
       },
       {
+        "form": "concitar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "concitardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -35145,6 +36160,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "concitar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "concitado",
@@ -35159,6 +36181,13 @@
         "number": "plural"
       },
       {
+        "form": "concitar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "concitardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -35178,6 +36207,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "concitar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "concitássemos",
@@ -35878,6 +36914,13 @@
         "number": "plural"
       },
       {
+        "form": "concluir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "concluirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -35897,6 +36940,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "concluir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "concluído",
@@ -35911,6 +36961,13 @@
         "number": "plural"
       },
       {
+        "form": "concluir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "concluirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -35930,6 +36987,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "concluir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "concluíssemos",
@@ -36935,6 +37999,13 @@
         "number": "plural"
       },
       {
+        "form": "concordar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "concordardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -36954,6 +38025,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "concordar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "concordado",
@@ -36968,6 +38046,13 @@
         "number": "plural"
       },
       {
+        "form": "concordar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "concordardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -36987,6 +38072,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "concordar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "concordássemos",
@@ -37949,6 +39041,13 @@
         "number": "plural"
       },
       {
+        "form": "concorrer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "concorrerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -37968,6 +39067,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "concorrer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "concorrido",
@@ -37982,6 +39088,13 @@
         "number": "plural"
       },
       {
+        "form": "concorrer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "concorrerdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -38001,6 +39114,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "concorrer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "concorrêssemos",
@@ -39018,6 +40138,13 @@
         "number": "plural"
       },
       {
+        "form": "concriar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "concriardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -39037,6 +40164,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "concriar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "concriado",
@@ -39051,6 +40185,13 @@
         "number": "plural"
       },
       {
+        "form": "concriar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "concriardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -39070,6 +40211,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "concriar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "concriássemos",
@@ -39531,6 +40679,13 @@
         "number": "plural"
       },
       {
+        "form": "concruir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "concruirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -39550,6 +40705,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "concruir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "concruído",
@@ -39564,6 +40726,13 @@
         "number": "plural"
       },
       {
+        "form": "concruir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "concruirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -39583,6 +40752,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "concruir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "concruíssemos",
@@ -40188,6 +41364,13 @@
         "number": "plural"
       },
       {
+        "form": "concubinar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "concubinardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -40207,6 +41390,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "concubinar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "concubinado",
@@ -40221,6 +41411,13 @@
         "number": "plural"
       },
       {
+        "form": "concubinar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "concubinardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -40240,6 +41437,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "concubinar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "concubinássemos",
@@ -40987,6 +42191,13 @@
         "number": "plural"
       },
       {
+        "form": "concursar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "concursardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -41006,6 +42217,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "concursar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "concursado",
@@ -41020,6 +42238,13 @@
         "number": "plural"
       },
       {
+        "form": "concursar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "concursardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -41039,6 +42264,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "concursar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "concursássemos",
@@ -42052,6 +43284,13 @@
         "number": "plural"
       },
       {
+        "form": "concutir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "concutirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -42071,6 +43310,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "concutir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "concutido",
@@ -42085,6 +43331,13 @@
         "number": "plural"
       },
       {
+        "form": "concutir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "concutirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -42104,6 +43357,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "concutir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "concutíssemos",
@@ -43255,6 +44515,13 @@
         "number": "plural"
       },
       {
+        "form": "condecorar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "condecorardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -43274,6 +44541,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "condecorar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "condecorado",
@@ -43288,6 +44562,13 @@
         "number": "plural"
       },
       {
+        "form": "condecorar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "condecorardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -43307,6 +44588,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "condecorar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "condecorássemos",
@@ -44438,6 +45726,13 @@
         "number": "plural"
       },
       {
+        "form": "condenar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "condenardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -44457,6 +45752,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "condenar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "condenado",
@@ -44471,6 +45773,13 @@
         "number": "plural"
       },
       {
+        "form": "condenar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "condenardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -44490,6 +45799,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "condenar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "condenássemos",
@@ -45237,6 +46553,13 @@
         "number": "plural"
       },
       {
+        "form": "condensar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "condensardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -45256,6 +46579,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "condensar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "condensado",
@@ -45270,6 +46600,13 @@
         "number": "plural"
       },
       {
+        "form": "condensar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "condensardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -45289,6 +46626,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "condensar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "condensássemos",
@@ -46126,6 +47470,13 @@
         "number": "plural"
       },
       {
+        "form": "condescender",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "condescenderdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -46145,6 +47496,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "condescender",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "condescendido",
@@ -46159,6 +47517,13 @@
         "number": "plural"
       },
       {
+        "form": "condescender",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "condescenderdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -46178,6 +47543,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "condescender",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "condescendêssemos",
@@ -47458,6 +48830,13 @@
         "number": "plural"
       },
       {
+        "form": "condicionar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "condicionardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -47477,6 +48856,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "condicionar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "condicionado",
@@ -47491,6 +48877,13 @@
         "number": "plural"
       },
       {
+        "form": "condicionar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "condicionardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -47510,6 +48903,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "condicionar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "condicionássemos",
@@ -48172,6 +49572,13 @@
         "number": "plural"
       },
       {
+        "form": "condimentar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "condimentardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -48191,6 +49598,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "condimentar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "condimentado",
@@ -48205,6 +49619,13 @@
         "number": "plural"
       },
       {
+        "form": "condimentar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "condimentardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -48224,6 +49645,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "condimentar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "condimentássemos",
@@ -48861,6 +50289,13 @@
         "number": "plural"
       },
       {
+        "form": "condizer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "condizerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -48880,6 +50315,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "condizer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "condizido",
@@ -49620,6 +51062,13 @@
         "number": "plural"
       },
       {
+        "form": "condoer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "condoerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -49639,6 +51088,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "condoer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "condoído",
@@ -49653,6 +51109,13 @@
         "number": "plural"
       },
       {
+        "form": "condoer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "condoerdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -49672,6 +51135,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "condoer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "condoêssemos",
@@ -50611,6 +52081,13 @@
         "number": "plural"
       },
       {
+        "form": "condutar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "condutardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -50630,6 +52107,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "condutar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "condutado",
@@ -50644,6 +52128,13 @@
         "number": "plural"
       },
       {
+        "form": "condutar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "condutardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -50663,6 +52154,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "condutar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "condutássemos",
@@ -51707,6 +53205,13 @@
         "number": "plural"
       },
       {
+        "form": "conduzir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "conduzirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -51726,6 +53231,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "conduzir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "conduzido",
@@ -51740,6 +53252,13 @@
         "number": "plural"
       },
       {
+        "form": "conduzir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "conduzirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -51759,6 +53278,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "conduzir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "conduzíssemos",
@@ -52784,6 +54310,13 @@
         "number": "plural"
       },
       {
+        "form": "conectar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "conectardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -52803,6 +54336,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "conectar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "conectado",
@@ -52817,6 +54357,13 @@
         "number": "plural"
       },
       {
+        "form": "conectar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "conectardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -52836,6 +54383,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "conectar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "conectássemos",
@@ -54300,6 +55854,13 @@
         "number": "plural"
       },
       {
+        "form": "confecionar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "confecionardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -54319,6 +55880,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "confecionar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "confecionado",
@@ -54333,6 +55901,13 @@
         "number": "plural"
       },
       {
+        "form": "confecionar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "confecionardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -54352,6 +55927,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "confecionar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "confecionássemos",
@@ -54816,6 +56398,13 @@
         "number": "plural"
       },
       {
+        "form": "confederar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "confederardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -54835,6 +56424,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "confederar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "confederado",
@@ -54849,6 +56445,13 @@
         "number": "plural"
       },
       {
+        "form": "confederar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "confederardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -54868,6 +56471,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "confederar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "confederássemos",
@@ -55584,6 +57194,13 @@
         "number": "plural"
       },
       {
+        "form": "confeitar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "confeitardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -55603,6 +57220,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "confeitar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "confeitado",
@@ -55617,6 +57241,13 @@
         "number": "plural"
       },
       {
+        "form": "confeitar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "confeitardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -55636,6 +57267,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "confeitar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "confeitássemos",
@@ -56606,6 +58244,13 @@
         "number": "plural"
       },
       {
+        "form": "conferenciar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "conferenciardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -56625,6 +58270,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "conferenciar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "conferenciado",
@@ -56639,6 +58291,13 @@
         "number": "plural"
       },
       {
+        "form": "conferenciar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "conferenciardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -56658,6 +58317,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "conferenciar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "conferenciássemos",
@@ -57447,6 +59113,13 @@
         "number": "plural"
       },
       {
+        "form": "conferir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "conferirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -57466,6 +59139,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "conferir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "conferido",
@@ -57480,6 +59160,13 @@
         "number": "plural"
       },
       {
+        "form": "conferir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "conferirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -57499,6 +59186,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "conferir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "conferíssemos",
@@ -58365,6 +60059,13 @@
         "number": "plural"
       },
       {
+        "form": "confessar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "confessardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -58384,6 +60085,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "confessar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "confessado",
@@ -58398,6 +60106,13 @@
         "number": "plural"
       },
       {
+        "form": "confessar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "confessardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -58417,6 +60132,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "confessar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "confessássemos",
@@ -59791,6 +61513,13 @@
         "number": "plural"
       },
       {
+        "form": "confiar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "confiardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -59810,6 +61539,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "confiar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "confiado",
@@ -59824,6 +61560,13 @@
         "number": "plural"
       },
       {
+        "form": "confiar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "confiardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -59843,6 +61586,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "confiar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "confiássemos",
@@ -60522,6 +62272,13 @@
         "number": "plural"
       },
       {
+        "form": "confidenciar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "confidenciardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -60541,6 +62298,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "confidenciar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "confidenciado",
@@ -60555,6 +62319,13 @@
         "number": "plural"
       },
       {
+        "form": "confidenciar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "confidenciardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -60574,6 +62345,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "confidenciar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "confidenciássemos",
@@ -61383,6 +63161,13 @@
         "number": "plural"
       },
       {
+        "form": "configurar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "configurardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -61402,6 +63187,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "configurar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "configurado",
@@ -61416,6 +63208,13 @@
         "number": "plural"
       },
       {
+        "form": "configurar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "configurardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -61435,6 +63234,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "configurar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "configurássemos",
@@ -62545,6 +64351,13 @@
         "number": "plural"
       },
       {
+        "form": "confinar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "confinardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -62564,6 +64377,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "confinar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "confinado",
@@ -62578,6 +64398,13 @@
         "number": "plural"
       },
       {
+        "form": "confinar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "confinardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -62597,6 +64424,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "confinar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "confinássemos",
@@ -63398,6 +65232,13 @@
         "number": "plural"
       },
       {
+        "form": "confirmar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "confirmardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -63417,6 +65258,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "confirmar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "confirmado",
@@ -63431,6 +65279,13 @@
         "number": "plural"
       },
       {
+        "form": "confirmar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "confirmardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -63450,6 +65305,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "confirmar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "confirmássemos",

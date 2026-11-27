@@ -532,6 +532,13 @@
         "number": "plural"
       },
       {
+        "form": "sobpor",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobpordes",
         "mood": "infinitive",
         "tense": "personal",
@@ -553,6 +560,13 @@
         "number": "plural"
       },
       {
+        "form": "sobpor",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
+      },
+      {
         "form": "sobposto",
         "mood": "participle",
         "tense": "past"
@@ -563,6 +577,13 @@
         "tense": "future",
         "person": "first",
         "number": "plural"
+      },
+      {
+        "form": "sobpuser",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
       },
       {
         "form": "sobpuserdes",
@@ -584,6 +605,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobpuser",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobpuséssemos",
@@ -1156,6 +1184,13 @@
         "number": "plural"
       },
       {
+        "form": "sobradar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobradardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -1175,6 +1210,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobradar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobradado",
@@ -1189,6 +1231,13 @@
         "number": "plural"
       },
       {
+        "form": "sobradar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobradardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -1208,6 +1257,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobradar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobradássemos",
@@ -1911,6 +1967,13 @@
         "number": "plural"
       },
       {
+        "form": "sobrancear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobranceardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -1930,6 +1993,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobrancear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobranceado",
@@ -1944,6 +2014,13 @@
         "number": "plural"
       },
       {
+        "form": "sobrancear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobranceardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -1963,6 +2040,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobrancear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobranceássemos",
@@ -2795,6 +2879,13 @@
         "number": "plural"
       },
       {
+        "form": "sobrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobrardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -2814,6 +2905,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobrado",
@@ -2828,6 +2926,13 @@
         "number": "plural"
       },
       {
+        "form": "sobrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobrardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -2847,6 +2952,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobrássemos",
@@ -3359,6 +3471,13 @@
         "number": "plural"
       },
       {
+        "form": "sobraçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobraçardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -3378,6 +3497,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobraçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobraçado",
@@ -3392,6 +3518,13 @@
         "number": "plural"
       },
       {
+        "form": "sobraçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobraçardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -3411,6 +3544,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobraçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobraçássemos",
@@ -3913,6 +4053,13 @@
         "number": "plural"
       },
       {
+        "form": "sobre-excitar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobre-excitardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -3932,6 +4079,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobre-excitar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobre-excitado",
@@ -3946,6 +4100,13 @@
         "number": "plural"
       },
       {
+        "form": "sobre-excitar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobre-excitardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -3965,6 +4126,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobre-excitar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobre-excitássemos",
@@ -4429,6 +4597,13 @@
         "number": "plural"
       },
       {
+        "form": "sobre-humanizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobre-humanizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -4448,6 +4623,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobre-humanizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobre-humanizado",
@@ -4462,6 +4644,13 @@
         "number": "plural"
       },
       {
+        "form": "sobre-humanizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobre-humanizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -4481,6 +4670,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobre-humanizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobre-humanizássemos",
@@ -5312,6 +5508,13 @@
         "number": "plural"
       },
       {
+        "form": "sobrealimentar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobrealimentardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -5331,6 +5534,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobrealimentar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobrealimentado",
@@ -5345,6 +5555,13 @@
         "number": "plural"
       },
       {
+        "form": "sobrealimentar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobrealimentardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -5364,6 +5581,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobrealimentar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobrealimentássemos",
@@ -5843,6 +6067,13 @@
         "number": "plural"
       },
       {
+        "form": "sobreaquecer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobreaquecerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -5862,6 +6093,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobreaquecer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobreaquecido",
@@ -5876,6 +6114,13 @@
         "number": "plural"
       },
       {
+        "form": "sobreaquecer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobreaquecerdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -5895,6 +6140,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobreaquecer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobreaquecêssemos",
@@ -6363,6 +6615,13 @@
         "number": "plural"
       },
       {
+        "form": "sobreavisar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobreavisardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -6382,6 +6641,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobreavisar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobreavisado",
@@ -6396,6 +6662,13 @@
         "number": "plural"
       },
       {
+        "form": "sobreavisar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobreavisardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -6415,6 +6688,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobreavisar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobreavisássemos",
@@ -7307,6 +7587,13 @@
         "number": "plural"
       },
       {
+        "form": "sobrecarregar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobrecarregardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -7326,6 +7613,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobrecarregar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobrecarregado",
@@ -7340,6 +7634,13 @@
         "number": "plural"
       },
       {
+        "form": "sobrecarregar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobrecarregardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -7359,6 +7660,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobrecarregar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobrecarregássemos",
@@ -7837,6 +8145,13 @@
         "number": "plural"
       },
       {
+        "form": "sobreexpor",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobreexpordes",
         "mood": "infinitive",
         "tense": "personal",
@@ -7858,6 +8173,13 @@
         "number": "plural"
       },
       {
+        "form": "sobreexpor",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
+      },
+      {
         "form": "sobreexposto",
         "mood": "participle",
         "tense": "past"
@@ -7868,6 +8190,13 @@
         "tense": "future",
         "person": "first",
         "number": "plural"
+      },
+      {
+        "form": "sobreexpuser",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
       },
       {
         "form": "sobreexpuserdes",
@@ -7889,6 +8218,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobreexpuser",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobreexpuséssemos",
@@ -8452,6 +8788,13 @@
         "number": "plural"
       },
       {
+        "form": "sobreirritar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobreirritardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -8471,6 +8814,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobreirritar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobreirritado",
@@ -8485,6 +8835,13 @@
         "number": "plural"
       },
       {
+        "form": "sobreirritar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobreirritardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -8504,6 +8861,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobreirritar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobreirritássemos",
@@ -9077,6 +9441,13 @@
         "number": "plural"
       },
       {
+        "form": "sobrelevar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobrelevardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -9096,6 +9467,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobrelevar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobrelevado",
@@ -9110,6 +9488,13 @@
         "number": "plural"
       },
       {
+        "form": "sobrelevar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobrelevardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -9129,6 +9514,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobrelevar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobrelevássemos",
@@ -9587,6 +9979,13 @@
         "number": "plural"
       },
       {
+        "form": "sobreluzir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobreluzirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -9606,6 +10005,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobreluzir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobreluzido",
@@ -9620,6 +10026,13 @@
         "number": "plural"
       },
       {
+        "form": "sobreluzir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobreluzirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -9639,6 +10052,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobreluzir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobreluzíssemos",
@@ -10503,6 +10923,13 @@
         "number": "plural"
       },
       {
+        "form": "sobrenaturalizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobrenaturalizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -10522,6 +10949,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobrenaturalizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobrenaturalizado",
@@ -10536,6 +10970,13 @@
         "number": "plural"
       },
       {
+        "form": "sobrenaturalizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobrenaturalizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -10555,6 +10996,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobrenaturalizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobrenaturalizássemos",
@@ -11105,6 +11553,13 @@
         "number": "plural"
       },
       {
+        "form": "sobrenomear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobrenomeardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -11124,6 +11579,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobrenomear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobrenomeado",
@@ -11138,6 +11600,13 @@
         "number": "plural"
       },
       {
+        "form": "sobrenomear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobrenomeardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -11157,6 +11626,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobrenomear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobrenomeássemos",
@@ -11627,6 +12103,13 @@
         "number": "plural"
       },
       {
+        "form": "sobreolhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobreolhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -11646,6 +12129,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobreolhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobreolhado",
@@ -11660,6 +12150,13 @@
         "number": "plural"
       },
       {
+        "form": "sobreolhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobreolhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -11679,6 +12176,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobreolhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobreolhássemos",
@@ -12137,6 +12641,13 @@
         "number": "plural"
       },
       {
+        "form": "sobrepensar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobrepensardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -12156,6 +12667,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobrepensar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobrepensado",
@@ -12170,6 +12688,13 @@
         "number": "plural"
       },
       {
+        "form": "sobrepensar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobrepensardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -12189,6 +12714,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobrepensar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobrepensássemos",
@@ -12653,6 +13185,13 @@
         "number": "plural"
       },
       {
+        "form": "sobrepesar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobrepesardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -12672,6 +13211,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobrepesar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobrepesado",
@@ -12686,6 +13232,13 @@
         "number": "plural"
       },
       {
+        "form": "sobrepesar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobrepesardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -12705,6 +13258,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobrepesar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobrepesássemos",
@@ -13281,6 +13841,13 @@
         "number": "plural"
       },
       {
+        "form": "sobrepor",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobrepordes",
         "mood": "infinitive",
         "tense": "personal",
@@ -13302,6 +13869,13 @@
         "number": "plural"
       },
       {
+        "form": "sobrepor",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
+      },
+      {
         "form": "sobreposto",
         "mood": "participle",
         "tense": "past"
@@ -13312,6 +13886,13 @@
         "tense": "future",
         "person": "first",
         "number": "plural"
+      },
+      {
+        "form": "sobrepuser",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
       },
       {
         "form": "sobrepuserdes",
@@ -13333,6 +13914,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobrepuser",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobrepuséssemos",
@@ -14070,6 +14658,13 @@
         "number": "plural"
       },
       {
+        "form": "sobrepovoar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobrepovoardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -14089,6 +14684,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobrepovoar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobrepovoado",
@@ -14103,6 +14705,13 @@
         "number": "plural"
       },
       {
+        "form": "sobrepovoar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobrepovoardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -14122,6 +14731,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobrepovoar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobrepovoássemos",
@@ -14728,6 +15344,13 @@
         "number": "plural"
       },
       {
+        "form": "sobrepujar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobrepujardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -14747,6 +15370,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobrepujar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobrepujado",
@@ -14761,6 +15391,13 @@
         "number": "plural"
       },
       {
+        "form": "sobrepujar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobrepujardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -14780,6 +15417,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobrepujar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobrepujássemos",
@@ -15237,6 +15881,13 @@
         "number": "plural"
       },
       {
+        "form": "sobrescrever",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobrescreverdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -15256,6 +15907,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobrescrever",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobrescrevido",
@@ -15270,6 +15928,13 @@
         "number": "plural"
       },
       {
+        "form": "sobrescrever",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobrescreverdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -15289,6 +15954,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobrescrever",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobrescrevêssemos",
@@ -15871,6 +16543,13 @@
         "number": "plural"
       },
       {
+        "form": "sobressair",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobressairdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -15890,6 +16569,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobressair",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobressaído",
@@ -15904,6 +16590,13 @@
         "number": "plural"
       },
       {
+        "form": "sobressair",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobressairdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -15923,6 +16616,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobressair",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobressaíssemos",
@@ -16981,6 +17681,13 @@
         "number": "plural"
       },
       {
+        "form": "sobressaltar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobressaltardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -17000,6 +17707,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobressaltar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobressaltado",
@@ -17014,6 +17728,13 @@
         "number": "plural"
       },
       {
+        "form": "sobressaltar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobressaltardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -17033,6 +17754,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobressaltar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobressaltássemos",
@@ -17642,6 +18370,13 @@
         "number": "plural"
       },
       {
+        "form": "sobressaturar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobressaturardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -17661,6 +18396,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobressaturar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobressaturado",
@@ -17675,6 +18417,13 @@
         "number": "plural"
       },
       {
+        "form": "sobressaturar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobressaturardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -17694,6 +18443,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobressaturar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobressaturássemos",
@@ -18288,6 +19044,13 @@
         "number": "plural"
       },
       {
+        "form": "sobrestar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobrestardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -18307,6 +19070,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobrestar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobrestado",
@@ -18321,6 +19091,13 @@
         "number": "plural"
       },
       {
+        "form": "sobrestar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobrestardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -18340,6 +19117,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobrestar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobrestássemos",
@@ -18804,6 +19588,13 @@
         "number": "plural"
       },
       {
+        "form": "sobrestimar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobrestimardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -18823,6 +19614,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobrestimar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobrestimado",
@@ -18837,6 +19635,13 @@
         "number": "plural"
       },
       {
+        "form": "sobrestimar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobrestimardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -18856,6 +19661,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobrestimar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobrestimássemos",
@@ -19591,6 +20403,13 @@
         "number": "plural"
       },
       {
+        "form": "sobrevalorizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobrevalorizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -19610,6 +20429,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobrevalorizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobrevalorizado",
@@ -19624,6 +20450,13 @@
         "number": "plural"
       },
       {
+        "form": "sobrevalorizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobrevalorizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -19643,6 +20476,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobrevalorizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobrevalorizássemos",
@@ -20315,6 +21155,13 @@
         "number": "plural"
       },
       {
+        "form": "sobrevir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobrevirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -20336,6 +21183,13 @@
         "number": "plural"
       },
       {
+        "form": "sobrevir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
+      },
+      {
         "form": "sobrevindo",
         "mood": "participle",
         "tense": "past"
@@ -20346,6 +21200,13 @@
         "tense": "future",
         "person": "first",
         "number": "plural"
+      },
+      {
+        "form": "sobrevier",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
       },
       {
         "form": "sobrevierdes",
@@ -20367,6 +21228,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobrevier",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobreviéssemos",
@@ -20969,6 +21837,13 @@
         "number": "plural"
       },
       {
+        "form": "sobreviver",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobreviverdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -20988,6 +21863,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobreviver",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobrevivido",
@@ -21002,6 +21884,13 @@
         "number": "plural"
       },
       {
+        "form": "sobreviver",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobreviverdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -21021,6 +21910,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobreviver",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobrevivêssemos",
@@ -21583,6 +22479,13 @@
         "number": "plural"
       },
       {
+        "form": "sobrevoar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobrevoardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -21602,6 +22505,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobrevoar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobrevoado",
@@ -21616,6 +22526,13 @@
         "number": "plural"
       },
       {
+        "form": "sobrevoar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sobrevoardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -21635,6 +22552,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sobrevoar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sobrevoássemos",
@@ -23077,6 +24001,13 @@
         "number": "plural"
       },
       {
+        "form": "socar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "socardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -23096,6 +24027,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "socar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "socado",
@@ -23110,6 +24048,13 @@
         "number": "plural"
       },
       {
+        "form": "socar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "socardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -23129,6 +24074,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "socar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "socássemos",
@@ -23680,6 +24632,13 @@
         "number": "plural"
       },
       {
+        "form": "sociabilizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sociabilizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -23699,6 +24658,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sociabilizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sociabilizado",
@@ -23713,6 +24679,13 @@
         "number": "plural"
       },
       {
+        "form": "sociabilizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sociabilizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -23732,6 +24705,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sociabilizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sociabilizássemos",
@@ -24715,6 +25695,13 @@
         "number": "plural"
       },
       {
+        "form": "socializar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "socializardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -24734,6 +25721,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "socializar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "socializado",
@@ -24748,6 +25742,13 @@
         "number": "plural"
       },
       {
+        "form": "socializar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "socializardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -24767,6 +25768,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "socializar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "socializássemos",
@@ -26065,6 +27073,13 @@
         "number": "plural"
       },
       {
+        "form": "socorrer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "socorrerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -26084,6 +27099,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "socorrer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "socorrido",
@@ -26098,6 +27120,13 @@
         "number": "plural"
       },
       {
+        "form": "socorrer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "socorrerdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -26117,6 +27146,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "socorrer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "socorrêssemos",
@@ -27182,6 +28218,13 @@
         "number": "plural"
       },
       {
+        "form": "sodomizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sodomizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -27201,6 +28244,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sodomizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sodomizado",
@@ -27215,6 +28265,13 @@
         "number": "plural"
       },
       {
+        "form": "sodomizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sodomizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -27234,6 +28291,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sodomizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sodomizássemos",
@@ -27695,6 +28759,13 @@
         "number": "plural"
       },
       {
+        "form": "soer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "soerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -27714,6 +28785,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "soer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "soído",
@@ -27728,6 +28806,13 @@
         "number": "plural"
       },
       {
+        "form": "soer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "soerdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -27747,6 +28832,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "soer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "soêssemos",
@@ -28416,6 +29508,13 @@
         "number": "plural"
       },
       {
+        "form": "sofismar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sofismardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -28435,6 +29534,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sofismar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sofismado",
@@ -28449,6 +29555,13 @@
         "number": "plural"
       },
       {
+        "form": "sofismar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sofismardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -28468,6 +29581,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sofismar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sofismássemos",
@@ -29132,6 +30252,13 @@
         "number": "plural"
       },
       {
+        "form": "sofisticar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sofisticardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -29151,6 +30278,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sofisticar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sofisticado",
@@ -29165,6 +30299,13 @@
         "number": "plural"
       },
       {
+        "form": "sofisticar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sofisticardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -29184,6 +30325,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sofisticar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sofisticássemos",
@@ -29815,6 +30963,13 @@
         "number": "plural"
       },
       {
+        "form": "sofrear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sofreardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -29834,6 +30989,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sofrear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sofreado",
@@ -29848,6 +31010,13 @@
         "number": "plural"
       },
       {
+        "form": "sofrear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sofreardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -29867,6 +31036,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sofrear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sofreássemos",
@@ -30588,6 +31764,13 @@
         "number": "plural"
       },
       {
+        "form": "sofrer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sofrerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -30607,6 +31790,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sofrer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sofrido",
@@ -30621,6 +31811,13 @@
         "number": "plural"
       },
       {
+        "form": "sofrer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sofrerdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -30640,6 +31837,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sofrer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sofrêssemos",
@@ -32419,6 +33623,13 @@
         "number": "plural"
       },
       {
+        "form": "solar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "solardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -32438,6 +33649,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "solar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "solado",
@@ -32452,6 +33670,13 @@
         "number": "plural"
       },
       {
+        "form": "solar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "solardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -32471,6 +33696,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "solar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "solássemos",
@@ -32929,6 +34161,13 @@
         "number": "plural"
       },
       {
+        "form": "solavancar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "solavancardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -32948,6 +34187,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "solavancar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "solavancado",
@@ -32962,6 +34208,13 @@
         "number": "plural"
       },
       {
+        "form": "solavancar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "solavancardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -32981,6 +34234,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "solavancar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "solavancássemos",
@@ -33933,6 +35193,13 @@
         "number": "plural"
       },
       {
+        "form": "soldar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "soldardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -33952,6 +35219,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "soldar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "soldado",
@@ -33966,6 +35240,13 @@
         "number": "plural"
       },
       {
+        "form": "soldar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "soldardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -33985,6 +35266,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "soldar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "soldássemos",
@@ -34901,6 +36189,13 @@
         "number": "plural"
       },
       {
+        "form": "solenizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "solenizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -34920,6 +36215,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "solenizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "solenizado",
@@ -34934,6 +36236,13 @@
         "number": "plural"
       },
       {
+        "form": "solenizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "solenizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -34953,6 +36262,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "solenizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "solenizássemos",
@@ -35718,6 +37034,13 @@
         "number": "plural"
       },
       {
+        "form": "soletrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "soletrardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -35737,6 +37060,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "soletrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "soletrado",
@@ -35751,6 +37081,13 @@
         "number": "plural"
       },
       {
+        "form": "soletrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "soletrardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -35770,6 +37107,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "soletrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "soletrássemos",
@@ -36301,6 +37645,13 @@
         "number": "plural"
       },
       {
+        "form": "solfejar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "solfejardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -36320,6 +37671,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "solfejar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "solfejado",
@@ -36334,6 +37692,13 @@
         "number": "plural"
       },
       {
+        "form": "solfejar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "solfejardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -36353,6 +37718,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "solfejar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "solfejássemos",
@@ -37006,6 +38378,13 @@
         "number": "plural"
       },
       {
+        "form": "solhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "solhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -37025,6 +38404,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "solhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "solhado",
@@ -37039,6 +38425,13 @@
         "number": "plural"
       },
       {
+        "form": "solhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "solhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -37058,6 +38451,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "solhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "solhássemos",
@@ -37677,6 +39077,13 @@
         "number": "plural"
       },
       {
+        "form": "solicitar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "solicitardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -37696,6 +39103,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "solicitar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "solicitado",
@@ -37710,6 +39124,13 @@
         "number": "plural"
       },
       {
+        "form": "solicitar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "solicitardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -37729,6 +39150,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "solicitar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "solicitássemos",
@@ -38384,6 +39812,13 @@
         "number": "plural"
       },
       {
+        "form": "solidar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "solidardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -38403,6 +39838,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "solidar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "solidado",
@@ -38417,6 +39859,13 @@
         "number": "plural"
       },
       {
+        "form": "solidar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "solidardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -38436,6 +39885,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "solidar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "solidássemos",
@@ -39002,6 +40458,13 @@
         "number": "plural"
       },
       {
+        "form": "solidarizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "solidarizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -39021,6 +40484,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "solidarizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "solidarizado",
@@ -39035,6 +40505,13 @@
         "number": "plural"
       },
       {
+        "form": "solidarizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "solidarizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -39054,6 +40531,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "solidarizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "solidarizássemos",
@@ -39873,6 +41357,13 @@
         "number": "plural"
       },
       {
+        "form": "solidificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "solidificardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -39892,6 +41383,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "solidificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "solidificado",
@@ -39906,6 +41404,13 @@
         "number": "plural"
       },
       {
+        "form": "solidificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "solidificardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -39925,6 +41430,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "solidificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "solidificássemos",
@@ -41362,6 +42874,13 @@
         "number": "plural"
       },
       {
+        "form": "soltar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "soltardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -41381,6 +42900,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "soltar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "soltado",
@@ -41395,6 +42921,13 @@
         "number": "plural"
       },
       {
+        "form": "soltar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "soltardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -41414,6 +42947,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "soltar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "soltássemos",
@@ -42708,6 +44248,13 @@
         "number": "plural"
       },
       {
+        "form": "solubilizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "solubilizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -42727,6 +44274,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "solubilizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "solubilizado",
@@ -42741,6 +44295,13 @@
         "number": "plural"
       },
       {
+        "form": "solubilizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "solubilizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -42760,6 +44321,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "solubilizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "solubilizássemos",
@@ -43359,6 +44927,13 @@
         "number": "plural"
       },
       {
+        "form": "solucionar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "solucionardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -43378,6 +44953,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "solucionar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "solucionado",
@@ -43392,6 +44974,13 @@
         "number": "plural"
       },
       {
+        "form": "solucionar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "solucionardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -43411,6 +45000,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "solucionar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "solucionássemos",
@@ -44103,6 +45699,13 @@
         "number": "plural"
       },
       {
+        "form": "soluçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "soluçardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -44122,6 +45725,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "soluçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "soluçado",
@@ -44136,6 +45746,13 @@
         "number": "plural"
       },
       {
+        "form": "soluçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "soluçardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -44155,6 +45772,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "soluçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "soluçássemos",
@@ -45037,6 +46661,13 @@
         "number": "plural"
       },
       {
+        "form": "solver",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "solverdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -45056,6 +46687,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "solver",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "solvido",
@@ -45070,6 +46708,13 @@
         "number": "plural"
       },
       {
+        "form": "solver",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "solverdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -45089,6 +46734,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "solver",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "solvêssemos",
@@ -46486,6 +48138,13 @@
         "number": "plural"
       },
       {
+        "form": "somar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "somardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -46505,6 +48164,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "somar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "somado",
@@ -46519,6 +48185,13 @@
         "number": "plural"
       },
       {
+        "form": "somar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "somardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -46538,6 +48211,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "somar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "somássemos",
@@ -47417,6 +49097,13 @@
         "number": "plural"
       },
       {
+        "form": "sombrear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sombreardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -47436,6 +49123,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sombrear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sombreado",
@@ -47450,6 +49144,13 @@
         "number": "plural"
       },
       {
+        "form": "sombrear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sombreardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -47469,6 +49170,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sombrear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sombreássemos",
@@ -48733,6 +50441,13 @@
         "number": "plural"
       },
       {
+        "form": "sonambular",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sonambulardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -48752,6 +50467,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sonambular",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sonambulado",
@@ -48766,6 +50488,13 @@
         "number": "plural"
       },
       {
+        "form": "sonambular",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sonambulardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -48785,6 +50514,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sonambular",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sonambulássemos",
@@ -49717,6 +51453,13 @@
         "number": "plural"
       },
       {
+        "form": "sondar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sondardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -49736,6 +51479,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sondar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sondado",
@@ -49750,6 +51500,13 @@
         "number": "plural"
       },
       {
+        "form": "sondar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sondardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -49769,6 +51526,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sondar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sondássemos",
@@ -50586,6 +52350,13 @@
         "number": "plural"
       },
       {
+        "form": "sonegar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sonegardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -50605,6 +52376,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sonegar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sonegado",
@@ -50619,6 +52397,13 @@
         "number": "plural"
       },
       {
+        "form": "sonegar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sonegardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -50638,6 +52423,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sonegar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sonegássemos",
@@ -51171,6 +52963,13 @@
         "number": "plural"
       },
       {
+        "form": "sonetar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sonetardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -51190,6 +52989,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sonetar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sonetado",
@@ -51204,6 +53010,13 @@
         "number": "plural"
       },
       {
+        "form": "sonetar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sonetardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -51223,6 +53036,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sonetar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sonetássemos",
@@ -52235,6 +54055,13 @@
         "number": "plural"
       },
       {
+        "form": "sonhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sonhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -52254,6 +54081,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sonhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sonhado",
@@ -52268,6 +54102,13 @@
         "number": "plural"
       },
       {
+        "form": "sonhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sonhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -52287,6 +54128,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sonhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sonhássemos",
@@ -53691,6 +55539,13 @@
         "number": "plural"
       },
       {
+        "form": "sonorizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sonorizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -53710,6 +55565,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sonorizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sonorizado",
@@ -53724,6 +55586,13 @@
         "number": "plural"
       },
       {
+        "form": "sonorizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sonorizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -53743,6 +55612,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sonorizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sonorizássemos",
@@ -55219,6 +57095,13 @@
         "number": "plural"
       },
       {
+        "form": "soprar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "soprardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -55238,6 +57121,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "soprar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "soprado",
@@ -55252,6 +57142,13 @@
         "number": "plural"
       },
       {
+        "form": "soprar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "soprardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -55271,6 +57168,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "soprar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "soprássemos",
@@ -56301,6 +58205,13 @@
         "number": "plural"
       },
       {
+        "form": "sornar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sornardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -56320,6 +58231,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sornar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sornado",
@@ -56334,6 +58252,13 @@
         "number": "plural"
       },
       {
+        "form": "sornar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sornardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -56353,6 +58278,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sornar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sornássemos",
@@ -57139,6 +59071,13 @@
         "number": "plural"
       },
       {
+        "form": "sorrir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sorrirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -57158,6 +59097,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sorrir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sorrido",
@@ -57172,6 +59118,13 @@
         "number": "plural"
       },
       {
+        "form": "sorrir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sorrirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -57191,6 +59144,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sorrir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sorríssemos",
@@ -58079,6 +60039,13 @@
         "number": "plural"
       },
       {
+        "form": "sortear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sorteardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -58098,6 +60065,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sortear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sorteado",
@@ -58112,6 +60086,13 @@
         "number": "plural"
       },
       {
+        "form": "sortear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sorteardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -58131,6 +60112,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sortear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sorteássemos",
@@ -58935,6 +60923,13 @@
         "number": "plural"
       },
       {
+        "form": "sortir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sortirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -58954,6 +60949,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sortir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sortido",
@@ -58968,6 +60970,13 @@
         "number": "plural"
       },
       {
+        "form": "sortir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sortirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -58987,6 +60996,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sortir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sortíssemos",
@@ -59926,6 +61942,13 @@
         "number": "plural"
       },
       {
+        "form": "sorver",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sorverdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -59945,6 +61968,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sorver",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sorvido",
@@ -59959,6 +61989,13 @@
         "number": "plural"
       },
       {
+        "form": "sorver",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sorverdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -59978,6 +62015,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sorver",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sorvêssemos",
@@ -61025,6 +63069,13 @@
         "number": "plural"
       },
       {
+        "form": "sossegar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sossegardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -61044,6 +63095,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sossegar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sossegado",
@@ -61058,6 +63116,13 @@
         "number": "plural"
       },
       {
+        "form": "sossegar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sossegardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -61077,6 +63142,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sossegar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sossegássemos",
@@ -61820,6 +63892,13 @@
         "number": "plural"
       },
       {
+        "form": "sotaquear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sotaqueardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -61839,6 +63918,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sotaquear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sotaqueado",
@@ -61853,6 +63939,13 @@
         "number": "plural"
       },
       {
+        "form": "sotaquear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sotaqueardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -61872,6 +63965,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sotaquear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sotaqueássemos",
@@ -62600,6 +64700,13 @@
         "number": "plural"
       },
       {
+        "form": "soterrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "soterrardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -62619,6 +64726,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "soterrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "soterrado",
@@ -62633,6 +64747,13 @@
         "number": "plural"
       },
       {
+        "form": "soterrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "soterrardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -62652,6 +64773,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "soterrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "soterrássemos",
@@ -63140,6 +65268,13 @@
         "number": "plural"
       },
       {
+        "form": "sotopor",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sotopordes",
         "mood": "infinitive",
         "tense": "personal",
@@ -63161,6 +65296,13 @@
         "number": "plural"
       },
       {
+        "form": "sotopor",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
+      },
+      {
         "form": "sotoposto",
         "mood": "participle",
         "tense": "past"
@@ -63171,6 +65313,13 @@
         "tense": "future",
         "person": "first",
         "number": "plural"
+      },
+      {
+        "form": "sotopuser",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
       },
       {
         "form": "sotopuserdes",
@@ -63192,6 +65341,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sotopuser",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sotopuséssemos",
@@ -63870,6 +66026,13 @@
         "number": "plural"
       },
       {
+        "form": "soutar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "soutardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -63889,6 +66052,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "soutar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "soutado",
@@ -63903,6 +66073,13 @@
         "number": "plural"
       },
       {
+        "form": "soutar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "soutardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -63922,6 +66099,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "soutar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "soutássemos",
@@ -64782,6 +66966,13 @@
         "number": "plural"
       },
       {
+        "form": "sovar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sovardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -64801,6 +66992,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sovar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sovado",
@@ -64815,6 +67013,13 @@
         "number": "plural"
       },
       {
+        "form": "sovar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sovardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -64834,6 +67039,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sovar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sovássemos",
@@ -65456,6 +67668,13 @@
         "number": "plural"
       },
       {
+        "form": "sovinar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sovinardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -65475,6 +67694,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sovinar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sovinado",
@@ -65489,6 +67715,13 @@
         "number": "plural"
       },
       {
+        "form": "sovinar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "sovinardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -65508,6 +67741,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "sovinar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "sovinássemos",
@@ -66216,6 +68456,13 @@
         "number": "plural"
       },
       {
+        "form": "soçobrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "soçobrardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -66235,6 +68482,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "soçobrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "soçobrado",
@@ -66249,6 +68503,13 @@
         "number": "plural"
       },
       {
+        "form": "soçobrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "soçobrardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -66268,6 +68529,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "soçobrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "soçobrássemos",
@@ -67068,6 +69336,13 @@
         "number": "plural"
       },
       {
+        "form": "stalkear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "stalkeardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -67087,6 +69362,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "stalkear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "stalkeado",
@@ -67101,6 +69383,13 @@
         "number": "plural"
       },
       {
+        "form": "stalkear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "stalkeardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -67120,6 +69409,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "stalkear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "stalkeássemos",
@@ -67876,6 +70172,13 @@
         "number": "plural"
       },
       {
+        "form": "stressar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "stressardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -67895,6 +70198,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "stressar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "stressado",
@@ -67909,6 +70219,13 @@
         "number": "plural"
       },
       {
+        "form": "stressar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "stressardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -67928,6 +70245,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "stressar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "stressássemos",
@@ -69057,6 +71381,13 @@
         "number": "plural"
       },
       {
+        "form": "suar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "suardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -69076,6 +71407,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "suar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "suado",
@@ -69090,6 +71428,13 @@
         "number": "plural"
       },
       {
+        "form": "suar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "suardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -69109,6 +71454,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "suar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "suássemos",

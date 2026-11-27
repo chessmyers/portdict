@@ -376,6 +376,13 @@
         "number": "plural"
       },
       {
+        "form": "castanholar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "castanholardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -395,6 +402,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "castanholar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "castanholado",
@@ -409,6 +423,13 @@
         "number": "plural"
       },
       {
+        "form": "castanholar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "castanholardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -428,6 +449,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "castanholar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "castanholássemos",
@@ -1277,6 +1305,13 @@
         "number": "plural"
       },
       {
+        "form": "castelhanizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "castelhanizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -1296,6 +1331,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "castelhanizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "castelhanizado",
@@ -1310,6 +1352,13 @@
         "number": "plural"
       },
       {
+        "form": "castelhanizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "castelhanizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -1329,6 +1378,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "castelhanizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "castelhanizássemos",
@@ -2188,6 +2244,13 @@
         "number": "plural"
       },
       {
+        "form": "castificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "castificardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -2207,6 +2270,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "castificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "castificado",
@@ -2221,6 +2291,13 @@
         "number": "plural"
       },
       {
+        "form": "castificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "castificardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -2240,6 +2317,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "castificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "castificássemos",
@@ -2951,6 +3035,13 @@
         "number": "plural"
       },
       {
+        "form": "castigar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "castigardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -2970,6 +3061,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "castigar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "castigado",
@@ -2984,6 +3082,13 @@
         "number": "plural"
       },
       {
+        "form": "castigar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "castigardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -3003,6 +3108,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "castigar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "castigássemos",
@@ -3642,6 +3754,13 @@
         "number": "plural"
       },
       {
+        "form": "castiçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "castiçardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -3661,6 +3780,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "castiçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "castiçado",
@@ -3675,6 +3801,13 @@
         "number": "plural"
       },
       {
+        "form": "castiçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "castiçardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -3694,6 +3827,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "castiçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "castiçássemos",
@@ -5093,6 +5233,13 @@
         "number": "plural"
       },
       {
+        "form": "castrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "castrardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -5112,6 +5259,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "castrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "castrado",
@@ -5126,6 +5280,13 @@
         "number": "plural"
       },
       {
+        "form": "castrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "castrardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -5145,6 +5306,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "castrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "castrássemos",
@@ -6887,6 +7055,13 @@
         "number": "plural"
       },
       {
+        "form": "catadupejar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "catadupejardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -6906,6 +7081,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "catadupejar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "catadupejado",
@@ -6920,6 +7102,13 @@
         "number": "plural"
       },
       {
+        "form": "catadupejar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "catadupejardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -6939,6 +7128,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "catadupejar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "catadupejássemos",
@@ -7588,6 +7784,13 @@
         "number": "plural"
       },
       {
+        "form": "catalisar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "catalisardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -7607,6 +7810,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "catalisar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "catalisado",
@@ -7621,6 +7831,13 @@
         "number": "plural"
       },
       {
+        "form": "catalisar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "catalisardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -7640,6 +7857,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "catalisar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "catalisássemos",
@@ -8233,6 +8457,13 @@
         "number": "plural"
       },
       {
+        "form": "catalogar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "catalogardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -8252,6 +8483,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "catalogar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "catalogado",
@@ -8266,6 +8504,13 @@
         "number": "plural"
       },
       {
+        "form": "catalogar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "catalogardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -8285,6 +8530,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "catalogar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "catalogássemos",
@@ -9267,6 +9519,13 @@
         "number": "plural"
       },
       {
+        "form": "catapultar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "catapultardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -9286,6 +9545,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "catapultar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "catapultado",
@@ -9300,6 +9566,13 @@
         "number": "plural"
       },
       {
+        "form": "catapultar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "catapultardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -9319,6 +9592,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "catapultar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "catapultássemos",
@@ -9820,6 +10100,13 @@
         "number": "plural"
       },
       {
+        "form": "catar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "catardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -9839,6 +10126,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "catar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "catado",
@@ -9853,6 +10147,13 @@
         "number": "plural"
       },
       {
+        "form": "catar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "catardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -9872,6 +10173,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "catar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "catássemos",
@@ -10389,6 +10697,13 @@
         "number": "plural"
       },
       {
+        "form": "catarrear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "catarreardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -10408,6 +10723,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "catarrear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "catarreado",
@@ -10422,6 +10744,13 @@
         "number": "plural"
       },
       {
+        "form": "catarrear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "catarreardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -10441,6 +10770,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "catarrear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "catarreássemos",
@@ -11492,6 +11828,13 @@
         "number": "plural"
       },
       {
+        "form": "catedratizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "catedratizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -11511,6 +11854,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "catedratizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "catedratizado",
@@ -11525,6 +11875,13 @@
         "number": "plural"
       },
       {
+        "form": "catedratizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "catedratizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -11544,6 +11901,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "catedratizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "catedratizássemos",
@@ -12805,6 +13169,13 @@
         "number": "plural"
       },
       {
+        "form": "categorizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "categorizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -12824,6 +13195,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "categorizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "categorizado",
@@ -12838,6 +13216,13 @@
         "number": "plural"
       },
       {
+        "form": "categorizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "categorizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -12857,6 +13242,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "categorizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "categorizássemos",
@@ -13822,6 +14214,13 @@
         "number": "plural"
       },
       {
+        "form": "catequizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "catequizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -13841,6 +14240,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "catequizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "catequizado",
@@ -13855,6 +14261,13 @@
         "number": "plural"
       },
       {
+        "form": "catequizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "catequizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -13874,6 +14287,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "catequizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "catequizássemos",
@@ -14658,6 +15078,13 @@
         "number": "plural"
       },
       {
+        "form": "catingar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "catingardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -14677,6 +15104,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "catingar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "catingado",
@@ -14691,6 +15125,13 @@
         "number": "plural"
       },
       {
+        "form": "catingar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "catingardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -14710,6 +15151,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "catingar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "catingássemos",
@@ -15360,6 +15808,13 @@
         "number": "plural"
       },
       {
+        "form": "catitar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "catitardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -15379,6 +15834,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "catitar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "catitado",
@@ -15393,6 +15855,13 @@
         "number": "plural"
       },
       {
+        "form": "catitar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "catitardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -15412,6 +15881,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "catitar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "catitássemos",
@@ -16309,6 +16785,13 @@
         "number": "plural"
       },
       {
+        "form": "cativar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cativardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -16328,6 +16811,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cativar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cativado",
@@ -16342,6 +16832,13 @@
         "number": "plural"
       },
       {
+        "form": "cativar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cativardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -16361,6 +16858,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cativar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cativássemos",
@@ -17382,6 +17886,13 @@
         "number": "plural"
       },
       {
+        "form": "catolicizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "catolicizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -17401,6 +17912,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "catolicizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "catolicizado",
@@ -17415,6 +17933,13 @@
         "number": "plural"
       },
       {
+        "form": "catolicizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "catolicizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -17434,6 +17959,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "catolicizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "catolicizássemos",
@@ -17898,6 +18430,13 @@
         "number": "plural"
       },
       {
+        "form": "catolizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "catolizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -17917,6 +18456,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "catolizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "catolizado",
@@ -17931,6 +18477,13 @@
         "number": "plural"
       },
       {
+        "form": "catolizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "catolizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -17950,6 +18503,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "catolizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "catolizássemos",
@@ -18444,6 +19004,13 @@
         "number": "plural"
       },
       {
+        "form": "catrafilar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "catrafilardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -18463,6 +19030,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "catrafilar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "catrafilado",
@@ -18477,6 +19051,13 @@
         "number": "plural"
       },
       {
+        "form": "catrafilar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "catrafilardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -18496,6 +19077,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "catrafilar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "catrafilássemos",
@@ -19040,6 +19628,13 @@
         "number": "plural"
       },
       {
+        "form": "catrapear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "catrapeardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -19059,6 +19654,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "catrapear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "catrapeado",
@@ -19073,6 +19675,13 @@
         "number": "plural"
       },
       {
+        "form": "catrapear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "catrapeardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -19092,6 +19701,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "catrapear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "catrapeássemos",
@@ -19680,6 +20296,13 @@
         "number": "plural"
       },
       {
+        "form": "catropear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "catropeardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -19699,6 +20322,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "catropear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "catropeado",
@@ -19713,6 +20343,13 @@
         "number": "plural"
       },
       {
+        "form": "catropear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "catropeardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -19732,6 +20369,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "catropear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "catropeássemos",
@@ -20184,6 +20828,13 @@
         "number": "plural"
       },
       {
+        "form": "catrupear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "catrupeardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -20203,6 +20854,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "catrupear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "catrupeado",
@@ -20217,6 +20875,13 @@
         "number": "plural"
       },
       {
+        "form": "catrupear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "catrupeardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -20236,6 +20901,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "catrupear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "catrupeássemos",
@@ -21293,6 +21965,13 @@
         "number": "plural"
       },
       {
+        "form": "caucionar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "caucionardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -21312,6 +21991,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "caucionar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "caucionado",
@@ -21326,6 +22012,13 @@
         "number": "plural"
       },
       {
+        "form": "caucionar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "caucionardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -21345,6 +22038,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "caucionar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "caucionássemos",
@@ -22285,6 +22985,13 @@
         "number": "plural"
       },
       {
+        "form": "caulificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "caulificardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -22304,6 +23011,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "caulificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "caulificado",
@@ -22318,6 +23032,13 @@
         "number": "plural"
       },
       {
+        "form": "caulificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "caulificardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -22337,6 +23058,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "caulificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "caulificássemos",
@@ -23302,6 +24030,13 @@
         "number": "plural"
       },
       {
+        "form": "causalizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "causalizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -23321,6 +24056,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "causalizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "causalizado",
@@ -23335,6 +24077,13 @@
         "number": "plural"
       },
       {
+        "form": "causalizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "causalizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -23354,6 +24103,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "causalizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "causalizássemos",
@@ -23853,6 +24609,13 @@
         "number": "plural"
       },
       {
+        "form": "causar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "causardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -23872,6 +24635,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "causar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "causado",
@@ -23886,6 +24656,13 @@
         "number": "plural"
       },
       {
+        "form": "causar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "causardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -23905,6 +24682,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "causar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "causássemos",
@@ -24508,6 +25292,13 @@
         "number": "plural"
       },
       {
+        "form": "causticar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "causticardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -24527,6 +25318,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "causticar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "causticado",
@@ -24541,6 +25339,13 @@
         "number": "plural"
       },
       {
+        "form": "causticar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "causticardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -24560,6 +25365,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "causticar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "causticássemos",
@@ -25178,6 +25990,13 @@
         "number": "plural"
       },
       {
+        "form": "cautelar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cautelardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -25197,6 +26016,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cautelar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cautelado",
@@ -25211,6 +26037,13 @@
         "number": "plural"
       },
       {
+        "form": "cautelar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cautelardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -25230,6 +26063,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cautelar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cautelássemos",
@@ -26159,6 +26999,13 @@
         "number": "plural"
       },
       {
+        "form": "cavacar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cavacardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -26178,6 +27025,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cavacar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cavacado",
@@ -26192,6 +27046,13 @@
         "number": "plural"
       },
       {
+        "form": "cavacar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cavacardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -26211,6 +27072,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cavacar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cavacássemos",
@@ -27520,6 +28388,13 @@
         "number": "plural"
       },
       {
+        "form": "cavalar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cavalardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -27539,6 +28414,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cavalar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cavalado",
@@ -27553,6 +28435,13 @@
         "number": "plural"
       },
       {
+        "form": "cavalar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cavalardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -27572,6 +28461,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cavalar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cavalássemos",
@@ -28178,6 +29074,13 @@
         "number": "plural"
       },
       {
+        "form": "cavaleirar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cavaleirardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -28197,6 +29100,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cavaleirar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cavaleirado",
@@ -28211,6 +29121,13 @@
         "number": "plural"
       },
       {
+        "form": "cavaleirar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cavaleirardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -28230,6 +29147,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cavaleirar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cavaleirássemos",
@@ -29349,6 +30273,13 @@
         "number": "plural"
       },
       {
+        "form": "cavalgar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cavalgardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -29368,6 +30299,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cavalgar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cavalgado",
@@ -29382,6 +30320,13 @@
         "number": "plural"
       },
       {
+        "form": "cavalgar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cavalgardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -29401,6 +30346,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cavalgar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cavalgássemos",
@@ -30439,6 +31391,13 @@
         "number": "plural"
       },
       {
+        "form": "cavaquear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cavaqueardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -30458,6 +31417,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cavaquear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cavaqueado",
@@ -30472,6 +31438,13 @@
         "number": "plural"
       },
       {
+        "form": "cavaquear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cavaqueardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -30491,6 +31464,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cavaquear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cavaqueássemos",
@@ -31257,6 +32237,13 @@
         "number": "plural"
       },
       {
+        "form": "cavar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cavardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -31276,6 +32263,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cavar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cavado",
@@ -31290,6 +32284,13 @@
         "number": "plural"
       },
       {
+        "form": "cavar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cavardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -31309,6 +32310,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cavar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cavássemos",
@@ -31843,6 +32851,13 @@
         "number": "plural"
       },
       {
+        "form": "cavear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "caveardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -31862,6 +32877,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cavear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "caveado",
@@ -31876,6 +32898,13 @@
         "number": "plural"
       },
       {
+        "form": "cavear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "caveardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -31895,6 +32924,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cavear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "caveássemos",
@@ -32558,6 +33594,13 @@
         "number": "plural"
       },
       {
+        "form": "cavernar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cavernardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -32577,6 +33620,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cavernar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cavernado",
@@ -32591,6 +33641,13 @@
         "number": "plural"
       },
       {
+        "form": "cavernar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cavernardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -32610,6 +33667,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cavernar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cavernássemos",
@@ -33558,6 +34622,13 @@
         "number": "plural"
       },
       {
+        "form": "cavilhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cavilhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -33577,6 +34648,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cavilhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cavilhado",
@@ -33591,6 +34669,13 @@
         "number": "plural"
       },
       {
+        "form": "cavilhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cavilhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -33610,6 +34695,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cavilhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cavilhássemos",
@@ -34797,6 +35889,13 @@
         "number": "plural"
       },
       {
+        "form": "caçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "caçardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -34816,6 +35915,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "caçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "caçado",
@@ -34830,6 +35936,13 @@
         "number": "plural"
       },
       {
+        "form": "caçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "caçardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -34849,6 +35962,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "caçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "caçássemos",
@@ -35696,6 +36816,13 @@
         "number": "plural"
       },
       {
+        "form": "caçoar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "caçoardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -35715,6 +36842,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "caçoar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "caçoado",
@@ -35729,6 +36863,13 @@
         "number": "plural"
       },
       {
+        "form": "caçoar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "caçoardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -35748,6 +36889,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "caçoar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "caçoássemos",
@@ -36640,6 +37788,13 @@
         "number": "plural"
       },
       {
+        "form": "cear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ceardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -36659,6 +37814,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ceado",
@@ -36673,6 +37835,13 @@
         "number": "plural"
       },
       {
+        "form": "cear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ceardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -36692,6 +37861,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ceássemos",
@@ -37596,6 +38772,13 @@
         "number": "plural"
       },
       {
+        "form": "cecear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ceceardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -37615,6 +38798,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cecear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ceceado",
@@ -37629,6 +38819,13 @@
         "number": "plural"
       },
       {
+        "form": "cecear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ceceardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -37648,6 +38845,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cecear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ceceássemos",
@@ -38406,6 +39610,13 @@
         "number": "plural"
       },
       {
+        "form": "ceder",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cederdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -38425,6 +39636,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ceder",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cedido",
@@ -38439,6 +39657,13 @@
         "number": "plural"
       },
       {
+        "form": "ceder",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cederdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -38458,6 +39683,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ceder",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cedêssemos",
@@ -39112,6 +40344,13 @@
         "number": "plural"
       },
       {
+        "form": "cedilhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cedilhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -39131,6 +40370,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cedilhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cedilhado",
@@ -39145,6 +40391,13 @@
         "number": "plural"
       },
       {
+        "form": "cedilhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cedilhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -39164,6 +40417,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cedilhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cedilhássemos",
@@ -40083,6 +41343,13 @@
         "number": "plural"
       },
       {
+        "form": "cegar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cegardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -40102,6 +41369,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cegar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cegado",
@@ -40116,6 +41390,13 @@
         "number": "plural"
       },
       {
+        "form": "cegar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cegardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -40135,6 +41416,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cegar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cegássemos",
@@ -41533,6 +42821,13 @@
         "number": "plural"
       },
       {
+        "form": "ceifar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ceifardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -41552,6 +42847,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ceifar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ceifado",
@@ -41566,6 +42868,13 @@
         "number": "plural"
       },
       {
+        "form": "ceifar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ceifardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -41585,6 +42894,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ceifar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ceifássemos",
@@ -42518,6 +43834,13 @@
         "number": "plural"
       },
       {
+        "form": "celebrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "celebrardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -42537,6 +43860,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "celebrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "celebrado",
@@ -42551,6 +43881,13 @@
         "number": "plural"
       },
       {
+        "form": "celebrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "celebrardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -42570,6 +43907,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "celebrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "celebrássemos",
@@ -43248,6 +44592,13 @@
         "number": "plural"
       },
       {
+        "form": "celebrizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "celebrizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -43267,6 +44618,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "celebrizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "celebrizado",
@@ -43281,6 +44639,13 @@
         "number": "plural"
       },
       {
+        "form": "celebrizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "celebrizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -43300,6 +44665,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "celebrizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "celebrizássemos",
@@ -44313,6 +45685,13 @@
         "number": "plural"
       },
       {
+        "form": "celeumar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "celeumardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -44332,6 +45711,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "celeumar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "celeumado",
@@ -44346,6 +45732,13 @@
         "number": "plural"
       },
       {
+        "form": "celeumar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "celeumardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -44365,6 +45758,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "celeumar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "celeumássemos",
@@ -46416,6 +47816,13 @@
         "number": "plural"
       },
       {
+        "form": "censurar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "censurardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -46435,6 +47842,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "censurar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "censurado",
@@ -46449,6 +47863,13 @@
         "number": "plural"
       },
       {
+        "form": "censurar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "censurardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -46468,6 +47889,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "censurar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "censurássemos",
@@ -47509,6 +48937,13 @@
         "number": "plural"
       },
       {
+        "form": "centelhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "centelhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -47528,6 +48963,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "centelhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "centelhado",
@@ -47542,6 +48984,13 @@
         "number": "plural"
       },
       {
+        "form": "centelhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "centelhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -47561,6 +49010,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "centelhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "centelhássemos",
@@ -49094,6 +50550,13 @@
         "number": "plural"
       },
       {
+        "form": "centralizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "centralizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -49113,6 +50576,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "centralizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "centralizado",
@@ -49127,6 +50597,13 @@
         "number": "plural"
       },
       {
+        "form": "centralizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "centralizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -49146,6 +50623,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "centralizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "centralizássemos",
@@ -49677,6 +51161,13 @@
         "number": "plural"
       },
       {
+        "form": "centrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "centrardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -49696,6 +51187,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "centrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "centrado",
@@ -49710,6 +51208,13 @@
         "number": "plural"
       },
       {
+        "form": "centrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "centrardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -49729,6 +51234,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "centrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "centrássemos",
@@ -50181,6 +51693,13 @@
         "number": "plural"
       },
       {
+        "form": "centrifugar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "centrifugardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -50200,6 +51719,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "centrifugar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "centrifugado",
@@ -50214,6 +51740,13 @@
         "number": "plural"
       },
       {
+        "form": "centrifugar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "centrifugardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -50233,6 +51766,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "centrifugar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "centrifugássemos",
@@ -51103,6 +52643,13 @@
         "number": "plural"
       },
       {
+        "form": "centuplicar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "centuplicardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -51122,6 +52669,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "centuplicar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "centuplicado",
@@ -51136,6 +52690,13 @@
         "number": "plural"
       },
       {
+        "form": "centuplicar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "centuplicardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -51155,6 +52716,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "centuplicar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "centuplicássemos",
@@ -53393,6 +54961,13 @@
         "number": "plural"
       },
       {
+        "form": "cercar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cercardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -53412,6 +54987,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cercar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cercado",
@@ -53426,6 +55008,13 @@
         "number": "plural"
       },
       {
+        "form": "cercar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cercardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -53445,6 +55034,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cercar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cercássemos",
@@ -53988,6 +55584,13 @@
         "number": "plural"
       },
       {
+        "form": "cercear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cerceardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -54007,6 +55610,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cercear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cerceado",
@@ -54021,6 +55631,13 @@
         "number": "plural"
       },
       {
+        "form": "cercear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cerceardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -54040,6 +55657,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cercear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cerceássemos",
@@ -54881,6 +56505,13 @@
         "number": "plural"
       },
       {
+        "form": "cerebralizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cerebralizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -54900,6 +56531,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cerebralizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cerebralizado",
@@ -54914,6 +56552,13 @@
         "number": "plural"
       },
       {
+        "form": "cerebralizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cerebralizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -54933,6 +56578,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cerebralizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cerebralizássemos",
@@ -55675,6 +57327,13 @@
         "number": "plural"
       },
       {
+        "form": "cerimoniar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cerimoniardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -55694,6 +57353,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cerimoniar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cerimoniado",
@@ -55708,6 +57374,13 @@
         "number": "plural"
       },
       {
+        "form": "cerimoniar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cerimoniardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -55727,6 +57400,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cerimoniar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cerimoniássemos",
@@ -56595,6 +58275,13 @@
         "number": "plural"
       },
       {
+        "form": "cernir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cernirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -56614,6 +58301,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cernir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cernido",
@@ -56628,6 +58322,13 @@
         "number": "plural"
       },
       {
+        "form": "cernir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cernirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -56647,6 +58348,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cernir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cerníssemos",
@@ -57821,6 +59529,13 @@
         "number": "plural"
       },
       {
+        "form": "cerrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cerrardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -57840,6 +59555,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cerrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cerrado",
@@ -57854,6 +59576,13 @@
         "number": "plural"
       },
       {
+        "form": "cerrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "cerrardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -57873,6 +59602,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "cerrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "cerrássemos",

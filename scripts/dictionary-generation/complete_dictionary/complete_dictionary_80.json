@@ -2718,6 +2718,13 @@
         "number": "plural"
       },
       {
+        "form": "pós-datar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pós-datardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -2737,6 +2744,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pós-datar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pós-datado",
@@ -2751,6 +2765,13 @@
         "number": "plural"
       },
       {
+        "form": "pós-datar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pós-datardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -2770,6 +2791,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pós-datar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pós-datássemos",
@@ -3401,6 +3429,13 @@
         "number": "plural"
       },
       {
+        "form": "pós-graduar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pós-graduardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -3420,6 +3455,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pós-graduar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pós-graduado",
@@ -3434,6 +3476,13 @@
         "number": "plural"
       },
       {
+        "form": "pós-graduar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pós-graduardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -3453,6 +3502,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "pós-graduar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "pós-graduássemos",
@@ -4334,6 +4390,13 @@
         "number": "plural"
       },
       {
+        "form": "pôr",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "pordes",
         "mood": "infinitive",
         "tense": "personal",
@@ -4355,6 +4418,13 @@
         "number": "plural"
       },
       {
+        "form": "pôr",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
+      },
+      {
         "form": "posto",
         "mood": "participle",
         "tense": "past"
@@ -4365,6 +4435,13 @@
         "tense": "future",
         "person": "first",
         "number": "plural"
+      },
+      {
+        "form": "puser",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
       },
       {
         "form": "puserdes",
@@ -4386,6 +4463,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "puser",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "puséssemos",
@@ -6717,6 +6801,13 @@
         "number": "plural"
       },
       {
+        "form": "quadrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "quadrardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -6736,6 +6827,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "quadrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "quadrado",
@@ -6750,6 +6848,13 @@
         "number": "plural"
       },
       {
+        "form": "quadrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "quadrardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -6769,6 +6874,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "quadrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "quadrássemos",
@@ -7459,6 +7571,13 @@
         "number": "plural"
       },
       {
+        "form": "quadricular",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "quadriculardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -7478,6 +7597,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "quadricular",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "quadriculado",
@@ -7492,6 +7618,13 @@
         "number": "plural"
       },
       {
+        "form": "quadricular",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "quadriculardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -7511,6 +7644,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "quadricular",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "quadriculássemos",
@@ -8192,6 +8332,13 @@
         "number": "plural"
       },
       {
+        "form": "quadrilhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "quadrilhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -8211,6 +8358,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "quadrilhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "quadrilhado",
@@ -8225,6 +8379,13 @@
         "number": "plural"
       },
       {
+        "form": "quadrilhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "quadrilhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -8244,6 +8405,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "quadrilhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "quadrilhássemos",
@@ -9425,6 +9593,13 @@
         "number": "plural"
       },
       {
+        "form": "quadruplar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "quadruplardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -9444,6 +9619,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "quadruplar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "quadruplado",
@@ -9458,6 +9640,13 @@
         "number": "plural"
       },
       {
+        "form": "quadruplar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "quadruplardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -9477,6 +9666,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "quadruplar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "quadruplássemos",
@@ -10028,6 +10224,13 @@
         "number": "plural"
       },
       {
+        "form": "quadruplicar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "quadruplicardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -10047,6 +10250,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "quadruplicar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "quadruplicado",
@@ -10061,6 +10271,13 @@
         "number": "plural"
       },
       {
+        "form": "quadruplicar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "quadruplicardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -10080,6 +10297,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "quadruplicar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "quadruplicássemos",
@@ -11558,6 +11782,13 @@
         "number": "plural"
       },
       {
+        "form": "qualificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "qualificardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -11577,6 +11808,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "qualificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "qualificado",
@@ -11591,6 +11829,13 @@
         "number": "plural"
       },
       {
+        "form": "qualificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "qualificardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -11610,6 +11855,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "qualificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "qualificássemos",
@@ -12727,6 +12979,13 @@
         "number": "plural"
       },
       {
+        "form": "quantiar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "quantiardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -12746,6 +13005,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "quantiar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "quantiado",
@@ -12760,6 +13026,13 @@
         "number": "plural"
       },
       {
+        "form": "quantiar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "quantiardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -12779,6 +13052,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "quantiar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "quantiássemos",
@@ -13626,6 +13906,13 @@
         "number": "plural"
       },
       {
+        "form": "quantificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "quantificardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -13645,6 +13932,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "quantificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "quantificado",
@@ -13659,6 +13953,13 @@
         "number": "plural"
       },
       {
+        "form": "quantificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "quantificardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -13678,6 +13979,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "quantificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "quantificássemos",
@@ -14841,6 +15149,13 @@
         "number": "plural"
       },
       {
+        "form": "quarentar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "quarentardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -14860,6 +15175,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "quarentar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "quarentado",
@@ -14874,6 +15196,13 @@
         "number": "plural"
       },
       {
+        "form": "quarentar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "quarentardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -14893,6 +15222,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "quarentar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "quarentássemos",
@@ -15490,6 +15826,13 @@
         "number": "plural"
       },
       {
+        "form": "quarentenar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "quarentenardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -15509,6 +15852,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "quarentenar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "quarentenado",
@@ -15523,6 +15873,13 @@
         "number": "plural"
       },
       {
+        "form": "quarentenar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "quarentenardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -15542,6 +15899,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "quarentenar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "quarentenássemos",
@@ -16239,6 +16603,13 @@
         "number": "plural"
       },
       {
+        "form": "quaresmar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "quaresmardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -16258,6 +16629,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "quaresmar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "quaresmado",
@@ -16272,6 +16650,13 @@
         "number": "plural"
       },
       {
+        "form": "quaresmar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "quaresmardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -16291,6 +16676,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "quaresmar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "quaresmássemos",
@@ -16996,6 +17388,13 @@
         "number": "plural"
       },
       {
+        "form": "quartar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "quartardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -17015,6 +17414,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "quartar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "quartado",
@@ -17029,6 +17435,13 @@
         "number": "plural"
       },
       {
+        "form": "quartar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "quartardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -17048,6 +17461,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "quartar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "quartássemos",
@@ -17642,6 +18062,13 @@
         "number": "plural"
       },
       {
+        "form": "quartear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "quarteardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -17661,6 +18088,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "quartear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "quarteado",
@@ -17675,6 +18109,13 @@
         "number": "plural"
       },
       {
+        "form": "quartear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "quarteardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -17694,6 +18135,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "quartear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "quarteássemos",
@@ -18546,6 +18994,13 @@
         "number": "plural"
       },
       {
+        "form": "quartilhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "quartilhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -18565,6 +19020,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "quartilhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "quartilhado",
@@ -18579,6 +19041,13 @@
         "number": "plural"
       },
       {
+        "form": "quartilhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "quartilhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -18598,6 +19067,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "quartilhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "quartilhássemos",
@@ -21410,6 +21886,13 @@
         "number": "plural"
       },
       {
+        "form": "quebrantar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "quebrantardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -21429,6 +21912,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "quebrantar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "quebrantado",
@@ -21443,6 +21933,13 @@
         "number": "plural"
       },
       {
+        "form": "quebrantar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "quebrantardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -21462,6 +21959,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "quebrantar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "quebrantássemos",
@@ -22271,6 +22775,13 @@
         "number": "plural"
       },
       {
+        "form": "quebrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "quebrardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -22290,6 +22801,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "quebrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "quebrado",
@@ -22304,6 +22822,13 @@
         "number": "plural"
       },
       {
+        "form": "quebrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "quebrardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -22323,6 +22848,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "quebrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "quebrássemos",
@@ -22982,6 +23514,13 @@
         "number": "plural"
       },
       {
+        "form": "quedar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "quedardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -23001,6 +23540,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "quedar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "quedado",
@@ -23015,6 +23561,13 @@
         "number": "plural"
       },
       {
+        "form": "quedar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "quedardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -23034,6 +23587,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "quedar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "quedássemos",
@@ -23657,6 +24217,13 @@
         "number": "plural"
       },
       {
+        "form": "queijar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "queijardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -23676,6 +24243,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "queijar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "queijado",
@@ -23690,6 +24264,13 @@
         "number": "plural"
       },
       {
+        "form": "queijar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "queijardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -23709,6 +24290,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "queijar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "queijássemos",
@@ -25147,6 +25735,13 @@
         "number": "plural"
       },
       {
+        "form": "queimar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "queimardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -25166,6 +25761,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "queimar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "queimado",
@@ -25180,6 +25782,13 @@
         "number": "plural"
       },
       {
+        "form": "queimar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "queimardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -25199,6 +25808,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "queimar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "queimássemos",
@@ -26176,6 +26792,13 @@
         "number": "plural"
       },
       {
+        "form": "queixar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "queixardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -26195,6 +26818,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "queixar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "queixado",
@@ -26209,6 +26839,13 @@
         "number": "plural"
       },
       {
+        "form": "queixar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "queixardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -26228,6 +26865,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "queixar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "queixássemos",
@@ -27635,6 +28279,13 @@
         "number": "plural"
       },
       {
+        "form": "quentar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "quentardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -27654,6 +28305,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "quentar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "quentado",
@@ -27668,6 +28326,13 @@
         "number": "plural"
       },
       {
+        "form": "quentar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "quentardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -27687,6 +28352,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "quentar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "quentássemos",
@@ -28834,6 +29506,13 @@
         "number": "plural"
       },
       {
+        "form": "querelar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "querelardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -28853,6 +29532,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "querelar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "querelado",
@@ -28867,6 +29553,13 @@
         "number": "plural"
       },
       {
+        "form": "querelar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "querelardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -28886,6 +29579,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "querelar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "querelássemos",
@@ -29489,6 +30189,13 @@
         "number": "plural"
       },
       {
+        "form": "querer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "quererdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -29510,6 +30217,13 @@
         "number": "plural"
       },
       {
+        "form": "querer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
+      },
+      {
         "form": "querido",
         "mood": "participle",
         "tense": "past"
@@ -29525,6 +30239,13 @@
         "tense": "future",
         "person": "first",
         "number": "plural"
+      },
+      {
+        "form": "quiser",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
       },
       {
         "form": "quiserdes",
@@ -29546,6 +30267,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "quiser",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "quiséssemos",
@@ -30373,6 +31101,13 @@
         "number": "plural"
       },
       {
+        "form": "querosenar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "querosenardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -30392,6 +31127,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "querosenar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "querosenado",
@@ -30406,6 +31148,13 @@
         "number": "plural"
       },
       {
+        "form": "querosenar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "querosenardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -30425,6 +31174,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "querosenar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "querosenássemos",
@@ -31330,6 +32086,13 @@
         "number": "plural"
       },
       {
+        "form": "questionar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "questionardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -31349,6 +32112,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "questionar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "questionado",
@@ -31363,6 +32133,13 @@
         "number": "plural"
       },
       {
+        "form": "questionar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "questionardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -31382,6 +32159,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "questionar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "questionássemos",
@@ -32037,6 +32821,13 @@
         "number": "plural"
       },
       {
+        "form": "quicar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "quicardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -32056,6 +32847,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "quicar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "quicado",
@@ -32070,6 +32868,13 @@
         "number": "plural"
       },
       {
+        "form": "quicar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "quicardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -32089,6 +32894,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "quicar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "quicássemos",
@@ -32560,6 +33372,13 @@
         "number": "plural"
       },
       {
+        "form": "quietar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "quietardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -32579,6 +33398,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "quietar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "quietado",
@@ -32593,6 +33419,13 @@
         "number": "plural"
       },
       {
+        "form": "quietar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "quietardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -32612,6 +33445,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "quietar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "quietássemos",
@@ -33392,6 +34232,13 @@
         "number": "plural"
       },
       {
+        "form": "quilatar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "quilatardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -33411,6 +34258,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "quilatar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "quilatado",
@@ -33425,6 +34279,13 @@
         "number": "plural"
       },
       {
+        "form": "quilatar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "quilatardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -33444,6 +34305,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "quilatar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "quilatássemos",
@@ -34234,6 +35102,13 @@
         "number": "plural"
       },
       {
+        "form": "quilhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "quilhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -34253,6 +35128,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "quilhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "quilhado",
@@ -34267,6 +35149,13 @@
         "number": "plural"
       },
       {
+        "form": "quilhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "quilhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -34286,6 +35175,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "quilhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "quilhássemos",
@@ -34945,6 +35841,13 @@
         "number": "plural"
       },
       {
+        "form": "quilometrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "quilometrardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -34964,6 +35867,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "quilometrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "quilometrado",
@@ -34978,6 +35888,13 @@
         "number": "plural"
       },
       {
+        "form": "quilometrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "quilometrardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -34997,6 +35914,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "quilometrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "quilometrássemos",
@@ -35923,6 +36847,13 @@
         "number": "plural"
       },
       {
+        "form": "quimerizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "quimerizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -35942,6 +36873,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "quimerizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "quimerizado",
@@ -35956,6 +36894,13 @@
         "number": "plural"
       },
       {
+        "form": "quimerizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "quimerizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -35975,6 +36920,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "quimerizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "quimerizássemos",
@@ -36459,6 +37411,13 @@
         "number": "plural"
       },
       {
+        "form": "quimificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "quimificardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -36478,6 +37437,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "quimificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "quimificado",
@@ -36492,6 +37458,13 @@
         "number": "plural"
       },
       {
+        "form": "quimificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "quimificardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -36511,6 +37484,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "quimificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "quimificássemos",
@@ -37540,6 +38520,13 @@
         "number": "plural"
       },
       {
+        "form": "quinar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "quinardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -37559,6 +38546,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "quinar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "quinado",
@@ -37573,6 +38567,13 @@
         "number": "plural"
       },
       {
+        "form": "quinar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "quinardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -37592,6 +38593,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "quinar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "quinássemos",
@@ -39389,6 +40397,13 @@
         "number": "plural"
       },
       {
+        "form": "quintar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "quintardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -39408,6 +40423,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "quintar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "quintado",
@@ -39422,6 +40444,13 @@
         "number": "plural"
       },
       {
+        "form": "quintar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "quintardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -39441,6 +40470,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "quintar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "quintássemos",
@@ -40226,6 +41262,13 @@
         "number": "plural"
       },
       {
+        "form": "quintuplicar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "quintuplicardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -40245,6 +41288,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "quintuplicar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "quintuplicado",
@@ -40259,6 +41309,13 @@
         "number": "plural"
       },
       {
+        "form": "quintuplicar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "quintuplicardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -40278,6 +41335,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "quintuplicar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "quintuplicássemos",
@@ -41589,6 +42653,13 @@
         "number": "plural"
       },
       {
+        "form": "quitandar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "quitandardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -41608,6 +42679,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "quitandar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "quitandado",
@@ -41622,6 +42700,13 @@
         "number": "plural"
       },
       {
+        "form": "quitandar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "quitandardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -41641,6 +42726,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "quitandar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "quitandássemos",
@@ -42154,6 +43246,13 @@
         "number": "plural"
       },
       {
+        "form": "quitar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "quitardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -42173,6 +43272,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "quitar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "quitado",
@@ -42187,6 +43293,13 @@
         "number": "plural"
       },
       {
+        "form": "quitar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "quitardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -42206,6 +43319,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "quitar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "quitássemos",
@@ -43654,6 +44774,13 @@
         "number": "plural"
       },
       {
+        "form": "quotizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "quotizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -43673,6 +44800,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "quotizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "quotizado",
@@ -43687,6 +44821,13 @@
         "number": "plural"
       },
       {
+        "form": "quotizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "quotizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -43706,6 +44847,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "quotizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "quotizássemos",
@@ -45044,6 +46192,13 @@
         "number": "plural"
       },
       {
+        "form": "rabear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rabeardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -45063,6 +46218,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rabear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rabeado",
@@ -45077,6 +46239,13 @@
         "number": "plural"
       },
       {
+        "form": "rabear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rabeardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -45096,6 +46265,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rabear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rabeássemos",
@@ -45765,6 +46941,13 @@
         "number": "plural"
       },
       {
+        "form": "rabequear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rabequeardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -45784,6 +46967,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rabequear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rabequeado",
@@ -45798,6 +46988,13 @@
         "number": "plural"
       },
       {
+        "form": "rabequear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rabequeardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -45817,6 +47014,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rabequear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rabequeássemos",
@@ -46983,6 +48187,13 @@
         "number": "plural"
       },
       {
+        "form": "rabiscar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rabiscardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -47002,6 +48213,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rabiscar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rabiscado",
@@ -47016,6 +48234,13 @@
         "number": "plural"
       },
       {
+        "form": "rabiscar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rabiscardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -47035,6 +48260,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rabiscar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rabiscássemos",
@@ -48334,6 +49566,13 @@
         "number": "plural"
       },
       {
+        "form": "rabujar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rabujardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -48353,6 +49592,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rabujar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rabujado",
@@ -48367,6 +49613,13 @@
         "number": "plural"
       },
       {
+        "form": "rabujar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rabujardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -48386,6 +49639,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rabujar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rabujássemos",
@@ -48847,6 +50107,13 @@
         "number": "plural"
       },
       {
+        "form": "rabular",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rabulardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -48866,6 +50133,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rabular",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rabulado",
@@ -48880,6 +50154,13 @@
         "number": "plural"
       },
       {
+        "form": "rabular",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rabulardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -48899,6 +50180,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rabular",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rabulássemos",
@@ -50125,6 +51413,13 @@
         "number": "plural"
       },
       {
+        "form": "rachar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rachardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -50144,6 +51439,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rachar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rachado",
@@ -50158,6 +51460,13 @@
         "number": "plural"
       },
       {
+        "form": "rachar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "rachardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -50177,6 +51486,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "rachar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "rachássemos",
@@ -50983,6 +52299,13 @@
         "number": "plural"
       },
       {
+        "form": "raciocinar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "raciocinardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -51002,6 +52325,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "raciocinar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "raciocinado",
@@ -51016,6 +52346,13 @@
         "number": "plural"
       },
       {
+        "form": "raciocinar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "raciocinardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -51035,6 +52372,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "raciocinar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "raciocinássemos",

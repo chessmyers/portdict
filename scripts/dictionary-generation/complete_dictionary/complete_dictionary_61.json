@@ -703,6 +703,13 @@
         "number": "plural"
       },
       {
+        "form": "linguarejar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "linguarejardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -722,6 +729,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "linguarejar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "linguarejado",
@@ -736,6 +750,13 @@
         "number": "plural"
       },
       {
+        "form": "linguarejar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "linguarejardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -755,6 +776,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "linguarejar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "linguarejássemos",
@@ -2309,6 +2337,13 @@
         "number": "plural"
       },
       {
+        "form": "liquefazer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "liquefazerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -2330,6 +2365,13 @@
         "number": "plural"
       },
       {
+        "form": "liquefazer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
+      },
+      {
         "form": "liquefeito",
         "mood": "participle",
         "tense": "past"
@@ -2340,6 +2382,13 @@
         "tense": "future",
         "person": "first",
         "number": "plural"
+      },
+      {
+        "form": "liquefizer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
       },
       {
         "form": "liquefizerdes",
@@ -2361,6 +2410,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "liquefizer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "liquefizéssemos",
@@ -3214,6 +3270,13 @@
         "number": "plural"
       },
       {
+        "form": "liquidar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "liquidardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -3233,6 +3296,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "liquidar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "liquidado",
@@ -3247,6 +3317,13 @@
         "number": "plural"
       },
       {
+        "form": "liquidar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "liquidardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -3266,6 +3343,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "liquidar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "liquidássemos",
@@ -3811,6 +3895,13 @@
         "number": "plural"
       },
       {
+        "form": "liquidificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "liquidificardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -3830,6 +3921,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "liquidificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "liquidificado",
@@ -3844,6 +3942,13 @@
         "number": "plural"
       },
       {
+        "form": "liquidificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "liquidificardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -3863,6 +3968,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "liquidificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "liquidificássemos",
@@ -5686,6 +5798,13 @@
         "number": "plural"
       },
       {
+        "form": "lisonjear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lisonjeardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -5705,6 +5824,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lisonjear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lisonjeado",
@@ -5719,6 +5845,13 @@
         "number": "plural"
       },
       {
+        "form": "lisonjear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lisonjeardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -5738,6 +5871,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lisonjear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lisonjeássemos",
@@ -6601,6 +6741,13 @@
         "number": "plural"
       },
       {
+        "form": "listar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "listardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -6620,6 +6767,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "listar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "listado",
@@ -6634,6 +6788,13 @@
         "number": "plural"
       },
       {
+        "form": "listar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "listardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -6653,6 +6814,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "listar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "listássemos",
@@ -7411,6 +7579,13 @@
         "number": "plural"
       },
       {
+        "form": "listrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "listrardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -7430,6 +7605,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "listrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "listrado",
@@ -7444,6 +7626,13 @@
         "number": "plural"
       },
       {
+        "form": "listrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "listrardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -7463,6 +7652,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "listrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "listrássemos",
@@ -8875,6 +9071,13 @@
         "number": "plural"
       },
       {
+        "form": "litigar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "litigardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -8894,6 +9097,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "litigar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "litigado",
@@ -8908,6 +9118,13 @@
         "number": "plural"
       },
       {
+        "form": "litigar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "litigardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -8927,6 +9144,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "litigar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "litigássemos",
@@ -10554,6 +10778,13 @@
         "number": "plural"
       },
       {
+        "form": "livrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "livrardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -10573,6 +10804,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "livrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "livrado",
@@ -10587,6 +10825,13 @@
         "number": "plural"
       },
       {
+        "form": "livrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "livrardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -10606,6 +10851,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "livrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "livrássemos",
@@ -12189,6 +12441,13 @@
         "number": "plural"
       },
       {
+        "form": "lixar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lixardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -12208,6 +12467,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lixar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lixado",
@@ -12222,6 +12488,13 @@
         "number": "plural"
       },
       {
+        "form": "lixar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lixardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -12241,6 +12514,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lixar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lixássemos",
@@ -13906,6 +14186,13 @@
         "number": "plural"
       },
       {
+        "form": "lobregar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lobregardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -13925,6 +14212,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lobregar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lobregado",
@@ -13939,6 +14233,13 @@
         "number": "plural"
       },
       {
+        "form": "lobregar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lobregardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -13958,6 +14259,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lobregar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lobregássemos",
@@ -15021,6 +15329,13 @@
         "number": "plural"
       },
       {
+        "form": "localizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "localizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -15040,6 +15355,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "localizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "localizado",
@@ -15054,6 +15376,13 @@
         "number": "plural"
       },
       {
+        "form": "localizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "localizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -15073,6 +15402,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "localizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "localizássemos",
@@ -15653,6 +15989,13 @@
         "number": "plural"
       },
       {
+        "form": "locar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "locardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -15672,6 +16015,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "locar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "locado",
@@ -15686,6 +16036,13 @@
         "number": "plural"
       },
       {
+        "form": "locar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "locardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -15705,6 +16062,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "locar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "locássemos",
@@ -17552,6 +17916,13 @@
         "number": "plural"
       },
       {
+        "form": "logar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "logardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -17571,6 +17942,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "logar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "logado",
@@ -17585,6 +17963,13 @@
         "number": "plural"
       },
       {
+        "form": "logar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "logardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -17604,6 +17989,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "logar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "logássemos",
@@ -18741,6 +19133,13 @@
         "number": "plural"
       },
       {
+        "form": "lograr",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "logrardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -18760,6 +19159,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lograr",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "logrado",
@@ -18774,6 +19180,13 @@
         "number": "plural"
       },
       {
+        "form": "lograr",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "logrardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -18793,6 +19206,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lograr",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lográssemos",
@@ -19800,6 +20220,13 @@
         "number": "plural"
       },
       {
+        "form": "loirar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "loirardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -19819,6 +20246,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "loirar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "loirado",
@@ -19833,6 +20267,13 @@
         "number": "plural"
       },
       {
+        "form": "loirar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "loirardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -19852,6 +20293,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "loirar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "loirássemos",
@@ -20310,6 +20758,13 @@
         "number": "plural"
       },
       {
+        "form": "loirecer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "loirecerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -20329,6 +20784,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "loirecer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "loirecido",
@@ -20343,6 +20805,13 @@
         "number": "plural"
       },
       {
+        "form": "loirecer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "loirecerdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -20362,6 +20831,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "loirecer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "loirecêssemos",
@@ -23350,6 +23826,13 @@
         "number": "plural"
       },
       {
+        "form": "lootear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "looteardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -23369,6 +23852,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lootear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "looteado",
@@ -23383,6 +23873,13 @@
         "number": "plural"
       },
       {
+        "form": "lootear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "looteardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -23402,6 +23899,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lootear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "looteássemos",
@@ -24531,6 +25035,13 @@
         "number": "plural"
       },
       {
+        "form": "lotar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lotardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -24550,6 +25061,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lotar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lotado",
@@ -24564,6 +25082,13 @@
         "number": "plural"
       },
       {
+        "form": "lotar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lotardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -24583,6 +25108,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lotar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lotássemos",
@@ -25539,6 +26071,13 @@
         "number": "plural"
       },
       {
+        "form": "lotear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "loteardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -25558,6 +26097,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lotear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "loteado",
@@ -25572,6 +26118,13 @@
         "number": "plural"
       },
       {
+        "form": "lotear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "loteardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -25591,6 +26144,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lotear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "loteássemos",
@@ -27142,6 +27702,13 @@
         "number": "plural"
       },
       {
+        "form": "lourar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lourardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -27161,6 +27728,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lourar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lourado",
@@ -27175,6 +27749,13 @@
         "number": "plural"
       },
       {
+        "form": "lourar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lourardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -27194,6 +27775,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lourar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lourássemos",
@@ -27652,6 +28240,13 @@
         "number": "plural"
       },
       {
+        "form": "lourecer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lourecerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -27671,6 +28266,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lourecer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lourecido",
@@ -27685,6 +28287,13 @@
         "number": "plural"
       },
       {
+        "form": "lourecer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lourecerdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -27704,6 +28313,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lourecer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lourecêssemos",
@@ -28264,6 +28880,13 @@
         "number": "plural"
       },
       {
+        "form": "lourejar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lourejardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -28283,6 +28906,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lourejar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lourejado",
@@ -28297,6 +28927,13 @@
         "number": "plural"
       },
       {
+        "form": "lourejar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lourejardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -28316,6 +28953,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lourejar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lourejássemos",
@@ -29240,6 +29884,13 @@
         "number": "plural"
       },
       {
+        "form": "lousar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lousardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -29259,6 +29910,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lousar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lousado",
@@ -29273,6 +29931,13 @@
         "number": "plural"
       },
       {
+        "form": "lousar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lousardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -29292,6 +29957,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lousar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lousássemos",
@@ -30186,6 +30858,13 @@
         "number": "plural"
       },
       {
+        "form": "louvar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "louvardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -30205,6 +30884,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "louvar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "louvado",
@@ -30219,6 +30905,13 @@
         "number": "plural"
       },
       {
+        "form": "louvar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "louvardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -30238,6 +30931,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "louvar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "louvássemos",
@@ -31751,6 +32451,13 @@
         "number": "plural"
       },
       {
+        "form": "luar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "luardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -31770,6 +32477,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "luar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "luado",
@@ -31784,6 +32498,13 @@
         "number": "plural"
       },
       {
+        "form": "luar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "luardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -31803,6 +32524,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "luar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "luássemos",
@@ -32317,6 +33045,13 @@
         "number": "plural"
       },
       {
+        "form": "lubricar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lubricardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -32336,6 +33071,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lubricar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lubricado",
@@ -32350,6 +33092,13 @@
         "number": "plural"
       },
       {
+        "form": "lubricar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lubricardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -32369,6 +33118,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lubricar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lubricássemos",
@@ -33064,6 +33820,13 @@
         "number": "plural"
       },
       {
+        "form": "lubrificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lubrificardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -33083,6 +33846,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lubrificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lubrificado",
@@ -33097,6 +33867,13 @@
         "number": "plural"
       },
       {
+        "form": "lubrificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lubrificardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -33116,6 +33893,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lubrificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lubrificássemos",
@@ -33684,6 +34468,13 @@
         "number": "plural"
       },
       {
+        "form": "lucrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lucrardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -33703,6 +34494,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lucrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lucrado",
@@ -33717,6 +34515,13 @@
         "number": "plural"
       },
       {
+        "form": "lucrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lucrardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -33736,6 +34541,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lucrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lucrássemos",
@@ -34713,6 +35525,13 @@
         "number": "plural"
       },
       {
+        "form": "lucubrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lucubrardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -34732,6 +35551,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lucubrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lucubrado",
@@ -34746,6 +35572,13 @@
         "number": "plural"
       },
       {
+        "form": "lucubrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lucubrardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -34765,6 +35598,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lucubrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lucubrássemos",
@@ -35323,6 +36163,13 @@
         "number": "plural"
       },
       {
+        "form": "ludibriar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ludibriardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -35342,6 +36189,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ludibriar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ludibriado",
@@ -35356,6 +36210,13 @@
         "number": "plural"
       },
       {
+        "form": "ludibriar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ludibriardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -35375,6 +36236,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ludibriar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ludibriássemos",
@@ -36253,6 +37121,13 @@
         "number": "plural"
       },
       {
+        "form": "lufar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lufardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -36272,6 +37147,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lufar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lufado",
@@ -36286,6 +37168,13 @@
         "number": "plural"
       },
       {
+        "form": "lufar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lufardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -36305,6 +37194,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lufar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lufássemos",
@@ -37149,6 +38045,13 @@
         "number": "plural"
       },
       {
+        "form": "luir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "luirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -37168,6 +38071,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "luir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "luído",
@@ -37182,6 +38092,13 @@
         "number": "plural"
       },
       {
+        "form": "luir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "luirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -37201,6 +38118,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "luir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "luíssemos",
@@ -39764,6 +40688,13 @@
         "number": "plural"
       },
       {
+        "form": "lustrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lustrardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -39783,6 +40714,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lustrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lustrado",
@@ -39797,6 +40735,13 @@
         "number": "plural"
       },
       {
+        "form": "lustrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lustrardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -39816,6 +40761,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lustrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lustrássemos",
@@ -41188,6 +42140,13 @@
         "number": "plural"
       },
       {
+        "form": "lutar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lutardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -41207,6 +42166,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lutar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lutado",
@@ -41221,6 +42187,13 @@
         "number": "plural"
       },
       {
+        "form": "lutar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "lutardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -41240,6 +42213,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "lutar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "lutássemos",
@@ -42505,6 +43485,13 @@
         "number": "plural"
       },
       {
+        "form": "luxar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "luxardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -42524,6 +43511,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "luxar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "luxado",
@@ -42538,6 +43532,13 @@
         "number": "plural"
       },
       {
+        "form": "luxar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "luxardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -42557,6 +43558,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "luxar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "luxássemos",
@@ -43661,6 +44669,13 @@
         "number": "plural"
       },
       {
+        "form": "luxuriar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "luxuriardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -43680,6 +44695,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "luxuriar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "luxuriado",
@@ -43694,6 +44716,13 @@
         "number": "plural"
       },
       {
+        "form": "luxuriar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "luxuriardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -43713,6 +44742,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "luxuriar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "luxuriássemos",
@@ -45557,6 +46593,13 @@
         "number": "plural"
       },
       {
+        "form": "luzir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "luzirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -45576,6 +46619,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "luzir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "luzido",
@@ -45590,6 +46640,13 @@
         "number": "plural"
       },
       {
+        "form": "luzir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "luzirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -45609,6 +46666,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "luzir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "luzíssemos",

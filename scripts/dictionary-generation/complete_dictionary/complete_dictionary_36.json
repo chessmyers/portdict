@@ -613,6 +613,13 @@
         "number": "plural"
       },
       {
+        "form": "docar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "docardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -632,6 +639,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "docar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "docado",
@@ -646,6 +660,13 @@
         "number": "plural"
       },
       {
+        "form": "docar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "docardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -665,6 +686,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "docar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "docássemos",
@@ -1849,6 +1877,13 @@
         "number": "plural"
       },
       {
+        "form": "documentar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "documentardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -1868,6 +1903,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "documentar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "documentado",
@@ -1882,6 +1924,13 @@
         "number": "plural"
       },
       {
+        "form": "documentar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "documentardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -1901,6 +1950,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "documentar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "documentássemos",
@@ -3552,6 +3608,13 @@
         "number": "plural"
       },
       {
+        "form": "doer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "doerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -3571,6 +3634,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "doer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "doído",
@@ -3585,6 +3655,13 @@
         "number": "plural"
       },
       {
+        "form": "doer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "doerdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -3604,6 +3681,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "doer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "doêssemos",
@@ -4073,6 +4157,13 @@
         "number": "plural"
       },
       {
+        "form": "doestar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "doestardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -4092,6 +4183,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "doestar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "doestado",
@@ -4106,6 +4204,13 @@
         "number": "plural"
       },
       {
+        "form": "doestar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "doestardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -4125,6 +4230,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "doestar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "doestássemos",
@@ -4927,6 +5039,13 @@
         "number": "plural"
       },
       {
+        "form": "dogmatizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "dogmatizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -4946,6 +5065,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "dogmatizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "dogmatizado",
@@ -4960,6 +5086,13 @@
         "number": "plural"
       },
       {
+        "form": "dogmatizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "dogmatizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -4979,6 +5112,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "dogmatizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "dogmatizássemos",
@@ -5756,6 +5896,13 @@
         "number": "plural"
       },
       {
+        "form": "doidivanar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "doidivanardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -5775,6 +5922,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "doidivanar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "doidivanado",
@@ -5789,6 +5943,13 @@
         "number": "plural"
       },
       {
+        "form": "doidivanar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "doidivanardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -5808,6 +5969,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "doidivanar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "doidivanássemos",
@@ -7010,6 +7178,13 @@
         "number": "plural"
       },
       {
+        "form": "doirar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "doirardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -7029,6 +7204,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "doirar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "doirado",
@@ -7043,6 +7225,13 @@
         "number": "plural"
       },
       {
+        "form": "doirar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "doirardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -7062,6 +7251,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "doirar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "doirássemos",
@@ -8934,6 +9130,13 @@
         "number": "plural"
       },
       {
+        "form": "domar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "domardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -8953,6 +9156,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "domar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "domado",
@@ -8967,6 +9177,13 @@
         "number": "plural"
       },
       {
+        "form": "domar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "domardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -8986,6 +9203,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "domar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "domássemos",
@@ -9657,6 +9881,13 @@
         "number": "plural"
       },
       {
+        "form": "domesticar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "domesticardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -9676,6 +9907,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "domesticar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "domesticado",
@@ -9690,6 +9928,13 @@
         "number": "plural"
       },
       {
+        "form": "domesticar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "domesticardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -9709,6 +9954,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "domesticar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "domesticássemos",
@@ -10762,6 +11014,13 @@
         "number": "plural"
       },
       {
+        "form": "dominar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "dominardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -10781,6 +11040,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "dominar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "dominado",
@@ -10795,6 +11061,13 @@
         "number": "plural"
       },
       {
+        "form": "dominar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "dominardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -10814,6 +11087,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "dominar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "dominássemos",
@@ -13749,6 +14029,13 @@
         "number": "plural"
       },
       {
+        "form": "dopar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "dopardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -13768,6 +14055,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "dopar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "dopado",
@@ -13782,6 +14076,13 @@
         "number": "plural"
       },
       {
+        "form": "dopar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "dopardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -13801,6 +14102,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "dopar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "dopássemos",
@@ -15099,6 +15407,13 @@
         "number": "plural"
       },
       {
+        "form": "dormir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "dormirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -15118,6 +15433,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "dormir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "dormido",
@@ -15132,6 +15454,13 @@
         "number": "plural"
       },
       {
+        "form": "dormir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "dormirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -15151,6 +15480,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "dormir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "dormíssemos",
@@ -15685,6 +16021,13 @@
         "number": "plural"
       },
       {
+        "form": "dormitar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "dormitardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -15704,6 +16047,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "dormitar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "dormitado",
@@ -15718,6 +16068,13 @@
         "number": "plural"
       },
       {
+        "form": "dormitar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "dormitardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -15737,6 +16094,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "dormitar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "dormitássemos",
@@ -16729,6 +17093,13 @@
         "number": "plural"
       },
       {
+        "form": "dosar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "dosardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -16748,6 +17119,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "dosar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "dosado",
@@ -16762,6 +17140,13 @@
         "number": "plural"
       },
       {
+        "form": "dosar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "dosardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -16781,6 +17166,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "dosar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "dosássemos",
@@ -17334,6 +17726,13 @@
         "number": "plural"
       },
       {
+        "form": "dosear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "doseardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -17353,6 +17752,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "dosear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "doseado",
@@ -17367,6 +17773,13 @@
         "number": "plural"
       },
       {
+        "form": "dosear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "doseardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -17386,6 +17799,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "dosear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "doseássemos",
@@ -18072,6 +18492,13 @@
         "number": "plural"
       },
       {
+        "form": "dotar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "dotardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -18091,6 +18518,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "dotar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "dotado",
@@ -18105,6 +18539,13 @@
         "number": "plural"
       },
       {
+        "form": "dotar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "dotardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -18124,6 +18565,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "dotar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "dotássemos",
@@ -19465,6 +19913,13 @@
         "number": "plural"
       },
       {
+        "form": "dourar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "dourardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -19484,6 +19939,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "dourar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "dourado",
@@ -19498,6 +19960,13 @@
         "number": "plural"
       },
       {
+        "form": "dourar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "dourardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -19517,6 +19986,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "dourar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "dourássemos",
@@ -20472,6 +20948,13 @@
         "number": "plural"
       },
       {
+        "form": "doutorar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "doutorardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -20491,6 +20974,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "doutorar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "doutorado",
@@ -20505,6 +20995,13 @@
         "number": "plural"
       },
       {
+        "form": "doutorar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "doutorardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -20524,6 +21021,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "doutorar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "doutorássemos",
@@ -21508,6 +22012,13 @@
         "number": "plural"
       },
       {
+        "form": "doutrinar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "doutrinardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -21527,6 +22038,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "doutrinar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "doutrinado",
@@ -21541,6 +22059,13 @@
         "number": "plural"
       },
       {
+        "form": "doutrinar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "doutrinardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -21560,6 +22085,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "doutrinar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "doutrinássemos",
@@ -22993,6 +23525,13 @@
         "number": "plural"
       },
       {
+        "form": "dragar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "dragardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -23012,6 +23551,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "dragar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "dragado",
@@ -23026,6 +23572,13 @@
         "number": "plural"
       },
       {
+        "form": "dragar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "dragardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -23045,6 +23598,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "dragar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "dragássemos",
@@ -24132,6 +24692,13 @@
         "number": "plural"
       },
       {
+        "form": "dramatizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "dramatizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -24151,6 +24718,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "dramatizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "dramatizado",
@@ -24165,6 +24739,13 @@
         "number": "plural"
       },
       {
+        "form": "dramatizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "dramatizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -24184,6 +24765,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "dramatizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "dramatizássemos",
@@ -25042,6 +25630,13 @@
         "number": "plural"
       },
       {
+        "form": "drenar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "drenardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -25061,6 +25656,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "drenar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "drenado",
@@ -25075,6 +25677,13 @@
         "number": "plural"
       },
       {
+        "form": "drenar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "drenardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -25094,6 +25703,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "drenar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "drenássemos",
@@ -25765,6 +26381,13 @@
         "number": "plural"
       },
       {
+        "form": "driblar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "driblardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -25784,6 +26407,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "driblar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "driblado",
@@ -25798,6 +26428,13 @@
         "number": "plural"
       },
       {
+        "form": "driblar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "driblardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -25817,6 +26454,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "driblar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "driblássemos",
@@ -26665,6 +27309,13 @@
         "number": "plural"
       },
       {
+        "form": "drogar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "drogardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -26684,6 +27335,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "drogar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "drogado",
@@ -26698,6 +27356,13 @@
         "number": "plural"
       },
       {
+        "form": "drogar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "drogardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -26717,6 +27382,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "drogar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "drogássemos",
@@ -27993,6 +28665,13 @@
         "number": "plural"
       },
       {
+        "form": "dualizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "dualizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -28012,6 +28691,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "dualizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "dualizado",
@@ -28026,6 +28712,13 @@
         "number": "plural"
       },
       {
+        "form": "dualizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "dualizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -28045,6 +28738,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "dualizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "dualizássemos",
@@ -28822,6 +29522,13 @@
         "number": "plural"
       },
       {
+        "form": "duchar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "duchardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -28841,6 +29548,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "duchar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "duchado",
@@ -28855,6 +29569,13 @@
         "number": "plural"
       },
       {
+        "form": "duchar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "duchardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -28874,6 +29595,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "duchar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "duchássemos",
@@ -29444,6 +30172,13 @@
         "number": "plural"
       },
       {
+        "form": "duelar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "duelardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -29463,6 +30198,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "duelar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "duelado",
@@ -29477,6 +30219,13 @@
         "number": "plural"
       },
       {
+        "form": "duelar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "duelardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -29496,6 +30245,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "duelar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "duelássemos",
@@ -30227,6 +30983,13 @@
         "number": "plural"
       },
       {
+        "form": "dulcificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "dulcificardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -30246,6 +31009,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "dulcificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "dulcificado",
@@ -30260,6 +31030,13 @@
         "number": "plural"
       },
       {
+        "form": "dulcificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "dulcificardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -30279,6 +31056,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "dulcificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "dulcificássemos",
@@ -31776,6 +32560,13 @@
         "number": "plural"
       },
       {
+        "form": "duplicar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "duplicardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -31795,6 +32586,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "duplicar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "duplicado",
@@ -31809,6 +32607,13 @@
         "number": "plural"
       },
       {
+        "form": "duplicar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "duplicardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -31828,6 +32633,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "duplicar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "duplicássemos",
@@ -32988,6 +33800,13 @@
         "number": "plural"
       },
       {
+        "form": "durar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "durardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -33007,6 +33826,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "durar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "durado",
@@ -33021,6 +33847,13 @@
         "number": "plural"
       },
       {
+        "form": "durar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "durardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -33040,6 +33873,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "durar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "durássemos",
@@ -34248,6 +35088,13 @@
         "number": "plural"
       },
       {
+        "form": "duvidar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "duvidardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -34267,6 +35114,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "duvidar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "duvidado",
@@ -34281,6 +35135,13 @@
         "number": "plural"
       },
       {
+        "form": "duvidar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "duvidardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -34300,6 +35161,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "duvidar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "duvidássemos",
@@ -38417,6 +39285,13 @@
         "number": "plural"
       },
       {
+        "form": "eclipsar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "eclipsardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -38436,6 +39311,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "eclipsar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "eclipsado",
@@ -38450,6 +39332,13 @@
         "number": "plural"
       },
       {
+        "form": "eclipsar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "eclipsardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -38469,6 +39358,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "eclipsar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "eclipsássemos",
@@ -39020,6 +39916,13 @@
         "number": "plural"
       },
       {
+        "form": "eclodir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "eclodirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -39039,6 +39942,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "eclodir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "eclodido",
@@ -39053,6 +39963,13 @@
         "number": "plural"
       },
       {
+        "form": "eclodir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "eclodirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -39072,6 +39989,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "eclodir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "eclodíssemos",
@@ -40135,6 +41059,13 @@
         "number": "plural"
       },
       {
+        "form": "ecoar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ecoardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -40154,6 +41085,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ecoar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ecoado",
@@ -40168,6 +41106,13 @@
         "number": "plural"
       },
       {
+        "form": "ecoar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ecoardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -40187,6 +41132,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ecoar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ecoássemos",
@@ -41322,6 +42274,13 @@
         "number": "plural"
       },
       {
+        "form": "economizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "economizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -41341,6 +42300,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "economizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "economizado",
@@ -41355,6 +42321,13 @@
         "number": "plural"
       },
       {
+        "form": "economizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "economizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -41374,6 +42347,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "economizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "economizássemos",
@@ -42796,6 +43776,13 @@
         "number": "plural"
       },
       {
+        "form": "edificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "edificardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -42815,6 +43802,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "edificar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "edificado",
@@ -42829,6 +43823,13 @@
         "number": "plural"
       },
       {
+        "form": "edificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "edificardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -42848,6 +43849,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "edificar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "edificássemos",
@@ -43802,6 +44810,13 @@
         "number": "plural"
       },
       {
+        "form": "editar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "editardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -43821,6 +44836,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "editar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "editado",
@@ -43835,6 +44857,13 @@
         "number": "plural"
       },
       {
+        "form": "editar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "editardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -43854,6 +44883,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "editar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "editássemos",
@@ -44609,6 +45645,13 @@
         "number": "plural"
       },
       {
+        "form": "editorar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "editorardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -44628,6 +45671,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "editorar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "editorado",
@@ -44642,6 +45692,13 @@
         "number": "plural"
       },
       {
+        "form": "editorar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "editorardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -44661,6 +45718,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "editorar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "editorássemos",
@@ -45984,6 +47048,13 @@
         "number": "plural"
       },
       {
+        "form": "educar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "educardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -46003,6 +47074,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "educar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "educado",
@@ -46017,6 +47095,13 @@
         "number": "plural"
       },
       {
+        "form": "educar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "educardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -46036,6 +47121,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "educar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "educássemos",

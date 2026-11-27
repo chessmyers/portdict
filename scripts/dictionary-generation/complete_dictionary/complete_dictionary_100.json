@@ -4940,6 +4940,13 @@
         "number": "plural"
       },
       {
+        "form": "xaropar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "xaropardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -4959,6 +4966,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "xaropar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "xaropado",
@@ -4973,6 +4987,13 @@
         "number": "plural"
       },
       {
+        "form": "xaropar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "xaropardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -4992,6 +5013,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "xaropar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "xaropássemos",
@@ -5557,6 +5585,13 @@
         "number": "plural"
       },
       {
+        "form": "xaropear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "xaropeardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -5576,6 +5611,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "xaropear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "xaropeado",
@@ -5590,6 +5632,13 @@
         "number": "plural"
       },
       {
+        "form": "xaropear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "xaropeardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -5609,6 +5658,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "xaropear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "xaropeássemos",
@@ -6543,6 +6599,13 @@
         "number": "plural"
       },
       {
+        "form": "xeretar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "xeretardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -6562,6 +6625,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "xeretar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "xeretado",
@@ -6576,6 +6646,13 @@
         "number": "plural"
       },
       {
+        "form": "xeretar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "xeretardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -6595,6 +6672,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "xeretar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "xeretássemos",
@@ -7663,6 +7747,13 @@
         "number": "plural"
       },
       {
+        "form": "xingar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "xingardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -7682,6 +7773,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "xingar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "xingado",
@@ -7696,6 +7794,13 @@
         "number": "plural"
       },
       {
+        "form": "xingar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "xingardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -7715,6 +7820,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "xingar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "xingássemos",
@@ -9311,6 +9423,13 @@
         "number": "plural"
       },
       {
+        "form": "zangar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "zangardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -9330,6 +9449,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "zangar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "zangado",
@@ -9344,6 +9470,13 @@
         "number": "plural"
       },
       {
+        "form": "zangar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "zangardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -9363,6 +9496,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "zangar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "zangássemos",
@@ -9818,6 +9958,13 @@
         "number": "plural"
       },
       {
+        "form": "zangarrear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "zangarreardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -9837,6 +9984,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "zangarrear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "zangarreado",
@@ -9851,6 +10005,13 @@
         "number": "plural"
       },
       {
+        "form": "zangarrear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "zangarreardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -9870,6 +10031,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "zangarrear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "zangarreássemos",
@@ -10465,6 +10633,13 @@
         "number": "plural"
       },
       {
+        "form": "zapear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "zapeardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -10484,6 +10659,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "zapear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "zapeado",
@@ -10498,6 +10680,13 @@
         "number": "plural"
       },
       {
+        "form": "zapear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "zapeardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -10517,6 +10706,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "zapear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "zapeássemos",
@@ -11026,6 +11222,13 @@
         "number": "plural"
       },
       {
+        "form": "zaragatear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "zaragateardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -11045,6 +11248,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "zaragatear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "zaragateado",
@@ -11059,6 +11269,13 @@
         "number": "plural"
       },
       {
+        "form": "zaragatear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "zaragateardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -11078,6 +11295,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "zaragatear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "zaragateássemos",
@@ -11899,6 +12123,13 @@
         "number": "plural"
       },
       {
+        "form": "zarpar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "zarpardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -11918,6 +12149,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "zarpar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "zarpado",
@@ -11932,6 +12170,13 @@
         "number": "plural"
       },
       {
+        "form": "zarpar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "zarpardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -11951,6 +12196,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "zarpar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "zarpássemos",
@@ -12648,6 +12900,13 @@
         "number": "plural"
       },
       {
+        "form": "zebrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "zebrardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -12667,6 +12926,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "zebrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "zebrado",
@@ -12681,6 +12947,13 @@
         "number": "plural"
       },
       {
+        "form": "zebrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "zebrardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -12700,6 +12973,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "zebrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "zebrássemos",
@@ -13665,6 +13945,13 @@
         "number": "plural"
       },
       {
+        "form": "zelar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "zelardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -13684,6 +13971,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "zelar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "zelado",
@@ -13698,6 +13992,13 @@
         "number": "plural"
       },
       {
+        "form": "zelar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "zelardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -13717,6 +14018,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "zelar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "zelássemos",
@@ -15086,6 +15394,13 @@
         "number": "plural"
       },
       {
+        "form": "zerar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "zerardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -15105,6 +15420,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "zerar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "zerado",
@@ -15119,6 +15441,13 @@
         "number": "plural"
       },
       {
+        "form": "zerar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "zerardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -15138,6 +15467,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "zerar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "zerássemos",
@@ -15905,6 +16241,13 @@
         "number": "plural"
       },
       {
+        "form": "ziguezaguear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ziguezagueardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -15924,6 +16267,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ziguezaguear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ziguezagueado",
@@ -15938,6 +16288,13 @@
         "number": "plural"
       },
       {
+        "form": "ziguezaguear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "ziguezagueardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -15957,6 +16314,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "ziguezaguear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "ziguezagueássemos",
@@ -16544,6 +16908,13 @@
         "number": "plural"
       },
       {
+        "form": "zimbrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "zimbrardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -16563,6 +16934,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "zimbrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "zimbrado",
@@ -16577,6 +16955,13 @@
         "number": "plural"
       },
       {
+        "form": "zimbrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "zimbrardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -16596,6 +16981,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "zimbrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "zimbrássemos",
@@ -17182,6 +17574,13 @@
         "number": "plural"
       },
       {
+        "form": "zincar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "zincardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -17201,6 +17600,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "zincar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "zincado",
@@ -17215,6 +17621,13 @@
         "number": "plural"
       },
       {
+        "form": "zincar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "zincardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -17234,6 +17647,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "zincar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "zincássemos",
@@ -17772,6 +18192,13 @@
         "number": "plural"
       },
       {
+        "form": "zingarear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "zingareardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -17791,6 +18218,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "zingarear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "zingareado",
@@ -17805,6 +18239,13 @@
         "number": "plural"
       },
       {
+        "form": "zingarear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "zingareardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -17824,6 +18265,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "zingarear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "zingareássemos",
@@ -18279,6 +18727,13 @@
         "number": "plural"
       },
       {
+        "form": "zinguerrear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "zinguerreardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -18298,6 +18753,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "zinguerrear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "zinguerreado",
@@ -18312,6 +18774,13 @@
         "number": "plural"
       },
       {
+        "form": "zinguerrear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "zinguerreardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -18331,6 +18800,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "zinguerrear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "zinguerreássemos",
@@ -18865,6 +19341,13 @@
         "number": "plural"
       },
       {
+        "form": "zoar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "zoardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -18884,6 +19367,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "zoar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "zoado",
@@ -18898,6 +19388,13 @@
         "number": "plural"
       },
       {
+        "form": "zoar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "zoardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -18917,6 +19414,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "zoar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "zoássemos",
@@ -19703,6 +20207,13 @@
         "number": "plural"
       },
       {
+        "form": "zombar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "zombardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -19722,6 +20233,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "zombar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "zombado",
@@ -19736,6 +20254,13 @@
         "number": "plural"
       },
       {
+        "form": "zombar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "zombardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -19755,6 +20280,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "zombar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "zombássemos",
@@ -20265,6 +20797,13 @@
         "number": "plural"
       },
       {
+        "form": "zombetear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "zombeteardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -20284,6 +20823,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "zombetear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "zombeteado",
@@ -20298,6 +20844,13 @@
         "number": "plural"
       },
       {
+        "form": "zombetear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "zombeteardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -20317,6 +20870,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "zombetear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "zombeteássemos",
@@ -21273,6 +21833,13 @@
         "number": "plural"
       },
       {
+        "form": "zonar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "zonardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -21292,6 +21859,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "zonar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "zonado",
@@ -21306,6 +21880,13 @@
         "number": "plural"
       },
       {
+        "form": "zonar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "zonardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -21325,6 +21906,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "zonar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "zonássemos",
@@ -21782,6 +22370,13 @@
         "number": "plural"
       },
       {
+        "form": "zonzear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "zonzeardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -21801,6 +22396,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "zonzear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "zonzeado",
@@ -21815,6 +22417,13 @@
         "number": "plural"
       },
       {
+        "form": "zonzear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "zonzeardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -21834,6 +22443,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "zonzear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "zonzeássemos",
@@ -23065,6 +23681,13 @@
         "number": "plural"
       },
       {
+        "form": "zumbar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "zumbardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -23084,6 +23707,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "zumbar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "zumbado",
@@ -23098,6 +23728,13 @@
         "number": "plural"
       },
       {
+        "form": "zumbar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "zumbardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -23117,6 +23754,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "zumbar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "zumbássemos",
@@ -23919,6 +24563,13 @@
         "number": "plural"
       },
       {
+        "form": "zumbir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "zumbirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -23938,6 +24589,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "zumbir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "zumbido",
@@ -23952,6 +24610,13 @@
         "number": "plural"
       },
       {
+        "form": "zumbir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "zumbirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -23971,6 +24636,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "zumbir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "zumbíssemos",
@@ -24554,6 +25226,13 @@
         "number": "plural"
       },
       {
+        "form": "zunir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "zunirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -24573,6 +25252,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "zunir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "zunido",
@@ -24587,6 +25273,13 @@
         "number": "plural"
       },
       {
+        "form": "zunir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "zunirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -24606,6 +25299,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "zunir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "zuníssemos",
@@ -25370,6 +26070,13 @@
         "number": "plural"
       },
       {
+        "form": "zurrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "zurrardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -25389,6 +26096,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "zurrar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "zurrado",
@@ -25403,6 +26117,13 @@
         "number": "plural"
       },
       {
+        "form": "zurrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "zurrardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -25422,6 +26143,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "zurrar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "zurrássemos",
@@ -26203,6 +26931,13 @@
         "number": "plural"
       },
       {
+        "form": "zurzir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "zurzirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -26222,6 +26957,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "zurzir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "zurzido",
@@ -26236,6 +26978,13 @@
         "number": "plural"
       },
       {
+        "form": "zurzir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "zurzirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -26255,6 +27004,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "zurzir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "zurzíssemos",

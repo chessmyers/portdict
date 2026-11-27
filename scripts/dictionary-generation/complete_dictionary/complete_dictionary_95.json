@@ -457,6 +457,13 @@
         "number": "plural"
       },
       {
+        "form": "toucar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "toucardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -476,6 +483,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "toucar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "toucado",
@@ -490,6 +504,13 @@
         "number": "plural"
       },
       {
+        "form": "toucar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "toucardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -509,6 +530,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "toucar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "toucássemos",
@@ -1304,6 +1332,13 @@
         "number": "plural"
       },
       {
+        "form": "tourear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "toureardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -1323,6 +1358,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tourear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "toureado",
@@ -1337,6 +1379,13 @@
         "number": "plural"
       },
       {
+        "form": "tourear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "toureardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -1356,6 +1405,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tourear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "toureássemos",
@@ -3329,6 +3385,13 @@
         "number": "plural"
       },
       {
+        "form": "trabalhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "trabalhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -3348,6 +3411,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "trabalhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "trabalhado",
@@ -3362,6 +3432,13 @@
         "number": "plural"
       },
       {
+        "form": "trabalhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "trabalhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -3381,6 +3458,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "trabalhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "trabalhássemos",
@@ -4635,6 +4719,13 @@
         "number": "plural"
       },
       {
+        "form": "tracejar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tracejardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -4654,6 +4745,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tracejar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tracejado",
@@ -4668,6 +4766,13 @@
         "number": "plural"
       },
       {
+        "form": "tracejar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tracejardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -4687,6 +4792,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tracejar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tracejássemos",
@@ -5675,6 +5787,13 @@
         "number": "plural"
       },
       {
+        "form": "traduzir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "traduzirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -5694,6 +5813,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "traduzir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "traduzido",
@@ -5708,6 +5834,13 @@
         "number": "plural"
       },
       {
+        "form": "traduzir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "traduzirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -5727,6 +5860,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "traduzir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "traduzíssemos",
@@ -6676,6 +6816,13 @@
         "number": "plural"
       },
       {
+        "form": "traficar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "traficardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -6695,6 +6842,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "traficar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "traficado",
@@ -6709,6 +6863,13 @@
         "number": "plural"
       },
       {
+        "form": "traficar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "traficardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -6728,6 +6889,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "traficar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "traficássemos",
@@ -7470,6 +7638,13 @@
         "number": "plural"
       },
       {
+        "form": "tragar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tragardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -7489,6 +7664,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tragar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tragado",
@@ -7503,6 +7685,13 @@
         "number": "plural"
       },
       {
+        "form": "tragar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tragardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -7522,6 +7711,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tragar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tragássemos",
@@ -8579,6 +8775,13 @@
         "number": "plural"
       },
       {
+        "form": "trair",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "trairdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -8598,6 +8801,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "trair",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "traído",
@@ -8612,6 +8822,13 @@
         "number": "plural"
       },
       {
+        "form": "trair",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "trairdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -8631,6 +8848,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "trair",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "traíssemos",
@@ -9665,6 +9889,13 @@
         "number": "plural"
       },
       {
+        "form": "trajar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "trajardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -9684,6 +9915,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "trajar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "trajado",
@@ -9698,6 +9936,13 @@
         "number": "plural"
       },
       {
+        "form": "trajar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "trajardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -9717,6 +9962,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "trajar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "trajássemos",
@@ -10838,6 +11090,13 @@
         "number": "plural"
       },
       {
+        "form": "tralhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tralhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -10857,6 +11116,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tralhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tralhado",
@@ -10871,6 +11137,13 @@
         "number": "plural"
       },
       {
+        "form": "tralhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tralhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -10890,6 +11163,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tralhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tralhássemos",
@@ -11946,6 +12226,13 @@
         "number": "plural"
       },
       {
+        "form": "tramar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tramardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -11965,6 +12252,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tramar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tramado",
@@ -11979,6 +12273,13 @@
         "number": "plural"
       },
       {
+        "form": "tramar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tramardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -11998,6 +12299,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tramar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tramássemos",
@@ -12465,6 +12773,13 @@
         "number": "plural"
       },
       {
+        "form": "trambolhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "trambolhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -12484,6 +12799,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "trambolhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "trambolhado",
@@ -12498,6 +12820,13 @@
         "number": "plural"
       },
       {
+        "form": "trambolhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "trambolhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -12517,6 +12846,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "trambolhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "trambolhássemos",
@@ -13476,6 +13812,13 @@
         "number": "plural"
       },
       {
+        "form": "trampar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "trampardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -13495,6 +13838,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "trampar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "trampado",
@@ -13509,6 +13859,13 @@
         "number": "plural"
       },
       {
+        "form": "trampar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "trampardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -13528,6 +13885,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "trampar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "trampássemos",
@@ -14449,6 +14813,13 @@
         "number": "plural"
       },
       {
+        "form": "trancar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "trancardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -14468,6 +14839,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "trancar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "trancado",
@@ -14482,6 +14860,13 @@
         "number": "plural"
       },
       {
+        "form": "trancar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "trancardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -14501,6 +14886,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "trancar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "trancássemos",
@@ -15533,6 +15925,13 @@
         "number": "plural"
       },
       {
+        "form": "tranquilizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tranquilizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -15552,6 +15951,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tranquilizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tranquilizado",
@@ -15566,6 +15972,13 @@
         "number": "plural"
       },
       {
+        "form": "tranquilizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tranquilizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -15585,6 +15998,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tranquilizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tranquilizássemos",
@@ -16377,6 +16797,13 @@
         "number": "plural"
       },
       {
+        "form": "transacionar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "transacionardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -16396,6 +16823,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "transacionar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "transacionado",
@@ -16410,6 +16844,13 @@
         "number": "plural"
       },
       {
+        "form": "transacionar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "transacionardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -16429,6 +16870,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "transacionar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "transacionássemos",
@@ -17091,6 +17539,13 @@
         "number": "plural"
       },
       {
+        "form": "transar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "transardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -17110,6 +17565,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "transar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "transado",
@@ -17124,6 +17586,13 @@
         "number": "plural"
       },
       {
+        "form": "transar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "transardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -17143,6 +17612,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "transar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "transássemos",
@@ -18032,6 +18508,13 @@
         "number": "plural"
       },
       {
+        "form": "transbordar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "transbordardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -18051,6 +18534,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "transbordar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "transbordado",
@@ -18065,6 +18555,13 @@
         "number": "plural"
       },
       {
+        "form": "transbordar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "transbordardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -18084,6 +18581,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "transbordar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "transbordássemos",
@@ -18548,6 +19052,13 @@
         "number": "plural"
       },
       {
+        "form": "transcendentalizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "transcendentalizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -18567,6 +19078,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "transcendentalizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "transcendentalizado",
@@ -18581,6 +19099,13 @@
         "number": "plural"
       },
       {
+        "form": "transcendentalizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "transcendentalizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -18600,6 +19125,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "transcendentalizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "transcendentalizássemos",
@@ -19188,6 +19720,13 @@
         "number": "plural"
       },
       {
+        "form": "transcender",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "transcenderdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -19207,6 +19746,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "transcender",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "transcendido",
@@ -19221,6 +19767,13 @@
         "number": "plural"
       },
       {
+        "form": "transcender",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "transcenderdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -19240,6 +19793,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "transcender",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "transcendêssemos",
@@ -19778,6 +20338,13 @@
         "number": "plural"
       },
       {
+        "form": "transcorrer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "transcorrerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -19797,6 +20364,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "transcorrer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "transcorrido",
@@ -19811,6 +20385,13 @@
         "number": "plural"
       },
       {
+        "form": "transcorrer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "transcorrerdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -19830,6 +20411,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "transcorrer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "transcorrêssemos",
@@ -20342,6 +20930,13 @@
         "number": "plural"
       },
       {
+        "form": "transcrever",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "transcreverdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -20361,6 +20956,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "transcrever",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "transcrevido",
@@ -20375,6 +20977,13 @@
         "number": "plural"
       },
       {
+        "form": "transcrever",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "transcreverdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -20394,6 +21003,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "transcrever",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "transcrevêssemos",
@@ -21317,6 +21933,13 @@
         "number": "plural"
       },
       {
+        "form": "transfazer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "transfazerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -21338,6 +21961,13 @@
         "number": "plural"
       },
       {
+        "form": "transfazer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
+      },
+      {
         "form": "transfeito",
         "mood": "participle",
         "tense": "past"
@@ -21348,6 +21978,13 @@
         "tense": "future",
         "person": "first",
         "number": "plural"
+      },
+      {
+        "form": "transfizer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
       },
       {
         "form": "transfizerdes",
@@ -21369,6 +22006,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "transfizer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "transfizéssemos",
@@ -22055,6 +22699,13 @@
         "number": "plural"
       },
       {
+        "form": "transferir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "transferirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -22074,6 +22725,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "transferir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "transferido",
@@ -22088,6 +22746,13 @@
         "number": "plural"
       },
       {
+        "form": "transferir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "transferirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -22107,6 +22772,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "transferir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "transferíssemos",
@@ -22813,6 +23485,13 @@
         "number": "plural"
       },
       {
+        "form": "transfigurar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "transfigurardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -22832,6 +23511,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "transfigurar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "transfigurado",
@@ -22846,6 +23532,13 @@
         "number": "plural"
       },
       {
+        "form": "transfigurar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "transfigurardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -22865,6 +23558,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "transfigurar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "transfigurássemos",
@@ -23771,6 +24471,13 @@
         "number": "plural"
       },
       {
+        "form": "transformar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "transformardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -23790,6 +24497,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "transformar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "transformado",
@@ -23804,6 +24518,13 @@
         "number": "plural"
       },
       {
+        "form": "transformar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "transformardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -23823,6 +24544,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "transformar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "transformássemos",
@@ -24486,6 +25214,13 @@
         "number": "plural"
       },
       {
+        "form": "transfugir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "transfugirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -24505,6 +25240,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "transfugir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "transfugido",
@@ -24519,6 +25261,13 @@
         "number": "plural"
       },
       {
+        "form": "transfugir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "transfugirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -24538,6 +25287,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "transfugir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "transfugíssemos",
@@ -25147,6 +25903,13 @@
         "number": "plural"
       },
       {
+        "form": "transgredir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "transgredirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -25166,6 +25929,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "transgredir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "transgredido",
@@ -25180,6 +25950,13 @@
         "number": "plural"
       },
       {
+        "form": "transgredir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "transgredirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -25199,6 +25976,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "transgredir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "transgredíssemos",
@@ -26190,6 +26974,13 @@
         "number": "plural"
       },
       {
+        "form": "transigir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "transigirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -26209,6 +27000,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "transigir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "transigido",
@@ -26223,6 +27021,13 @@
         "number": "plural"
       },
       {
+        "form": "transigir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "transigirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -26242,6 +27047,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "transigir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "transigíssemos",
@@ -26796,6 +27608,13 @@
         "number": "plural"
       },
       {
+        "form": "transir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "transirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -26815,6 +27634,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "transir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "transido",
@@ -26829,6 +27655,13 @@
         "number": "plural"
       },
       {
+        "form": "transir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "transirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -26848,6 +27681,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "transir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "transíssemos",
@@ -27442,6 +28282,13 @@
         "number": "plural"
       },
       {
+        "form": "transitar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "transitardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -27461,6 +28308,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "transitar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "transitado",
@@ -27475,6 +28329,13 @@
         "number": "plural"
       },
       {
+        "form": "transitar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "transitardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -27494,6 +28355,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "transitar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "transitássemos",
@@ -27955,6 +28823,13 @@
         "number": "plural"
       },
       {
+        "form": "transitivar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "transitivardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -27974,6 +28849,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "transitivar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "transitivado",
@@ -27988,6 +28870,13 @@
         "number": "plural"
       },
       {
+        "form": "transitivar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "transitivardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -28007,6 +28896,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "transitivar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "transitivássemos",
@@ -29154,6 +30050,13 @@
         "number": "plural"
       },
       {
+        "form": "transladar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "transladardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -29173,6 +30076,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "transladar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "transladado",
@@ -29187,6 +30097,13 @@
         "number": "plural"
       },
       {
+        "form": "transladar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "transladardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -29206,6 +30123,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "transladar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "transladássemos",
@@ -29901,6 +30825,13 @@
         "number": "plural"
       },
       {
+        "form": "translinear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "translineardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -29920,6 +30851,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "translinear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "translineado",
@@ -29934,6 +30872,13 @@
         "number": "plural"
       },
       {
+        "form": "translinear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "translineardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -29953,6 +30898,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "translinear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "translineássemos",
@@ -30483,6 +31435,13 @@
         "number": "plural"
       },
       {
+        "form": "translucidar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "translucidardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -30502,6 +31461,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "translucidar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "translucidado",
@@ -30516,6 +31482,13 @@
         "number": "plural"
       },
       {
+        "form": "translucidar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "translucidardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -30535,6 +31508,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "translucidar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "translucidássemos",
@@ -31765,6 +32745,13 @@
         "number": "plural"
       },
       {
+        "form": "transmitir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "transmitirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -31784,6 +32771,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "transmitir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "transmitido",
@@ -31798,6 +32792,13 @@
         "number": "plural"
       },
       {
+        "form": "transmitir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "transmitirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -31817,6 +32818,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "transmitir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "transmitíssemos",
@@ -32454,6 +33462,13 @@
         "number": "plural"
       },
       {
+        "form": "transmudar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "transmudardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -32473,6 +33488,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "transmudar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "transmudado",
@@ -32487,6 +33509,13 @@
         "number": "plural"
       },
       {
+        "form": "transmudar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "transmudardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -32506,6 +33535,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "transmudar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "transmudássemos",
@@ -32993,6 +34029,13 @@
         "number": "plural"
       },
       {
+        "form": "transmutar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "transmutardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -33012,6 +34055,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "transmutar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "transmutado",
@@ -33026,6 +34076,13 @@
         "number": "plural"
       },
       {
+        "form": "transmutar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "transmutardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -33045,6 +34102,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "transmutar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "transmutássemos",
@@ -33584,6 +34648,13 @@
         "number": "plural"
       },
       {
+        "form": "transnavegar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "transnavegardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -33603,6 +34674,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "transnavegar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "transnavegado",
@@ -33617,6 +34695,13 @@
         "number": "plural"
       },
       {
+        "form": "transnavegar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "transnavegardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -33636,6 +34721,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "transnavegar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "transnavegássemos",
@@ -34205,6 +35297,13 @@
         "number": "plural"
       },
       {
+        "form": "transparecer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "transparecerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -34224,6 +35323,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "transparecer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "transparecido",
@@ -34238,6 +35344,13 @@
         "number": "plural"
       },
       {
+        "form": "transparecer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "transparecerdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -34257,6 +35370,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "transparecer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "transparecêssemos",
@@ -34743,6 +35863,13 @@
         "number": "plural"
       },
       {
+        "form": "transparentar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "transparentardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -34762,6 +35889,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "transparentar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "transparentado",
@@ -34776,6 +35910,13 @@
         "number": "plural"
       },
       {
+        "form": "transparentar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "transparentardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -34795,6 +35936,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "transparentar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "transparentássemos",
@@ -35622,6 +36770,13 @@
         "number": "plural"
       },
       {
+        "form": "transpirar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "transpirardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -35641,6 +36796,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "transpirar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "transpirado",
@@ -35655,6 +36817,13 @@
         "number": "plural"
       },
       {
+        "form": "transpirar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "transpirardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -35674,6 +36843,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "transpirar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "transpirássemos",
@@ -36387,6 +37563,13 @@
         "number": "plural"
       },
       {
+        "form": "transplantar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "transplantardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -36406,6 +37589,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "transplantar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "transplantado",
@@ -36420,6 +37610,13 @@
         "number": "plural"
       },
       {
+        "form": "transplantar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "transplantardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -36439,6 +37636,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "transplantar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "transplantássemos",
@@ -37217,6 +38421,13 @@
         "number": "plural"
       },
       {
+        "form": "transpor",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "transpordes",
         "mood": "infinitive",
         "tense": "personal",
@@ -37236,6 +38447,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "transpor",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "transposto",
@@ -37981,6 +39199,13 @@
         "number": "plural"
       },
       {
+        "form": "transportar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "transportardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -38000,6 +39225,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "transportar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "transportado",
@@ -38014,6 +39246,13 @@
         "number": "plural"
       },
       {
+        "form": "transportar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "transportardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -38033,6 +39272,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "transportar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "transportássemos",
@@ -39112,6 +40358,13 @@
         "number": "plural"
       },
       {
+        "form": "transtornar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "transtornardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -39131,6 +40384,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "transtornar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "transtornado",
@@ -39145,6 +40405,13 @@
         "number": "plural"
       },
       {
+        "form": "transtornar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "transtornardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -39164,6 +40431,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "transtornar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "transtornássemos",
@@ -39823,6 +41097,13 @@
         "number": "plural"
       },
       {
+        "form": "transubstanciar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "transubstanciardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -39842,6 +41123,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "transubstanciar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "transubstanciado",
@@ -39856,6 +41144,13 @@
         "number": "plural"
       },
       {
+        "form": "transubstanciar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "transubstanciardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -39875,6 +41170,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "transubstanciar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "transubstanciássemos",
@@ -40709,6 +42011,13 @@
         "number": "plural"
       },
       {
+        "form": "transviar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "transviardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -40728,6 +42037,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "transviar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "transviado",
@@ -40742,6 +42058,13 @@
         "number": "plural"
       },
       {
+        "form": "transviar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "transviardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -40761,6 +42084,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "transviar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "transviássemos",
@@ -41575,6 +42905,13 @@
         "number": "plural"
       },
       {
+        "form": "trançar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "trançardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -41594,6 +42931,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "trançar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "trançado",
@@ -41608,6 +42952,13 @@
         "number": "plural"
       },
       {
+        "form": "trançar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "trançardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -41627,6 +42978,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "trançar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "trançássemos",
@@ -42112,6 +43470,13 @@
         "number": "plural"
       },
       {
+        "form": "trapacear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "trapaceardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -42131,6 +43496,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "trapacear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "trapaceado",
@@ -42145,6 +43517,13 @@
         "number": "plural"
       },
       {
+        "form": "trapacear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "trapaceardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -42164,6 +43543,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "trapacear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "trapaceássemos",
@@ -43710,6 +45096,13 @@
         "number": "plural"
       },
       {
+        "form": "traquear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "traqueardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -43729,6 +45122,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "traquear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "traqueado",
@@ -43743,6 +45143,13 @@
         "number": "plural"
       },
       {
+        "form": "traquear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "traqueardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -43762,6 +45169,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "traquear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "traqueássemos",
@@ -44595,6 +46009,13 @@
         "number": "plural"
       },
       {
+        "form": "traquinar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "traquinardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -44614,6 +46035,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "traquinar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "traquinado",
@@ -44628,6 +46056,13 @@
         "number": "plural"
       },
       {
+        "form": "traquinar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "traquinardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -44647,6 +46082,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "traquinar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "traquinássemos",
@@ -45518,6 +46960,13 @@
         "number": "plural"
       },
       {
+        "form": "trasladar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "trasladardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -45537,6 +46986,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "trasladar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "trasladado",
@@ -45551,6 +47007,13 @@
         "number": "plural"
       },
       {
+        "form": "trasladar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "trasladardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -45570,6 +47033,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "trasladar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "trasladássemos",
@@ -46394,6 +47864,13 @@
         "number": "plural"
       },
       {
+        "form": "trasmontar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "trasmontardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -46413,6 +47890,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "trasmontar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "trasmontado",
@@ -46427,6 +47911,13 @@
         "number": "plural"
       },
       {
+        "form": "trasmontar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "trasmontardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -46446,6 +47937,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "trasmontar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "trasmontássemos",
@@ -46935,6 +48433,13 @@
         "number": "plural"
       },
       {
+        "form": "traspor",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "traspordes",
         "mood": "infinitive",
         "tense": "personal",
@@ -46956,6 +48461,13 @@
         "number": "plural"
       },
       {
+        "form": "traspor",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
+      },
+      {
         "form": "trasposto",
         "mood": "participle",
         "tense": "past"
@@ -46966,6 +48478,13 @@
         "tense": "future",
         "person": "first",
         "number": "plural"
+      },
+      {
+        "form": "traspuser",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
       },
       {
         "form": "traspuserdes",
@@ -46987,6 +48506,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "traspuser",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "traspuséssemos",
@@ -48149,6 +49675,13 @@
         "number": "plural"
       },
       {
+        "form": "tratantear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tratanteardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -48168,6 +49701,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tratantear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tratanteado",
@@ -48182,6 +49722,13 @@
         "number": "plural"
       },
       {
+        "form": "tratantear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tratanteardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -48201,6 +49748,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tratantear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tratanteássemos",
@@ -48878,6 +50432,13 @@
         "number": "plural"
       },
       {
+        "form": "tratar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tratardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -48897,6 +50458,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tratar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tratado",
@@ -48911,6 +50479,13 @@
         "number": "plural"
       },
       {
+        "form": "tratar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tratardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -48930,6 +50505,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tratar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tratássemos",
@@ -49740,6 +51322,13 @@
         "number": "plural"
       },
       {
+        "form": "tratorar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tratorardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -49759,6 +51348,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tratorar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tratorado",
@@ -49773,6 +51369,13 @@
         "number": "plural"
       },
       {
+        "form": "tratorar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tratorardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -49792,6 +51395,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tratorar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tratorássemos",
@@ -50588,6 +52198,13 @@
         "number": "plural"
       },
       {
+        "form": "traumatizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "traumatizardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -50607,6 +52224,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "traumatizar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "traumatizado",
@@ -50621,6 +52245,13 @@
         "number": "plural"
       },
       {
+        "form": "traumatizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "traumatizardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -50640,6 +52271,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "traumatizar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "traumatizássemos",
@@ -51333,6 +52971,13 @@
         "number": "plural"
       },
       {
+        "form": "trautear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "trauteardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -51352,6 +52997,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "trautear",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "trauteado",
@@ -51366,6 +53018,13 @@
         "number": "plural"
       },
       {
+        "form": "trautear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "trauteardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -51385,6 +53044,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "trautear",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "trauteássemos",
@@ -52403,6 +54069,13 @@
         "number": "plural"
       },
       {
+        "form": "travar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "travardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -52422,6 +54095,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "travar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "travado",
@@ -52436,6 +54116,13 @@
         "number": "plural"
       },
       {
+        "form": "travar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "travardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -52455,6 +54142,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "travar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "travássemos",
@@ -53104,6 +54798,13 @@
         "number": "plural"
       },
       {
+        "form": "travejar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "travejardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -53123,6 +54824,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "travejar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "travejado",
@@ -53137,6 +54845,13 @@
         "number": "plural"
       },
       {
+        "form": "travejar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "travejardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -53156,6 +54871,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "travejar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "travejássemos",
@@ -53808,6 +55530,13 @@
         "number": "plural"
       },
       {
+        "form": "travessar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "travessardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -53827,6 +55556,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "travessar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "travessado",
@@ -53841,6 +55577,13 @@
         "number": "plural"
       },
       {
+        "form": "travessar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "travessardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -53860,6 +55603,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "travessar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "travessássemos",
@@ -55063,6 +56813,13 @@
         "number": "plural"
       },
       {
+        "form": "travestir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "travestirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -55082,6 +56839,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "travestir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "travestido",
@@ -55096,6 +56860,13 @@
         "number": "plural"
       },
       {
+        "form": "travestir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "travestirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -55115,6 +56886,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "travestir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "travestíssemos",
@@ -55909,6 +57687,13 @@
         "number": "plural"
       },
       {
+        "form": "trazer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "trazerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -55930,6 +57715,13 @@
         "number": "plural"
       },
       {
+        "form": "trazer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
+      },
+      {
         "form": "trazido",
         "mood": "participle",
         "tense": "past"
@@ -55940,6 +57732,13 @@
         "tense": "future",
         "person": "first",
         "number": "plural"
+      },
+      {
+        "form": "trouxer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
       },
       {
         "form": "trouxerdes",
@@ -55961,6 +57760,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "trouxer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "trouxéssemos",
@@ -57020,6 +58826,13 @@
         "number": "plural"
       },
       {
+        "form": "traçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "traçardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -57039,6 +58852,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "traçar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "traçado",
@@ -57053,6 +58873,13 @@
         "number": "plural"
       },
       {
+        "form": "traçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "traçardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -57072,6 +58899,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "traçar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "traçássemos",
@@ -58490,6 +60324,13 @@
         "number": "plural"
       },
       {
+        "form": "treinar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "treinardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -58509,6 +60350,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "treinar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "treinado",
@@ -58523,6 +60371,13 @@
         "number": "plural"
       },
       {
+        "form": "treinar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "treinardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -58542,6 +60397,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "treinar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "treinássemos",
@@ -59296,6 +61158,13 @@
         "number": "plural"
       },
       {
+        "form": "treler",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "trelerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -59315,6 +61184,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "treler",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "trelido",
@@ -59329,6 +61205,13 @@
         "number": "plural"
       },
       {
+        "form": "treler",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "trelerdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -59348,6 +61231,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "treler",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "trelêssemos",
@@ -60230,6 +62120,13 @@
         "number": "plural"
       },
       {
+        "form": "tremar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tremardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -60249,6 +62146,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tremar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tremado",
@@ -60263,6 +62167,13 @@
         "number": "plural"
       },
       {
+        "form": "tremar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tremardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -60282,6 +62193,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tremar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tremássemos",
@@ -60766,6 +62684,13 @@
         "number": "plural"
       },
       {
+        "form": "tremelicar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tremelicardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -60785,6 +62710,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tremelicar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tremelicado",
@@ -60799,6 +62731,13 @@
         "number": "plural"
       },
       {
+        "form": "tremelicar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tremelicardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -60818,6 +62757,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tremelicar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tremelicássemos",
@@ -61327,6 +63273,13 @@
         "number": "plural"
       },
       {
+        "form": "tremeluzir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tremeluzirdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -61346,6 +63299,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tremeluzir",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tremeluzido",
@@ -61360,6 +63320,13 @@
         "number": "plural"
       },
       {
+        "form": "tremeluzir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tremeluzirdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -61379,6 +63346,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tremeluzir",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tremeluzíssemos",
@@ -62015,6 +63989,13 @@
         "number": "plural"
       },
       {
+        "form": "tremer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tremerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -62034,6 +64015,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tremer",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tremido",
@@ -62048,6 +64036,13 @@
         "number": "plural"
       },
       {
+        "form": "tremer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tremerdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -62067,6 +64062,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tremer",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tremêssemos",
@@ -62874,6 +64876,13 @@
         "number": "plural"
       },
       {
+        "form": "tremular",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tremulardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -62893,6 +64902,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tremular",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tremulado",
@@ -62907,6 +64923,13 @@
         "number": "plural"
       },
       {
+        "form": "tremular",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tremulardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -62926,6 +64949,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tremular",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tremulássemos",
@@ -63966,6 +65996,13 @@
         "number": "plural"
       },
       {
+        "form": "trepar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "trepardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -63985,6 +66022,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "trepar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "trepado",
@@ -63999,6 +66043,13 @@
         "number": "plural"
       },
       {
+        "form": "trepar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "trepardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -64018,6 +66069,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "trepar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "trepássemos",
@@ -64622,6 +66680,13 @@
         "number": "plural"
       },
       {
+        "form": "trepidar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "trepidardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -64641,6 +66706,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "trepidar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "trepidado",
@@ -64655,6 +66727,13 @@
         "number": "plural"
       },
       {
+        "form": "trepidar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "trepidardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -64674,6 +66753,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "trepidar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "trepidássemos",
@@ -65197,6 +67283,13 @@
         "number": "plural"
       },
       {
+        "form": "treplicar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "treplicardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -65216,6 +67309,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "treplicar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "treplicado",
@@ -65230,6 +67330,13 @@
         "number": "plural"
       },
       {
+        "form": "treplicar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "treplicardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -65249,6 +67356,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "treplicar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "treplicássemos",
@@ -65721,6 +67835,13 @@
         "number": "plural"
       },
       {
+        "form": "tresandar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tresandardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -65740,6 +67861,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tresandar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tresandado",
@@ -65754,6 +67882,13 @@
         "number": "plural"
       },
       {
+        "form": "tresandar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tresandardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -65773,6 +67908,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tresandar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tresandássemos",
@@ -66316,6 +68458,13 @@
         "number": "plural"
       },
       {
+        "form": "tresler",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "treslerdes",
         "mood": "infinitive",
         "tense": "personal",
@@ -66335,6 +68484,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tresler",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "treslido",
@@ -66349,6 +68505,13 @@
         "number": "plural"
       },
       {
+        "form": "tresler",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "treslerdes",
         "mood": "subjunctive",
         "tense": "future",
@@ -66368,6 +68531,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tresler",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "treslêssemos",
@@ -66951,6 +69121,13 @@
         "number": "plural"
       },
       {
+        "form": "tresloucar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tresloucardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -66970,6 +69147,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tresloucar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tresloucado",
@@ -66984,6 +69168,13 @@
         "number": "plural"
       },
       {
+        "form": "tresloucar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tresloucardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -67003,6 +69194,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tresloucar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tresloucássemos",
@@ -67534,6 +69732,13 @@
         "number": "plural"
       },
       {
+        "form": "tresmalhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tresmalhardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -67553,6 +69758,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tresmalhar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tresmalhado",
@@ -67567,6 +69779,13 @@
         "number": "plural"
       },
       {
+        "form": "tresmalhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tresmalhardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -67586,6 +69805,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tresmalhar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tresmalhássemos",
@@ -68146,6 +70372,13 @@
         "number": "plural"
       },
       {
+        "form": "tresnoitar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tresnoitardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -68165,6 +70398,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tresnoitar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tresnoitado",
@@ -68179,6 +70419,13 @@
         "number": "plural"
       },
       {
+        "form": "tresnoitar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tresnoitardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -68198,6 +70445,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tresnoitar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tresnoitássemos",
@@ -68919,6 +71173,13 @@
         "number": "plural"
       },
       {
+        "form": "trespassar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "trespassardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -68938,6 +71199,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "trespassar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "trespassado",
@@ -68952,6 +71220,13 @@
         "number": "plural"
       },
       {
+        "form": "trespassar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "trespassardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -68971,6 +71246,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "trespassar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "trespassássemos",
@@ -69461,6 +71743,13 @@
         "number": "plural"
       },
       {
+        "form": "trespor",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "trespordes",
         "mood": "infinitive",
         "tense": "personal",
@@ -69480,6 +71769,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "trespor",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tresposto",
@@ -70101,6 +72397,13 @@
         "number": "plural"
       },
       {
+        "form": "tretar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tretardes",
         "mood": "infinitive",
         "tense": "personal",
@@ -70120,6 +72423,13 @@
         "tense": "personal",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tretar",
+        "mood": "infinitive",
+        "tense": "personal",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tretado",
@@ -70134,6 +72444,13 @@
         "number": "plural"
       },
       {
+        "form": "tretar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "first",
+        "number": "singular"
+      },
+      {
         "form": "tretardes",
         "mood": "subjunctive",
         "tense": "future",
@@ -70153,6 +72470,13 @@
         "tense": "future",
         "person": "third",
         "number": "plural"
+      },
+      {
+        "form": "tretar",
+        "mood": "subjunctive",
+        "tense": "future",
+        "person": "third",
+        "number": "singular"
       },
       {
         "form": "tretássemos",
