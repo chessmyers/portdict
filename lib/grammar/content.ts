@@ -10,6 +10,8 @@ const GUIDE_CONTENT_LOADERS: Record<
 > = {
   "/grammar/contractions": () =>
     import("@/content/grammar/contractions.mdx"),
+  "/grammar/pronunciation": () =>
+    import("@/content/grammar/pronunciation.mdx"),
   "/grammar/word-forms": () =>
     import("@/content/grammar/word-forms.mdx"),
   "/grammar/conjugation-tables": () =>

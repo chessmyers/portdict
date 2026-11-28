@@ -180,6 +180,7 @@ describe("grammar guide registry", () => {
 
 const expectedGrammarPaths = [
   "/grammar/contractions",
+  "/grammar/pronunciation",
   "/grammar/word-forms",
   "/grammar/brazilian-vs-european-portuguese",
   "/grammar/conjugation-tables",

@@ -36,6 +36,16 @@ export const GRAMMAR_GUIDES = [
     ],
   },
   {
+    path: "/grammar/pronunciation",
+    titlePt: "Pronúncia",
+    titleEn: "Pronunciation",
+    summary:
+      "Learn how to stress syllables and pronounce nasal vowels, then compare European and Brazilian pronunciations of everyday words.",
+    parentPath: null,
+    status: "draft",
+    sectionLabel: "Grammar guide",
+  },
+  {
     path: "/grammar/word-forms",
     titlePt: "Formas das palavras",
     titleEn: "Word forms",
@@ -273,6 +283,7 @@ export const HEADER_GRAMMAR_PATHS = [
   "/grammar/conjugation-tables",
   "/grammar/irregular-verbs",
   "/grammar/brazilian-vs-european-portuguese",
+  "/grammar/pronunciation",
   "/grammar/word-forms",
   "/grammar/contractions",
 ] as const;

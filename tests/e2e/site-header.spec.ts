@@ -161,6 +161,47 @@ test("mobile navigation fits the viewport and closes on Escape", async ({
   await expect(menuButton).toBeFocused();
 });
 
+for (const { layout, width, menu } of [
+  { layout: "desktop", width: 1280, menu: "Reference" },
+  { layout: "mobile", width: 320, menu: "Menu" },
+]) {
+  test(`the ${layout} Reference menu opens the pronunciation comparison`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 800 });
+    await page.goto("/");
+
+    await page.getByRole("button", { name: menu, exact: true }).click();
+    await page.getByRole("link", { name: "Pronunciation", exact: true }).click();
+
+    await expect(page).toHaveURL(/\/grammar\/pronunciation$/);
+    await expect(page.getByRole("heading", { name: "Pronúncia" })).toBeVisible();
+    for (const heading of ["Vowels", "Vowel combinations", "Nasal vowels", "Consonants"]) {
+      await expect(page.getByRole("heading", { name: heading, exact: true })).toBeVisible();
+    }
+
+    const table = page.getByRole("table").last();
+    await expect(table.getByRole("columnheader")).toHaveText([
+      "Word",
+      "Portugal (PT)",
+      "Brazil (BR)",
+    ]);
+    const dia = table.getByRole("row").filter({
+      has: page.getByText("dia", { exact: true }),
+    });
+    await expect(dia.getByRole("cell").nth(1)).toContainText("[ˈdiɐ]");
+    await expect(dia.getByRole("cell").nth(2)).toContainText("[ˈdʒiɐ]");
+    expect(
+      await page.evaluate(
+        () => document.documentElement.scrollWidth <= window.innerWidth,
+      ),
+    ).toBe(true);
+    expect(
+      await table.evaluate((element) =>
+        element.getBoundingClientRect().width <= element.parentElement!.clientWidth,
+      ),
+    ).toBe(true);
+  });
+}
+
 test("the Brazilian and European Portuguese guide compares both varieties accessibly", async ({
   page,
 }) => {
