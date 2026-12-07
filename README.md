@@ -82,7 +82,9 @@ migration job.
 3. Create the PostgreSQL database named in `DATABASE_URL`, then edit `.env`
    first if its host, database, user, or password differs from the example.
 
-4. Apply the checked-in migrations and load the starter dictionary:
+4. For a demo database, apply the checked-in migrations and load the starter
+   dictionary. For the finished dictionary, follow the
+   [local import runbook](scripts/import/README.md#first-local-import).
 
    ```powershell
    npm.cmd run db:migrate:deploy
@@ -123,7 +125,7 @@ baseline.
 
 ## Seed and dictionary imports
 
-Run the starter seed after migrations when creating a new environment:
+Run the starter seed after migrations when creating a demo database:
 
 ```bash
 npm run db:seed
@@ -136,32 +138,10 @@ by older seed versions. Use a separate empty database in that case.
 It is not run automatically during builds or migrations, so production data is
 never rewritten just because the app redeploys.
 
-Every imported sense must include at least one example pair containing a
-Portuguese sentence and its English translation. Translation-specific examples
-remain optional. Invalid normalized datasets are rejected before any database
-writes begin.
-
-Portuguese lemmas, their senses, and Portuguese translations can optionally be
-labeled with `usageRegion: "BRAZIL"` or `usageRegion: "PORTUGAL"`. Neutral
-usage omits the field.
-
-To load a reviewed normalized dictionary dataset:
-
-```bash
-npm run import:json -- path/to/dataset.json
-```
-
-Add `--replace-source` to delete and reload rows with the same dataset
-`sourceId`:
-
-```bash
-npm run import:json -- path/to/dataset.json --replace-source
-```
-
-Run imports as an explicit one-off release or operations step with the target
-`DATABASE_URL`; do not run them in a Vercel request or on every build. Validate
-licensing, attribution, and backups first. The normalized format and source
-rules are documented in [scripts/import/README.md](scripts/import/README.md).
+To validate, import, update, or verify the finished dictionary, follow the
+[importer runbook](scripts/import/README.md). The importer reads a directory of
+completed JSON shards. Run the import as a separate release or operations step
+with the target `DATABASE_URL`. Review licensing, attribution, and backups first.
 
 ## Build checks
 
@@ -222,17 +202,13 @@ expose the target production `DATABASE_URL` and then run:
 npm ci
 npm run check
 npm run db:migrate:deploy
-npm run db:seed
-# Optional, after dataset review:
-npm run import:json -- path/to/production-dataset.json
 ```
 
 Keep the production `DATABASE_URL` scoped to this trusted release environment.
-It is needed by `npm ci` for Prisma generation and by the build, migration,
-seed, and import steps. Run `db:seed` for the first release and later only when
-intentionally refreshing the starter entries. Prisma recommends
-`migrate deploy` for non-development environments; it applies pending
-migration files without resetting the database.
+Prisma generation, the build, migrations, and the import use it. After
+migrations, follow the [remote import runbook](scripts/import/README.md#remote-import)
+to load the finished dictionary. Use `db:seed` only when setting up or refreshing
+a demo database.
 
 ### 3. Configure and deploy the Vercel app
 
@@ -279,5 +255,6 @@ npm.cmd run db:migrate:dev      Create/apply a local development migration
 npm.cmd run db:migrate:deploy   Apply committed migrations
 npm.cmd run db:migrate:status   Inspect migration state
 npm.cmd run db:seed             Load starter dictionary data
-npm.cmd run import:json -- ...  Import a normalized dictionary dataset
 ```
+
+For dictionary import commands, see the [importer runbook](scripts/import/README.md).

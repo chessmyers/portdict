@@ -26,6 +26,12 @@
 
 Use `npm.cmd` on this Windows machine. Plain `npm` may point to a broken shim.
 
+## Task guides
+
+- Dictionary shard validation, imports, updates, and database verification use the [importer runbook](scripts/import/README.md).
+- Pronunciation audio generation, upload, and playback use the [pronunciation runbook](scripts/pronunciation/README.md).
+- Browser and importer integration tests use the database setup in the [test guide](tests/README.md).
+
 ## Product Requirements
 - Search accepts English and Portuguese terms.
 - Search should resolve inflected forms to root lemmas when possible.
@@ -37,7 +43,6 @@ Use `npm.cmd` on this Windows machine. Plain `npm` may point to a broken shim.
 - Each translation needs a Portuguese example sentence and an English translation.
 - Verb lemmas need a full conjugation table.
 - Search input needs dynamic suggestions while typing.
-- Seed data comes first. Build ingestion/import pipelines later.
 
 ## Existing Data Model
 - Prisma schema already includes dictionary-specific entities:
