@@ -9,12 +9,14 @@ import {
   TabsTrigger,
 } from "@/components/ui/tabs";
 import { formatLabelFromKey } from "@/lib/dictionary/formatters";
+import type { PronunciationUrls } from "@/lib/dictionary/pronunciation";
 import { findSearchedForms } from "@/lib/dictionary/word-forms";
 
 type ConjugationTableProps = {
   lemma: Lemma & {
     conjugations: ConjugationForm[];
   };
+  pronunciationByConjugationId?: Partial<Record<string, PronunciationUrls>>;
   searchedForm?: string;
 };
 
@@ -50,7 +52,11 @@ const MOOD_LABELS: Record<string, readonly [string, string]> = {
   subjunctive: ["Subjuntivo", "Subjunctive"],
 };
 
-const ConjugationTable = ({ lemma, searchedForm = "" }: ConjugationTableProps) => {
+const ConjugationTable = ({
+  lemma,
+  pronunciationByConjugationId,
+  searchedForm = "",
+}: ConjugationTableProps) => {
   const displayedConjugations = lemma.conjugations.filter(
     ({ mood }) => !HIDDEN_MOODS.has(mood),
   );
@@ -138,6 +144,7 @@ const ConjugationTable = ({ lemma, searchedForm = "" }: ConjugationTableProps) =
                 )}
                 stem={stem}
                 matchedConjugationIds={matchedConjugationIds}
+                pronunciationByConjugationId={pronunciationByConjugationId}
               />
             ))}
           </TabsContent>

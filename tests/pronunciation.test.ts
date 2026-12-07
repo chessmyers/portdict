@@ -10,7 +10,7 @@ import {
   S3Client,
   S3ServiceException,
 } from "@aws-sdk/client-s3";
-import { pronunciationObjectKey } from "../lib/dictionary/pronunciation";
+import { getPronunciationUrls, pronunciationObjectKey } from "../lib/dictionary/pronunciation";
 import { createWaveNetSynthesizer } from "../scripts/pronunciation/google";
 import {
   planPronunciation,
@@ -37,6 +37,10 @@ test("builds stable locale paths and preserves accents and case", () => {
   assert.equal(pronunciationObjectKey(" avo\u0301 ", "pt-BR"), pronunciationObjectKey("avó", "pt-BR"));
   assert.notEqual(pronunciationObjectKey("avó", "pt-BR"), pronunciationObjectKey("avô", "pt-BR"));
   assert.notEqual(pronunciationObjectKey("bebo", "pt-BR"), pronunciationObjectKey("Bebo", "pt-BR"));
+  assert.deepEqual(getPronunciationUrls("bebo"), {
+    "pt-BR": `https://audio.portdict.com/${brazilKey}`,
+    "pt-PT": `https://audio.portdict.com/${portugalKey}`,
+  });
 });
 
 test("plans the validated shards with deduplication and optional entry selection", async (t) => {

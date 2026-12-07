@@ -64,7 +64,9 @@ describe("dictionary word forms", () => {
       const entry = form("example", { formKind, gender: null, number: null });
       assert.equal(groupWordForms([entry]).length, 1);
       assert.ok(describeWordForm(entry));
-      const html = renderToStaticMarkup(createElement(WordForms, { forms: [entry], searchedForm: "" }));
+      const html = renderToStaticMarkup(createElement(WordForms, {
+        forms: [entry], language: Language.PT, searchedForm: "",
+      }));
       assert.match(html, />example</);
       assert.ok(html.includes(`href="/grammar/word-forms#${destinations[formKind]}"`));
       assert.equal((html.match(/<a\s/g) ?? []).length, 1);
@@ -74,7 +76,9 @@ describe("dictionary word forms", () => {
 
   it("links singular and plural group labels only when their forms are present", () => {
     for (const forms of [[form("casa")], [form("casa"), form("casas")]]) {
-      const html = renderToStaticMarkup(createElement(WordForms, { forms, searchedForm: "" }));
+      const html = renderToStaticMarkup(createElement(WordForms, {
+        forms, language: Language.PT, searchedForm: "",
+      }));
       const label = forms.length === 1 ? "Inflection" : "Inflections";
       assert.match(html, new RegExp(`<a[^>]*href="/grammar/word-forms#inflections"[^>]*>${label}</a>`));
       assert.equal((html.match(/<a\s/g) ?? []).length, 1);
@@ -108,7 +112,9 @@ describe("dictionary word forms", () => {
 
   it("omits the forms section for entries without typed forms", () => {
     for (const forms of [[], [form("house", { formKind: null })]]) {
-      assert.equal(renderToStaticMarkup(createElement(WordForms, { forms, searchedForm: "" })), "");
+      assert.equal(renderToStaticMarkup(createElement(WordForms, {
+        forms, language: Language.PT, searchedForm: "",
+      })), "");
     }
   });
 });

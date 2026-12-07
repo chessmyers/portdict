@@ -30,13 +30,19 @@ describe("WordHeaderCard past participles", () => {
   it("renders every past participle together under a single guide link", () => {
     const html = render(["bem-querido", "bem-quisto"]);
 
-    assert.match(html, />bem-querido \/ bem-quisto<\/p>/);
+    assert.match(html, />bem-querido<\/span>.*<\/span> \/ <span[^>]*><span[^>]*>bem-quisto<\/span>/);
     assert.equal((html.match(/Learn about the Portuguese past participle/g) ?? []).length, 1);
-    assert.match(html, />bem-querendo<\/p>/);
+    for (const spelling of ["bem-querendo", "bem-querido", "bem-quisto"]) {
+      assert.ok(html.includes(`aria-label="Play Brazilian Portuguese pronunciation of ${spelling}"`));
+      assert.ok(html.includes(`aria-label="Play European Portuguese pronunciation of ${spelling}"`));
+    }
+    assert.equal((html.match(/aria-label="Play Brazilian Portuguese pronunciation of bem-querer"/g) ?? []).length, 1);
   });
 
   it("keeps single participles without a separator and missing forms as a dash", () => {
-    assert.match(render(["bem-querido"]), />bem-querido<\/p>/);
+    const html = render(["bem-querido"]);
+    assert.match(html, />bem-querido<\/span>/);
+    assert.doesNotMatch(html, /<\/span> \/ <span/);
     assert.match(render([]), /Particípio<\/a><p[^>]*>—<\/p>/);
   });
 });

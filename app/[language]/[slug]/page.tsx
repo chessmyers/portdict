@@ -18,6 +18,7 @@ import WordHeaderCard from "@/components/dictionary/word-header-card";
 import SectionHeading from "@/components/dictionary/section-heading";
 import TextPanel from "@/components/ui/text-panel";
 import { findLemmaForPage } from "@/lib/dictionary/lemma-page-query";
+import { getPronunciationUrls } from "@/lib/dictionary/pronunciation";
 import { getSingleParam } from "@/lib/http/search-params";
 import { parseLanguageSegment } from "@/lib/routes";
 import { buildSiteTitle } from "@/lib/site";
@@ -91,6 +92,13 @@ export default async function LemmaPage({
   });
   const nominalForms = getVerbNominalForms(lemma.conjugations);
   const translations = getSummaryTranslations(lemma.definitions);
+  const pronunciationByConjugationId = lemma.language === Language.PT
+    ? Object.fromEntries(
+      lemma.conjugations
+        .filter(({ form, isDefective }) => !isDefective && form.trim())
+        .map(({ id, form }) => [id, getPronunciationUrls(form)]),
+    )
+    : {};
 
   return (
     <main className="min-h-screen px-4 py-5 sm:px-6 sm:py-8">
@@ -142,7 +150,11 @@ export default async function LemmaPage({
                   lemma.language === Language.EN ? (
                     <EnglishVerbForms lemma={lemma} />
                   ) : (
-                    <ConjugationTable lemma={lemma} searchedForm={searchedForm} />
+                    <ConjugationTable
+                      lemma={lemma}
+                      pronunciationByConjugationId={pronunciationByConjugationId}
+                      searchedForm={searchedForm}
+                    />
                   )
                 ) : (
                   <TextPanel

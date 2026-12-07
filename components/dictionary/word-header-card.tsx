@@ -1,5 +1,8 @@
 import { Language, PartOfSpeech, type UsageLabel } from "@prisma/client";
 import Link from "next/link";
+import { Fragment } from "react";
+import { PronunciationButtons } from "@/components/ui/play-aloud-button";
+import { getPronunciationUrls } from "@/lib/dictionary/pronunciation";
 import {
   generateWordSummaryParts,
   type WordSummaryInput,
@@ -39,20 +42,23 @@ const WordHeaderCard = ({
   const isPortuguese = language === Language.PT;
   const verbForms = [
     {
+      kind: "infinitive",
       label: isPortuguese ? "Infinitivo" : "Base form",
-      form: lemma,
+      spellings: [lemma],
       href: isPortuguese ? NOMINAL_FORM_GUIDE_PATHS.infinitive : null,
       ariaLabel: "Learn about the Portuguese infinitive",
     },
     {
+      kind: "gerund",
       label: isPortuguese ? "Gerúndio" : "Present participle",
-      form: verbGerundForm,
+      spellings: verbGerundForm ? [verbGerundForm] : [],
       href: isPortuguese ? NOMINAL_FORM_GUIDE_PATHS.gerund : null,
       ariaLabel: "Learn about the Portuguese gerund",
     },
     {
+      kind: "participle",
       label: isPortuguese ? "Particípio" : "Past participle",
-      form: verbParticipleForms.join(" / ") || null,
+      spellings: verbParticipleForms,
       href: isPortuguese ? NOMINAL_FORM_GUIDE_PATHS.participle : null,
       ariaLabel: "Learn about the Portuguese past participle",
     },
@@ -67,11 +73,13 @@ const WordHeaderCard = ({
             separator=" · "
             className="mb-2 block text-lg"
           />
-          <div className="flex items-center gap-3 sm:gap-4">
-            <h1 className="mt-1 font-serif text-5xl leading-none text-card-foreground sm:text-6xl">
+          <div className="flex flex-wrap items-center gap-3 sm:gap-4">
+            <h1 className="mt-1 min-w-0 font-serif text-5xl leading-none text-card-foreground sm:text-6xl">
               {lemma}
             </h1>
-            {/*<PlayAloudButton />*/}
+            {isPortuguese && lemma.trim() ? (
+              <PronunciationButtons spelling={lemma} urls={getPronunciationUrls(lemma)} size="sm" />
+            ) : null}
           </div>
           <p className="mt-3 text-lg text-muted-foreground text-pretty">
             {generateWordSummaryParts({
@@ -99,13 +107,13 @@ const WordHeaderCard = ({
         </div>
       ) : null}
 
-      <WordForms forms={forms} searchedForm={searchedForm} />
+      <WordForms forms={forms} language={language} searchedForm={searchedForm} />
 
       {/* Nominal forms strip for verbs only */}
       {partOfSpeech === PartOfSpeech.VERB ? (
         <div className="mt-6 grid grid-cols-1 gap-px overflow-hidden rounded-xl border border-border bg-border sm:grid-cols-3">
-          {verbForms.map(({ ariaLabel, form, href, label }) => (
-            <div key={label} className="bg-card px-4 py-3">
+          {verbForms.map(({ ariaLabel, href, kind, label, spellings }) => (
+            <div key={kind} className="min-w-0 bg-card px-4 py-3">
               {href ? (
                 <Link
                   href={href}
@@ -120,7 +128,19 @@ const WordHeaderCard = ({
                 </span>
               )}
               <p className="mt-0.5 font-serif text-xl text-card-foreground">
-                {form ?? "—"}
+                {isPortuguese && kind !== "infinitive" && spellings.length > 0
+                  ? spellings.map((spelling, index) => (
+                    <Fragment key={index}>
+                      {index > 0 ? " / " : null}
+                      <span className="inline-flex max-w-full flex-wrap items-center gap-1.5 align-middle">
+                        <span className="min-w-0 break-words">{spelling}</span>
+                        {spelling.trim() ? (
+                          <PronunciationButtons spelling={spelling} urls={getPronunciationUrls(spelling)} />
+                        ) : null}
+                      </span>
+                    </Fragment>
+                  ))
+                  : spellings.join(" / ") || "—"}
               </p>
             </div>
           ))}

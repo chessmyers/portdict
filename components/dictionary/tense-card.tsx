@@ -18,10 +18,12 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import { getConjugationGuideHref } from "@/lib/grammar/guides";
 import { formatLabelFromKey } from "@/lib/dictionary/formatters";
+import type { PronunciationUrls } from "@/lib/dictionary/pronunciation";
 import {
   VerbFormCard,
   VerbFormText,
 } from "@/components/dictionary/verb-form-card";
+import { PronunciationButtons } from "@/components/ui/play-aloud-button";
 
 const TENSE_LABELS: Record<string, readonly [string, string]> = {
   affirmative: ["Afirmativo", "Affirmative"],
@@ -75,6 +77,7 @@ type TenseCardProps = {
   conjugations: ConjugationForm[];
   stem: string;
   matchedConjugationIds?: ReadonlySet<string>;
+  pronunciationByConjugationId?: Partial<Record<string, PronunciationUrls>>;
 };
 
 export function TenseCard({
@@ -83,6 +86,7 @@ export function TenseCard({
   conjugations,
   stem,
   matchedConjugationIds,
+  pronunciationByConjugationId,
 }: TenseCardProps) {
   const [name, english] = getTenseLabel(tense);
   const guideHref = getConjugationGuideHref(mood, tense);
@@ -149,6 +153,7 @@ export function TenseCard({
                         conjugation={conjugation}
                         stem={stem}
                         isSearchedForm={matchedConjugationIds?.has(conjugation.id)}
+                        pronunciationUrls={pronunciationByConjugationId?.[conjugation.id]}
                       />
                     ))
                   ) : (
@@ -170,6 +175,7 @@ export function TenseCard({
                 conjugation={conjugation}
                 stem={stem}
                 isSearchedForm={matchedConjugationIds?.has(conjugation.id)}
+                pronunciationUrls={pronunciationByConjugationId?.[conjugation.id]}
               />
             </li>
           ))}
@@ -184,15 +190,17 @@ function ConjugationVariant({
   conjugation,
   stem,
   isSearchedForm = false,
+  pronunciationUrls,
 }: {
   conjugation: ConjugationForm;
   stem: string;
   isSearchedForm?: boolean;
+  pronunciationUrls?: PronunciationUrls;
 }) {
   const highlight = isSearchedForm && !conjugation.isDefective;
 
   return (
-    <div className="flex flex-wrap items-baseline justify-end gap-x-1.5">
+    <div className="flex flex-wrap items-center justify-end gap-x-1.5 gap-y-1">
       <span
         data-searched-form={highlight ? "true" : undefined}
         className={`min-w-0 break-words ${
@@ -221,6 +229,9 @@ function ConjugationVariant({
         <span className="text-xs font-normal tracking-normal text-muted-foreground">
           ({REGION_LABELS[conjugation.usageRegion]})
         </span>
+      ) : null}
+      {pronunciationUrls ? (
+        <PronunciationButtons spelling={conjugation.form} urls={pronunciationUrls} />
       ) : null}
     </div>
   );

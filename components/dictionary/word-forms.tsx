@@ -1,4 +1,7 @@
+import { Language } from "@prisma/client";
 import Link from "next/link";
+import { PronunciationButtons } from "@/components/ui/play-aloud-button";
+import { getPronunciationUrls } from "@/lib/dictionary/pronunciation";
 import { WORD_FORM_GUIDE_HREFS } from "@/lib/grammar/guides";
 import {
   findSearchedForms,
@@ -10,10 +13,11 @@ import {
 
 type WordFormsProps = {
   forms: readonly WordForm[];
+  language: Language;
   searchedForm: string;
 };
 
-export default function WordForms({ forms, searchedForm }: WordFormsProps) {
+export default function WordForms({ forms, language, searchedForm }: WordFormsProps) {
   const groups = groupWordForms(forms);
   if (!groups.length) return null;
 
@@ -43,11 +47,11 @@ export default function WordForms({ forms, searchedForm }: WordFormsProps) {
                   <li
                     key={index}
                     data-searched-form={matched.has(form) ? "true" : undefined}
-                    className={`inline-flex max-w-full flex-wrap items-baseline gap-x-2 rounded-sm px-1 py-0.5 ${
+                    className={`inline-flex max-w-full flex-wrap items-center gap-x-2 gap-y-1 rounded-sm px-1 py-0.5 ${
                       matched.has(form) ? "bg-primary/10 ring-1 ring-primary/30" : ""
                     }`}
                   >
-                    <span className="break-words text-primary">{form.term}</span>
+                    <span className="min-w-0 break-words text-primary">{form.term}</span>
                     {form.gender || form.number ? (
                       <span className="text-xs text-muted-foreground">
                         {form.gender ? (
@@ -58,6 +62,9 @@ export default function WordForms({ forms, searchedForm }: WordFormsProps) {
                         {form.gender && form.number ? " · " : null}
                         {form.number ? FORM_NUMBER_LABELS[form.number] : null}
                       </span>
+                    ) : null}
+                    {language === Language.PT ? (
+                      <PronunciationButtons spelling={form.term} urls={getPronunciationUrls(form.term)} />
                     ) : null}
                     {matched.has(form) ? <span className="sr-only">(searched form)</span> : null}
                   </li>
