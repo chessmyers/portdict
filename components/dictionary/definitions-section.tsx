@@ -109,16 +109,24 @@ const TranslationsList = ({
   }
 
   return (
-    <div className="min-w-0 flex-1 basis-48 space-y-3">
+    <div className="min-w-0 space-y-3">
       {Array.from(groups, ([language, group]) => (
         <div
           key={language}
-          className="grid min-w-0 grid-cols-[auto_minmax(0,1fr)] items-start gap-3 sm:gap-4"
+          className={
+            language === "PT"
+              ? "grid min-w-0 grid-cols-[auto_minmax(0,1fr)] items-start gap-3 sm:gap-4"
+              : undefined
+          }
         >
-          <LanguagePill language={language} />
+          {language === "PT" ? (
+            <div className="flex h-[var(--translation-line-height)] items-center">
+              <LanguagePill language={language} size="compact" />
+            </div>
+          ) : null}
           <h4
             lang={language === "PT" ? "pt-BR" : "en"}
-            className="wrap-break-word min-w-0 font-serif text-2xl font-semibold leading-snug text-primary sm:text-3xl"
+            className="wrap-break-word min-w-0 font-serif text-2xl font-semibold leading-[var(--translation-line-height)] text-primary sm:text-3xl"
           >
             {group.map((translation, index) => (
               <span key={translation.id}>
@@ -168,22 +176,32 @@ const DefinitionsSection = ({ senses, image }: DefinitionsSectionProps) => {
                     : "min-w-0"
                 }
               >
-                <div className="grid min-w-0 grid-cols-[2rem_minmax(0,1fr)] gap-3 sm:gap-4">
+                <div className="grid min-w-0 grid-cols-[2rem_minmax(0,1fr)] gap-3 [--translation-line-height:2.0625rem] sm:gap-4 sm:[--translation-line-height:2.578125rem]">
                   <h3
                     id={`definition-${sense.id}`}
-                    className="font-serif text-xl font-semibold leading-6 text-primary"
+                    className={`self-start font-serif text-xl font-semibold text-primary ${
+                      sense.translations.length > 0
+                        ? "leading-[var(--translation-line-height)]"
+                        : "leading-6"
+                    }`}
                   >
                     <span className="sr-only">Definition </span>
                     {sense.order || index + 1}.
                   </h3>
                   <div className="min-w-0">
                     {sense.usageLabels.length > 0 || sense.translations.length > 0 ? (
-                      <div className="flex min-w-0 flex-wrap items-baseline gap-x-4 gap-y-2">
+                      <div
+                        className={
+                          sense.usageLabels.length > 0 && sense.translations.length > 0
+                            ? "grid min-w-0 grid-cols-[fit-content(33%)_minmax(0,1fr)] items-start gap-x-4"
+                            : undefined
+                        }
+                      >
                         <UsageLabels
                           labels={sense.usageLabels}
                           className={
                             sense.translations.length > 0
-                              ? "text-base sm:border-r sm:border-border sm:pr-4 sm:text-lg"
+                              ? "min-w-0 text-base leading-[var(--translation-line-height)] sm:border-r sm:border-border sm:pr-4 sm:text-lg"
                               : "text-base sm:text-lg"
                           }
                         />

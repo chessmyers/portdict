@@ -67,7 +67,7 @@ describe("DefinitionsSection translations", () => {
     assert.doesNotMatch(html, /border-r|<h4/);
   });
 
-  it("groups interleaved languages with one badge per group and preserves term order and context", () => {
+  it("groups interleaved languages, shows only the Portuguese badge, and preserves term order and context", () => {
     const html = renderToStaticMarkup(
       createElement(DefinitionsSection, {
         senses: [
@@ -89,7 +89,7 @@ describe("DefinitionsSection translations", () => {
     assert.match(headings[1][0], /lang="pt-BR"/);
     assert.match(headings[1][1], /empresa.* · .*companhia/);
     const images = html.match(/<img\b[^>]*>/g) ?? [];
-    assert.equal(images.filter((image) => image.includes("usaiconsmall.png")).length, 1);
+    assert.equal(images.filter((image) => image.includes("usaiconsmall.png")).length, 0);
     assert.equal(images.filter((image) => image.includes("pt-br-iconsmall.png")).length, 1);
   });
 
