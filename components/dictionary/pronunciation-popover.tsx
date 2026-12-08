@@ -1,12 +1,13 @@
 import { Popover } from "@base-ui/react/popover";
 import type { ReactNode } from "react";
 import { PronunciationButtons } from "@/components/ui/play-aloud-button";
-import type { PronunciationUrls } from "@/lib/dictionary/pronunciation";
+import type { PronunciationLocale, PronunciationUrls } from "@/lib/dictionary/pronunciation";
 import { cn } from "@/lib/utils";
 
 type PronunciationPopoverProps = {
   spelling: string;
   urls: PronunciationUrls;
+  locale?: PronunciationLocale;
   children?: ReactNode;
   className?: string;
 };
@@ -14,6 +15,7 @@ type PronunciationPopoverProps = {
 export function PronunciationPopover({
   spelling,
   urls,
+  locale,
   children = spelling,
   className,
 }: PronunciationPopoverProps) {
@@ -35,7 +37,7 @@ export function PronunciationPopover({
             className="rounded-md border border-border bg-popover p-1 text-popover-foreground shadow-md"
           >
             <Popover.Arrow className="size-2 rotate-45 border-border bg-popover data-[side=bottom]:-top-1 data-[side=bottom]:border-t data-[side=bottom]:border-l data-[side=top]:-bottom-1 data-[side=top]:border-r data-[side=top]:border-b" />
-            <PronunciationButtons spelling={spelling} urls={urls} />
+            <PronunciationButtons spelling={spelling} urls={urls} locale={locale} />
           </Popover.Popup>
         </Popover.Positioner>
       </Popover.Portal>

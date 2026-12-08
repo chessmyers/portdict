@@ -18,7 +18,7 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import { getConjugationGuideHref } from "@/lib/grammar/guides";
 import { formatLabelFromKey } from "@/lib/dictionary/formatters";
-import type { PronunciationUrls } from "@/lib/dictionary/pronunciation";
+import type { PronunciationLocale, PronunciationUrls } from "@/lib/dictionary/pronunciation";
 import {
   VerbFormCard,
   VerbFormText,
@@ -69,6 +69,11 @@ const PERSON_ROWS = [
 const REGION_LABELS: Record<PortugueseUsageRegion, string> = {
   BRAZIL: "Brazil",
   PORTUGAL: "Portugal",
+};
+
+const PRONUNCIATION_LOCALES_BY_REGION: Record<PortugueseUsageRegion, PronunciationLocale> = {
+  BRAZIL: "pt-BR",
+  PORTUGAL: "pt-PT",
 };
 
 type TenseCardProps = {
@@ -128,6 +133,13 @@ export function TenseCard({
               ({ person, number }) =>
                 person === personRow.person && number === personRow.number,
             );
+            const variants = matchingConjugations.map((conjugation) => ({
+              conjugation,
+              preteriteUsageRegion: inferPreteriteUsageRegion(conjugation, matchingConjugations),
+            }));
+            const hasPreteriteSpellingVariants = variants.some(
+              ({ preteriteUsageRegion }) => preteriteUsageRegion !== null,
+            );
 
             return (
               <div
@@ -139,29 +151,38 @@ export function TenseCard({
                     {personRow.pronoun}
                   </span>
                 </dt>
-                <dd className="flex min-w-0 flex-col gap-1 text-right font-medium tracking-tight text-card-foreground tabular-nums">
-                  {isFirstPersonSingularImperative ? (
-                    <UnavailableFormInfo
-                      triggerLabel="Why there is no imperative form for eu"
-                      popupLabel="First-person singular imperative"
-                      description="The imperative addresses a listener, so Portuguese has no imperative form for eu (I)."
-                    />
-                  ) : matchingConjugations.length ? (
-                    matchingConjugations.map((conjugation) => (
-                      <ConjugationVariant
-                        key={conjugation.id}
-                        conjugation={conjugation}
-                        usageRegion={
-                          conjugation.usageRegion ??
-                          inferPreteriteUsageRegion(conjugation, matchingConjugations)
-                        }
-                        stem={stem}
-                        isSearchedForm={matchedConjugationIds?.has(conjugation.id)}
-                        pronunciationUrls={pronunciationByConjugationId?.[conjugation.id]}
+                <dd className="flex min-w-0 items-center gap-1.5 text-right font-medium tracking-tight text-card-foreground tabular-nums">
+                  <div className="flex min-w-0 flex-col gap-1">
+                    {isFirstPersonSingularImperative ? (
+                      <ConjugationInfo
+                        triggerLabel="Why there is no imperative form for eu"
+                        popupLabel="First-person singular imperative"
+                        description="The imperative addresses a listener, so Portuguese has no imperative form for eu (I)."
+                        showDash
                       />
-                    ))
-                  ) : (
-                    <VerbFormText form={null} stem={stem} />
+                    ) : variants.length ? (
+                      variants.map(({ conjugation, preteriteUsageRegion }) => (
+                        <ConjugationVariant
+                          key={conjugation.id}
+                          conjugation={conjugation}
+                          usageRegion={conjugation.usageRegion ?? preteriteUsageRegion}
+                          stem={stem}
+                          isSearchedForm={matchedConjugationIds?.has(conjugation.id)}
+                          pronunciationUrls={pronunciationByConjugationId?.[conjugation.id]}
+                          playMatchingAccent={preteriteUsageRegion !== null}
+                        />
+                      ))
+                    ) : (
+                      <VerbFormText form={null} stem={stem} />
+                    )}
+                  </div>
+                  {hasPreteriteSpellingVariants && (
+                    <ConjugationInfo
+                      triggerLabel="Why are there two spellings?"
+                      popupLabel="Preterite spelling variants"
+                      description="Both spellings are valid for the past tense. In Brazil, -amos is usual. In Portugal, -ámos is common and helps distinguish the past from the present. The accent is optional."
+                      openOnHover
+                    />
                   )}
                 </dd>
               </div>
@@ -221,14 +242,19 @@ function ConjugationVariant({
   stem,
   isSearchedForm = false,
   pronunciationUrls,
+  playMatchingAccent = false,
 }: {
   conjugation: ConjugationForm;
   usageRegion?: PortugueseUsageRegion | null;
   stem: string;
   isSearchedForm?: boolean;
   pronunciationUrls?: PronunciationUrls;
+  playMatchingAccent?: boolean;
 }) {
   const highlight = isSearchedForm && !conjugation.isDefective;
+  const pronunciationLocale = playMatchingAccent && usageRegion
+    ? PRONUNCIATION_LOCALES_BY_REGION[usageRegion]
+    : undefined;
 
   return (
     <div className="flex flex-wrap items-center justify-end gap-x-1.5 gap-y-1">
@@ -239,10 +265,11 @@ function ConjugationVariant({
         }`}
       >
         {conjugation.isDefective ? (
-          <UnavailableFormInfo
+          <ConjugationInfo
             triggerLabel="About this defective form"
             popupLabel="Defective form"
             description="This form is unused because the verb is defective."
+            showDash
           >
             <Link
               href="/grammar/conjugation-tables#defective-verbs"
@@ -250,11 +277,12 @@ function ConjugationVariant({
             >
               About defective verbs
             </Link>
-          </UnavailableFormInfo>
+          </ConjugationInfo>
         ) : pronunciationUrls ? (
           <PronunciationPopover
             spelling={conjugation.form}
             urls={pronunciationUrls}
+            locale={pronunciationLocale}
             className="text-right"
           >
             <VerbFormText form={conjugation.form} stem={stem} />
@@ -273,26 +301,33 @@ function ConjugationVariant({
   );
 }
 
-function UnavailableFormInfo({
+function ConjugationInfo({
   triggerLabel,
   popupLabel,
   description,
   children,
+  openOnHover,
+  showDash,
 }: {
   triggerLabel: string;
   popupLabel: string;
   description: string;
   children?: ReactNode;
+  openOnHover?: boolean;
+  showDash?: boolean;
 }) {
   return (
-    <span className="inline-flex items-center gap-1.5 align-middle text-muted-foreground">
-      <span aria-hidden="true" className="text-[1.75rem] font-normal leading-6">—</span>
+    <span className="inline-flex shrink-0 items-center gap-1.5 align-middle text-muted-foreground">
+      {showDash && (
+        <span aria-hidden="true" className="text-[1.75rem] font-normal leading-6">—</span>
+      )}
       <Popover.Root>
         <Popover.Trigger
           aria-label={triggerLabel}
-          className="inline-flex size-6 items-center justify-center rounded-sm hover:bg-muted hover:text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+          openOnHover={openOnHover}
+          className="inline-flex size-5 items-center justify-center rounded-sm hover:bg-muted hover:text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
         >
-          <Info aria-hidden="true" className="size-[1.125rem]" />
+          <Info aria-hidden="true" className="size-3.5" />
         </Popover.Trigger>
         <Popover.Portal>
           <Popover.Positioner side="top" align="end" sideOffset={6} className="z-50">

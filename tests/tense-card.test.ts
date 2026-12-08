@@ -4,6 +4,7 @@ import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import type { ConjugationForm } from "@prisma/client";
 import { TenseCard } from "@/components/dictionary/tense-card";
+import { getPronunciationUrls } from "@/lib/dictionary/pronunciation";
 
 function conjugation(
   id: string,
@@ -27,12 +28,15 @@ function conjugation(
   };
 }
 
-function render(conjugations: ConjugationForm[]) {
+function render(conjugations: ConjugationForm[], withPronunciation = false) {
   return renderToStaticMarkup(createElement(TenseCard, {
     mood: conjugations[0]?.mood ?? "indicative",
     tense: conjugations[0]?.tense ?? "preterite",
     conjugations,
     stem: "acadeir",
+    pronunciationByConjugationId: withPronunciation
+      ? Object.fromEntries(conjugations.map(({ id, form }) => [id, getPronunciationUrls(form)]))
+      : undefined,
   }));
 }
 
@@ -51,6 +55,7 @@ describe("TenseCard", () => {
 
     assert.equal(rows.length, 6);
     assert.equal(textContent(rows[3][1]), "nós");
+    assert.match(rows[3][2], /\(Portugal\)<\/span>.*aria-label="Why are there two spellings\?"/);
     assert.equal(textContent(rows[3][2]), "acadeiramos(Brazil)acadeirámos(Portugal)");
     assert.equal(textContent(rows[0][2]), "acadeirei");
     assert.doesNotMatch(rows[0][2], /Brazil|Portugal/);
@@ -67,9 +72,10 @@ describe("TenseCard", () => {
     assert.match(text, /alternative onealternative twoalternative three/);
     assert.equal((text.match(/—/g) ?? []).length, 5);
     assert.doesNotMatch(text, /Brazil|Portugal|null|undefined|\(\)/);
+    assert.doesNotMatch(html, /Why are there two spellings/);
   });
 
-  it("labels matching unlabelled preterite spellings in the nós row", () => {
+  it("labels matching unlabelled preterite spellings and shows one explanation", () => {
     const html = render([
       conjugation("accented", "casámos"),
       conjugation("plain", "casamos"),
@@ -77,6 +83,7 @@ describe("TenseCard", () => {
     ]);
 
     assert.match(textContent(html), /nóscasámos\(Portugal\)casamos\(Brazil\)descansamos/);
+    assert.equal((html.match(/aria-label="Why are there two spellings\?"/g) ?? []).length, 1);
   });
 
   it("does not infer usage labels for the same spellings in another tense", () => {
@@ -86,6 +93,30 @@ describe("TenseCard", () => {
     ]);
 
     assert.doesNotMatch(textContent(html), /Brazil|Portugal/);
+    assert.doesNotMatch(html, /Why are there two spellings/);
+  });
+
+  it("opens a pronunciation popup for each spelling in a regional pair", () => {
+    const html = render([
+      conjugation("plain", "casamos"),
+      conjugation("accented", "casámos", { usageRegion: "PORTUGAL" }),
+    ], true);
+
+    assert.deepEqual(
+      [...html.matchAll(/aria-label="([^"]+ pronunciation options)"/g)].map((match) => match[1]),
+      [
+        "casamos pronunciation options",
+        "casámos pronunciation options",
+      ],
+    );
+    assert.doesNotMatch(html, /aria-label="Play /);
+  });
+
+  it("keeps the pronunciation menu for a spelling without a regional counterpart", () => {
+    const html = render([conjugation("shared", "casamos")], true);
+
+    assert.match(html, /aria-label="casamos pronunciation options"/);
+    assert.doesNotMatch(html, /aria-label="Play /);
   });
 
   it("shows regions for non-personal forms without labelling unmarked forms", () => {
@@ -116,5 +147,6 @@ describe("TenseCard", () => {
     assert.equal(textContent(rows[1][2]), "—");
     assert.doesNotMatch(rows[1][2], /<button\b/);
     assert.equal(textContent(rows[3][2]), "acadeiramos");
+    assert.doesNotMatch(html, /Why are there two spellings/);
   });
 });
