@@ -39985,6 +39985,42 @@
     ]
   },
   {
+    "key": "pt-portugal-noun",
+    "text": "Portugal",
+    "language": "PT",
+    "partOfSpeech": "NOUN",
+    "gender": "MASCULINE",
+    "notes": "Usually used without a definite article, as in em Portugal and de Portugal.",
+    "senses": [
+      {
+        "key": "pt-portugal-noun-sense-001",
+        "definitionEn": "A country in southwestern Europe that occupies the western part of the Iberian Peninsula and includes the Azores and Madeira. Its capital is Lisbon.",
+        "definitionPt": "País do sudoeste da Europa que ocupa a parte ocidental da Península Ibérica e inclui os arquipélagos dos Açores e da Madeira. A sua capital é Lisboa.",
+        "order": 1,
+        "translations": [
+          {
+            "text": "Portugal",
+            "language": "EN",
+            "order": 1,
+            "usageLabels": []
+          }
+        ],
+        "examples": [
+          {
+            "portuguese": "Ela estudou em Portugal durante um ano.",
+            "english": "She studied in Portugal for a year."
+          },
+          {
+            "portuguese": "Recebi uma carta de Portugal.",
+            "english": "I received a letter from Portugal."
+          }
+        ],
+        "usageLabels": []
+      }
+    ],
+    "forms": []
+  },
+  {
     "key": "pt-portugalizar-verb",
     "text": "portugalizar",
     "language": "PT",

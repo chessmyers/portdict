@@ -3,7 +3,7 @@
 import { Play, Square } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { Button } from "@/components/ui/button";
-import type { PronunciationUrls } from "@/lib/dictionary/pronunciation";
+import type { PronunciationLocale, PronunciationUrls } from "@/lib/dictionary/pronunciation";
 
 type Region = "BR" | "PT";
 
@@ -24,37 +24,43 @@ export function PronunciationButtons({
   urls,
   spelling,
   size = "xs",
+  locale,
 }: {
   urls: PronunciationUrls;
   spelling: string;
   size?: PlayAloudButtonProps["size"];
+  locale?: PronunciationLocale;
 }) {
   const [unavailableRegion, setUnavailableRegion] = useState<Region | null>(null);
 
   return (
     <span className="relative inline-flex shrink-0 items-center gap-1 align-middle">
-      <PlayAloudButton
-        key={urls["pt-BR"]}
-        audioUrl={urls["pt-BR"]}
-        spelling={spelling}
-        accent="Brazilian Portuguese"
-        region="BR"
-        size={size}
-        onUnavailableChange={setUnavailableRegion}
-      />
-      <PlayAloudButton
-        key={urls["pt-PT"]}
-        audioUrl={urls["pt-PT"]}
-        spelling={spelling}
-        accent="European Portuguese"
-        region="PT"
-        size={size}
-        onUnavailableChange={setUnavailableRegion}
-      />
+      {(!locale || locale === "pt-BR") && (
+        <PlayAloudButton
+          key={urls["pt-BR"]}
+          audioUrl={urls["pt-BR"]}
+          spelling={spelling}
+          accent="Brazilian Portuguese"
+          region="BR"
+          size={size}
+          onUnavailableChange={setUnavailableRegion}
+        />
+      )}
+      {(!locale || locale === "pt-PT") && (
+        <PlayAloudButton
+          key={urls["pt-PT"]}
+          audioUrl={urls["pt-PT"]}
+          spelling={spelling}
+          accent="European Portuguese"
+          region="PT"
+          size={size}
+          onUnavailableChange={setUnavailableRegion}
+        />
+      )}
       {unavailableRegion ? (
         <span
           role="alert"
-          className="absolute inset-x-0 top-full z-20 mt-1 rounded-md border border-border bg-popover px-1 py-1 text-center text-[0.625rem] font-normal text-popover-foreground shadow-sm"
+          className="absolute inset-x-0 top-full z-20 mt-1 min-w-max rounded-md border border-border bg-popover px-1 py-1 text-center text-[0.625rem] font-normal text-popover-foreground shadow-sm"
         >
           {unavailableRegion} unavailable
         </span>

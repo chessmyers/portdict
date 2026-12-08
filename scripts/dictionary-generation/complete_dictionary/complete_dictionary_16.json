@@ -25070,6 +25070,42 @@
     ]
   },
   {
+    "key": "pt-brasil-noun",
+    "text": "Brasil",
+    "language": "PT",
+    "partOfSpeech": "NOUN",
+    "gender": "MASCULINE",
+    "notes": "Usually used with a definite article, as in o Brasil and do Portugal.",
+    "senses": [
+      {
+        "key": "pt-brasil-noun-sense-001",
+        "definitionEn": "The largest country in South America by area, with Brasília as its capital.",
+        "definitionPt": "Maior país da América do Sul em extensão territorial, com capital em Brasília.",
+        "order": 1,
+        "translations": [
+          {
+            "text": "Brazil",
+            "language": "EN",
+            "order": 1,
+            "usageLabels": []
+          }
+        ],
+        "examples": [
+          {
+            "portuguese": "Minha irmã mora no Brasil.",
+            "english": "My sister lives in Brazil."
+          },
+          {
+            "portuguese": "Eles voltaram do Brasil no domingo.",
+            "english": "They came back from Brazil on Sunday."
+          }
+        ],
+        "usageLabels": []
+      }
+    ],
+    "forms": []
+  },
+  {
     "key": "pt-brasileira-noun",
     "text": "Brasileira",
     "language": "PT",

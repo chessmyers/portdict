@@ -94,6 +94,44 @@ test("unavailable pronunciation resets the button and can be retried", async ({ 
   await expect(play).toBeVisible();
 });
 
+test("the pronunciation guide plays both accents for Brasil and Portugal", async ({ page }) => {
+  await page.route(audioRoute, (route) => route.fulfill(audioResponse));
+  await page.addInitScript(() => {
+    const played = new Set<string>();
+    Reflect.set(window, "playedPronunciations", played);
+    const play = HTMLMediaElement.prototype.play;
+    HTMLMediaElement.prototype.play = async function () {
+      await play.call(this);
+      played.add(this.currentSrc);
+    };
+  });
+  await page.goto("/grammar/pronunciation#word-pronunciation-table");
+
+  const table = page.getByRole("table").last();
+  await expect(table.getByRole("button", { name: /^Play / })).toHaveCount(30);
+  const accents = [
+    { column: 1, locale: "pt-PT", label: "European Portuguese" },
+    { column: 2, locale: "pt-BR", label: "Brazilian Portuguese" },
+  ] as const;
+  for (const word of ["Brasil", "Portugal"]) {
+    const row = table.getByRole("row").filter({
+      has: page.getByText(word, { exact: true }),
+    });
+    for (const { column, locale, label } of accents) {
+      const button = row.getByRole("cell").nth(column).getByRole("button", {
+        name: `Play ${label} pronunciation of ${word}`,
+      });
+      await button.click();
+      const clipUrl = getPronunciationUrls(word)[locale];
+      await page.waitForFunction(
+        (url) => Reflect.get(window, "playedPronunciations").has(url),
+        clipUrl,
+      );
+      await expect(button).toBeVisible();
+    }
+  }
+});
+
 test("Portuguese forms get accent buttons that fit on mobile", async ({ page }) => {
   await page.setViewportSize({ width: 375, height: 900 });
   await page.goto("/pt/beber-verb");
