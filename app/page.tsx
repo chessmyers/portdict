@@ -13,7 +13,7 @@ export default function Home() {
     >
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 bg-[url('/images/homepagebackground.webp')] bg-cover bg-center bg-no-repeat opacity-20"
+        className="pointer-events-none absolute inset-0 bg-[url('/images/newhomepagebackground-4.webp')] bg-cover bg-center bg-no-repeat opacity-20"
       />
 
       <section className="relative mx-auto w-full max-w-7xl sm:-translate-y-14">
