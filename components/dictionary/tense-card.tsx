@@ -151,6 +151,10 @@ export function TenseCard({
                       <ConjugationVariant
                         key={conjugation.id}
                         conjugation={conjugation}
+                        usageRegion={
+                          conjugation.usageRegion ??
+                          inferPreteriteUsageRegion(conjugation, matchingConjugations)
+                        }
                         stem={stem}
                         isSearchedForm={matchedConjugationIds?.has(conjugation.id)}
                         pronunciationUrls={pronunciationByConjugationId?.[conjugation.id]}
@@ -186,13 +190,40 @@ export function TenseCard({
   );
 }
 
+function inferPreteriteUsageRegion(
+  conjugation: ConjugationForm,
+  alternatives: readonly ConjugationForm[],
+): PortugueseUsageRegion | null {
+  const { form, isDefective, mood, tense, person, number } = conjugation;
+  if (
+    isDefective || mood !== "indicative" || tense !== "preterite" ||
+    person !== "first" || number !== "plural"
+  ) {
+    return null;
+  }
+
+  const ending = form.match(/[aá]mos$/u)?.[0];
+  if (!ending) return null;
+
+  const isAccented = ending === "ámos";
+  const otherSpelling = form.slice(0, -ending.length) + (isAccented ? "amos" : "ámos");
+  const hasOtherSpelling = alternatives.some(
+    (alternative) => !alternative.isDefective && alternative.form === otherSpelling,
+  );
+  if (!hasOtherSpelling) return null;
+
+  return isAccented ? "PORTUGAL" : "BRAZIL";
+}
+
 function ConjugationVariant({
   conjugation,
+  usageRegion = conjugation.usageRegion,
   stem,
   isSearchedForm = false,
   pronunciationUrls,
 }: {
   conjugation: ConjugationForm;
+  usageRegion?: PortugueseUsageRegion | null;
   stem: string;
   isSearchedForm?: boolean;
   pronunciationUrls?: PronunciationUrls;
@@ -225,9 +256,9 @@ function ConjugationVariant({
         )}
         {highlight ? <span className="sr-only">(searched form)</span> : null}
       </span>
-      {conjugation.usageRegion ? (
+      {usageRegion ? (
         <span className="text-xs font-normal tracking-normal text-muted-foreground">
-          ({REGION_LABELS[conjugation.usageRegion]})
+          ({REGION_LABELS[usageRegion]})
         </span>
       ) : null}
       {pronunciationUrls ? (

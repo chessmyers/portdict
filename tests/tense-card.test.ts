@@ -69,6 +69,25 @@ describe("TenseCard", () => {
     assert.doesNotMatch(text, /Brazil|Portugal|null|undefined|\(\)/);
   });
 
+  it("labels matching unlabelled preterite spellings in the nós row", () => {
+    const html = render([
+      conjugation("accented", "casámos"),
+      conjugation("plain", "casamos"),
+      conjugation("unmatched", "descansamos"),
+    ]);
+
+    assert.match(textContent(html), /nóscasámos\(Portugal\)casamos\(Brazil\)descansamos/);
+  });
+
+  it("does not infer usage labels for the same spellings in another tense", () => {
+    const html = render([
+      conjugation("plain", "casamos", { tense: "present" }),
+      conjugation("accented", "casámos", { tense: "present" }),
+    ]);
+
+    assert.doesNotMatch(textContent(html), /Brazil|Portugal/);
+  });
+
   it("shows regions for non-personal forms without labelling unmarked forms", () => {
     const nonPersonal = { mood: "participle", tense: "past", person: null, number: null };
     const html = render([
