@@ -13,6 +13,7 @@ import LanguagePill from "./language-pill";
 import PartOfSpeechPill from "./part-of-speech-pill";
 import UsageLabels from "./usage-labels";
 import ContractionBreakdown from "./contraction-breakdown";
+import { PronunciationPopover } from "./pronunciation-popover";
 import WordForms from "./word-forms";
 import type { WordForm } from "@/lib/dictionary/word-forms";
 
@@ -128,16 +129,13 @@ const WordHeaderCard = ({
                 </span>
               )}
               <p className="mt-0.5 font-serif text-xl text-card-foreground">
-                {isPortuguese && kind !== "infinitive" && spellings.length > 0
+                {isPortuguese && spellings.length > 0
                   ? spellings.map((spelling, index) => (
                     <Fragment key={index}>
                       {index > 0 ? " / " : null}
-                      <span className="inline-flex max-w-full flex-wrap items-center gap-1.5 align-middle">
-                        <span className="min-w-0 break-words">{spelling}</span>
-                        {spelling.trim() ? (
-                          <PronunciationButtons spelling={spelling} urls={getPronunciationUrls(spelling)} />
-                        ) : null}
-                      </span>
+                      {spelling.trim() ? (
+                        <PronunciationPopover spelling={spelling} urls={getPronunciationUrls(spelling)} />
+                      ) : spelling}
                     </Fragment>
                   ))
                   : spellings.join(" / ") || "—"}

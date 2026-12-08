@@ -1,6 +1,6 @@
 import { Language } from "@prisma/client";
 import Link from "next/link";
-import { PronunciationButtons } from "@/components/ui/play-aloud-button";
+import { PronunciationPopover } from "@/components/dictionary/pronunciation-popover";
 import { getPronunciationUrls } from "@/lib/dictionary/pronunciation";
 import { WORD_FORM_GUIDE_HREFS } from "@/lib/grammar/guides";
 import {
@@ -51,7 +51,15 @@ export default function WordForms({ forms, language, searchedForm }: WordFormsPr
                       matched.has(form) ? "bg-primary/10 ring-1 ring-primary/30" : ""
                     }`}
                   >
-                    <span className="min-w-0 break-words text-primary">{form.term}</span>
+                    {language === Language.PT ? (
+                      <PronunciationPopover
+                        spelling={form.term}
+                        urls={getPronunciationUrls(form.term)}
+                        className="text-primary"
+                      />
+                    ) : (
+                      <span className="min-w-0 break-words text-primary">{form.term}</span>
+                    )}
                     {form.gender || form.number ? (
                       <span className="text-xs text-muted-foreground">
                         {form.gender ? (
@@ -62,9 +70,6 @@ export default function WordForms({ forms, language, searchedForm }: WordFormsPr
                         {form.gender && form.number ? " · " : null}
                         {form.number ? FORM_NUMBER_LABELS[form.number] : null}
                       </span>
-                    ) : null}
-                    {language === Language.PT ? (
-                      <PronunciationButtons spelling={form.term} urls={getPronunciationUrls(form.term)} />
                     ) : null}
                     {matched.has(form) ? <span className="sr-only">(searched form)</span> : null}
                   </li>

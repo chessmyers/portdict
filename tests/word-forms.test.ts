@@ -103,11 +103,11 @@ describe("dictionary word forms", () => {
     }));
     assert.match(html, /<header[\s\S]*aria-label="Word forms"[\s\S]*<\/header>/);
     assert.match(html, /Word forms<span[^>]*>7<\/span>/);
-    for (const { term } of casaForms) assert.ok(html.includes(`>${term}</span>`));
+    for (const { term } of casaForms) assert.ok(html.includes(`>${term}</button>`));
     assert.match(html, /title="feminine"[^>]*>f\.<\/abbr> · plural/);
     assert.match(html, /title="masculine"[^>]*>m\.<\/abbr> · singular/);
     assert.equal((html.match(/data-searched-form="true"/g) ?? []).length, 1);
-    assert.match(html, /data-searched-form="true"[^]*?>casas<\/span>/);
+    assert.match(html, /data-searched-form="true"[^]*?>casas<\/button>/);
   });
 
   it("omits the forms section for entries without typed forms", () => {

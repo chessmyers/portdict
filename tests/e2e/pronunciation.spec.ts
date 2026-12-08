@@ -108,7 +108,6 @@ test("the pronunciation guide plays both accents for Brasil and Portugal", async
   await page.goto("/grammar/pronunciation#word-pronunciation-table");
 
   const table = page.getByRole("table").last();
-  await expect(table.getByRole("button", { name: /^Play / })).toHaveCount(30);
   const accents = [
     { column: 1, locale: "pt-PT", label: "European Portuguese" },
     { column: 2, locale: "pt-BR", label: "Brazilian Portuguese" },
@@ -117,6 +116,7 @@ test("the pronunciation guide plays both accents for Brasil and Portugal", async
     const row = table.getByRole("row").filter({
       has: page.getByText(word, { exact: true }),
     });
+    await expect(row.getByRole("button", { name: /^Play / })).toHaveCount(2);
     for (const { column, locale, label } of accents) {
       const button = row.getByRole("cell").nth(column).getByRole("button", {
         name: `Play ${label} pronunciation of ${word}`,
@@ -132,13 +132,48 @@ test("the pronunciation guide plays both accents for Brasil and Portugal", async
   }
 });
 
-test("Portuguese forms get accent buttons that fit on mobile", async ({ page }) => {
+test("Portuguese forms open compact pronunciation popovers on mobile", async ({ page }) => {
   await page.setViewportSize({ width: 375, height: 900 });
+  const requests: string[] = [];
+  await page.route(audioRoute, (route) => {
+    requests.push(route.request().url());
+    return route.fulfill(audioResponse);
+  });
   await page.goto("/pt/beber-verb");
   const table = page.getByRole("tabpanel", { name: /^Indicativo/ });
-  for (const accent of ["Brazilian Portuguese", "European Portuguese"]) {
-    await expect(table.getByRole("button", { name: `Play ${accent} pronunciation of bebo`, exact: true })).toBeVisible();
+  const bebo = table.getByRole("button", { name: "bebo pronunciation options" });
+  const beboMenu = page.getByRole("dialog", { name: "Pronunciation for bebo" });
+  await expect(bebo).toHaveCSS("text-decoration-style", "dotted");
+  await expect(bebo).toHaveAttribute("aria-expanded", "false");
+  await expect(beboMenu).toHaveCount(0);
+  await bebo.press("Enter");
+  await expect(beboMenu).toBeVisible();
+  expect(requests).toEqual([]);
+  expect(await beboMenu.evaluate((element) => {
+    const { left, right } = element.getBoundingClientRect();
+    return left >= 0 && right <= window.innerWidth;
+  })).toBe(true);
+
+  for (const [locale, accent] of [
+    ["pt-BR", "Brazilian Portuguese"],
+    ["pt-PT", "European Portuguese"],
+  ] as const) {
+    await Promise.all([
+      page.waitForRequest(getPronunciationUrls("bebo")[locale]),
+      beboMenu.getByRole("button", { name: `Play ${accent} pronunciation of bebo` }).click(),
+    ]);
+    await expect(beboMenu.getByRole("button", { name: `Stop ${accent} pronunciation of bebo` })).toBeVisible();
   }
+  await page.keyboard.press("Escape");
+  await expect(beboMenu).toHaveCount(0);
+  await expect(bebo).toBeFocused();
+
+  const infinitive = page.locator("header").getByRole("button", { name: "beber pronunciation options" });
+  await infinitive.click();
+  const infinitiveMenu = page.getByRole("dialog", { name: "Pronunciation for beber" });
+  await expect(infinitiveMenu.getByRole("button", { name: /^Play / })).toHaveText(["BR", "PT"]);
+  await page.keyboard.press("Escape");
+
   await page.getByRole("tab", { name: /^Imperativo/ }).click();
   const firstPersonRows = page.getByRole("tabpanel", { name: /^Imperativo/ })
     .locator("dl > div").filter({ has: page.locator("dt").getByText("eu", { exact: true }) });
@@ -148,11 +183,14 @@ test("Portuguese forms get accent buttons that fit on mobile", async ({ page }) 
 
   await page.goto("/pt/casa-noun?form=casas");
   const forms = page.getByRole("region", { name: "Word forms" });
-  await expect(forms.getByRole("button", { name: "Play Brazilian Portuguese pronunciation of casas", exact: true })).toBeVisible();
-  await expect(forms.getByRole("button", { name: "Play European Portuguese pronunciation of casas", exact: true })).toBeVisible();
+  await forms.getByRole("button", { name: "casas pronunciation options" }).click();
+  const casasMenu = page.getByRole("dialog", { name: "Pronunciation for casas" });
+  await expect(casasMenu.getByRole("button", { name: /^Play / })).toHaveText(["BR", "PT"]);
+  await page.getByRole("heading", { name: "casa", exact: true }).click();
+  await expect(casasMenu).toHaveCount(0);
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(375);
 
   await page.goto("/en/drink-verb");
   await expect(page.getByRole("heading", { name: "drink", exact: true })).toBeVisible();
-  await expect(page.getByRole("button", { name: /Portuguese pronunciation/ })).toHaveCount(0);
+  await expect(page.getByRole("button", { name: /Portuguese pronunciation|pronunciation options/ })).toHaveCount(0);
 });

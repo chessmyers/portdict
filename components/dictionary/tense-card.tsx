@@ -23,7 +23,7 @@ import {
   VerbFormCard,
   VerbFormText,
 } from "@/components/dictionary/verb-form-card";
-import { PronunciationButtons } from "@/components/ui/play-aloud-button";
+import { PronunciationPopover } from "@/components/dictionary/pronunciation-popover";
 
 const TENSE_LABELS: Record<string, readonly [string, string]> = {
   affirmative: ["Afirmativo", "Affirmative"],
@@ -251,6 +251,14 @@ function ConjugationVariant({
               About defective verbs
             </Link>
           </UnavailableFormInfo>
+        ) : pronunciationUrls ? (
+          <PronunciationPopover
+            spelling={conjugation.form}
+            urls={pronunciationUrls}
+            className="text-right"
+          >
+            <VerbFormText form={conjugation.form} stem={stem} />
+          </PronunciationPopover>
         ) : (
           <VerbFormText form={conjugation.form} stem={stem} />
         )}
@@ -260,9 +268,6 @@ function ConjugationVariant({
         <span className="text-xs font-normal tracking-normal text-muted-foreground">
           ({REGION_LABELS[usageRegion]})
         </span>
-      ) : null}
-      {pronunciationUrls ? (
-        <PronunciationButtons spelling={conjugation.form} urls={pronunciationUrls} />
       ) : null}
     </div>
   );

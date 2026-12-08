@@ -1,7 +1,9 @@
 import "dotenv/config";
 
 import {
+  FormKind,
   Gender,
+  GrammaticalNumber,
   Language,
   PartOfSpeech,
   UsageLabel,
@@ -76,6 +78,9 @@ type AliasSeed = {
   term: string;
   language: Language;
   description: string;
+  formKind?: FormKind;
+  gender?: Gender;
+  number?: GrammaticalNumber;
 };
 
 type ConjugationSeed = {
@@ -343,6 +348,9 @@ const aliases: AliasSeed[] = [
     term: "casas",
     language: Language.PT,
     description: "Plural form of casa.",
+    formKind: FormKind.INFLECTION,
+    gender: Gender.FEMININE,
+    number: GrammaticalNumber.PLURAL,
   },
   {
     lemmaKey: "autocarro",
@@ -1381,6 +1389,9 @@ async function createAliases(lemmaByKey: Map<LemmaKey, Lemma>) {
         normalizedTerm: normalize(alias.term),
         language: alias.language,
         description: alias.description,
+        formKind: alias.formKind,
+        gender: alias.gender,
+        number: alias.number,
         lemmaId: lemma.id,
       },
     });
