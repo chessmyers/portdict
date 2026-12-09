@@ -116,12 +116,14 @@ npm run db:migrate:status
 npm run db:migrate:deploy
 ```
 
-Do not use `prisma migrate dev` or `db:push` against production. `db:push` is
-retained for disposable test databases only. If an existing database was
-previously created with `db:push`, follow Prisma's
+Apply the search migrations before deploying the matching app version. The
+migration role needs permission to enable `pg_trgm` and create indexes on the
+dictionary tables. The indexes build concurrently so the tables can continue
+serving reads and writes during the build. [Search implementation and deployment](docs/search-performance-plan.md#implementation).
+
+If an existing database was previously created with `db:push`, follow Prisma's
 [baseline procedure](https://www.prisma.io/docs/orm/prisma-migrate/workflows/baselining)
-before applying this migration history; a new managed database needs no
-baseline.
+before applying this migration history.
 
 ## Seed and dictionary imports
 

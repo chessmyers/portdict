@@ -48,6 +48,31 @@ test("waits 700 ms after the latest edit before requesting suggestions", async (
   expect(queries).toEqual(["casas"]);
 });
 
+for (const [path, query] of [["/pt/beber-verb?form=bebo", "bebo"], ["/search?q=como", "como"]]) {
+  test(`waits for interaction before fetching prefilled suggestions on ${path}`, async ({ page }) => {
+    test.slow();
+    const queries: string[] = [];
+    await page.route("**/api/suggest?**", route => {
+      queries.push(new URL(route.request().url()).searchParams.get("q") ?? "");
+      return route.fulfill({ json: [noun] });
+    });
+
+    await page.goto(path);
+    const search = page.getByRole("combobox", { name: "Search a word" });
+    await expect(search).toHaveValue(query);
+    await expect(search).toHaveAttribute("aria-expanded", "false");
+    await expect(page.waitForRequest("**/api/suggest?**", { timeout: 1300 })).rejects.toThrow(/Timeout/);
+    expect(queries).toEqual([]);
+
+    await search.focus();
+    const option = page.getByRole("option");
+    await expect(option).toHaveCount(1);
+    expect(queries).toEqual([query]);
+    await search.press("ArrowDown");
+    await expect(option).toHaveAttribute("aria-selected", "true");
+  });
+}
+
 for (const width of [320, 390, 1280]) {
   test(`compact autocomplete shows meanings and fits at ${width}px`, async ({ page }, testInfo) => {
     await page.setViewportSize({ width, height: 900 });

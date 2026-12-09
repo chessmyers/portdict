@@ -53,6 +53,8 @@ export type SearchSuggestionCandidate = {
   lemma: SearchLemma;
 };
 
+export type SuggestionStage = "prefix" | "substring" | "typo";
+
 export type SearchDataSource = {
   findLemmasByNormalizedText: (
     normalizedText: string,
@@ -69,6 +71,7 @@ export type SearchDataSource = {
   findSuggestionCandidates: (
     normalizedTerm: string,
     limit: number,
+    stage: SuggestionStage,
   ) => Promise<SearchSuggestionCandidate[]>;
 };
 

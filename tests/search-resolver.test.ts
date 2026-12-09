@@ -5,6 +5,7 @@ import { buildLemmaHref } from "@/lib/routes";
 import { normalizeSearchTerm } from "@/lib/search/normalize";
 import { resolveSearchQuery } from "@/lib/search/resolver";
 import {
+  findRankedSuggestions,
   rankSuggestions,
   toSuggestionResponseItem,
 } from "@/lib/search/suggestions";
@@ -15,6 +16,7 @@ import type {
   SearchLemma,
   SearchSuggestionCandidate,
   SearchTranslationMatch,
+  SuggestionStage,
 } from "@/lib/search/types";
 
 const beber = lemma("lemma-beber", "beber", Language.PT, PartOfSpeech.VERB);
@@ -63,6 +65,54 @@ describe("normalizeSearchTerm", () => {
       normalizeSearchTerm("CAF\u00c9\tCOM\nLEITE"),
       "cafe com leite",
     );
+  });
+});
+
+describe("staged suggestions", () => {
+  it("uses only prefixes for short input and when prefixes fill the result limit", async () => {
+    for (const [query, limit] of [["be", 8], ["bebe", 1]] as const) {
+      const stages: SuggestionStage[] = [];
+      const results = await findRankedSuggestions(query, {
+        ...throwingSource,
+        async findSuggestionCandidates(_query, _limit, stage) {
+          stages.push(stage);
+          return [suggestion(beber)];
+        },
+      }, limit);
+      assert.deepEqual(stages, ["prefix"]);
+      assert.equal(results[0]?.lemma, beber);
+    }
+  });
+
+  it("loads lower stages until enough distinct results are available", async () => {
+    const stages: SuggestionStage[] = [];
+    const embeber = lemma("lemma-embeber", "embeber", Language.PT, PartOfSpeech.VERB);
+    const beberForm = formSuggestion("beberei", beber, "First-person singular future.", "conjugation");
+    const source: SearchDataSource = {
+      ...throwingSource,
+      async findSuggestionCandidates(_query, _limit, stage) {
+        stages.push(stage);
+        if (stage === "prefix") return [suggestion(beber), beberForm];
+        if (stage === "substring") return [suggestion(embeber)];
+        throw new Error("an eligible substring should satisfy the result limit before typo retrieval");
+      },
+    };
+    const results = await findRankedSuggestions("beber", source, 2, { dedupeByLemma: true });
+    assert.deepEqual(stages, ["prefix", "substring"]);
+    assert.deepEqual(results.map(result => result.lemma.id), [beber.id, embeber.id]);
+  });
+
+  it("consults typo candidates for an unfilled result list", async () => {
+    const stages: SuggestionStage[] = [];
+    const results = await findRankedSuggestions("beebr", {
+      ...throwingSource,
+      async findSuggestionCandidates(_query, _limit, stage) {
+        stages.push(stage);
+        return stage === "typo" ? [suggestion(beber)] : [];
+      },
+    }, 2);
+    assert.deepEqual(stages, ["prefix", "substring", "typo"]);
+    assert.equal(results[0]?.lemma, beber);
   });
 });
 

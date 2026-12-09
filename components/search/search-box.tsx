@@ -48,7 +48,7 @@ export function SearchBox({ defaultQuery = "" }: SearchBoxProps) {
     latestQueryRef.current = query;
     const trimmedQuery = query.trim();
 
-    if (!trimmedQuery) {
+    if (!trimmedQuery || !showSuggestions) {
       return;
     }
 
@@ -72,7 +72,7 @@ export function SearchBox({ defaultQuery = "" }: SearchBoxProps) {
         const nextSuggestions =
           (await response.json()) as SuggestionResponseItem[];
 
-        if (latestQueryRef.current.trim() === trimmedQuery) {
+        if (!controller.signal.aborted && latestQueryRef.current.trim() === trimmedQuery) {
           setSuggestions(nextSuggestions);
           setFetchState(nextSuggestions.length > 0 ? "idle" : "empty");
         }
@@ -91,7 +91,7 @@ export function SearchBox({ defaultQuery = "" }: SearchBoxProps) {
       controller.abort();
       window.clearTimeout(timeoutId);
     };
-  }, [query]);
+  }, [query, showSuggestions]);
 
   useEffect(() => {
     if (!showSuggestions) {

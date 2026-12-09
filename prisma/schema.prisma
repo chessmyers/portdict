@@ -92,6 +92,9 @@ model Lemma {
   @@index([language])
   @@index([language, normalizedText])
   @@index([slug])
+  // The SQL migration specifies C collation on the autocomplete range index.
+  @@index([normalizedText, text, id], map: "Lemma_autocomplete_prefix_idx")
+  @@index([normalizedText(ops: raw("gin_trgm_ops"))], type: Gin, map: "Lemma_autocomplete_trgm_idx")
 }
 
 model LemmaImage {
@@ -128,6 +131,9 @@ model SearchAlias {
   @@index([term, language])
   @@index([normalizedTerm, language])
   @@index([lemmaId])
+  // The SQL migration specifies C collation on the autocomplete range index.
+  @@index([normalizedTerm, term, id], map: "SearchAlias_autocomplete_prefix_idx")
+  @@index([normalizedTerm(ops: raw("gin_trgm_ops"))], type: Gin, map: "SearchAlias_autocomplete_trgm_idx")
 }
 
 model Definition {
@@ -165,6 +171,8 @@ model Translation {
   @@index([definitionId])
   @@index([targetLemmaId])
   @@index([language, normalizedText])
+  // The SQL migration specifies C collation on the autocomplete range index.
+  @@index([language, normalizedText, text, id], map: "Translation_autocomplete_prefix_idx")
 }
 
 model ExampleSentence {
@@ -198,4 +206,5 @@ model ConjugationForm {
   @@index([lemmaId])
   @@index([lemmaId, mood, tense])
   @@index([normalizedForm, mood, tense])
+  // The autocomplete indexes are partial and defined in SQL migrations.
 }

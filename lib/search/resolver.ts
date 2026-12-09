@@ -1,5 +1,5 @@
 import { normalizeSearchTerm } from "./normalize";
-import { rankSuggestions } from "./suggestions";
+import { findRankedSuggestions } from "./suggestions";
 import { isSearchQueryTooLong } from "./validation";
 import type {
   SearchAliasMatch,
@@ -96,21 +96,18 @@ export async function resolveSearchQuery(
     };
   }
 
-  const suggestionCandidates = await source.findSuggestionCandidates(
+  const suggestions = await findRankedSuggestions(
     normalizedQuery,
-    suggestionLimit * 8,
+    source,
+    suggestionLimit,
+    { dedupeByLemma: true },
   );
 
   return {
     kind: "no_match",
     query,
     normalizedQuery,
-    suggestions: rankSuggestions(
-      normalizedQuery,
-      suggestionCandidates,
-      suggestionLimit,
-      { dedupeByLemma: true },
-    ),
+    suggestions,
   };
 }
 

@@ -8,6 +8,8 @@ import type {
 } from "./types";
 
 const DEFAULT_SUGGESTION_LIMIT = 10;
+const SUBSTRING_SCORE = 4000;
+const TYPO_SCORE = 5000;
 
 export type SuggestionResponseItem = {
   displayText: string;
@@ -52,12 +54,37 @@ export async function suggestSearch(
   }
 
   const source = options.source ?? (await getDefaultSearchDataSource());
-  const candidates = await source.findSuggestionCandidates(
-    normalizedQuery,
-    limit * 8,
-  );
+  return findRankedSuggestions(normalizedQuery, source, limit);
+}
 
-  return rankSuggestions(normalizedQuery, candidates, limit);
+export async function findRankedSuggestions(
+  normalizedQuery: string,
+  source: SearchDataSource,
+  limit: number,
+  options: { dedupeByLemma?: boolean } = {},
+) {
+  if (limit <= 0) return [];
+
+  const candidateLimit = limit * 8;
+  const candidates = [...await source.findSuggestionCandidates(normalizedQuery, candidateLimit, "prefix")];
+  let suggestions = rankSuggestions(normalizedQuery, candidates, limit, options);
+
+  // LIKE patterns without a whole trigram can scan the entire index.
+  if (!/[a-z0-9]{3}/.test(normalizedQuery)) {
+    return suggestions;
+  }
+
+  if ((suggestions[limit - 1]?.score ?? Infinity) >= SUBSTRING_SCORE) {
+    candidates.push(...await source.findSuggestionCandidates(normalizedQuery, candidateLimit, "substring"));
+    suggestions = rankSuggestions(normalizedQuery, candidates, limit, options);
+  }
+
+  if (normalizedQuery.length >= 4 && (suggestions[limit - 1]?.score ?? Infinity) >= TYPO_SCORE) {
+    candidates.push(...await source.findSuggestionCandidates(normalizedQuery, candidateLimit, "typo"));
+    suggestions = rankSuggestions(normalizedQuery, candidates, limit, options);
+  }
+
+  return suggestions;
 }
 
 async function getDefaultSearchDataSource() {
@@ -164,7 +191,7 @@ function scoreSuggestion(
 
   if (containsIndex >= 0) {
     return (
-      4000 +
+      SUBSTRING_SCORE +
       containsIndex * 10 +
       normalizedText.length -
       normalizedQuery.length
@@ -172,13 +199,17 @@ function scoreSuggestion(
   }
 
   const distance = levenshteinDistance(normalizedQuery, normalizedText);
-  const threshold = Math.max(2, Math.floor(normalizedQuery.length / 3));
+  const threshold = suggestionEditDistanceLimit(normalizedQuery);
 
   if (distance <= threshold) {
-    return 5000 + distance * 10 + normalizedText.length;
+    return TYPO_SCORE + distance * 10 + normalizedText.length;
   }
 
   return null;
+}
+
+export function suggestionEditDistanceLimit(query: string) {
+  return Math.max(2, Math.floor(query.length / 3));
 }
 
 function compareSuggestions(a: SearchSuggestion, b: SearchSuggestion) {
