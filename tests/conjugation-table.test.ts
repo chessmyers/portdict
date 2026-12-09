@@ -84,8 +84,8 @@ describe("ConjugationTable searched forms", () => {
 
   it("matches the full negative form without matching its positive substring", () => {
     const forms = [
-      conjugation("positive", "beba", { mood: "imperative", tense: "affirmative" }),
-      conjugation("negative", "não beba", { mood: "imperative", tense: "negative" }),
+      conjugation("positive", "beba", { mood: "imperative", tense: "affirmative", person: "third" }),
+      conjugation("negative", "não beba", { mood: "imperative", tense: "negative", person: "third" }),
     ];
     assert.deepEqual(highlightedForms(render(forms, "beba")), ["beba"]);
     assert.deepEqual(highlightedForms(render(forms, "nao beba")), ["não beba"]);

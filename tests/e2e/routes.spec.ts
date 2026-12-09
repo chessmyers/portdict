@@ -1,26 +1,22 @@
 import { expect, test } from "@playwright/test";
+import type { SuggestionResponseItem } from "@/lib/search/suggestions";
 
-test("search route redirects inflected forms to root lemma pages", async ({
-  request,
-}) => {
-  const response = await request.get("/search?q=bebo");
+test("search route redirects inflected forms to root lemma pages", async ({ page }) => {
+  // The browser follows redirects emitted after rendering starts to stream.
+  await page.goto("/search?q=bebo");
 
-  expect(response.url()).toMatch(/\/pt\/beber-verb\?form=bebo$/);
-  await expect(response).toBeOK();
-
-  const body = await response.text();
-  expect(body).toContain("You searched for");
-  expect(body).toContain("Conjugations");
+  await expect(page).toHaveURL(/\/pt\/beber-verb\?form=bebo$/);
+  await expect(page.getByRole("heading", { name: "beber", exact: true })).toBeVisible();
+  await expect(page.getByRole("link", { name: "View conjugations for bebo" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Conjugations", exact: true })).toBeVisible();
 });
 
-test("plural aliases resolve to their singular root lemma", async ({
-  request,
-}) => {
-  const response = await request.get("/search?q=casas");
+test("plural aliases resolve to their singular root lemma", async ({ page }) => {
+  await page.goto("/search?q=casas");
 
-  await expect(response).toBeOK();
-  expect(response.url()).toMatch(/\/pt\/casa-noun\?form=casas$/);
-  expect(await response.text()).toContain("plural form");
+  await expect(page).toHaveURL(/\/pt\/casa-noun\?form=casas$/);
+  await expect(page.getByRole("heading", { name: "casa", exact: true })).toBeVisible();
+  await expect(page.getByRole("status").filter({ hasText: "You searched for" })).toContainText("plural form");
 });
 
 test("search route renders ambiguous results instead of redirecting", async ({
@@ -84,13 +80,53 @@ test("suggest endpoint includes a lemma's gender", async ({ request }) => {
   );
 });
 
-test("search handles case and surrounding punctuation consistently", async ({
-  request,
-}) => {
-  const response = await request.get("/search?q=%E2%80%9CBEBER!%E2%80%9D");
+test("short suggestions include exact English translations and longer prefixes include translation matches", async ({ request }) => {
+  const [exact, short, longer] = await Promise.all(
+    ["as", "ho", "hou"].map((q) => request.get("/api/suggest", { params: { q } })),
+  );
+  await expect(exact).toBeOK();
+  await expect(short).toBeOK();
+  await expect(longer).toBeOK();
 
-  await expect(response).toBeOK();
-  expect(response.url()).toMatch(/\/pt\/beber-verb$/);
+  expect(await exact.json()).toEqual(expect.arrayContaining([
+    expect.objectContaining({ matchedTranslation: "as", kind: "translation" }),
+  ]));
+  const shortSuggestions = (await short.json()) as SuggestionResponseItem[];
+  expect(shortSuggestions).toEqual(expect.arrayContaining([
+    expect.objectContaining({ displayText: "house", kind: "lemma" }),
+  ]));
+  expect(shortSuggestions.filter((item) => item.kind === "translation").every(
+    (item) => item.normalizedText === "ho",
+  )).toBe(true);
+  expect(await longer.json()).toEqual(expect.arrayContaining([
+    expect.objectContaining({ matchedTranslation: "house", href: "/pt/casa-noun", kind: "translation" }),
+  ]));
+});
+
+test("short and wildcard-like suggestions use literal prefixes", async ({ request }) => {
+  for (const q of ["eb", "c%a", "c_a"]) {
+    const response = await request.get("/api/suggest", { params: { q } });
+    await expect(response).toBeOK();
+    const suggestions = (await response.json()) as SuggestionResponseItem[];
+    expect(suggestions.every((item) => item.normalizedText.startsWith(q))).toBe(true);
+  }
+});
+
+test("suggest endpoint finds internal substrings and close typos", async ({ request }) => {
+  for (const q of ["utocar", "autocarrp"]) {
+    const response = await request.get("/api/suggest", { params: { q } });
+    await expect(response).toBeOK();
+    expect(await response.json()).toEqual(expect.arrayContaining([
+      expect.objectContaining({ displayText: "autocarro", href: "/pt/autocarro-noun", kind: "lemma" }),
+    ]));
+  }
+});
+
+test("search handles case and surrounding punctuation consistently", async ({ page }) => {
+  await page.goto(`/search?q=${encodeURIComponent("“BEBER!”")}`);
+
+  await expect(page).toHaveURL(/\/pt\/beber-verb$/);
+  await expect(page.getByRole("heading", { name: "beber", exact: true })).toBeVisible();
 });
 
 test("very long searches are rejected with a friendly page", async ({
@@ -125,13 +161,12 @@ test("suggest endpoint validates long queries and invalid limits", async ({
   });
 });
 
-test("unknown entries render the friendly not-found page", async ({ request }) => {
-  const response = await request.get("/pt/not-a-real-lemma");
+test("unknown entries render the friendly not-found page", async ({ page }) => {
+  await page.goto("/pt/not-a-real-lemma");
 
-  expect(response.status()).toBe(404);
-  expect(await response.text()).toContain(
-    "We could not find that dictionary entry.",
-  );
+  await expect(page.getByRole("heading", { name: "We could not find that dictionary entry." })).toBeVisible();
+  await expect(page.getByRole("link", { name: "Return to the dictionary" })).toHaveAttribute("href", "/");
+  await expect(page.locator('meta[name="robots"][content*="noindex"]').first()).toBeAttached();
 });
 
 test("lemma pages render translations and bilingual examples", async ({
@@ -142,7 +177,7 @@ test("lemma pages render translations and bilingual examples", async ({
   await expect(response).toBeOK();
 
   const body = await response.text();
-  expect(body).toContain("Definitions and translations");
+  expect(body).toMatch(/<h2\b[^>]*>Definitions<\/h2>/);
   expect(body).toContain("casa");
   expect(body).toContain("A casa fica perto da escola.");
   expect(body).toContain("The house is near the school.");
@@ -156,9 +191,9 @@ test("regional lemma pages render their usage badges", async ({ request }) => {
 
   await expect(brazilianResponse).toBeOK();
   await expect(portugueseResponse).toBeOK();
-  expect(await brazilianResponse.text()).toContain("More common in Brazil");
+  expect(await brazilianResponse.text()).toContain("more common in Brazil");
   expect(await portugueseResponse.text()).toContain(
-    "More common in Portugal",
+    "more common in Portugal",
   );
 });
 

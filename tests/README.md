@@ -11,8 +11,9 @@ That command runs:
 - `npm.cmd run test:unit` for Node unit tests in `tests/**/*.test.ts`
 - `npm.cmd run test:e2e` for Playwright route and browser-flow tests in `tests/e2e`
 
-The e2e script applies Prisma migrations, seeds the dictionary, and then
-Playwright starts a Next dev server on `127.0.0.1:3100`. Point `DATABASE_URL`
+The e2e script applies Prisma migrations and seeds the starter dictionary and
+fixtures for the irregular-verb and word-form guide links. Playwright then
+starts a Next dev server on `127.0.0.1:3100`. Point `DATABASE_URL`
 at a fresh disposable PostgreSQL database or one already initialized with
 the same migrations. The test role needs permission to create the `pg_trgm`
 extension and search indexes.

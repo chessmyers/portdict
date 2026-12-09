@@ -15,9 +15,20 @@ type GrammarGuidePageProps = {
 
 export const dynamicParams = false;
 
+const RETIRED_GUIDE_SLUGS = [
+  "lemmas-and-forms",
+  "gender-and-number",
+  "parts-of-speech",
+  "verb-conjugations",
+  "ambiguity-and-context",
+];
+
 export function generateStaticParams() {
-  return GRAMMAR_GUIDES.filter((guide) => guide.path.startsWith("/grammar/"))
+  const guides = GRAMMAR_GUIDES.filter((guide) => guide.path.startsWith("/grammar/"))
     .map((guide) => ({ slug: guide.path.slice("/grammar/".length).split("/") }));
+
+  // Prerender the 404s so these paths never fall through to the streaming dictionary route.
+  return [...guides, ...RETIRED_GUIDE_SLUGS.map((slug) => ({ slug: [slug] }))];
 }
 
 export async function generateMetadata({

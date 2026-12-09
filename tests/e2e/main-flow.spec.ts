@@ -6,19 +6,18 @@ test("searching bebo lands on beber with form notice and conjugations", async ({
   await page.goto("/");
 
   await page.getByRole("combobox", { name: "Search a word" }).fill("bebo");
-  await page.getByRole("button", { name: "Search" }).click();
+  await page.getByRole("button", { name: "Search", exact: true }).click();
 
-  await expect(page).toHaveURL(/\/pt\/beber-verb\?form=bebo$/);
-  await expect(
-    page.getByText(
-      /You searched for .bebo., first-person singular present indicative of .beber./,
-    ),
-  ).toBeVisible();
+  await page.waitForURL(/\/pt\/beber-verb\?form=bebo$/);
+  const notice = page.getByRole("status").filter({ hasText: "You searched for" });
+  await expect(notice).toContainText("first-person singular present indicative of beber");
+  await expect(notice.getByRole("link", { name: "View conjugations for bebo" })).toBeVisible();
   await expect(
     page.getByRole("heading", { name: "Conjugations" }),
   ).toBeVisible();
   await expect(page.getByRole("heading", { name: "Mais-que-perfeito" })).toBeVisible();
-  await expect(page.getByRole("heading", { name: "Gerúndio" })).toBeVisible();
+  await expect(page.getByRole("link", { name: "Learn about the Portuguese gerund" })).toBeVisible();
+  await expect(page.getByText("bebendo", { exact: true })).toBeVisible();
   await expect(page.getByText("bebo").first()).toBeVisible();
 });
 

@@ -51,7 +51,8 @@ test("tables introduce the irregular list and its breadcrumb links back", async 
   const parent = page.getByRole("navigation", { name: "Breadcrumb" }).getByRole("link", { name: "Conjugation Tables" });
   await expect(parent).toHaveAttribute("href", "/grammar/conjugation-tables");
   await parent.click();
-  await expect(page).toHaveURL(/\/grammar\/conjugation-tables$/);
+  await expect(page).toHaveURL((url) => url.pathname === "/grammar/conjugation-tables");
+  await expect(page.getByRole("heading", { name: "Tabelas de conjugação", exact: true })).toBeVisible();
 });
 
 test("every curated verb has a working dictionary conjugation destination", async ({ request }) => {
