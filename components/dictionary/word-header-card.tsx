@@ -1,5 +1,4 @@
 import { Language, PartOfSpeech, type UsageLabel } from "@prisma/client";
-import Link from "next/link";
 import { Fragment } from "react";
 import { PronunciationButtons } from "@/components/ui/play-aloud-button";
 import { getPronunciationUrls } from "@/lib/dictionary/pronunciation";
@@ -13,6 +12,7 @@ import LanguagePill from "./language-pill";
 import PartOfSpeechPill from "./part-of-speech-pill";
 import UsageLabels from "./usage-labels";
 import ContractionBreakdown from "./contraction-breakdown";
+import { FormGuideLink } from "./form-guide-link";
 import { PronunciationPopover } from "./pronunciation-popover";
 import WordForms from "./word-forms";
 import type { WordForm } from "@/lib/dictionary/word-forms";
@@ -116,13 +116,13 @@ const WordHeaderCard = ({
           {verbForms.map(({ ariaLabel, href, kind, label, spellings }) => (
             <div key={kind} className="min-w-0 bg-card px-4 py-3">
               {href ? (
-                <Link
+                <FormGuideLink
                   href={href}
-                  aria-label={ariaLabel}
-                  className="inline-flex rounded-sm text-xs uppercase tracking-wide text-muted-foreground hover:text-accent-foreground hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+                  ariaLabel={ariaLabel}
+                  className="text-xs uppercase tracking-wide text-muted-foreground"
                 >
                   {label}
-                </Link>
+                </FormGuideLink>
               ) : (
                 <span className="text-xs uppercase tracking-wide text-muted-foreground">
                   {label}

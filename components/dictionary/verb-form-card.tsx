@@ -1,22 +1,23 @@
 import type { LucideIcon } from "lucide-react";
 import type { ReactNode } from "react";
+import { FormGuideLink } from "./form-guide-link";
 
 type VerbFormCardProps = {
   children: ReactNode;
-  footer?: ReactNode;
   icon: LucideIcon;
   iconClassName?: string;
   subtitle: string;
   title: string;
+  titleHref?: string | null;
 };
 
 export function VerbFormCard({
   children,
-  footer,
   icon: Icon,
   iconClassName = "text-primary",
   subtitle,
   title,
+  titleHref,
 }: VerbFormCardProps) {
   return (
     <div className="group flex h-full flex-col rounded-xl border border-border bg-card transition-colors hover:border-primary/40">
@@ -24,7 +25,9 @@ export function VerbFormCard({
         <div className="flex items-start justify-between gap-4">
           <div>
             <h3 className="font-serif text-lg leading-tight text-card-foreground">
-              {title}
+              {titleHref ? (
+                <FormGuideLink href={titleHref} showArrow>{title}</FormGuideLink>
+              ) : title}
             </h3>
             <p className="mt-0.5 text-xs text-primary">{subtitle}</p>
           </div>
@@ -37,10 +40,6 @@ export function VerbFormCard({
       </div>
 
       {children}
-
-      {footer ? (
-        <div className="border-t border-border px-4 py-3">{footer}</div>
-      ) : null}
     </div>
   );
 }

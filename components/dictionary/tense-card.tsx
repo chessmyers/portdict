@@ -107,20 +107,10 @@ export function TenseCard({
   return (
     <VerbFormCard
       title={name}
+      titleHref={guideHref}
       subtitle={english}
       icon={TenseIcon}
       iconClassName={tenseIcon.className}
-      footer={
-        guideHref ? (
-          <Link
-            href={guideHref}
-            aria-label={`Learn how to use ${name}`}
-            className="inline-flex rounded-sm text-xs font-semibold text-accent-foreground hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
-          >
-            Learn how to use this form →
-          </Link>
-        ) : null
-      }
     >
       {hasPersonalForms ? (
         <dl className="flex-1 divide-y divide-border/60">
@@ -206,7 +196,6 @@ export function TenseCard({
           ))}
         </ul>
       )}
-
     </VerbFormCard>
   );
 }
