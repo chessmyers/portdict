@@ -11,12 +11,13 @@ describe("site branding", () => {
 });
 
 describe("buildLemmaSeo", () => {
-  it("builds Portuguese-to-English metadata from lexical content", () => {
+  it("highlights available Portuguese conjugations alongside lexical content", () => {
     const seo = buildLemmaSeo({
       text: "beber",
       language: "PT",
       partOfSpeech: "VERB",
       slug: "beber",
+      hasConjugations: true,
       definitions: [
         {
           textEn: "To take liquid into the mouth and swallow it.",
@@ -27,7 +28,7 @@ describe("buildLemmaSeo", () => {
 
     assert.equal(
       seo.title,
-      "beber - Portuguese-English Dictionary | PortDict.com",
+      "beber Meaning and Conjugation | PortDict.com",
     );
     assert.equal(seo.canonicalPath, "/pt/beber");
     assert.match(seo.description, /To take liquid/);
@@ -40,6 +41,7 @@ describe("buildLemmaSeo", () => {
       language: "EN",
       partOfSpeech: "NOUN",
       slug: "house",
+      hasConjugations: false,
       definitions: [
         {
           textEn: "A building for people to live in.",
@@ -57,12 +59,38 @@ describe("buildLemmaSeo", () => {
     assert.match(seo.description, /Portuguese translation: casa/);
   });
 
+  it("keeps dictionary titles for Portuguese verbs without tables and English verbs", () => {
+    assert.equal(
+      buildLemmaSeo({
+        text: "beber",
+        language: "PT",
+        partOfSpeech: "VERB",
+        slug: "beber",
+        hasConjugations: false,
+        definitions: [],
+      }).title,
+      "beber - Portuguese-English Dictionary | PortDict.com",
+    );
+    assert.equal(
+      buildLemmaSeo({
+        text: "drink",
+        language: "EN",
+        partOfSpeech: "VERB",
+        slug: "drink",
+        hasConjugations: true,
+        definitions: [],
+      }).title,
+      "drink - English-Portuguese Dictionary | PortDict.com",
+    );
+  });
+
   it("uses the stored unique slug for ambiguous lemma canonicals", () => {
     const seo = buildLemmaSeo({
       text: "como",
       language: "PT",
       partOfSpeech: "CONJUNCTION",
       slug: "como-conjunction",
+      hasConjugations: false,
       definitions: [],
     });
 

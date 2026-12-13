@@ -6,7 +6,7 @@ export function buildGuideMetadata(guide: GrammarGuide): Metadata {
   const isPublished = guide.status === "published";
 
   return {
-    title: buildSiteTitle(guide.titleEn),
+    title: buildSiteTitle(guide.seoTitle ?? guide.titleEn),
     description: guide.summary,
     alternates: { canonical: guide.path },
     robots: { index: isPublished, follow: true },

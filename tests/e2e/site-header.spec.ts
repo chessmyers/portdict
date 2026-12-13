@@ -72,7 +72,7 @@ test("desktop navigation opens the grammar menu and reaches a guide", async ({
   await expect(
     homeLink.getByText(SITE_DESCRIPTOR, { exact: true }),
   ).toBeVisible();
-  await expect(page).toHaveTitle(`${SITE_NAME} | ${SITE_DESCRIPTOR}`);
+  await expect(page).toHaveTitle("Portuguese–English Dictionary | PortDict");
 
   const grammarButton = page.getByRole("button", { name: "Reference" });
   await expect(grammarButton).toBeVisible();
@@ -217,9 +217,13 @@ test("the Brazilian and European Portuguese guide compares both varieties access
   await expect(page.locator('blockquote[lang="pt-PT"]')).toHaveCount(4);
   await expect(
     page.getByRole("link", {
-      name: "Compare pronouns in the beber conjugation table",
+      name: "beber conjugation table",
     }),
-  ).toHaveAttribute("href", "/search?q=beber");
+  ).toHaveAttribute("href", "/pt/beber-verb#conjugations-heading");
+  await expect(page.getByRole("link", { name: "leite" })).toHaveAttribute(
+    "href",
+    "/pt/leite-noun",
+  );
   await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(
     "href",
     /\/grammar\/brazilian-vs-european-portuguese$/,
@@ -244,7 +248,10 @@ test("all configured guides render starter content and unknown routes are missin
     const body = await response.text();
     expect(body, guide.path).toContain(guide.titlePt);
     expect(body, guide.path).not.toContain("Guide coming soon");
-    expect(body, guide.path).toContain("noindex");
+    const robots = body.match(/<meta name="robots" content="([^"]+)"/)?.[1];
+    expect(robots, guide.path).toBe(
+      guide.status === "published" ? "index, follow" : "noindex, follow",
+    );
   }
 
   const missingResponse = await request.get("/grammar/not-configured");

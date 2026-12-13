@@ -3,7 +3,7 @@ import { Fraunces, Geist } from 'next/font/google'
 import "./globals.css";
 import SiteFooter from "@/components/layout/site-footer";
 import SiteHeader from "@/components/layout/site-header";
-import { buildSiteTitle, SITE_NAME } from "@/lib/site";
+import { buildSiteTitle, getSiteUrl, SITE_NAME } from "@/lib/site";
 import { THEME_STORAGE_KEY } from "@/lib/theme";
 import { cn } from "@/lib/utils";
 
@@ -30,11 +30,7 @@ const themeInitializationScript = `
 `;
 
 export const metadata: Metadata = {
-  metadataBase: new URL(
-    process.env.SITE_URL ??
-      process.env.NEXT_PUBLIC_SITE_URL ??
-      "http://localhost:3000",
-  ),
+  metadataBase: getSiteUrl(),
   title: buildSiteTitle(),
   description: "Search English and Portuguese words, lemmas, and translations.",
   applicationName: SITE_NAME,

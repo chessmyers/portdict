@@ -4,6 +4,7 @@ export type GrammarGuide = {
   path: string;
   titlePt: string;
   titleEn: string;
+  seoTitle?: string;
   summary: string;
   parentPath: string | null;
   status: "draft" | "published";
@@ -39,10 +40,11 @@ export const GRAMMAR_GUIDES = [
     path: "/grammar/pronunciation",
     titlePt: "Pronúncia",
     titleEn: "Pronunciation",
+    seoTitle: "Portuguese Pronunciation in Brazil and Portugal",
     summary:
       "Learn how to stress syllables and pronounce nasal vowels, then compare European and Brazilian pronunciations of everyday words.",
     parentPath: null,
-    status: "draft",
+    status: "published",
     sectionLabel: "Grammar guide",
   },
   {
@@ -274,7 +276,7 @@ export const GRAMMAR_GUIDES = [
     summary:
       "Compare common differences in pronunciation, grammar, vocabulary, and spelling, and learn how the dictionary presents regional usage.",
     parentPath: null,
-    status: "draft",
+    status: "published",
     sectionLabel: "Grammar guide",
   },
 ] satisfies readonly GrammarGuide[];

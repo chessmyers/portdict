@@ -1,4 +1,5 @@
 import { formatPartOfSpeech } from "./dictionary/formatters";
+import { buildLemmaHref } from "./routes";
 import { buildSiteTitle } from "./site";
 
 type LemmaSeoInput = {
@@ -6,6 +7,7 @@ type LemmaSeoInput = {
   language: "EN" | "PT";
   partOfSpeech: string;
   slug: string;
+  hasConjugations: boolean;
   definitions: Array<{
     textEn: string;
     translations: Array<{
@@ -53,14 +55,19 @@ export function buildLemmaSeo(lemma: LemmaSeoInput): LemmaSeo {
     );
   }
 
-  const languageSegment = lemma.language === "PT" ? "pt" : "en";
+  const hasPortugueseConjugations =
+    lemma.language === "PT" &&
+    lemma.partOfSpeech === "VERB" &&
+    lemma.hasConjugations;
 
   return {
     title: buildSiteTitle(
-      `${lemma.text} - ${dictionaryDirection} Dictionary`,
+      hasPortugueseConjugations
+        ? `${lemma.text} Meaning and Conjugation`
+        : `${lemma.text} - ${dictionaryDirection} Dictionary`,
     ),
     description: finishDescription(descriptionParts.join(". ")),
-    canonicalPath: `/${languageSegment}/${encodeURIComponent(lemma.slug)}`,
+    canonicalPath: buildLemmaHref(lemma),
   };
 }
 

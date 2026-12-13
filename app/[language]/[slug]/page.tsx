@@ -51,7 +51,10 @@ export async function generateMetadata({
     return missingEntryMetadata;
   }
 
-  const seo = buildLemmaSeo(lemma);
+  const seo = buildLemmaSeo({
+    ...lemma,
+    hasConjugations: lemma.conjugations.length > 0,
+  });
 
   return {
     title: seo.title,

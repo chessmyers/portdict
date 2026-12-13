@@ -147,6 +147,9 @@ with the target `DATABASE_URL`. Review licensing, attribution, and backups first
 
 ## Build checks
 
+For PortDict's Google Search Console setup and SEO release checks, see the
+[SEO launch guide](docs/portdict-seo-launch.md).
+
 Run the same production gate before each deployment:
 
 ```powershell

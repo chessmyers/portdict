@@ -176,6 +176,22 @@ describe("grammar guide registry", () => {
       { index: true, follow: true },
     );
   });
+
+  it("makes the reviewed pronunciation and regional guides eligible for indexing", () => {
+    const pronunciation = getGuideByPath("/grammar/pronunciation");
+    const regional = getGuideByPath("/grammar/brazilian-vs-european-portuguese");
+    assert.ok(pronunciation);
+    assert.ok(regional);
+    assert.equal(
+      buildGuideMetadata(pronunciation).title,
+      "Portuguese Pronunciation in Brazil and Portugal | PortDict.com",
+    );
+    for (const guide of [pronunciation, regional]) {
+      const metadata = buildGuideMetadata(guide);
+      assert.equal(metadata.alternates?.canonical, guide.path);
+      assert.deepEqual(metadata.robots, { index: true, follow: true });
+    }
+  });
 });
 
 const expectedGrammarPaths = [
